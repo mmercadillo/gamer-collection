@@ -23617,6 +23617,65 @@
     "video_intro_duracion": ""
   },
   {
+    "num": "000267",
+    "ig": "https://www.instagram.com/p/DgUZRowCIx1",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Global Domination",
+    "url": "juegos/global-domination-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98",
+      "WinMe"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Estrategia en tiempo real",
+      "Táctica",
+      "Guerra"
+    ],
+    "desarrollador": [
+      "Grolier Interactive"
+    ],
+    "distribuidor": [
+      "Virgin Interactive"
+    ],
+    "ean": [],
+    "descripcion": "Global Domination es un juego de estrategia y táctica militar que combina gestión global con combates en tiempo real. El jugador asume el papel de comandante supremo con el objetivo de conquistar territorios y lograr la supremacía mundial mediante decisiones diplomáticas, tecnológicas y militares.",
+    "incluye": [],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Estrategia",
+      "Guerra",
+      "Conquista mundial",
+      "RTS",
+      "Simulación bélica",
+      "Big Box"
+    ],
+    "anio": "",
+    "mercado": [],
+    "idioma": [],
+    "soporte": [],
+    "tipo_edicion": [],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
     "num": "000000",
     "ig": "",
     "titulo": "Indiana Jones and the Fate of Atlantis",
@@ -32564,65 +32623,6 @@
       "Viajes",
       "Cultura general",
       "Aventura",
-      "Big Box"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Global Domination",
-    "url": "juegos/global-domination-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98",
-      "WinMe"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Estrategia en tiempo real",
-      "Táctica",
-      "Guerra"
-    ],
-    "desarrollador": [
-      "Grolier Interactive"
-    ],
-    "distribuidor": [
-      "Virgin Interactive"
-    ],
-    "ean": [],
-    "descripcion": "Global Domination es un juego de estrategia y táctica militar que combina gestión global con combates en tiempo real. El jugador asume el papel de comandante supremo con el objetivo de conquistar territorios y lograr la supremacía mundial mediante decisiones diplomáticas, tecnológicas y militares.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Estrategia",
-      "Guerra",
-      "Conquista mundial",
-      "RTS",
-      "Simulación bélica",
       "Big Box"
     ],
     "anio": "",
