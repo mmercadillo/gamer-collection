@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Windows 95 en ordenadores actuales: guía completa con DOSBox-X portable · PC Game Archive</title>
+<meta name="description" content="Construye Windows 95 OSR 2.5 con DOSBox-X, 3dfx Voodoo y DirectX. Monta ISO, BIN/CUE y disquetes, protege su integridad y conserva un máster restaurable." />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="theme-color" content="#111111" />
+<link rel="canonical" href="https://www.pcgamearchive.org/documentacion/tecnica/windows-95-dosbox-x-portable/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PC Game Archive" />
+<meta property="og:title" content="Windows 95 en ordenadores actuales: guía completa con DOSBox-X portable · PC Game Archive" />
+<meta property="og:description" content="Construye Windows 95 OSR 2.5 con DOSBox-X, 3dfx Voodoo y DirectX. Monta ISO, BIN/CUE y disquetes, protege su integridad y conserva un máster restaurable." />
+<meta property="og:url" content="https://www.pcgamearchive.org/documentacion/tecnica/windows-95-dosbox-x-portable/" />
+<meta property="og:image" content="https://www.pcgamearchive.org/no_disponible.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Windows 95 en ordenadores actuales: guía completa con DOSBox-X portable · PC Game Archive" />
+<meta name="twitter:description" content="Construye Windows 95 OSR 2.5 con DOSBox-X, 3dfx Voodoo y DirectX. Monta ISO, BIN/CUE y disquetes, protege su integridad y conserva un máster restaurable." />
+<meta name="twitter:image" content="https://www.pcgamearchive.org/no_disponible.png" />
+<link rel="icon" href="../../../favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="48x48" href="../../../favicon-48x48.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="../../../favicon-96x96.png" />
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png" />
+<link rel="manifest" href="../../../site.webmanifest" />
+<link rel="stylesheet" href="../../../assets/css/styles.css" />
+<script>
+(function(){
+  if(!/^https?:$/.test(location.protocol)) return;
+  if(location.pathname.endsWith('/index.html')){
+    var cleanPath=location.pathname.slice(0,-'index.html'.length);
+    location.replace(cleanPath+location.search+location.hash);
+  }
+})();
+</script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+window.PCGA_ANALYTICS_ENABLED=!['localhost','127.0.0.1','[::1]','::1'].includes(String(location.hostname||'').toLowerCase());
+if(window.PCGA_ANALYTICS_ENABLED){
+  var gaScript=document.createElement('script');
+  gaScript.async=true;
+  gaScript.src='https://www.googletagmanager.com/gtag/js?id=G-SQN0WTMVP3';
+  document.head.appendChild(gaScript);
+}
+(function(){
+  var campaignKeys=['utm_source','utm_medium','utm_campaign','utm_term','utm_content','utm_id','gclid','gbraid','wbraid','dclid'];
+  var current=new URLSearchParams(location.search);
+  var tracking=new URLSearchParams();
+  var attribution={};
+  campaignKeys.forEach(function(key){
+    var value=current.get(key);
+    if(value){
+      tracking.set(key,value);
+      attribution[key]=value;
+    }
+  });
+  try{
+    if(Object.keys(attribution).length){
+      sessionStorage.setItem('pcga_campaign_attribution',JSON.stringify(attribution));
+    }
+    window.pcgaCampaignAttribution=function(){
+      try{return JSON.parse(sessionStorage.getItem('pcga_campaign_attribution')||'{}');}catch(e){return {};}
+    };
+  }catch(e){
+    window.pcgaCampaignAttribution=function(){return attribution;};
+  }
+  var canonical="https://www.pcgamearchive.org/documentacion/tecnica/windows-95-dosbox-x-portable/";
+  window.PCGA_TRACKING_LOCATION=canonical+(tracking.toString()?'?'+tracking.toString():'');
+})();
+if(window.PCGA_ANALYTICS_ENABLED){
+  gtag('js',new Date());
+  gtag('config','G-SQN0WTMVP3',{page_location:window.PCGA_TRACKING_LOCATION});
+}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Windows 95 en ordenadores actuales: guía completa con DOSBox-X portable","description":"Construye Windows 95 OSR 2.5 con DOSBox-X, 3dfx Voodoo y DirectX. Monta ISO, BIN/CUE y disquetes, protege su integridad y conserva un máster restaurable.","datePublished":"2026-11-29","dateModified":"2026-11-29","url":"https://www.pcgamearchive.org/documentacion/tecnica/windows-95-dosbox-x-portable/","publisher":{"@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.pcgamearchive.org/"},{"@type":"ListItem","position":2,"name":"Documentación","item":"https://www.pcgamearchive.org/documentacion/"},{"@type":"ListItem","position":3,"name":"Entornos y procedimientos técnicos","item":"https://www.pcgamearchive.org/documentacion/tecnica/"},{"@type":"ListItem","position":4,"name":"Windows 95 en ordenadores actuales: guía completa con DOSBox-X portable","item":"https://www.pcgamearchive.org/documentacion/tecnica/windows-95-dosbox-x-portable/"}]}</script>
+</head>
+<body>
+<header id="top" class="site-header">
+  <div class="site-identity">
+    <div class="wrap brand-row">
+      <a class="brand" href="../../../" aria-label="PC Game Archive">
+        <img class="logo" src="../../../logo.png" alt="PC Game Archive logo">
+        <span><strong>PC Game Archive</strong><small>Entornos y procedimientos técnicos</small></span>
+      </a>
+    </div>
+  </div>
+  <div class="site-navigation">
+    <div class="wrap nav-row">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-nav-toggle>
+        <span class="nav-toggle-icon" aria-hidden="true">☰</span><span>Menú</span>
+      </button>
+      <nav class="nav" id="main-navigation" aria-label="Navegación principal">
+        <a href="../../../">Inicio</a>
+<a href="../../../catalogo/">Catálogo</a>
+<a href="../../../videos/">Vídeos</a>
+<a href="../../../novedades/">Novedades</a>
+<a class="active" href="../../../documentacion/">Documentación</a>
+<details class="nav-explore">
+  <summary>Explorar <span class="nav-caret" aria-hidden="true">▾</span></summary>
+  <div class="nav-dropdown">
+    <div class="nav-dropdown-group">
+      <strong>Colecciones</strong>
+      <a class="nav-dropdown-link" href="../../../incorporaciones/">Últimas incorporaciones</a>
+<a class="nav-dropdown-link" href="../../../videojuegos-clasicos-pc.html">PC clásico</a>
+<a class="nav-dropdown-link" href="../../../juegos-pc-big-box.html">Big Box PC</a>
+<a class="nav-dropdown-link" href="../../../juegos-msdos.html">MS-DOS</a>
+<a class="nav-dropdown-link" href="../../../juegos-windows-95-98.html">Windows 95/98</a>
+<a class="nav-dropdown-link" href="../../../aventuras-graficas-pc.html">Aventuras gráficas</a>
+<a class="nav-dropdown-link" href="../../../ediciones-espanolas-pc.html">Ediciones españolas</a>
+<a class="nav-dropdown-link" href="../../../series.html">Series</a>
+    </div>
+    <div class="nav-dropdown-group">
+      <strong>Datos del archivo</strong>
+      <a class="nav-dropdown-link" href="../../../desarrolladores/">Desarrolladores</a>
+<a class="nav-dropdown-link" href="../../../distribuidores/">Distribuidores</a>
+<a class="nav-dropdown-link" href="../../../generos/">Géneros</a>
+<a class="nav-dropdown-link" href="../../../plataformas/">Plataformas</a>
+<a class="nav-dropdown-link" href="../../../formatos/">Formatos</a>
+<a class="nav-dropdown-link" href="../../../mercados/">Mercados</a>
+<a class="nav-dropdown-link" href="../../../idiomas/">Idiomas</a>
+<a class="nav-dropdown-link" href="../../../soportes/">Soportes</a>
+<a class="nav-dropdown-link" href="../../../tipos-edicion/">Tipos de edición</a>
+    </div>
+  </div>
+</details>
+<a href="../../../proyecto/">El proyecto</a>
+<a href="../../../vender-videojuegos-pc-antiguos/">Ofrecer juegos</a>
+<a href="../../../apoyar/">Apoyar</a>
+<a href="../../../contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main class="documentation-article-page">
+  <section class="wrap page-head">
+    <nav class="breadcrumbs" aria-label="Migas de pan"><a href="../../../">Inicio</a> / <a href="../../../documentacion/">Documentación</a> / <a href="../../../documentacion/tecnica/">Entornos y procedimientos técnicos</a> / <span>Windows 95 en ordenadores actuales: guía completa con DOSBox-X portable</span></nav>
+    <p class="eyebrow">Entornos y procedimientos técnicos</p>
+    <h1>Windows 95 en ordenadores actuales: guía completa con DOSBox-X portable</h1>
+    <p class="lead">Construye Windows 95 OSR 2.5 con DOSBox-X, 3dfx Voodoo y DirectX. Monta ISO, BIN/CUE y disquetes, protege su integridad y conserva un máster restaurable.</p>
+    <p class="count">Publicado: 29 de noviembre de 2026 · Última revisión: 29 de noviembre de 2026</p>
+  </section>
+  <section class="wrap">
+    <article class="content-card landing-editorial documentation-article"><p>El 24 de agosto de 1995, Windows 95 cambió la forma de utilizar un PC doméstico. Recuperar hoy ese entorno significa algo más que arrancar un sistema operativo: implica recuperar sus controladores, sus medios extraíbles, sus API gráficas, el sonido de una Sound Blaster y las proporciones de los monitores para los que se diseñaron sus juegos.</p>
+<p>Esta guía reconstruye <strong>PCGA-WIN95 v1.0.0</strong>, el entorno de referencia de PC Game Archive construido y validado el 29 de noviembre de 2026. El resultado es un ordenador virtual autónomo con Windows 95 OSR 2.5, DOSBox-X, S3 Trio32/64, 3dfx Voodoo, Sound Blaster 16, DirectX y acceso a imágenes de disquete y CD-ROM mixto. Su imagen maestra quedó congelada, comprimida, restaurada y verificada. No es una máquina virtual genérica ni una guía de instalación de un videojuego particular.</p>
+<p><img class="doc-inline-image" src="./img/17-escritorio-final.png" alt="Escritorio real de PCGA-WIN95 al finalizar la personalización" loading="lazy"></p>
+<p><strong>Qué podrás conseguir:</strong> un Windows 95 que arranca con un BAT, conserva las proporciones de imagen 4:3 y admite cambios de CD sin reiniciar; una vía de mantenimiento independiente de Windows; y un procedimiento de conservación verificable. El objetivo no es maximizar la resolución ni acelerar indiscriminadamente el sistema, sino reproducir una plataforma histórica útil para el archivo.</p>
+<blockquote><p>Alcance de la evidencia: los pasos recogen una sesión de construcción real, con sus cambios y correcciones. La receta editorial completa no ha sido repetida desde cero en una segunda sesión independiente. No se garantiza compatibilidad universal con juegos, otros anfitriones ni todos los formatos de imagen. El MASTER es interno; no se distribuyen Windows, claves, controladores comerciales, DirectX, imágenes de videojuegos ni la imagen del disco instalado.</p></blockquote>
+<h2>1. Requisitos, materiales y seguridad</h2>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Elemento</th><th scope="col">Referencia del laboratorio</th></tr></thead><tbody>
+<tr><td>Anfitrión</td><td>Windows x64; portabilidad probada entre dos directorios del mismo equipo</td></tr>
+<tr><td>Emulador</td><td>DOSBox-X 2026.10.01, MinGW SDL2 x64 portable</td></tr>
+<tr><td>Windows</td><td>Windows 95 OSR 2.5, inglés, 4.00.950 C (DXDIAG: build 1111 C)</td></tr>
+<tr><td>Disco</td><td>Imagen FAT32 de aproximadamente 4 GB</td></tr>
+<tr><td>CPU / RAM</td><td>Pentium MMX, 64 MB</td></tr>
+<tr><td>Vídeo</td><td>S3 Trio32/64 PCI y 3dfx Voodoo Graphics</td></tr>
+<tr><td>Audio</td><td>Sound Blaster 16 Vibra, MIDI, CD-DA</td></tr>
+<tr><td>DirectX</td><td>8.0, 4.08.00.0400 según DXDIAG</td></tr>
+<tr><td>Herramientas de anfitrión</td><td>PowerShell, WinRAR, editor de imágenes BMP</td></tr>
+</tbody></table></div>
+<p>Reserva espacio suficiente para el disco virtual, sus copias de recuperación, el medio de instalación, los instaladores y una restauración completa. Con tres copias intermedias el consumo puede superar ampliamente los 16 GB. Utiliza un sistema de archivos anfitrión que admita archivos de más de 4 GB si amplías la imagen.</p>
+<p>Descarga DOSBox-X desde su <a href="https://dosbox-x.com/" rel="noopener noreferrer">sitio oficial</a> o sus <a href="https://github.com/joncampbell123/dosbox-x/releases" rel="noopener noreferrer">versiones oficiales</a>. Consulta la <a href="https://dosbox-x.com/wiki/Guide:Installing-Windows-95" rel="noopener noreferrer">guía oficial de Windows 95</a>. Usa medios de instalación y licencias legítimos de tu propiedad. Verifica procedencia y hashes, analiza los paquetes con la protección actual del anfitrión y no ejecutes instaladores antiguos directamente en él. Mantén Windows 95 aislado de Internet: el perfil de referencia deshabilita NE2000 y no requiere conexión. No habilites carpetas compartidas con datos personales.</p>
+<p>La ISO utilizada tenía etiqueta <code>Win95_OSR25</code>, sistema CDFS y tamaño de 617.308.160 bytes. Se renombró como <code>win95-osr25.iso</code> sin alterar su contenido. Su SHA-256 es un identificador de la copia examinada, no una certificación de autenticidad o de licencia:</p>
+<pre><code>EE30571C4A6F290EF3E261EE1A1EC5C3ECC39C9688B30133518F7193500B59C4</code></pre>
+<p>Consulta también el <a href="/documentacion/preservacion/estandar-preservacion-digital/" rel="noopener noreferrer">estándar de preservación digital</a> y la <a href="/documentacion/tecnica/windows-31-dosbox-staging-portable/" rel="noopener noreferrer">guía de Windows 3.1</a> si tu aplicación pertenece a una generación anterior.</p>
+<h2>2. Estructura portable y primer arranque de DOSBox-X</h2>
+<p>Crea <code>PCGA-WIN95</code> en una ubicación de trabajo. Desde PowerShell:</p>
+<pre><code>New-Item -ItemType Directory -Path PCGA-WIN95
+Set-Location PCGA-WIN95
+&#x27;emulador&#x27;,&#x27;configuracion&#x27;,&#x27;discos&#x27;,&#x27;medios&#x27;,&#x27;drivers&#x27;,&#x27;herramientas&#x27;,&#x27;evidencias&#x27; |
+    ForEach-Object { New-Item -ItemType Directory -Path $_ -Force }</code></pre>
+<p>Extrae todo el contenido de <code>mingw-build\mingw-sdl2</code> del paquete portable en <code>emulador</code>, no solo el ejecutable. Conserva las DLL, fuentes, shaders, archivos de idioma y documentación. Coloca la copia legítima de la ISO en <code>medios\win95-osr25.iso</code>.</p>
+<pre><code>PCGA-WIN95/
+  Arrancar.bat
+  Mantenimiento.bat
+  configuracion/
+  discos/
+  drivers/
+  emulador/dosbox-x.exe
+  evidencias/
+  herramientas/
+  medios/win95-osr25.iso</code></pre>
+<p>Crea <code>Arrancar.bat</code> en la raíz. El cambio de directorio de trabajo es esencial: todas las rutas de la configuración se resuelven desde <code>emulador</code>.</p>
+<pre><code>@echo off
+setlocal
+cd /d &quot;%~dp0emulador&quot;
+dosbox-x.exe -conf &quot;..\configuracion\win95.conf&quot;
+endlocal</code></pre>
+<p>Crea <code>configuracion\win95.conf</code> con el perfil de instalación siguiente. Mantén inicialmente <code>core=normal</code>, pantalla en ventana y el bloque <code>[autoexec]</code> vacío. Las opciones IDE/FDC facilitan el acceso a discos desde el sistema invitado; se conservan los valores probados en el laboratorio.</p>
+<pre><code>[sdl]
+autolock=true
+fullscreen=false
+
+[dosbox]
+title=PC Game Archive - Windows 95
+machine=svga_s3
+memsize=64
+
+[video]
+vmemsize=8
+vesa modelist width limit=0
+vesa modelist height limit=0
+
+[dos]
+ver=7.1
+hard drive data rate limit=0
+floppy drive data rate limit=0
+
+[cpu]
+cputype=pentium_mmx
+core=normal
+
+[sblaster]
+sbtype=sb16vibra
+
+[fdc, primary]
+int13fakev86io=true
+
+[ide, primary]
+int13fakeio=true
+int13fakev86io=true
+
+[ide, secondary]
+int13fakeio=true
+int13fakev86io=true
+cd-rom insertion delay=4000
+
+[render]
+scaler=none
+
+[ne2000]
+ne2000=false
+
+[autoexec]</code></pre>
+<p>Arranca el BAT. Debes obtener la consola DOS interna de DOSBox-X, no el escritorio de Windows. Si se abre otra configuración, comprueba el nombre del fichero y el directorio de trabajo; no uses rutas absolutas en el perfil.</p>
+<h2>3. Creación del disco e instalación desde CD-ROM</h2>
+<p>En la consola de DOSBox-X (no en PowerShell ni en el DOS de Windows 95) ejecuta:</p>
+<pre><code>IMGMAKE ..\discos\win95.img -t hd_4gig
+IMGMOUNT C ..\discos\win95.img
+IMGMOUNT D ..\medios\win95-osr25.iso
+XCOPY D:\WIN95 C:\WIN95 /I /E
+C:
+CD \WIN95
+SETUP</code></pre>
+<p>La plantilla <code>hd_4gig</code> generó una imagen de 4.289.725.440 bytes con geometría indicada de 512 bytes/sector, 63 sectores, 130 cabezas y 1023 cilindros. Es una imagen FAT32 apropiada para OSR2; no reutilices esta receta sin adaptar el disco para ediciones anteriores que no soporten FAT32. La copia local <code>C:\WIN95</code> evita depender del CD para el acceso a los archivos de instalación durante los reinicios y posteriores adiciones de componentes. Si la copia falla, detente y comprueba la ruta y el medio; no continúes con un directorio incompleto.</p>
+<h2>4. Asistente de instalación y primer arranque</h2>
+<p>En la edición inglesa de referencia, utiliza <code>Custom</code> para seleccionar los componentes. Introduce tu propia licencia cuando corresponda; no reutilices identificadores de otras instalaciones. Selecciona la ubicación de instalación <code>C:\WINDOWS</code>.</p>
+<p><img class="doc-inline-image" src="./img/01-tipo-instalacion.png" alt="Pantalla de selección del tipo de instalación; elegir Custom" loading="lazy"></p>
+<ul>
+<li>Permite la detección de hardware y selecciona la unidad CD-ROM; no es necesario configurar una tarjeta de red para este entorno aislado.</li>
+<li>Instala las opciones de accesibilidad, accesorios, herramientas de disco y todos los componentes multimedia. En la sesión se omitieron comunicaciones, fax y mensajería; el cálculo del asistente fue de unos 196,3 MB tras seleccionar los componentes.</li>
+<li>Selecciona teclado español si corresponde al teclado físico, aunque el sistema sea inglés. El nombre y organización pueden ser los que el usuario decida.</li>
+<li>Completa la copia de archivos y sigue las instrucciones de reinicio del instalador. No vuelvas a ejecutar SETUP desde el comienzo cuando lo que corresponde es arrancar el disco instalado.</li>
+</ul>
+<p><img class="doc-inline-image" src="./img/02-deteccion-hardware.png" alt="Detección de hardware durante el asistente" loading="lazy"></p>
+<p><img class="doc-inline-image" src="./img/03-componentes.png" alt="Selección de componentes de Windows 95 durante la instalación" loading="lazy"></p>
+<p><img class="doc-inline-image" src="./img/04-copia-archivos.png" alt="El asistente está preparado para copiar los archivos" loading="lazy"></p>
+<p>Cuando el instalador solicite reiniciar, cierra DOSBox-X cuando sea necesario y prepara el arranque desde la imagen IDE. Sustituye el <code>[autoexec]</code> vacío por:</p>
+<pre><code>[autoexec]
+IMGMOUNT 0 empty -fs none -t floppy
+IMGMOUNT 1 empty -fs none -t floppy -size 512,15,2,80
+IMGMOUNT C ..\discos\win95.img -ide 1m
+IMGMOUNT D empty -t iso -ide 2m
+BOOT C:</code></pre>
+<p>Abre <code>Arrancar.bat</code> de nuevo. El sistema debe continuar la detección, configuración de dispositivos y finalización. Conserva la copia local <code>C:\WIN95</code>. En el laboratorio la primera finalización quedó en una pantalla negra tras DELTEMP y hubo que volver a iniciar DOSBox-X; otro arranque pareció detenerse temporalmente, pero acabó continuando. No se identificó la causa exacta del primer bloqueo. Si no progresa, comprueba que el BAT carga el perfil correcto y que <code>BOOT C:</code> apunta al disco de instalación; no interrumpas una escritura activa ni reinstales de inmediato.</p>
+<p>OSR 2.5 completó la instalación de Internet Explorer 4 y Active Desktop (IE 4.72.2106.8 observado). El equipo mostraba canales promocionales de época. No es necesario conectarse para utilizar el escritorio o jugar. Comprueba en My Computer que existen C:, D: y las unidades de disquete previstas. En System Properties verifica Windows 95 C y 64 MB; no publiques Product ID ni claves.</p>
+<p><img class="doc-inline-image" src="./img/05-mi-pc.png" alt="My Computer con las unidades del sistema invitado" loading="lazy"></p>
+<h2>5. Vídeo S3, pantalla y sonido inicial</h2>
+<p>En Control Panel &gt; System &gt; Device Manager comprueba que se detectan S3 Trio32/64 PCI, Sound Blaster 16/AWE32 compatible, puerto MPU-401, controladores IDE y CD-ROM ATAPI. En esta fase puede aparecer un dispositivo multimedia PCI sin controlador: corresponde al acelerador Voodoo y se resuelve en el capítulo 7.</p>
+<p><img class="doc-inline-image" src="./img/06-administrador-dispositivos.png" alt="Administrador de dispositivos durante la configuración" loading="lazy"></p>
+<p>En las propiedades de pantalla, Settings, selecciona 800 por 600 y High Color (16 bits). El monitor de referencia quedó como Super VGA 1280x1024. Confirma que el escritorio es legible y que al cambiar el modo no se pierde la imagen; utiliza los mecanismos de confirmación de Windows para revertir un modo no visible.</p>
+<p><img class="doc-inline-image" src="./img/07-configuracion-pantalla-inicial.png" alt="Propiedades de pantalla durante la selección de modo; esta captura muestra un estado inicial, no el modo final" loading="lazy"></p>
+<p>La S3 configura 8 MB en el emulador pero el controlador de Windows reconoce 4 MB. No es necesario intentar corregir esa diferencia para esta versión. La tarjeta 3dfx actúa como acelerador adicional, no sustituye el adaptador S3 del escritorio.</p>
+<p>En Multimedia, comprueba reproducción de un WAV de los sonidos del sistema y un archivo MIDI local. En el laboratorio ambos fueron audibles. No presupongas que el sintetizador MIDI externo sea idéntico en otros equipos anfitriones. El backend MIDI exacto del anfitrión no quedó caracterizado.</p>
+<h2>6. Mantenimiento independiente y puntos de recuperación</h2>
+<p>Apaga Windows desde Start &gt; Shut Down y cierra DOSBox-X antes de acceder a la imagen mediante otro proceso. Nunca abras el disco simultáneamente desde ambos BAT: una escritura concurrente puede corromperlo. Crea <code>Mantenimiento.bat</code> en la raíz:</p>
+<pre><code>@echo off
+setlocal
+cd /d &quot;%~dp0emulador&quot;
+dosbox-x.exe -conf &quot;..\configuracion\mantenimiento.conf&quot;
+endlocal</code></pre>
+<p>Crea <code>configuracion\mantenimiento.conf</code> con este contenido, cotejado con el fichero final del MASTER:</p>
+<pre><code>[sdl]
+autolock=true
+fullscreen=false
+fullresolution=desktop
+output=openglnb
+
+[dosbox]
+title=PC Game Archive - Windows 95
+machine=svga_s3
+memsize=64
+
+[video]
+vmemsize=8
+vesa modelist width limit=0
+vesa modelist height limit=0
+
+[dos]
+ver=7.1
+hard drive data rate limit=0
+floppy drive data rate limit=0
+
+[cpu]
+cputype=pentium_mmx
+core=normal
+
+[sblaster]
+sbtype=sb16vibra
+
+[fdc, primary]
+int13fakev86io=true
+
+[ide, primary]
+int13fakeio=true
+int13fakev86io=true
+
+[ide, secondary]
+int13fakeio=true
+int13fakev86io=true
+cd-rom insertion delay=4000
+
+[render]
+aspect=true
+scaler=none
+
+[ne2000]
+ne2000=false
+
+[autoexec]
+IMGMOUNT C ..\discos\win95.img
+MOUNT E ..\drivers
+MOUNT F ..\herramientas
+MOUNT G ..\evidencias
+C:</code></pre>
+<p>Este modo no arranca Windows. Monta el disco C: como imagen FAT y expone únicamente tres directorios de intercambio del anfitrión: E: para controladores, F: para herramientas y G: para evidencias. Las unidades montadas con <code>MOUNT</code> pertenecen al DOS interno del emulador y no se ofrecen como discos compartidos al Windows arrancado con <code>BOOT</code>. Por eso transferimos ficheros aquí y reiniciamos después en modo normal. Cierra con <code>EXIT</code> cuando terminen las copias.</p>
+<p>Desde PowerShell, con ambos procesos cerrados, conserva puntos de recuperación antes de cada cambio importante. Ejemplo antes de instalar 3dfx:</p>
+<pre><code>Copy-Item -LiteralPath &#x27;.\discos\win95.img&#x27; -Destination &#x27;.\discos\win95-base-pre-3dfx.img&#x27;
+Copy-Item -LiteralPath &#x27;.\configuracion\win95.conf&#x27; -Destination &#x27;.\configuracion\win95-base-pre-3dfx.conf&#x27;</code></pre>
+<p>Repite con sufijos <code>pre-directx</code> y <code>pre-optimizacion</code>. No sobrescribas un punto anterior: verifica si ya existe. Si necesitas recuperar, renombra primero el disco actual y copia el par histórico (imagen/configuración) a los nombres activos. Conserva los puntos fuera de la distribución de ejecución y verifica sus hashes antes de reutilizarlos.</p>
+<h2>7. Aceleración 3D: Voodoo Graphics</h2>
+<p>La guía oficial de DOSBox-X identifica el controlador de referencia 3dfx Voodoo Graphics 3.01.00 para Windows 95. Descarga el paquete desde la referencia oficial, comprueba su procedencia y extráelo en <code>drivers\3dfx</code>. No instales un controlador Voodoo2 elegido solo por similitud del nombre. El paquete examinado contenía 17 ficheros (4.623.749 bytes), incluido <code>voodoo.inf</code>, <code>mm3dfx.drv</code>, <code>glide2x.dll</code>, <code>glide3x.dll</code> y <code>3dfxOGL.dll</code>. Su README menciona DirectX 5 o superior, Glide 2.48.00.0455 y Glide3 3.04.00.0455; disponer de las bibliotecas no demuestra que las API funcionen en todos los juegos.</p>
+<p>Desde <code>Mantenimiento.bat</code>:</p>
+<pre><code>XCOPY E:\3DFX C:\DRIVERS\3DFX /I /E
+DIR C:\DRIVERS\3DFX
+EXIT</code></pre>
+<p>Arranca normalmente. En Device Manager, localiza Other devices &gt; PCI Multimedia Video Device, abre Properties &gt; Driver &gt; Update Driver, selecciona Other Locations y escribe <code>C:\DRIVERS\3DFX</code>. Si se solicita Insert Disk, confirma y proporciona de nuevo esa ruta como origen de los archivos. Reinicia Windows.</p>
+<p><img class="doc-inline-image" src="./img/08-voodoo-detectada.png" alt="Voodoo Graphics 3D Accelerator reconocido en el administrador de dispositivos" loading="lazy"></p>
+<p>El resultado esperado es Voodoo Graphics 3D Accelerator bajo Sound, video and game controllers, sin dispositivos desconocidos asociados. La configuración final no añade un bloque Voodoo explícito: se utilizó el dispositivo emulado disponible por defecto en la versión probada. Glide passthrough no es un requisito de esta instalación. No fuerces cambios de backend sin una prueba concreta.</p>
+<h2>8. DirectX: instalación y verificación</h2>
+<p>El objetivo es disponer de DirectDraw, Direct3D, DirectSound y DirectMusic sin sustituir indiscriminadamente componentes de Windows. El paquete usado se llamaba <code>directx8a.exe</code> (25.929.028 bytes), no el instalador web moderno. Su SHA-256 fue:</p>
+<pre><code>0E338FF481E2EF0401BDD34FFEEB8A9BCC08D912105D3E7E2C7F39B01EC41FCD</code></pre>
+<p>El nombre sugiere DirectX 8.0a; DXDIAG y los binarios solo confirman 8.0, versión 4.08.00.0400. No se autenticó el origen del paquete ni se verificó criptográficamente que corresponda exactamente a 8.0a. No se ofrece descarga del instalador. El fichero carecía de firma verificable en el laboratorio y el usuario comunicó una comprobación con Defender sin amenazas. El análisis antivirus no garantiza autenticidad. Si no puedes obtener un paquete de procedencia fiable, conserva el entorno anterior y no lo ejecutes.</p>
+<p>Con WinRAR u otra herramienta de extracción, inspecciona el paquete autoextraíble como archivo, sin ejecutarlo en el anfitrión. Extrae en <code>herramientas\directx\extraido</code>. Los nueve archivos observados fueron <code>bda.cab</code>, <code>bdant.cab</code>, <code>cfgmgr32.dll</code>, <code>directx.cab</code>, <code>dsetup.dll</code>, <code>dsetup32.dll</code>, <code>dxnt.cab</code>, <code>dxsetup.exe</code> y <code>setupapi.dll</code>. Conserva el original para reproducibilidad interna y realiza un punto de recuperación antes de instalar.</p>
+<p>Desde el modo de mantenimiento:</p>
+<pre><code>XCOPY F:\DIRECTX\EXTRAIDO C:\TOOLS\DIRECTX /I /E
+DIR C:\TOOLS\DIRECTX
+EXIT</code></pre>
+<p>En Windows 95, Start &gt; Run:</p>
+<pre><code>C:\TOOLS\DIRECTX\DXSETUP.EXE</code></pre>
+<p>Completa el instalador, reinicia y abre <code>DXDIAG</code> desde Start &gt; Run. Si no arranca o falla la instalación, no mezcles DLL de versiones distintas; recupera el punto anterior. El controlador de 3dfx instalado es <code>mm3dfx.drv</code> 4.10.01.0017 (DDI 5); DirectX 8 no transforma esa tarjeta en una GPU DirectX 8 completa.</p>
+<h3>8.1. DirectDraw y Direct3D</h3>
+<p>En Display 1 (S3) comprueba DirectDraw Enabled y ejecuta Test DirectDraw; las pruebas se completaron satisfactoriamente. Direct3D aparece Not Available en la S3, lo cual es esperado en esta configuración. En Display 2 (3dfx DirectX Driver) aparecen DirectDraw y Direct3D Enabled; ejecuta Test Direct3D y confirma que el cubo giratorio se ve correctamente. La prueba de DirectDraw en la segunda tarjeta no se ejecutó separadamente.</p>
+<p><img class="doc-inline-image" src="./img/09-directdraw-s3.png" alt="DirectDraw habilitado en el adaptador S3" loading="lazy"></p>
+<p><img class="doc-inline-image" src="./img/10-directdraw-prueba.png" alt="Estado del controlador gráfico 3dfx durante las comprobaciones de DXDIAG" loading="lazy"></p>
+<p><img class="doc-inline-image" src="./img/11-direct3d-validado.png" alt="Prueba Direct3D satisfactoria en el acelerador 3dfx" loading="lazy"></p>
+<h3>8.2. DirectSound y DirectMusic</h3>
+<p>En Sound ejecuta Test DirectSound y responde a los avisos de reproducción. El laboratorio confirmó las pruebas y aceleración Full. En Music selecciona cada puerto de salida (Microsoft Synthesizer, MIDI Mapper, SB16 Music Synthesizer y Roland MPU-401) y ejecuta Test DirectMusic. Los cuatro fueron confirmados audibles. El puerto de entrada MPU-401 y el joystick no se validaron funcionalmente.</p>
+<p><img class="doc-inline-image" src="./img/12-directsound.png" alt="Controlador Sound Blaster 16 y aceleración de sonido" loading="lazy"></p>
+<p><img class="doc-inline-image" src="./img/13-directsound-validado.png" alt="Pruebas DirectSound completadas correctamente" loading="lazy"></p>
+<p><img class="doc-inline-image" src="./img/14-directmusic.png" alt="Puertos enumerados por DirectMusic" loading="lazy"></p>
+<h2>9. Optimización del procesador sin perder estabilidad</h2>
+<p>No cambies todas las variables simultáneamente. Después de guardar el punto de recuperación <code>pre-optimizacion</code>, prueba primero:</p>
+<pre><code>[cpu]
+cputype=pentium_mmx
+core=dynamic_x86</code></pre>
+<p>En el laboratorio mejoró perceptiblemente la fluidez. Se probaron arranque, ventanas, Direct3D, DirectSound y apertura/cierre de MS-DOS Prompt con <code>DIR</code>. Las seis comprobaciones fueron correctas. Solo después se incorporó <code>cycles=max</code>:</p>
+<pre><code>[cpu]
+cputype=pentium_mmx
+core=dynamic_x86
+cycles=max</code></pre>
+<p>Repite arranque, escritorio, aplicaciones, Direct3D, DirectSound, consola DOS y apagado. En la sesión las siete pruebas fueron satisfactorias. Si se observan problemas, retira primero <code>cycles=max</code>; si persisten, vuelve a <code>core=normal</code>. Algunos títulos sensibles a velocidad pueden necesitar un perfil de ciclos fijos. No cambies el MASTER por cada videojuego: aplica los ajustes en una copia de ejecución.</p>
+<p>El informe final DXDIAG sigue estimando ~66 MHz. Esta cifra no es una medición de rendimiento y no permite afirmar equivalencia con un Pentium MMX físico a una frecuencia concreta. <code>cycles=max</code> adapta la carga al anfitrión y no garantiza idéntica velocidad en otros equipos. Los benchmarks y perfiles específicos quedan pendientes.</p>
+<h2>10. CD-ROM, ISO y BIN/CUE: inserción en caliente</h2>
+<p>La diferencia entre una ISO y una imagen BIN/CUE no es meramente la extensión. En un disco de modo mixto, la ISO de datos no representa las pistas CD-DA. Conserva la pareja BIN/CUE, con su estructura y nombres relativos originales. No montes el BIN por separado cuando el CUE describe varias pistas.</p>
+<p>La configuración definitiva arranca con una unidad ATAPI D: sin medio:</p>
+<pre><code>IMGMOUNT D empty -t iso -ide 2m</code></pre>
+<h3>10.1. Procedimiento correcto para DOSBox-X 2026.10.01</h3>
+<ol>
+<li>Con Windows iniciado, cierra las aplicaciones que usan el CD y detén el reproductor de audio si está activo.</li>
+<li>Sal temporalmente de pantalla completa con F11 + F; Ctrl + F10 libera el ratón cuando está capturado.</li>
+<li>Abre el menú <strong>Drive &gt; D: &gt; Mount a disk or CD image file...</strong> y selecciona la ISO o el CUE de la copia de trabajo.</li>
+<li>Espera a que el invitado detecte el cambio de medio (retardo configurado de 4.000 ms; en la prueba se dieron unos diez segundos).</li>
+<li>Abre My Computer &gt; D: y comprueba el nuevo volumen. Para cambiar de disco, cierra primero los accesos al medio y vuelve al menú Drive. Si aparece un aviso del instalador, sigue sus instrucciones.</li>
+</ol>
+<p>El mecanismo actualizado de montaje del menú Drive está descrito en las <a href="https://dosbox-x.com/release-2026.06.02.html" rel="noopener noreferrer">notas de DOSBox-X 2026.06.02</a>. No se necesita una ISO ficticia para inicializar la unidad.</p>
+<h3>10.2. Caso real: Lode Runner: The Legend Returns</h3>
+<p>Se utilizó una copia de la imagen mixta conservada por PC Game Archive: BIN de 558.096.672 bytes y CUE de 1.735 bytes, con 33 pistas (una MODE1/2352 y 32 AUDIO). El CUE empieza por <code>FILE "LODE_RUNNER_CD.BIN" BINARY</code>. Ambos ficheros deben permanecer juntos.</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Ensayo</th><th scope="col">Resultado observado</th></tr></thead><tbody>
+<tr><td>BIN/CUE premontado antes de BOOT</td><td>Datos y CD-DA correctos</td></tr>
+<tr><td>Unidad vacía a ISO</td><td>Correcto</td></tr>
+<tr><td>Unidad vacía a CUE desde DOS &gt; Change current CD image</td><td>Fallo inicial, dispositivo no preparado</td></tr>
+<tr><td>ISO a CUE y vuelta a ISO, repetido</td><td>Datos y audio correctos sin reiniciar</td></tr>
+<tr><td>Unidad vacía a CUE desde Drive &gt; D: &gt; Mount a disk or CD image file</td><td>Montaje correcto comunicado</td></tr>
+</tbody></table></div>
+<p><img class="doc-inline-image" src="./img/16-cd-mixto.png" alt="Volumen Lode_runner accesible tras sustituir una ISO por el CUE en caliente" loading="lazy"></p>
+<p>En CD Player (Start &gt; Programs &gt; Accessories &gt; Multimedia), el disco premontado mostró 33 pistas y la pista 2 se reprodujo perfectamente. La reproducción también se confirmó después del intercambio ISO/CUE repetido. El montaje directo desde unidad vacía mediante Drive fue confirmado después; no consta una confirmación independiente del audio tras ese último escenario. No se diagnosticó un defecto interno del emulador: se encontró un procedimiento nativo satisfactorio. Por tanto, no hay que cambiar el comando de unidad vacía ni fabricar una ISO de bienvenida.</p>
+<p>Protege las copias BIN y CUE contra escritura desde el anfitrión cuando sea posible. El laboratorio confirmó que los dos SHA-256 permanecieron intactos después de los cambios de medio:</p>
+<pre><code>BIN 458D988AAD773A130C38B312D2BE51278A66C49C484278DE71BBF45DD94A0C62
+CUE 3252E3A21509D8E02C31E7BD4E1B82D4F1F05A02517169CD65604D6557D3FBA0</code></pre>
+<p>La instalación de un juego multidisco real no formó parte de estas pruebas. El mecanismo de intercambio es útil para esos juegos, pero cada instalador puede requerir comprobaciones adicionales.</p>
+<h2>11. Disquetes: por qué leer puede modificar una imagen de preservación</h2>
+<p>La unidad A: queda inicialmente vacía (<code>IMGMOUNT 0 empty -fs none -t floppy</code>); B: se configura como unidad de geometría 512,15,2,80. Solo A: con una imagen RAW de 1,44 MB se validó funcionalmente. Para insertar, utiliza el menú de cambio de imagen de disquete de DOSBox-X, selecciona A: y la imagen; en la sesión se utilizó la opción de cambio de floppy del menú DOS. Abre My Computer &gt; 3½ Floppy (A:). No uses formatos comprimidos como si fuesen RAW: una extensión <code>.IMA</code> por sí sola no basta.</p>
+<h3>11.1. Procedimiento seguro (antes de montar)</h3>
+<p>Trabaja sobre una copia, nunca sobre el máster. Desde PowerShell, con el emulador cerrado:</p>
+<pre><code>$imagen = Get-Item -LiteralPath &#x27;.\medios\INDIANA_ATLANTIS_DISCO_01.IMA&#x27;
+$esperado = (Get-FileHash -LiteralPath $imagen.FullName -Algorithm SHA256).Hash
+$imagen | Select-Object Name,Length
+$imagen.IsReadOnly = $true
+Get-Item -LiteralPath $imagen.FullName | Select-Object Name,IsReadOnly</code></pre>
+<p>Compara primero <code>$esperado</code> con el registro de preservación de tu disquete. Para la copia examinada: 1.474.560 bytes, geometría nominal de 80 cilindros, dos caras y 18 sectores por pista de 512 bytes; SHA-256:</p>
+<pre><code>8622A956CA89C413515361BA54DD176B4EF22394A08804ECE92A0E0C81F97CFC</code></pre>
+<p>Inserta la copia protegida y lee su directorio. No intentes escribir en ella; si un juego necesita guardar en disquete, utiliza un medio de trabajo independiente destinado expresamente a escrituras. Tras apagar Windows y cerrar el emulador, verifica:</p>
+<pre><code>$actual = (Get-FileHash -LiteralPath $imagen.FullName -Algorithm SHA256).Hash
+if ($actual -ne $esperado) { throw &#x27;La imagen ha cambiado&#x27; }
+&#x27;CORRECTO: imagen intacta&#x27;</code></pre>
+<p><img class="doc-inline-image" src="./img/15-disquete.png" alt="Acceso al primer disquete de Indiana Jones desde A:" loading="lazy"></p>
+<h3>11.2. Hallazgo experimental: diez bytes alterados</h3>
+<p>La primera prueba se hizo sin protección contra escritura. La imagen cambió aunque solo se había explorado el directorio. Se guardó la copia modificada, se recuperó el original y se compararon con <code>fc.exe /b</code>:</p>
+<pre><code>00000003: 00 35
+00000004: 00 28
+00000005: 00 7D
+00000006: 00 61
+00000007: 00 28
+00000008: 00 49
+00000009: 00 48
+0000000A: 00 43
+00002632: 00 7D
+00002633: 00 5D</code></pre>
+<p>Ocho bytes corresponden al campo OEM del sector de arranque (offset 3 a 10). Los tres últimos forman la firma ASCII <code>IHC</code>, compatible con el comportamiento histórico de seguimiento de volúmenes de Windows 9x documentado por Microsoft (<a href="https://jeffpar.github.io/kbarchive/kb/148/Q148637/" rel="noopener noreferrer">KB Q148637, copia histórica</a>). Los dos bytes restantes son compatibles con el campo de fecha de último acceso en una entrada FAT12 del directorio raíz, suponiendo la geometría estándar; no se analizó la entrada completa para confirmarlo. No se observaron otras diferencias en la comparación binaria. Esto no demuestra qué componente ejecutó cada escritura, pero sí que la lectura sin protección puede alterar el medio.</p>
+<p>Repetimos con el atributo de solo lectura de Windows anfitrión y el hash posterior permaneció idéntico. Esta protección está validada para la imagen, versión del emulador y procedimiento ensayados; no la des por garantizada para cualquier formato o aplicación. La expulsión en caliente y otras geometrías de disquete quedan pendientes. La regla general de PC Game Archive es conservar las imágenes maestras aisladas, utilizar copias de trabajo y comprobar su integridad antes y después de usarlas.</p>
+<h2>12. Fidelidad visual y configuración definitiva</h2>
+<p>Los monitores 4:3 eran habituales en la época de Windows 95. Se eligió mantener una imagen 800 × 600, 16 bits, a pantalla completa con bandas laterales en monitores panorámicos. No estirar la imagen es una decisión de preservación visual. El modo OpenGL sin filtrado bilineal mantiene la apariencia de los píxeles. No se han validado resoluciones panorámicas nativas ni shaders CRT adicionales.</p>
+<p>Este es el contenido completo de <code>configuracion\win95.conf</code> de referencia (SHA-256 del fichero original CRLF registrado más adelante):</p>
+<pre><code>[sdl]
+autolock=true
+fullscreen=true
+fullresolution=desktop
+output=openglnb
+
+[dosbox]
+title=PC Game Archive - Windows 95
+machine=svga_s3
+memsize=64
+
+[video]
+vmemsize=8
+vesa modelist width limit=0
+vesa modelist height limit=0
+
+[dos]
+ver=7.1
+hard drive data rate limit=0
+floppy drive data rate limit=0
+
+[cpu]
+cputype=pentium_mmx
+core=dynamic_x86
+cycles=max
+
+[sblaster]
+sbtype=sb16vibra
+
+[fdc, primary]
+int13fakev86io=true
+
+[ide, primary]
+int13fakeio=true
+int13fakev86io=true
+
+[ide, secondary]
+int13fakeio=true
+int13fakev86io=true
+cd-rom insertion delay=4000
+
+[render]
+aspect=true
+scaler=none
+
+[ne2000]
+ne2000=false
+
+[autoexec]
+IMGMOUNT 0 empty -fs none -t floppy
+IMGMOUNT 1 empty -fs none -t floppy -size 512,15,2,80
+IMGMOUNT C ..\discos\win95.img -ide 1m
+IMGMOUNT D empty -t iso -ide 2m
+BOOT C:</code></pre>
+<p>Observa que la unidad D: vuelve a estar vacía. No dejes montado el medio de instalación ni los CD de prueba. F11 + F alterna entre ventana y pantalla completa. El rendimiento máximo no equivale a una frecuencia fija. Conserva esta configuración como base, y cambia parámetros de juegos solo en derivados.</p>
+<h2>13. Personalización opcional y reversible</h2>
+<p>El escritorio de referencia utiliza un fondo de PC Game Archive inspirado en el diseño de la época. No es necesario para la compatibilidad y puedes utilizar tu propia imagen. El BMP del escritorio debe medir 800 × 600 y puede ser de 24 bits sin compresión; Windows lo representa en el modo de color configurado. Con el entorno cerrado, guarda el BMP como <code>herramientas\PCGA.BMP</code> y transfiérelo desde mantenimiento:</p>
+<pre><code>COPY F:\PCGA.BMP C:\WINDOWS\PCGA.BMP
+EXIT</code></pre>
+<p>En Windows, abre Display Properties &gt; Background, elige el fichero y selecciona Center (centrado). No desinstales componentes para limpiar iconos: algunos programas antiguos dependen de bibliotecas compartidas. El escritorio final conserva elementos históricos del sistema.</p>
+<p><img class="doc-inline-image" src="./img/17-escritorio-final.png" alt="Escritorio final a 800 por 600 con el fondo de PC Game Archive" loading="lazy"></p>
+<h3>13.1. Pantalla de arranque LOGO.SYS</h3>
+<p>Una pantalla personalizada es opcional. El formato utilizado por Windows 95 es un BMP de 320 × 400, 256 colores reales (8 bits), sin compresión. Se muestra con una relación de aspecto distinta a la del fichero almacenado. Si creas una imagen para mostrar en 4:3, comprímela horizontalmente al preparar el BMP de 320 × 400; no mantengas la proporción al redimensionarlo. La barra dibujada en el diseño de referencia es estática: no se implementó animación de paleta.</p>
+<p>En nuestro primer intento, Paint guardó un BMP de 24 bits (384.054 bytes): Windows arrancó pero la pantalla permaneció negra. El segundo intento utilizó un BMP real de 8 bits (129.078 bytes) y se mostró correctamente. Comprueba la cabecera con PowerShell, no te fíes de la extensión:</p>
+<pre><code>$b = [IO.File]::ReadAllBytes((Resolve-Path &#x27;.\herramientas\LOGO.BMP&#x27;).Path)
+[PSCustomObject]@{
+  Firma = [Text.Encoding]::ASCII.GetString($b,0,2)
+  Bytes = $b.Length
+  Cabecera = [BitConverter]::ToUInt32($b,14)
+  Ancho = [BitConverter]::ToInt32($b,18)
+  Alto = [BitConverter]::ToInt32($b,22)
+  Bits = [BitConverter]::ToUInt16($b,28)
+  Compresion = [BitConverter]::ToUInt32($b,30)
+  Offset = [BitConverter]::ToUInt32($b,10)
+}</code></pre>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Campo</th><th scope="col">BMP clásico validado</th></tr></thead><tbody>
+<tr><td>Firma</td><td>BM</td></tr>
+<tr><td>Bytes</td><td>129078</td></tr>
+<tr><td>Cabecera DIB</td><td>40</td></tr>
+<tr><td>Ancho y alto</td><td>320 y 400</td></tr>
+<tr><td>Bits</td><td>8</td></tr>
+<tr><td>Compresión</td><td>0</td></tr>
+<tr><td>Offset píxeles</td><td>1078</td></tr>
+</tbody></table></div>
+<p>Si Paint no genera ese formato, usa un editor que permita convertir explícitamente a paleta indexada de 256 colores y exportar BMP sin compresión. Verifica antes de instalar. Desde mantenimiento, comprueba <code>DIR C:\LOGO.SYS /A</code>; si existe un fichero anterior, consérvalo con otro nombre sin sobrescribir una copia previa. Luego:</p>
+<pre><code>COPY F:\LOGO.BMP C:\LOGO.SYS
+DIR C:\LOGO.SYS
+EXIT</code></pre>
+<p>Arranca y comprueba el logo. El arranque optimizado lo muestra muy brevemente; no introducimos un retardo artificial. Para volver al logo original, retira el fichero personalizado desde mantenimiento y restaura el anterior si existía. No modifiques IO.SYS ni MSDOS.SYS. La pantalla personalizada del laboratorio es un diseño editorial, no una edición oficial de Microsoft. No se distribuye el BMP de arranque con marcas de terceros.</p>
+<h2>14. Informe técnico y criterios de aceptación</h2>
+<p>En la sesión final se abrió <code>DXDIAG</code>, se seleccionó Save All Information y se guardó <code>C:\DXDIAG.TXT</code>. Tras apagar Windows, se extrajo desde mantenimiento:</p>
+<pre><code>COPY C:\DXDIAG.TXT G:\DXDIAG.TXT
+EXIT</code></pre>
+<p>Los datos siguientes proceden del informe de las 15:46:48 del 29/11/2026, cotejado con el manifiesto del MASTER.</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Elemento</th><th scope="col">Resultado del informe</th></tr></thead><tbody>
+<tr><td>Windows</td><td>Microsoft Windows 95 4.0 build 1111 C, inglés</td></tr>
+<tr><td>CPU / RAM</td><td>Pentium MMX ~66 MHz (estimación), 64 MB</td></tr>
+<tr><td>DirectX / DXDIAG</td><td>4.08.00.0400</td></tr>
+<tr><td>S3</td><td>4 MB, 800 x 600 16 bit, s3mm.drv 4.03.00.2030</td></tr>
+<tr><td>3dfx</td><td>8 MB, mm3dfx.drv 4.10.01.0017, DDI 5</td></tr>
+<tr><td>Sound Blaster</td><td>SB16.VXD 4.30.00.0000, Full, certificado según informe</td></tr>
+<tr><td>DirectMusic</td><td>gm16.dls 1.00.16.0002, cuatro puertos de salida y MPU-401 de entrada</td></tr>
+<tr><td>Input</td><td>No input devices detected; msjstick.drv activo para un dispositivo</td></tr>
+</tbody></table></div>
+<p>DXDIAG señaló <code>iac25_32.ax</code> versión 2.00.05.0047 como beta no soportada. El controlador SB16 también figura Beta Retail, aunque certificado según DXDIAG. No se reinstaló DirectX ni se sustituyeron DLL a ciegas porque las pruebas funcionales habían sido satisfactorias. Los campos de pruebas interactivas en el informe final están vacíos: sus resultados se documentan a partir de las comprobaciones anteriores, no de esos campos. No se deben confundir los mensajes No problems found con una prueba de ejecución completa.</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Capacidad</th><th scope="col">Estado de PCGA-WIN95 v1.0.0</th></tr></thead><tbody>
+<tr><td>Inicio, escritorio y apagado</td><td>Probado</td></tr>
+<tr><td>DirectDraw S3</td><td>Probado</td></tr>
+<tr><td>Direct3D 3dfx</td><td>Probado</td></tr>
+<tr><td>WAV, DirectSound y cuatro salidas DirectMusic</td><td>Probado</td></tr>
+<tr><td>CD-DA y datos en intercambio ISO/CUE</td><td>Probado</td></tr>
+<tr><td>Montaje directo CUE desde unidad vacía</td><td>Probado; audio en ese escenario sin confirmación separada</td></tr>
+<tr><td>Lectura IMA 1,44 MB, A: y solo lectura</td><td>Probado</td></tr>
+<tr><td>Glide 2.x, Glide 3.x, OpenGL</td><td>Instalados los componentes; ejecución pendiente</td></tr>
+<tr><td>DirectInput, joystick, MPU-401 entrada</td><td>Pendiente</td></tr>
+<tr><td>DirectPlay/red</td><td>No probado; red deshabilitada</td></tr>
+<tr><td>Videojuegos completos</td><td>No validados en esta sesión</td></tr>
+</tbody></table></div>
+<h2>15. Congelación, manifiesto y empaquetado del MASTER</h2>
+<p>El MASTER se destina a custodia interna, no a ejecución diaria. Mantén los paquetes de construcción, las imágenes de recuperación y los medios de prueba en el archivo interno, aunque no se incluyan en la base congelada. La sesión final conservó en el MASTER el emulador íntegro, los dos BAT y perfiles, el disco, los instaladores y recursos de personalización, DXDIAG y la ISO de Windows. Los tres puntos de recuperación y los medios de videojuegos no aparecen en su manifiesto final: su custodia separada debe mantenerse y no se acredita mediante este manifiesto. No elimines datos históricos sin verificar otra copia.</p>
+<p>Apaga el invitado, cierra los dos modos y no vuelvas a ejecutar la carpeta congelada. Desde su raíz, genera un inventario con rutas relativas y tamaño exacto. Este ejemplo excluye el propio CSV y detiene el proceso ante errores:</p>
+<pre><code>$ErrorActionPreference = &#x27;Stop&#x27;
+$raiz = (Get-Location).Path
+$manifest = Join-Path $raiz &#x27;MANIFEST-SHA256.csv&#x27;
+$inventario = Get-ChildItem -LiteralPath $raiz -Recurse -File -Force |
+  Where-Object FullName -ne $manifest | Sort-Object FullName |
+  ForEach-Object {
+    [PSCustomObject]@{
+      Ruta = $_.FullName.Substring($raiz.Length + 1)
+      Bytes = $_.Length
+      SHA256 = (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash
+    }
+  }
+$inventario | Export-Csv -LiteralPath $manifest -NoTypeInformation -Encoding UTF8
+$inventario | Measure-Object -Property Bytes -Sum</code></pre>
+<p>El paquete de referencia se creó con WinRAR, RAR5 y registro de recuperación del 5 %. Ajusta la ruta de WinRAR si tu instalación difiere. Desde la raíz de la plataforma, con el destino fuera de ella y sin un RAR previo:</p>
+<pre><code>$rar = &#x27;C:\Program Files\WinRAR\Rar.exe&#x27;
+$paquete = Join-Path (Split-Path (Get-Location).Path -Parent) &#x27;PCGA-WIN95-MASTER-1.0.0.rar&#x27;
+if (Test-Path -LiteralPath $paquete) { throw &#x27;El destino ya existe&#x27; }
+&amp; $rar a -ma5 -m5 -s -rr5p -r $paquete &#x27;.\*&#x27;
+if ($LASTEXITCODE -ne 0) { throw &#x27;Error al empaquetar&#x27; }
+&amp; $rar t $paquete
+if ($LASTEXITCODE -ne 0) { throw &#x27;Error de integridad RAR&#x27; }
+$hash = (Get-FileHash -LiteralPath $paquete -Algorithm SHA256).Hash
+&quot;$hash  $([IO.Path]::GetFileName($paquete))&quot; |
+  Set-Content -LiteralPath &quot;$paquete.sha256&quot; -Encoding ASCII</code></pre>
+<p>El registro de recuperación no sustituye una copia independiente. El hash externo identifica exactamente el RAR, incluido su manifiesto; no prueba que los componentes sean auténticos o estén libres de defectos. Tampoco esperes obtener el mismo hash al reconstruir y comprimir desde cero: las escrituras del invitado, las marcas de tiempo y las versiones de herramientas pueden variar.</p>
+<h2>16. Restauración y comprobación de portabilidad</h2>
+<p>La verificación RAR no basta por sí sola. Restaura en un directorio nuevo y coteja los archivos con el manifiesto de la carpeta original, antes de ejecutar Windows. Este ejemplo parte de la carpeta original congelada y el RAR y variables del paso anterior; si abriste una nueva sesión, vuelve a definir <code>$rar</code> y <code>$paquete</code>.</p>
+<pre><code>$destino = Join-Path (Split-Path (Get-Location).Path -Parent) &#x27;PCGA-WIN95-VERIFICACION&#x27;
+if (Test-Path -LiteralPath $destino) { throw &#x27;El destino ya existe&#x27; }
+New-Item -ItemType Directory -Path $destino | Out-Null
+&amp; $rar x $paquete &quot;$destino\&quot;
+if ($LASTEXITCODE -ne 0) { throw &#x27;Error al restaurar&#x27; }
+$original = Get-FileHash -LiteralPath &#x27;.\MANIFEST-SHA256.csv&#x27;
+$restaurado = Get-FileHash -LiteralPath (Join-Path $destino &#x27;MANIFEST-SHA256.csv&#x27;)
+if ($original.Hash -ne $restaurado.Hash) { throw &#x27;Manifiesto distinto&#x27; }
+$lista = Import-Csv -LiteralPath &#x27;.\MANIFEST-SHA256.csv&#x27;
+foreach ($e in $lista) {
+  $p = Join-Path $destino $e.Ruta
+  if (-not (Test-Path -LiteralPath $p -PathType Leaf)) { throw &quot;Falta: $($e.Ruta)&quot; }
+  if ((Get-Item -LiteralPath $p).Length -ne [long]$e.Bytes) { throw &quot;Tamano: $($e.Ruta)&quot; }
+  if ((Get-FileHash -LiteralPath $p).Hash -ne $e.SHA256) { throw &quot;SHA256: $($e.Ruta)&quot; }
+}
+$esperados = @($lista.Ruta) + &#x27;MANIFEST-SHA256.csv&#x27;
+$extra = @(Get-ChildItem -LiteralPath $destino -Recurse -File -Force |
+  Where-Object { $_.FullName.Substring($destino.Length + 1) -notin $esperados })
+if ($extra.Count -ne 0) { throw &#x27;Ficheros adicionales&#x27; }
+&quot;CORRECTO: $($lista.Count) ficheros verificados&quot;</code></pre>
+<p>El laboratorio confirmó la restauración íntegra de los 191 ficheros inventariados y ausencia de adicionales (además del manifiesto). El ejemplo refuerza el cotejo verificando también el CSV restaurado. Solo después se arrancó la copia extraída:</p>
+<pre><code>Set-Location $destino
+.\Arrancar.bat</code></pre>
+<p>Se confirmaron ocho comprobaciones: arranque sin modificar rutas, logo, fondo, pantalla completa 4:3, teclado y ratón, sonido, apagado y modo de mantenimiento independiente. Esta prueba modifica el disco de la copia restaurada, no el RAR. No la utilices como sustituto del máster congelado. La portabilidad se probó entre directorios del mismo anfitrión, no en otra máquina.</p>
+<p>Copia el RAR y su <code>.sha256</code> al almacenamiento de preservación y verifica de nuevo el hash del RAR en destino. Mantén además una copia en otro soporte. Si el valor no coincide, no reemplaces la copia buena. La sesión comunicó que la copia en el servidor de preservación se verificó correctamente. La custodia a largo plazo exige verificaciones periódicas y pruebas de restauración independientes.</p>
+<h2>17. Registro público del MASTER y derivación de entornos</h2>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Atributo</th><th scope="col">Valor</th></tr></thead><tbody>
+<tr><td>Identificador</td><td>PCGA-WIN95-MASTER 1.0.0</td></tr>
+<tr><td>Fecha de cierre</td><td>29/11/2026</td></tr>
+<tr><td>Paquete interno</td><td>PCGA-WIN95-MASTER-1.0.0.rar</td></tr>
+<tr><td>Archivos inventariados</td><td>191 (sin contar el propio manifiesto)</td></tr>
+<tr><td>Bytes originales inventariados</td><td>5.024.181.170</td></tr>
+<tr><td>Bytes comprimidos</td><td>787.287.842 (750,82 MiB)</td></tr>
+<tr><td>Restauración</td><td>Verificada por el laboratorio</td></tr>
+<tr><td>Portabilidad local</td><td>Verificada por el laboratorio</td></tr>
+<tr><td>Distribución</td><td>Uso interno, no descargable</td></tr>
+</tbody></table></div>
+<p>SHA-256 del RAR congelado:</p>
+<pre><code>9408C1FB55D439C61A07A4BD6A8491C5167C21E87700F973CED11A8F65A53E5E</code></pre>
+<p>Huellas seleccionadas del manifiesto interno:</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Fichero</th><th scope="col">SHA-256</th></tr></thead><tbody>
+<tr><td><code>configuracion\mantenimiento.conf</code></td><td><code>48D9A3C0880AC601727F41ECC69721E045CB7E0F542C552FEF237665504D8AE5</code></td></tr>
+<tr><td><code>configuracion\win95.conf</code></td><td><code>A0460060BCF6DC6159A1D0FB110764E79A9BC6A91E4B5AB650FF5FE27F94A7DC</code></td></tr>
+<tr><td><code>discos\win95.img</code></td><td><code>E8B13FEC21C5CFF93C17F9834C6004903ED7D554914F47F5F1598EF97B19574A</code></td></tr>
+<tr><td><code>emulador\dosbox-x.exe</code></td><td><code>072C1944635CCC545A816E128625E3405FEAB559021E4EF60B2D512F97F754C0</code></td></tr>
+<tr><td><code>evidencias\DXDIAG.TXT</code></td><td><code>43A6EB9135D267F72B5FD8C285AF35193F0D428643D6F748B3AA9C86E8B4D228</code></td></tr>
+<tr><td><code>herramientas\LOGO.BMP</code></td><td><code>AEA82C981DBBA98B2260F98421BC6632A6C77AFB9EC2727AD5286780F3F4D7B1</code></td></tr>
+<tr><td><code>herramientas\PCGA.bmp</code></td><td><code>0E0284F5CA9B863994167A43FF659459334326B313D614440129CDA10F77DC71</code></td></tr>
+</tbody></table></div>
+<p>Los dos perfiles, DXDIAG y LOGO.BMP disponibles durante la edición de esta guía coinciden byte a byte (por SHA-256) con el manifiesto. Los hashes de disco, instaladores y RAR son registros de las comprobaciones realizadas por el laboratorio, no recalculados aquí sobre los binarios no disponibles. El contenido textual de los bloques puede tener finales de línea diferentes al fichero original.</p>
+<p>Para crear una futura plantilla de ejecución, extrae una copia nueva del MASTER y conserva <code>Arrancar.bat</code>, <code>configuracion\win95.conf</code>, el directorio <code>emulador</code> completo, <code>discos\win95.img</code> y un directorio <code>medios</code> vacío. No arranques directamente el archivo maestro ni copies configuraciones con rutas absolutas. Los instaladores, medios de prueba y modo de mantenimiento pueden mantenerse en un entorno separado. Este diseño de plantilla reducida es una propuesta de derivación: la sesión validó el MASTER restaurado, no un paquete PORTABLE independiente. Para cada juego crea una nueva copia, verifica el punto de partida y documenta solo los cambios específicos, sin modificar el MASTER.</p>
+<h2>18. Diagnóstico rápido y evolutivos</h2>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Síntoma</th><th scope="col">Qué comprobar</th></tr></thead><tbody>
+<tr><td>No arranca DOSBox-X</td><td>Ejecutable, paquete completo, directorio de trabajo del BAT y perfil</td></tr>
+<tr><td>Windows vuelve al instalador</td><td>Bloque autoexec, disco IDE y BOOT C:</td></tr>
+<tr><td>Pantalla negra tras instalación</td><td>Dar tiempo a la detección; verificar perfil y fase; no interrumpir escrituras</td></tr>
+<tr><td>Sin Direct3D en S3</td><td>Seleccionar Display 2, 3dfx; confirmar controlador y ejecutar su prueba</td></tr>
+<tr><td>Sonido entrecortado tras optimizar</td><td>Revertir primero cycles=max y después el núcleo dinámico si persiste</td></tr>
+<tr><td>CUE no abre desde unidad vacía</td><td>Usar Drive &gt; D: &gt; Mount a disk or CD image file, comprobar BIN y ruta relativa</td></tr>
+<tr><td>CD con datos pero sin música</td><td>Comprobar CUE y pistas AUDIO; probar CD Player, no convertir a ISO</td></tr>
+<tr><td>IMA con tamaño extraño</td><td>Inspeccionar formato real; no asumir RAW; conservar original</td></tr>
+<tr><td>SHA-256 de disquete cambia</td><td>Retener evidencia, restaurar copia y proteger contra escritura</td></tr>
+<tr><td>Logo negro pero Windows arranca</td><td>Comprobar BMP 8 bits, 320 x 400, cabecera y compresión</td></tr>
+<tr><td>No funciona al moverlo</td><td>Comprobar BAT, directorios, permisos y dependencias del anfitrión</td></tr>
+</tbody></table></div>
+<p>Pendientes para futuras versiones: pruebas reales de Glide 2.x y 3.x y OpenGL, DirectInput y joystick, benchmarks y perfiles por juego, validación en otros anfitriones, geometrías y expulsión de disquetes, confirmación aislada de CD-DA tras montaje directo desde unidad vacía, y creación de una plantilla PORTABLE reducida con validación independiente. No condicionan el cierre del MASTER, pero delimitan su alcance.</p>
+<h2>19. Referencias y metodología</h2>
+<ul>
+<li><a href="https://dosbox-x.com/wiki/Guide:Installing-Windows-95" rel="noopener noreferrer">DOSBox-X: instalación de Windows 95</a>: guía de referencia para instalación, disco y controlador 3dfx.</li>
+<li><a href="https://github.com/joncampbell123/dosbox-x/wiki/Guide:Managing-image-files-in-DOSBox%E2%80%90X" rel="noopener noreferrer">DOSBox-X: gestión de imágenes</a>: conceptos de montaje; algunas instrucciones históricas pueden variar según versión.</li>
+<li><a href="https://dosbox-x.com/release-2026.06.02.html" rel="noopener noreferrer">Notas de versión DOSBox-X 2026.06.02</a>: gestión de medios en invitados y montaje desde Drive.</li>
+<li><a href="https://jeffpar.github.io/kbarchive/kb/148/Q148637/" rel="noopener noreferrer">Microsoft KB Q148637, archivo histórico</a>: modificación del sector de arranque de disquetes.</li>
+<li><a href="https://www.rarlab.com/" rel="noopener noreferrer">WinRAR</a>: herramienta de empaquetado utilizada.</li>
+<li><a href="/documentacion/guias/estandar-guias-ejecucion-compatibilidad/" rel="noopener noreferrer">Estándar de guías de ejecución y compatibilidad</a> y <a href="/documentacion/preservacion/estandar-preservacion-digital/" rel="noopener noreferrer">estándar de preservación</a>: criterios de documentación de PC Game Archive.</li>
+</ul>
+<p>Las capturas proceden de la sesión real del 29 de noviembre de 2026, seleccionadas y recortadas para evitar publicar identificadores de licencia y elementos del escritorio anfitrión. Las decisiones sobre los formatos, perfiles de CPU, medios y conservación se basan en las pruebas descritas; las recomendaciones adicionales y mejoras de scripts se identifican como tales. Windows 95, 3dfx y las restantes marcas pertenecen a sus titulares. PC Game Archive es un proyecto documental independiente.</p>
+<p>Conservar los videojuegos físicos también significa conservar el conocimiento necesario para volver a ejecutarlos. Una imagen íntegra de un CD no sirve de mucho si se pierde la manera de leer sus pistas de audio; un disquete aparentemente intacto puede cambiar al abrirlo; una instalación que hoy funciona puede resultar irrecuperable mañana si no se conserva su configuración. <strong>La plataforma es reproducible precisamente porque también se preservan las decisiones, los fallos y las soluciones.</strong></p></article>
+    
+  </section>
+</main>
+<footer>
+  <div class="wrap footrow">
+    <div class="footer-identity">
+      <p class="footer-mission">Preservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos.</p>
+      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+    </div>
+    <button class="to-top" type="button" data-scroll-top>Subir</button>
+  </div>
+</footer>
+<script>
+(function(){
+  var toggle=document.querySelector('[data-nav-toggle]');
+  var menu=document.getElementById('main-navigation');
+  if(!toggle || !menu) return;
+  toggle.addEventListener('click',function(){
+    var open=toggle.getAttribute('aria-expanded')==='true';
+    toggle.setAttribute('aria-expanded',String(!open));
+    menu.classList.toggle('is-open',!open);
+  });
+  menu.addEventListener('click',function(e){
+    if(!e.target.closest('a')) return;
+    menu.querySelectorAll('details[open]').forEach(function(item){item.removeAttribute('open');});
+    if(window.matchMedia && window.matchMedia('(max-width:900px)').matches){
+      toggle.setAttribute('aria-expanded','false');
+      menu.classList.remove('is-open');
+    }
+  });
+  document.addEventListener('click',function(e){
+    menu.querySelectorAll('details.nav-explore[open]').forEach(function(item){
+      if(!item.contains(e.target)) item.removeAttribute('open');
+    });
+  });
+})();
+document.addEventListener('click',function(e){
+  var btn=e.target.closest('[data-scroll-top]');
+  if(btn){
+    e.preventDefault();
+    window.scrollTo({top:0,behavior:'smooth'});
+    if(history.replaceState){history.replaceState(null,'',location.pathname+location.search);}
+    return;
+  }
+
+  var link=e.target.closest('a');
+  if(!link || typeof gtag!=='function') return;
+
+  if(link.matches('[data-game-link]')){
+    gtag('event','select_content',{
+      content_type:'game',
+      content_id:link.getAttribute('data-game-id')||'game_unknown'
+    });
+  }
+
+  var href=link.getAttribute('href')||'';
+  var acquisition=link.getAttribute('data-acquisition-intent');
+  if(acquisition){
+    var offerEvent={
+      intent:acquisition,
+      channel:link.getAttribute('data-acquisition-channel')||'unknown',
+      link_url:href,
+      source_page:location.pathname
+    };
+
+    // En enlaces mailto damos un margen breve al Google tag para procesar el
+    // evento antes de abrir el cliente de correo. No duplicamos además el
+    // evento como contact_click: offer_games_click es la acción de captación.
+    if(href.indexOf('mailto:')===0){
+      e.preventDefault();
+      var followed=false;
+      var follow=function(){
+        if(followed) return;
+        followed=true;
+        location.href=href;
+      };
+      offerEvent.event_callback=follow;
+      offerEvent.event_timeout=900;
+      gtag('event','offer_games_click',offerEvent);
+      window.setTimeout(follow,1000);
+      return;
+    }
+
+    gtag('event','offer_games_click',offerEvent);
+    return;
+  }
+
+  var gameSupport=link.getAttribute('data-game-support');
+  if(gameSupport){
+    gtag('event','game_support_click',{
+      game_title:link.getAttribute('data-game-title')||'',
+      game_slug:link.getAttribute('data-game-slug')||'',
+      game_num:link.getAttribute('data-game-num')||'',
+      game_format:link.getAttribute('data-game-format')||'',
+      source_page:location.pathname
+    });
+    return;
+  }
+
+  var supportProvider=link.getAttribute('data-support-provider');
+  if(supportProvider){
+    var supportParams=new URLSearchParams(location.search);
+    var supportSlug=(supportParams.get('juego')||'').trim();
+    gtag('event','support_click',{
+      provider:supportProvider,
+      link_url:href,
+      source_page:location.pathname,
+      support_context:supportSlug?'game':'general',
+      game_slug:supportSlug
+    });
+    return;
+  }
+
+  if(href.indexOf('mailto:')===0){
+    gtag('event','contact_click',{method:'email',link_url:href,source_page:location.pathname});
+  } else if(href.indexOf('instagram.com/')!==-1){
+    gtag('event','outbound_social_click',{platform:'instagram',link_url:href,source_page:location.pathname});
+  } else if(href.indexOf('youtube.com/')!==-1 || href.indexOf('youtu.be/')!==-1){
+    gtag('event','outbound_social_click',{platform:'youtube',link_url:href,source_page:location.pathname});
+  }
+});
+if(typeof gtag==='function' && (location.pathname==='/apoyar/' || location.pathname==='/apoyar')){
+  var supportViewParams=new URLSearchParams(location.search);
+  var supportViewSlug=(supportViewParams.get('juego')||'').trim();
+  gtag('event','support_page_view',{
+    support_provider:'ko-fi',
+    source_page:location.pathname,
+    support_context:supportViewSlug?'game':'general',
+    game_slug:supportViewSlug
+  });
+}
+
+(function(){
+  // Seguimiento de reproductores MP4 propios; GA4 Enhanced Measurement no los detecta como YouTube.
+  document.querySelectorAll('video[data-pcga-video]').forEach(function(video){
+    var started=false, milestones={};
+    var context={game_num:video.dataset.gameNum||'',game_slug:video.dataset.gameSlug||'',video_title:video.dataset.videoTitle||'',video_location:video.dataset.videoLocation||'',video_url:video.querySelector('source')?.src||'',source_page:location.pathname};
+    function send(name,extra){
+      if(typeof gtag!=='function') return;
+      gtag('event',name,Object.assign({},context,extra||{}));
+    }
+    video.addEventListener('play',function(){if(!started){started=true;send('video_start',{video_percent:0});}});
+    video.addEventListener('timeupdate',function(){
+      if(!isFinite(video.duration)||video.duration<=0)return;
+      var pct=100*video.currentTime/video.duration;
+      [25,50,75].forEach(function(n){if(pct>=n&&!milestones[n]){milestones[n]=true;send('video_progress',{video_percent:n});}});
+    });
+    video.addEventListener('pause',function(){if(!video.ended&&started)send('video_pause',{video_percent:video.duration>0?Math.round(100*video.currentTime/video.duration):0});});
+    video.addEventListener('ended',function(){send('video_complete',{video_percent:100});});
+  });
+  document.addEventListener('click',function(e){
+    var link=e.target.closest('a[data-video-game-link]');
+    if(link&&typeof gtag==='function')gtag('event','video_game_click',{game_num:link.dataset.gameNum||'',game_slug:link.dataset.gameSlug||'',video_location:link.dataset.videoLocation||'',source_page:location.pathname,link_url:link.href});
+  });
+})();
+</script>
+</body>
+</html>

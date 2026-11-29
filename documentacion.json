@@ -1,5 +1,33 @@
 [
   {
+    "id": "tecnica-windows-95-dosbox-x-portable",
+    "titulo": "Windows 95 en ordenadores actuales: guía completa con DOSBox-X portable",
+    "categoria": "tecnica",
+    "fecha": "2026-11-29",
+    "descripcion": "Construye Windows 95 OSR 2.5 con DOSBox-X, 3dfx Voodoo y DirectX. Monta ISO, BIN/CUE y disquetes, protege su integridad y conserva un máster restaurable.",
+    "url": "documentacion/tecnica/windows-95-dosbox-x-portable/",
+    "contenido": "documentacion/fuentes/tecnica-windows-95-dosbox-x-portable.md",
+    "actualizado": "2026-11-29",
+    "facetas": {
+      "temas": [
+        "Emulación",
+        "Multimedia",
+        "Portabilidad",
+        "Preservación"
+      ],
+      "tecnologias": [
+        "DOSBox-X",
+        "Windows 95",
+        "DirectX",
+        "3dfx Voodoo"
+      ],
+      "herramientas": [
+        "DOSBox-X",
+        "WinRAR"
+      ]
+    }
+  },
+  {
     "id": "tecnica-quicktime-212-windows-31-dosbox-staging",
     "titulo": "Instalación y configuración de Apple QuickTime 2.1.2 en Windows 3.1 con DOSBox Staging",
     "categoria": "tecnica",

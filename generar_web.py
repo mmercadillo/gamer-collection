@@ -63,6 +63,7 @@ from typing import Any
 from urllib.parse import quote
 
 SITE_NAME = "PC Game Archive"
+SITE_MISSION = "Preservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos."
 DEFAULT_BASE_URL = "https://www.pcgamearchive.org"
 GA_ID = "G-SQN0WTMVP3"
 OG_IMAGE = "/no_disponible.png"
@@ -1330,7 +1331,10 @@ def layout(title: str, description: str, canonical: str, active: str, body: str,
 {body}
 <footer>
   <div class="wrap footrow">
-    <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+    <div class="footer-identity">
+      <p class="footer-mission">{h(SITE_MISSION)}</p>
+      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+    </div>
     <button class="to-top" type="button" data-scroll-top>Subir</button>
   </div>
 </footer>
@@ -1862,6 +1866,41 @@ def write_assets(out: Path, games: list[dict[str, Any]]) -> None:
 @media(max-width:700px) {
   .landing-editorial img.doc-inline-image { max-height:300px !important; }
 }
+/* Documentación: todos los bloques comparten el ancho interior completo. */
+.documentation-article-page > .wrap {max-width:1120px;}
+.documentation-article-page .page-head .lead {max-width:100%;}
+.documentation-article.content-card {padding:clamp(18px,3.2vw,40px); line-height:1.75; font-size:16px;}
+.documentation-article > * {min-width:0; max-width:100%;}
+.documentation-article > :is(p,ul,ol,blockquote,h1,h2,h3,h4,h5,h6) {width:100%; max-width:100%; margin-inline:0;}
+.documentation-article > p {margin-block:0 1.15em;}
+.documentation-article > :is(ul,ol) {padding-inline-start:1.6em; margin-block:0 1.25em;}
+.documentation-article li + li {margin-top:.35em;}
+.documentation-article > :is(h2,h3,h4,h5,h6) {line-height:1.3; margin-block:1.65em .65em;}
+.documentation-article > h2 {font-size:clamp(22px,2.4vw,27px); padding-bottom:.4em; border-bottom:1px solid var(--bd);}
+.documentation-article > h3 {font-size:20px;}
+.documentation-article > :first-child {margin-top:0;}
+.documentation-article > p:has(> img.doc-inline-image) {max-width:100%; margin-block:24px;}
+.documentation-article img.doc-inline-image {max-height:none !important; margin:0 auto;}
+.documentation-article > pre {width:100%; padding:16px 18px; margin:22px 0; background:#f5f5f3; border:1px solid var(--bd); border-radius:10px; font-size:14px; line-height:1.6; overflow-x:auto; white-space:pre; overflow-wrap:normal;}
+.documentation-article :not(pre) > code {background:#f0f0ee; border-radius:4px; padding:.12em .28em; overflow-wrap:anywhere;}
+.documentation-article > blockquote {padding:12px 18px; border-left:3px solid #777; background:#f5f5f3; border-radius:0 8px 8px 0;}
+.documentation-article blockquote p {margin:0; max-width:none;}
+.documentation-article .doc-table-scroll {width:100%; overflow-x:auto; margin:22px 0; border:1px solid var(--bd); border-radius:10px;}
+.documentation-article .doc-table {width:100%; border-collapse:collapse; text-align:left; font-size:15px; line-height:1.55;}
+.documentation-article .doc-table :is(th,td) {padding:11px 14px; vertical-align:top; text-align:left; border-bottom:1px solid var(--bd); overflow-wrap:anywhere;}
+.documentation-article .doc-table th {background:#efefed; font-weight:750;}
+.documentation-article .doc-table tbody tr:nth-child(even) {background:#fafaf9;}
+.documentation-article .doc-table tbody tr:last-child td {border-bottom:0;}
+.documentation-article hr {border:0; border-top:1px solid var(--bd); margin:28px 0;}
+@media(max-width:600px) {
+  .documentation-article-page > .wrap {padding-inline:12px;}
+  .documentation-article.content-card {padding:16px; font-size:15px; margin-top:14px;}
+  .documentation-article-page .page-head h1 {font-size:clamp(26px,7vw,36px); overflow-wrap:anywhere;}
+  .documentation-article .doc-table {min-width:420px; font-size:14px;}
+  .documentation-article .doc-table :is(th,td) {padding:9px 11px;}
+  .documentation-article > pre {padding:12px; font-size:13px;}
+}
+
 """, encoding="utf-8")
     (out / "assets/js/destacados.js").write_text(F18_JS, encoding="utf-8")
     search_index_js = "window.PCGA_SEARCH_INDEX=" + json.dumps(build_search_index(games), ensure_ascii=False, separators=(",", ":")) + ";\n"
@@ -2136,7 +2175,7 @@ def generate_documentation_pages(documents: list[dict[str, Any]], games: list[di
         incoming_html = document_links(incoming.get(document["id"], []), "Documentos que utilizan o citan esta guía")
         technical_breadcrumb = f' / <a href="{prefix}{DOCUMENTATION_AREA_ROUTES[document["categoria"]]}">{h(cfg["label"])}</a>' 
         related_sections = "\n    ".join(section for section in (references_html, incoming_html, related) if section)
-        body = f"""<main>
+        body = f"""<main class="documentation-article-page">
   <section class="wrap page-head">
     <nav class="breadcrumbs" aria-label="Migas de pan"><a href="{home_href(prefix)}">Inicio</a> / <a href="{prefix}documentacion/">Documentación</a>{technical_breadcrumb} / <span>{h(document['titulo'])}</span></nav>
     <p class="eyebrow">{h(cfg['label'])}</p>
@@ -2145,7 +2184,7 @@ def generate_documentation_pages(documents: list[dict[str, Any]], games: list[di
     <p class="count">Publicado: {h(format_spanish_date(document['fecha']))} · Última revisión: {h(format_spanish_date(updated))}</p>
   </section>
   <section class="wrap">
-    <article class="content-card landing-editorial">{article_html}</article>
+    <article class="content-card landing-editorial documentation-article">{article_html}</article>
     {related_sections}
   </section>
 </main>"""
@@ -2509,6 +2548,7 @@ def generate_index(games: list[dict[str, Any]], properties: dict[str, Any], news
     <div>
       <p class="eyebrow">Preservación · Coleccionismo · PC clásico</p>
       <h1>Archivo físico de videojuegos de PC</h1>
+      <p class="home-mission">{h(SITE_MISSION)}</p>
       <p class="lead">Catálogo documental de ediciones físicas para PC, con especial atención a Big Box, MS-DOS, Windows clásicos, distribución española y preservación del soporte original.</p>
       <p class="last-update">Última actualización del archivo · <time datetime="{h(properties['ultima_actualizacion'])}">{h(last_update)}</time></p>
     </div>
@@ -3198,6 +3238,8 @@ def generate_project_page(out: Path, base_url: str) -> None:
   <div class="project-section-intro">
     <p class="eyebrow">Propósito del proyecto</p>
     <h2>Conservar algo más que el software</h2>
+    <p class="project-mission">__PCGA_MISSION__</p>
+    <p>Además de conservar los soportes originales, reconstruimos los entornos tecnológicos históricos y documentamos los procedimientos necesarios para volver a ejecutar los videojuegos con fidelidad y de forma reproducible.</p>
     <p>Una edición física cuenta una parte de la historia que no está contenida únicamente en el ejecutable: caja, manuales, mapas, soportes, requisitos técnicos, distribuidor, idioma, mercado, sistemas de protección y materiales promocionales.</p>
     <p>El propósito de PC Game Archive es preservar ese conjunto y documentarlo de forma estructurada para que siga teniendo valor histórico, técnico y cultural con el paso del tiempo.</p>
   </div>
@@ -3291,7 +3333,7 @@ def generate_project_page(out: Path, base_url: str) -> None:
     </aside>
   </div>
 </section>
-</main>'''
+</main>'''.replace('__PCGA_MISSION__', h(SITE_MISSION))
     jsonld = [
         organization_jsonld(base_url),
         project_breadcrumb_jsonld(base_url),
@@ -4028,7 +4070,7 @@ CSS += r'''
 
 CSS += r'''
 /* Fase 12.3: jerarquía de portada y navegación Explorar */
-.nav-explore{position:relative}.nav-explore summary{list-style:none;cursor:pointer;text-decoration:none;font-weight:800;font-size:13.5px;padding:8px 10px;border-radius:999px;border:1px solid transparent;white-space:nowrap;user-select:none}.nav-explore summary::-webkit-details-marker{display:none}.nav-explore summary:hover,.nav-explore[open] summary,.nav-explore.active summary{background:#f7f7f7;border-color:var(--bd)}.nav-caret{display:inline-block;margin-left:3px;font-size:11px;transition:transform .15s ease}.nav-explore[open] .nav-caret{transform:rotate(180deg)}.nav-dropdown{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);z-index:80;width:min(620px,calc(100vw - 36px));display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:18px;background:#fff;border:1px solid var(--bd);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.16)}.nav-dropdown-group{display:flex;flex-direction:column;gap:4px;min-width:0}.nav-dropdown-group>strong{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--g);padding:3px 8px 7px}.nav .nav-dropdown a.nav-dropdown-link{display:block;text-align:left;white-space:normal;font-size:13px;font-weight:750;padding:8px;border:0;border-radius:10px;background:transparent}.nav .nav-dropdown a.nav-dropdown-link:hover,.nav .nav-dropdown a.nav-dropdown-link.active{background:var(--soft);border:0}.home-acquisition{margin-top:24px;margin-bottom:24px}.home-overview .hero-grid{padding-top:30px;padding-bottom:30px}.home-overview h1{font-size:clamp(32px,4.2vw,50px);margin-bottom:12px}.home-overview .lead{margin-bottom:0}.last-update{margin:12px 0 0;color:var(--g);font-size:13px;font-weight:700}.search-section{padding:30px 0 34px}.search-panel{background:#fff;border:1px solid var(--bd);border-radius:24px;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,.04)}.search-section-head{margin:0 0 6px;align-items:center}.search-section-head h2{margin:0}.search-help{margin:0;color:#555;max-width:850px}.search-panel .catalog-search-advanced{margin-top:16px}.search-results-meta{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:22px 0 14px;padding-top:18px;border-top:1px solid var(--bd)}.search-results-meta>strong{font-size:18px}.search-results-meta .count{font-size:13px}.search-panel .search-facets{margin-top:0}.home-documentary-note{margin-top:34px}.pcga-search-mode .home-acquisition,.pcga-search-mode .home-overview{display:none}.pcga-search-mode .search-section{padding-top:24px}.pcga-search-mode .search-panel{box-shadow:none}
+.nav-explore{position:relative}.nav-explore summary{list-style:none;cursor:pointer;text-decoration:none;font-weight:800;font-size:13.5px;padding:8px 10px;border-radius:999px;border:1px solid transparent;white-space:nowrap;user-select:none}.nav-explore summary::-webkit-details-marker{display:none}.nav-explore summary:hover,.nav-explore[open] summary,.nav-explore.active summary{background:#f7f7f7;border-color:var(--bd)}.nav-caret{display:inline-block;margin-left:3px;font-size:11px;transition:transform .15s ease}.nav-explore[open] .nav-caret{transform:rotate(180deg)}.nav-dropdown{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);z-index:80;width:min(620px,calc(100vw - 36px));display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:18px;background:#fff;border:1px solid var(--bd);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.16)}.nav-dropdown-group{display:flex;flex-direction:column;gap:4px;min-width:0}.nav-dropdown-group>strong{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--g);padding:3px 8px 7px}.nav .nav-dropdown a.nav-dropdown-link{display:block;text-align:left;white-space:normal;font-size:13px;font-weight:750;padding:8px;border:0;border-radius:10px;background:transparent}.nav .nav-dropdown a.nav-dropdown-link:hover,.nav .nav-dropdown a.nav-dropdown-link.active{background:var(--soft);border:0}.home-acquisition{margin-top:24px;margin-bottom:24px}.home-overview .hero-grid{padding-top:30px;padding-bottom:30px}.home-overview h1{font-size:clamp(32px,4.2vw,50px);margin-bottom:12px}.home-overview .lead{margin-bottom:0}.home-mission{font-size:clamp(18px,2vw,24px);font-weight:750;line-height:1.4;margin:0 0 12px;color:var(--b)}.project-mission{font-size:clamp(18px,2vw,24px);font-weight:750;line-height:1.4;color:var(--b)}.footer-identity{min-width:0}.footer-identity p{margin:0}.footer-identity .footer-mission{font-weight:650;color:var(--b);margin-bottom:7px}.footrow .to-top{flex-shrink:0}.last-update{margin:12px 0 0;color:var(--g);font-size:13px;font-weight:700}.search-section{padding:30px 0 34px}.search-panel{background:#fff;border:1px solid var(--bd);border-radius:24px;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,.04)}.search-section-head{margin:0 0 6px;align-items:center}.search-section-head h2{margin:0}.search-help{margin:0;color:#555;max-width:850px}.search-panel .catalog-search-advanced{margin-top:16px}.search-results-meta{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:22px 0 14px;padding-top:18px;border-top:1px solid var(--bd)}.search-results-meta>strong{font-size:18px}.search-results-meta .count{font-size:13px}.search-panel .search-facets{margin-top:0}.home-documentary-note{margin-top:34px}.pcga-search-mode .home-acquisition,.pcga-search-mode .home-overview{display:none}.pcga-search-mode .search-section{padding-top:24px}.pcga-search-mode .search-panel{box-shadow:none}
 @media(max-width:900px){.nav-explore{grid-column:1/-1}.nav-explore summary{display:block;text-align:center;border:1px solid var(--bd);border-radius:12px;padding:10px 9px;background:#fff}.nav-explore summary:hover,.nav-explore[open] summary,.nav-explore.active summary{background:#f3f3f1;border-color:#cfcfca}.nav-dropdown{position:static;transform:none;width:100%;margin-top:6px;grid-template-columns:repeat(2,minmax(0,1fr));padding:12px;box-shadow:none;border-radius:14px}.nav .nav-dropdown a.nav-dropdown-link{text-align:left;border:0;background:transparent;padding:8px}.home-acquisition{margin-top:18px}.search-panel{padding:20px}}
 @media(max-width:600px){.nav-dropdown{grid-template-columns:1fr}.search-results-meta{align-items:flex-start;flex-direction:column;gap:2px}.home-overview .stats-card{margin-top:4px}.search-panel{border-radius:18px;padding:16px}}
 '''

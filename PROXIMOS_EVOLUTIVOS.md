@@ -129,7 +129,7 @@ Con un catálogo cercano a 1.700 piezas, conviene distinguir inventario físico 
 ### EV-06 — Consolidación y ampliación de procedimientos técnicos reutilizables
 
 **Tipo:** Documental / laboratorio  
-**Estado:** Parcial; las guías de Windows 3.1 y QuickTime 2.1.2 ya existen y no se vuelven a planificar.
+**Estado:** Parcial; las guías de Windows 3.1, QuickTime 2.1.2 y Windows 95 ya existen y no se vuelven a planificar.
 
 Orden recomendado para futuras publicaciones, condicionado a evidencias y necesidades reales:
 
@@ -139,7 +139,9 @@ Orden recomendado para futuras publicaciones, condicionado a evidencias y necesi
 4. Integridad SHA-256 y gestión de másteres/copias de trabajo, alineada con EV-01.
 5. ScummVM: preparación y validación con títulos compatibles; diferenciar soporte del motor y fidelidad a la edición original.
 6. Captura de introducciones originales: origen, relación de aspecto, sonido, formato de máster y copias para web/redes/YouTube.
-7. Windows 95/98 u otros entornos históricos: únicamente tras validar una solución con licencias y requisitos documentados.
+7. Windows 98 SE u otros entornos históricos: únicamente tras validar una solución con licencias y requisitos documentados.
+
+**PCGA-WIN95 1.0.0:** MASTER interno congelado, restauración y portabilidad local verificadas. Pendientes: Glide 2.x/3.x, OpenGL, DirectInput/joystick, benchmarks, otros anfitriones, expulsión y otras geometrías de disquetes, audio CD-DA tras montaje directo desde unidad vacía, compatibilidad con juegos concretos y plantilla PORTABLE reducida con pruebas propias. Guía técnica incorporada a la web; despliegue pendiente de aceptación.
 
 **Mejoras concretas de guías existentes (no recrearlas):** capturas reales de QuickTime 2.1.2, prueba de instalación desde Windows 3.1 sin QuickTime previo, reconstrucción completa desde cero del entorno base y validación en otros equipos; documentar disponibilidad y dependencia MIDI del anfitrión. Priorizar estas comprobaciones cuando un nuevo caso las requiera.
 
@@ -312,6 +314,7 @@ Se conserva la trazabilidad anterior. Los trabajos del 28/11 se registran como i
 
 | Evolutivo | Fecha de cierre | Resultado |
 |---|---|---|
+| PCGA-WIN95 — guía técnica y MASTER 1.0.0 | 29/11/2026 | Construcción y preservación verificadas; guía transversal integrada, pendiente de despliegue. Evolutivos en EV-06. |
 | Guía técnica QuickTime 2.1.2 y corrección de evidencias | 28/11/2026 | Guía independiente, relaciones con entorno base e In the 1st Degree, retirada de tres capturas 2.03; 28 documentos. Pendientes de evidencia complementaria en EV-06. |
 | Biblioteca documental escalable | 28/11/2026 | Portal compacto, índices independientes, buscador global, facetas, ordenación, URL con estado, paginación de 24, HTML estático, SEO y pruebas de escala hasta 10.000 documentos. Implementación entregada y valoración favorable del usuario; pruebas completas de navegador real no acreditadas (EV-04). |
 | Corrección de navegación documental | 28/11/2026 | Categorías vacías ocultas, índices permanentes y acceso a los entornos de referencia. |

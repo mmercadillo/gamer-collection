@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-11-29",
+    "titulo": "Windows 95 vuelve a la vida: guía completa de nuestro entorno portable",
+    "descripcion": "Publicamos la guía de construcción de PCGA-WIN95: Windows 95 OSR 2.5 con DOSBox-X, aceleración 3dfx Voodoo, Sound Blaster 16, DirectX y montaje en caliente de CD-ROM ISO y BIN/CUE. Documentamos también la protección de disquetes, la fidelidad visual 4:3 y la conservación verificable de la imagen maestra.",
+    "url": "documentacion/tecnica/windows-95-dosbox-x-portable/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-11-28",
     "titulo": "PC Game Archive estrena su nueva biblioteca documental",
     "descripcion": "Estrenamos una biblioteca documental especializada en preservación digital, compatibilidad y procedimientos técnicos. Incorporamos buscador, filtros, ordenación y navegación por áreas, preparando el archivo para su futuro crecimiento.",
