@@ -23676,6 +23676,615 @@
     "video_intro_duracion": ""
   },
   {
+    "num": "000268",
+    "ig": "https://www.instagram.com/p/DgXI7zsCAuZ",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Cutthroats: Terror on the High Seas",
+    "url": "juegos/cutthroats-terror-on-the-high-seas-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Estrategia en tiempo real",
+      "Simulación naval",
+      "Estrategia histórica",
+      "Gestión económica",
+      "Simulación de piratas",
+      "Estrategia táctica"
+    ],
+    "desarrollador": [
+      "Hothouse Creations"
+    ],
+    "distribuidor": [
+      "Eidos Interactive",
+      "Proein"
+    ],
+    "ean": [
+      "5032921006729"
+    ],
+    "descripcion": "Cutthroats, conocido internacionalmente como Cutthroats: Terror on the High Seas, es un videojuego de estrategia y simulación de piratería desarrollado por el estudio británico Hothouse Creations y publicado por Eidos Interactive en 1999. Ambientado en el Caribe del siglo XVII, durante la edad de oro de los bucaneros, propone construir una carrera como capitán pirata mediante el saqueo, el comercio, la navegación y la conquista de riquezas. A diferencia de los juegos de acción naval convencionales, combina una estructura estratégica abierta con administración económica, gestión de tripulaciones, relaciones con gobernadores y enfrentamientos tácticos tanto marítimos como terrestres. El jugador comienza al mando de una pequeña embarcación mercante y puede progresar hasta dirigir una flota de poderosos galeones, capturando barcos enemigos, atacando asentamientos, transportando mercancías y administrando los beneficios de sus expediciones. Su mundo de juego comprende más de setenta puertos del Caribe, numerosas rutas comerciales y centenares de gobernadores con distintas personalidades e intereses políticos. El sistema de simulación incorpora tráfico marítimo, relaciones entre potencias coloniales, moral de las tripulaciones, remuneraciones, abastecimiento y combates navales con diferentes tipos de embarcaciones. Los enfrentamientos permiten abordar barcos enemigos y desarrollar operaciones terrestres contra fortificaciones y asentamientos costeros. Técnicamente utiliza una presentación gráfica bidimensional con perspectiva isométrica y simulación en tiempo real, característica de numerosos títulos de estrategia para Windows de finales de los noventa. La obra mantiene cierta continuidad conceptual con clásicos como Sid Meier's Pirates!, aunque desarrolla con mayor profundidad aspectos económicos y administrativos de la actividad pirata. Esta edición española en caja grande fue comercializada por Proein bajo el sello Eidos Interactive, con manual en castellano y distribución en CD-ROM. La portada destaca expresamente su vinculación con los creadores de Gangsters, otro título estratégico de Hothouse Creations. Su interés documental reside en representar una propuesta singular dentro de la simulación histórica para PC, especialmente por la combinación de gestión naval, economía colonial, piratería y estrategia táctica en un entorno abierto. La edición física también constituye un testimonio del catálogo de Eidos y de la distribución española de videojuegos de estrategia durante el periodo de transición hacia el mercado dominado por los estuches de plástico.",
+    "incluye": [
+      "Caja de cartón Big Box",
+      "CD-ROM del juego en estuche jewel case",
+      "Manual de instrucciones",
+      "Tarjeta de registro de producto Proein"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Cutthroats",
+      "Cutthroats Terror on the High Seas",
+      "Hothouse Creations",
+      "Eidos Interactive",
+      "Proein",
+      "Gangsters",
+      "piratas",
+      "piratería",
+      "bucaneros",
+      "Caribe",
+      "siglo XVII",
+      "edad de oro de la piratería",
+      "combates navales",
+      "abordajes",
+      "batallas terrestres",
+      "galeones",
+      "barcos mercantes",
+      "flotas navales",
+      "comercio marítimo",
+      "rutas comerciales",
+      "economía colonial",
+      "gestión de tripulaciones",
+      "saqueo de puertos",
+      "gobernadores coloniales",
+      "estrategia naval",
+      "simulación histórica",
+      "estrategia en tiempo real",
+      "gestión económica",
+      "mundo abierto",
+      "perspectiva isométrica",
+      "juego de 1999",
+      "Windows 95",
+      "Windows 98",
+      "PC CD-ROM",
+      "edición española",
+      "manual en castellano",
+      "caja grande",
+      "Big Box PC",
+      "videojuegos de los 90",
+      "PC clásico",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "edición física"
+    ],
+    "anio": "1999",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000269",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Iron Assault",
+    "url": "juegos/iron-assault-bigbox/",
+    "plataforma": [
+      "MsDos"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Acción",
+      "Simulación de combate",
+      "Combate de mechas",
+      "Shooter en primera persona",
+      "Ciencia ficción",
+      "Simulación de vehículos"
+    ],
+    "desarrollador": [
+      "Graffiti"
+    ],
+    "distribuidor": [
+      "Virgin Interactive Entertainment"
+    ],
+    "ean": [
+      "5028587000829"
+    ],
+    "descripcion": "Iron Assault es un videojuego de acción y simulación de combate con robots gigantes desarrollado por el estudio italiano Graffiti y publicado por Virgin Interactive Entertainment en 1995 para ordenadores compatibles IBM PC con MS-DOS. Constituye una de las primeras producciones para PC del equipo que posteriormente adoptaría el nombre Milestone y alcanzaría reconocimiento internacional con sus videojuegos de conducción. Ambientado en una Tierra futurista de finales del siglo XXI, presenta un escenario de enfrentamiento entre fuerzas rebeldes y poderosas corporaciones que amenazan con controlar el planeta. El jugador pilota enormes máquinas de combate bípedas equipadas con armamento pesado, participando en operaciones militares desarrolladas en instalaciones industriales, bases enemigas y escenarios de ciencia ficción. Su propuesta combina desplazamiento y combate desde una perspectiva en primera persona, selección de misiones, enfrentamientos contra otros robots y elementos tácticos relacionados con el uso del armamento y la supervivencia en el campo de batalla. El juego incorpora más de cincuenta misiones, distintos escenarios y posibilidades de juego individual y enfrentamiento entre dos ordenadores mediante conexión directa. Técnicamente representa una etapa de transición en los simuladores de mechas para PC, utilizando entornos tridimensionales construidos mediante mapeado de texturas y enemigos representados con gráficos digitalizados y sprites. Su presentación audiovisual también destaca por el empleo de modelos físicos, técnicas de animación fotograma a fotograma y secuencias cinematográficas, recursos documentados en los créditos originales. Es contemporáneo de otros títulos de combate mecanizado como MechWarrior 2 y Earthsiege, aunque adopta un planteamiento más accesible y orientado a la acción directa. La versión para MS-DOS requiere un procesador 486/25 o superior, al menos 4 MB de memoria RAM, unidad de CD-ROM de doble velocidad, tarjeta gráfica VGA compatible y aproximadamente 3 MB de espacio libre en disco duro. Ofrece compatibilidad con tarjetas Sound Blaster y dispositivos equivalentes, además de controles mediante teclado, ratón y joystick. Esta edición física europea comercializada en España por Virgin Interactive Entertainment conserva la presentación original en caja grande de cartón, con textos comerciales en castellano, manual de instrucciones y soporte óptico CD-ROM. Su interés documental reside tanto en la evolución temprana de Graffiti/Milestone como en las técnicas de representación audiovisual empleadas durante la transición hacia los videojuegos de acción tridimensional de mediados de los años noventa.",
+    "incluye": [
+      "Caja exterior de cartón Big Box",
+      "Manual de instrucciones impreso",
+      "Estuche Jewel Case",
+      "CD-ROM del juego"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Iron Assault",
+      "Graffiti",
+      "Milestone",
+      "Virgin Interactive",
+      "Virgin Interactive Entertainment",
+      "Kev Walker",
+      "mechas",
+      "robots gigantes",
+      "combate mecanizado",
+      "simulador de mechas",
+      "combate en primera persona",
+      "ciencia ficción militar",
+      "futuro distópico",
+      "rebelión corporativa",
+      "corporaciones",
+      "guerra futurista",
+      "armamento pesado",
+      "misiones militares",
+      "combate robótico",
+      "multijugador local",
+      "conexión entre ordenadores",
+      "gráficos 3D",
+      "mapeado de texturas",
+      "sprites digitalizados",
+      "stop motion",
+      "animación fotograma a fotograma",
+      "VGA",
+      "Sound Blaster",
+      "MS-DOS",
+      "DOSBox",
+      "IBM PC compatibles",
+      "PC CD-ROM",
+      "1995",
+      "videojuegos italianos",
+      "edición española",
+      "caja en castellano",
+      "edición europea",
+      "Big Box PC",
+      "videojuego físico",
+      "PC clásico",
+      "coleccionismo PC",
+      "preservación digital",
+      "historia del videojuego"
+    ],
+    "anio": "1995",
+    "mercado": [
+      "España",
+      "Europa"
+    ],
+    "idioma": [
+      "Español",
+      "Inglés"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000270",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "The X-Files: The Game",
+    "url": "juegos/the-x-files-the-game-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Aventura gráfica",
+      "Point and click",
+      "Aventura cinematográfica",
+      "Aventura de investigación",
+      "Misterio",
+      "Ciencia ficción",
+      "FMV"
+    ],
+    "desarrollador": [
+      "HyperBole Studios"
+    ],
+    "distribuidor": [
+      "Fox Interactive",
+      "Electronic Arts"
+    ],
+    "ean": [],
+    "descripcion": "The X-Files: El Juego es una aventura cinematográfica interactiva desarrollada por HyperBole Studios y publicada por Fox Interactive en 1998, basada en la célebre serie de televisión Expediente X, creada por Chris Carter. Concebida como una investigación original dentro del universo televisivo, la historia sitúa al jugador en el papel de Craig Willmore, un agente del FBI destinado en Seattle que debe investigar la misteriosa desaparición de los agentes Fox Mulder y Dana Scully. La investigación conduce a una compleja trama de conspiraciones gubernamentales, fenómenos paranormales y secretos relacionados con la mitología de la serie. El juego destaca por su utilización extensiva de vídeo de imagen real (FMV), grabado expresamente para la producción con actores reales y localizaciones físicas. Su reparto incluye a David Duchovny, Gillian Anderson, Mitch Pileggi, Steven Williams y otros intérpretes vinculados a la serie original. La participación de Chris Carter y la colaboración con el equipo de producción televisiva contribuyeron a mantener la coherencia narrativa y estética con Expediente X. En el apartado jugable combina exploración mediante escenarios fotográficos y secuencias de vídeo, interrogatorios, recopilación de pruebas, utilización de herramientas forenses y toma de decisiones que pueden modificar el desarrollo de determinadas situaciones. Entre sus elementos distintivos se encuentran el uso de una PDA, una linterna, una cámara fotográfica y diversos instrumentos de investigación policial. El sistema Virtual Cinema permite integrar las decisiones del jugador en una narrativa audiovisual con respuestas y secuencias alternativas. Técnicamente utiliza tecnología de reproducción de vídeo digital y componentes multimedia como QuickTime, representando una de las producciones más ambiciosas de la etapa de los videojuegos cinematográficos en CD-ROM. La versión original para ordenador se distribuyó en siete CD-ROM, una cantidad representativa de los elevados requisitos de almacenamiento de las producciones FMV de finales de los años noventa. Esta edición española en formato Big Box fue distribuida por Electronic Arts y presenta el juego traducido y doblado al castellano, conservando el título internacional The X-Files acompañado de la denominación española Expediente X: El Juego. Su presentación física incorpora una caja exterior con una composición gráfica basada en la característica X de la serie, un estuche interior para los discos y documentación comercial localizada. La edición posee especial interés documental por conservar una adaptación audiovisual oficial de una de las series televisivas más influyentes de los años noventa, por su participación del reparto original y por representar una etapa histórica en la que la industria del videojuego exploró intensamente la convergencia entre cine, televisión e interactividad.",
+    "incluye": [
+      "Caja exterior de cartón Big Box",
+      "Estuche interior ilustrado para los CD-ROM",
+      "7 CD-ROM del juego",
+      "Manual de instrucciones en castellano",
+      "Carta de bienvenida de Fox Interactive",
+      "Tarjeta de registro de Electronic Arts",
+      "Documentación comercial de Electronic Arts",
+      "Tarjeta del servicio de atención al usuario"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "The X-Files",
+      "Expediente X",
+      "The X-Files Game",
+      "Chris Carter",
+      "Fox Interactive",
+      "Electronic Arts",
+      "HyperBole Studios",
+      "David Duchovny",
+      "Gillian Anderson",
+      "Fox Mulder",
+      "Dana Scully",
+      "Craig Willmore",
+      "Walter Skinner",
+      "FBI",
+      "conspiraciones gubernamentales",
+      "fenómenos paranormales",
+      "investigación policial",
+      "misterio sobrenatural",
+      "adaptación televisiva",
+      "serie de televisión",
+      "aventura interactiva",
+      "cine interactivo",
+      "full motion video",
+      "FMV",
+      "actores reales",
+      "Virtual Cinema",
+      "QuickTime",
+      "vídeo digital",
+      "narrativa ramificada",
+      "decisiones del jugador",
+      "aventura de los años 90",
+      "videojuego de 1998",
+      "Windows 95",
+      "Windows 98",
+      "PC CD-ROM",
+      "7 CD-ROM",
+      "edición española",
+      "traducido al castellano",
+      "doblado al castellano",
+      "doblaje español",
+      "Big Box",
+      "caja grande de PC",
+      "videojuego físico",
+      "coleccionismo PC",
+      "preservación digital",
+      "preservación de videojuegos",
+      "retro PC",
+      "historia del videojuego",
+      "multimedia de los noventa"
+    ],
+    "anio": "1998",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000271",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Myst III: Exile",
+    "url": "juegos/myst-iii-exile-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98",
+      "WinMe",
+      "Win2000",
+      "MacOs"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Aventura gráfica",
+      "Point and click",
+      "Aventura en primera persona",
+      "Puzzle",
+      "Exploración",
+      "Misterio"
+    ],
+    "desarrollador": [
+      "Presto Studios"
+    ],
+    "distribuidor": [
+      "Ubi Soft Entertainment"
+    ],
+    "ean": [
+      "3307212307482"
+    ],
+    "descripcion": "Myst III: Exile es la tercera entrega de la influyente saga de aventuras gráficas iniciada por Myst (1993) y continuada por Riven (1997). Desarrollado por Presto Studios y publicado por Ubi Soft en 2001, fue el primer título principal de la serie realizado por un estudio diferente de Cyan, creadora del universo original. La historia continúa las aventuras de Atrus y su familia y presenta a Saavedro, interpretado por el actor Brad Dourif, un hombre marcado por las consecuencias de los experimentos de los hijos de Atrus. El jugador debe recorrer cinco Edades interconectadas, explorar sus entornos, interpretar documentos y resolver complejos mecanismos basados en la observación, la lógica y las relaciones entre tecnología, naturaleza y arquitectura. El juego conserva la exploración en primera persona característica de Myst, pero introduce un sistema panorámico de visión libre de 360 grados desde posiciones fijas, desarrollado mediante tecnología de imagen prerenderizada y reproducción multimedia basada en QuickTime. Esta innovación permite examinar los escenarios con mayor libertad visual que en las entregas anteriores, manteniendo el alto nivel de detalle de sus mundos. Destaca también por sus secuencias cinematográficas con actores reales, la integración de vídeo en los escenarios, la banda sonora compuesta por Jack Wall y una ambientación audiovisual especialmente elaborada. Myst III: Exile representa una evolución tecnológica significativa dentro de las aventuras gráficas de exploración y puzles de comienzos de los años 2000, en una etapa en la que el género competía con experiencias tridimensionales en tiempo real. Esta edición física española de Ubi Soft se comercializó en caja grande para Windows y Macintosh, con juego y voces completamente traducidos al castellano. Su presentación en CD-ROM, los materiales impresos y su compatibilidad original con sistemas operativos de principios de siglo la convierten en una pieza relevante para documentar la evolución de la distribución multimedia y la preservación de las aventuras gráficas clásicas de PC.",
+    "incluye": [
+      "Caja exterior de cartón Big Box",
+      "Estuche jewel case con los CD-ROM del juego",
+      "Manual de instrucciones",
+      "Folleto ilustrado de Myst III: Exile",
+      "Documentación impresa adicional"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Myst",
+      "Myst III",
+      "Myst III Exile",
+      "Riven",
+      "Cyan",
+      "Cyan Worlds",
+      "Presto Studios",
+      "Ubi Soft",
+      "Ubisoft",
+      "Rand Miller",
+      "Atrus",
+      "Saavedro",
+      "Brad Dourif",
+      "Jack Wall",
+      "Edades de Myst",
+      "aventura de exploración",
+      "mundos prerenderizados",
+      "visión panorámica 360 grados",
+      "QuickTime",
+      "vídeo de imagen real",
+      "FMV",
+      "puzles ambientales",
+      "narrativa interactiva",
+      "aventuras gráficas clásicas",
+      "Windows 95",
+      "Windows 98",
+      "Windows Millennium",
+      "Windows 2000",
+      "Macintosh",
+      "Mac OS clásico",
+      "PC CD-ROM",
+      "edición española",
+      "doblaje castellano",
+      "textos en castellano",
+      "localización española",
+      "Big Box PC",
+      "caja de cartón",
+      "videojuegos de 2001",
+      "coleccionismo PC",
+      "preservación digital",
+      "videojuego físico"
+    ],
+    "anio": "2001",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español",
+      "Inglés"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000272",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Myst III: Exile - Collector's Edition",
+    "url": "juegos/myst-iii-exile-collectors-edition-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98",
+      "WinMe",
+      "MacOs"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Aventura gráfica",
+      "Point and click",
+      "Aventura en primera persona",
+      "Puzzle",
+      "Misterio",
+      "Exploración"
+    ],
+    "desarrollador": [
+      "Presto Studios"
+    ],
+    "distribuidor": [
+      "Ubi Soft Entertainment"
+    ],
+    "ean": [
+      "3307212312134"
+    ],
+    "descripcion": "Myst III: Exile es la tercera entrega de la influyente saga de aventuras gráficas iniciada por Cyan con Myst (1993) y continuada con Riven (1997). Desarrollado por Presto Studios y publicado por Ubi Soft en 2001, representa una etapa singular de la franquicia, ya que fue el primer título principal de Myst desarrollado por un estudio externo a Cyan. La historia continúa los acontecimientos de las entregas anteriores y recupera a Atrus, interpretado por Rand Miller, cuya familia vuelve a verse amenazada por las consecuencias de su pasado. El jugador debe investigar el robo de un libro de enlace y perseguir a Saavedro, personaje interpretado por Brad Dourif, un hombre marcado por las decisiones de los hijos de Atrus. La aventura transcurre a través de varias Edades o mundos interconectados, entre ellos J'nanin, Voltaic, Amateria, Edanna y Narayan, cada uno con una identidad visual, tecnológica y ambiental propia. Su diseño se basa en exploración, observación del entorno, interpretación de pistas y resolución de complejos enigmas mecánicos y lógicos integrados en la arquitectura de los escenarios. Técnicamente destacó por incorporar un sistema de visión panorámica de 360 grados que permitía observar libremente los escenarios prerenderizados desde posiciones fijas, superando la navegación mediante imágenes estáticas característica de las primeras entregas. También utilizó secuencias de vídeo con actores reales integradas en los escenarios digitales, abundantes animaciones ambientales y una elaborada ambientación sonora. La banda sonora fue compuesta por Jack Wall y contribuyó a reforzar el carácter cinematográfico y emocional de la experiencia. Esta edición española Collectors Edition, comercializada en caja grande por Ubi Soft, constituye una presentación especial de coleccionista con el juego y materiales complementarios. Destaca por incluir la guía oficial de estrategia de Prima, la banda sonora original en CD y un disco documental Making of con contenidos sobre la producción. La caja identifica expresamente la versión para Windows y Macintosh y anuncia juego y voces completamente traducidos al español. La edición conserva especial interés documental por reunir software, documentación estratégica, música y material audiovisual de producción en un mismo conjunto físico. Representa además una etapa importante en la evolución de las aventuras gráficas de comienzos del siglo XXI, cuando los escenarios panorámicos, la imagen prerenderizada y el vídeo digital alcanzaron un alto nivel de sofisticación antes de la consolidación generalizada de los entornos tridimensionales en tiempo real.",
+    "incluye": [
+      "Caja exterior de cartón Big Box Collectors Edition",
+      "Juego Myst III: Exile en 4 CD-ROM",
+      "Estuche del juego con carátula",
+      "Manual de instrucciones",
+      "Documentación impresa adicional de Myst III: Exile",
+      "Guía oficial de estrategia Myst III: Exile de Prima Publishing en español",
+      "CD de audio con la banda sonora original de Myst III: Exile",
+      "CD-ROM Making of Myst III: Exile con contenido documental sobre el desarrollo",
+      "Estuche del CD de la banda sonora",
+      "Estuche o funda del CD-ROM Making of"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Myst",
+      "Myst III",
+      "Myst III Exile",
+      "Myst III Exile Collectors Edition",
+      "Myst 3",
+      "Riven",
+      "Cyan",
+      "Cyan Worlds",
+      "Presto Studios",
+      "Ubi Soft",
+      "Ubisoft",
+      "Rand Miller",
+      "Brad Dourif",
+      "Jack Wall",
+      "Atrus",
+      "Saavedro",
+      "D'ni",
+      "J'nanin",
+      "Voltaic",
+      "Amateria",
+      "Edanna",
+      "Narayan",
+      "libros de enlace",
+      "mundos fantásticos",
+      "aventura gráfica clásica",
+      "aventura en primera persona",
+      "exploración de mundos",
+      "enigmas lógicos",
+      "puzles mecánicos",
+      "visión panorámica 360 grados",
+      "escenarios prerenderizados",
+      "QuickTime",
+      "vídeo digital",
+      "FMV",
+      "banda sonora orquestal",
+      "Jack Wall soundtrack",
+      "Prima Publishing",
+      "guía oficial Prima",
+      "Making of",
+      "contenido documental",
+      "material audiovisual",
+      "edición coleccionista",
+      "Collectors Edition",
+      "edición especial",
+      "edición española",
+      "doblaje en castellano",
+      "textos en castellano",
+      "Windows",
+      "Macintosh",
+      "PC y Mac",
+      "CD-ROM",
+      "CD de audio",
+      "Big Box",
+      "caja grande",
+      "videojuegos de 2001",
+      "aventuras gráficas de los 2000",
+      "videojuego físico",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "preservación digital",
+      "PC clásico"
+    ],
+    "anio": "2001",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español",
+      "Inglés"
+    ],
+    "soporte": [
+      "CD-ROM",
+      "CD de audio"
+    ],
+    "tipo_edicion": [
+      "Edición especial",
+      "Edición coleccionista"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
     "num": "000000",
     "ig": "",
     "titulo": "Indiana Jones and the Fate of Atlantis",
@@ -27988,57 +28597,6 @@
         "x": ""
       }
     },
-    "titulo": "The X-Files: The Game",
-    "url": "juegos/the-x-files-the-game-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Aventura gráfica"
-    ],
-    "desarrollador": [
-      "HyperBole Studios"
-    ],
-    "distribuidor": [
-      "Fox Interactive"
-    ],
-    "ean": [],
-    "descripcion": "The X-Files: The Game es una aventura interactiva con escenas en vídeo (FMV) que expande el universo de la famosa serie de televisión. El jugador asume el papel del agente Craig Willmore, investigando la desaparición de Mulder y Scully. Con actores originales, escenarios reales y una narrativa ramificada, ofrece una experiencia inmersiva para los fans.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Big Box"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
     "titulo": "TILT",
     "url": "juegos/tilt-bigbox/",
     "plataforma": [
@@ -29347,58 +29905,6 @@
         "x": ""
       }
     },
-    "titulo": "Myst III: Exile",
-    "url": "juegos/myst-iii-exile-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Aventura gráfica",
-      "Puzzle"
-    ],
-    "desarrollador": [
-      "Presto Studios"
-    ],
-    "distribuidor": [
-      "Ubisoft"
-    ],
-    "ean": [],
-    "descripcion": "Tercer título de la serie Myst, lanzado el 8 de mayo de 2001. El jugador asume el rol de un amigo de Atrus, quien debe recuperar un libro robado por Saavedro, un hombre que busca venganza tras la destrucción de su hogar. El juego presenta seis nuevos 'Ages' para explorar, con un sistema de movimiento libre que permite una vista de 360 grados en cada ubicación. La narrativa se desarrolla a través de secuencias de video con actores reales y una banda sonora compuesta por Jack Wall.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Big Box"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
     "titulo": "Battle Isle: The Andosia War",
     "url": "juegos/battle-isle-the-andosia-war-bigbox/",
     "plataforma": [
@@ -30154,57 +30660,6 @@
       "Edición especial",
       "Edición coleccionista"
     ],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Iron Assault",
-    "url": "juegos/iron-assault-bigbox/",
-    "plataforma": [
-      "MsDos"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Simulación",
-      "Acción"
-    ],
-    "desarrollador": [
-      "Graffiti"
-    ],
-    "distribuidor": [
-      "Virgin Interactive Entertainment"
-    ],
-    "ean": [],
-    "descripcion": "Iron Assault es un simulador-acción de mechs lanzado en 1995 para MsDos. Asumes el rol de piloto de mecha en una rebelión contra corporaciones dominantes. El juego ofrece misiones variadas (destrucción, rescate, escolta), opción de distintos mechs y armas, cámara principal y vista secundaria (radar, estado del mech). Destacan sus animaciones tipo stop‑motion en las cinemáticas y un enfoque híbrido entre simulador y shooter.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Big Box"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
     "preservacion": {
       "resumen": ""
     },
@@ -31386,61 +31841,6 @@
     "idioma": [],
     "soporte": [],
     "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Myst III: Exile - Collector's Edition",
-    "url": "juegos/myst-iii-exile-collectors-edition-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98",
-      "WinMe",
-      "Win2000"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Aventura gráfica",
-      "Puzzle"
-    ],
-    "desarrollador": [
-      "Presto Studios"
-    ],
-    "distribuidor": [
-      "Ubi Soft"
-    ],
-    "ean": [],
-    "descripcion": "Myst III: Exile - Collector's Edition es una edición especial del tercer capítulo de la saga Myst. El juego mantiene el estilo de exploración en primera persona y resolución de complejos acertijos en mundos fantásticos, mientras expande la historia de los Atrus y su familia. La Collector’s Edition incluye materiales adicionales para coleccionistas y contenido exclusivo.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [
-      "Edición especial",
-      "Edición coleccionista"
-    ],
     "preservacion": {
       "resumen": ""
     },
@@ -33766,65 +34166,6 @@
       "Acción",
       "Destrucción",
       "Multijugador",
-      "Big Box"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Cutthroats: Terror on the High Seas",
-    "url": "juegos/cutthroats-terror-on-the-high-seas-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98",
-      "WinMe"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Estrategia",
-      "Simulación",
-      "Piratas"
-    ],
-    "desarrollador": [
-      "Hothouse Creations"
-    ],
-    "distribuidor": [
-      "Eidos Interactive"
-    ],
-    "ean": [],
-    "descripcion": "Cutthroats: Terror on the High Seas es un juego de estrategia y simulación naval ambientado en el Caribe del siglo XVII. El jugador toma el rol de un capitán pirata y debe gestionar su tripulación, saquear barcos, establecer alianzas o traiciones, comerciar, y combatir en batallas navales en tiempo real. Combina táctica, gestión económica y libertad de acción en un mundo abierto de piratería.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Piratas",
-      "Simulación naval",
-      "Estrategia",
-      "Caribe",
-      "Batallas navales",
       "Big Box"
     ],
     "anio": "",

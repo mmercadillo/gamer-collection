@@ -326,13 +326,13 @@
   <url><loc>https://www.pcgamearchive.org/distribuidores/virgin-interactive/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/jowood-productions/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/sierra/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/distribuidores/ubi-soft/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/deep-silver/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/dreamcatcher-interactive/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/interplay-entertainment/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/novalogic/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/paradox-interactive/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/rockstar-games/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/distribuidores/ubi-soft/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/cdv-software-entertainment/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/coktel-educative/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/bethesda-softworks/</loc></url>
@@ -395,6 +395,7 @@
   <url><loc>https://www.pcgamearchive.org/distribuidores/ssi/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/strategy-first/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/the-software-toolworks/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/distribuidores/ubi-soft-entertainment/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/virgin-interactive-entertainment-europe-ltd/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/zeta-multimedia/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/zetagames/</loc></url>
@@ -418,11 +419,11 @@
   <url><loc>https://www.pcgamearchive.org/generos/puzzle/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/wargame/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/conduccion/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/misterio/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/mundo-abierto/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/sigilo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/terror/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/construccion/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/misterio/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-deportiva/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/belico/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/estrategia-historica/</loc></url>
@@ -433,24 +434,24 @@
   <url><loc>https://www.pcgamearchive.org/generos/rts/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-belica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/expansion/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/aventura-en-primera-persona/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/fps/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/segunda-guerra-mundial/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/comedia/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/aventura-en-primera-persona/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/combate/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/combate-aereo/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/estrategia-tactica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/fantasia-oscura/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-de-vuelo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/tactica-en-tiempo-real/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/4x/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/baloncesto/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/compilacion/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/estrategia-tactica/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/fmv/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/rally/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-militar/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/educativo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/estrategia-militar/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/fmv/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/multijugador/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/ajedrez/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/construccion-de-ciudades/</loc></url>
@@ -474,13 +475,14 @@
   <url><loc>https://www.pcgamearchive.org/generos/gestion-de-recursos/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/historico/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/mmorpg/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/simulacion-naval/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/aventura-cinematografica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/estrategia-deportiva/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/militar/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-aerea/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-de-combate-aereo/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/simulacion-naval/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/aventura-cinematografica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/cyberpunk/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/exploracion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/formula-1/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/guerra/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/manager-deportivo/</loc></url>
@@ -500,6 +502,7 @@
   <url><loc>https://www.pcgamearchive.org/generos/hack-y-slash/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/infantil/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/rpg/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/simulacion-de-combate/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-de-conduccion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulador-de-vuelo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/western/</loc></url>
@@ -512,13 +515,11 @@
   <url><loc>https://www.pcgamearchive.org/generos/crimen/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/espionaje/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/estrategia-espacial/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/exploracion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/isometrico/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/juego-de-tablero/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/logica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/plataformas-3d/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/rol-de-accion/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/simulacion-de-combate/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/supervivencia/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/accion-en-primera-persona/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/accion-en-tercera-persona/</loc></url>
@@ -554,12 +555,12 @@
   <url><loc>https://www.pcgamearchive.org/generos/estrategia-economica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/fantasia-medieval/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/futbol-americano/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/gestion-economica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/gestion-futbolistica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/investigacion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/investigacion-detectivesca/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/lucha/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/multideporte/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/piratas/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/rail-shooter/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/rol-en-primera-persona/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/rompecabezas/</loc></url>
@@ -3842,6 +3843,69 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.pcgamearchive.org/juegos/cutthroats-terror-on-the-high-seas-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/cutthroats-terror-on-the-high-seas-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/cutthroats-terror-on-the-high-seas-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/cutthroats-terror-on-the-high-seas-bigbox/img/003.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pcgamearchive.org/juegos/iron-assault-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/iron-assault-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/iron-assault-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/iron-assault-bigbox/img/003.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pcgamearchive.org/juegos/the-x-files-the-game-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/the-x-files-the-game-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/the-x-files-the-game-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/the-x-files-the-game-bigbox/img/003.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-bigbox/img/003.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-collectors-edition-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-collectors-edition-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-collectors-edition-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-collectors-edition-bigbox/img/003.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-collectors-edition-bigbox/img/004.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.pcgamearchive.org/juegos/indiana-jones-and-the-fate-of-atlantis-bigbox/</loc>
     <image:image>
       <image:loc>https://www.pcgamearchive.org/juegos/indiana-jones-and-the-fate-of-atlantis-bigbox/img/001.jpg</image:loc>
@@ -4679,21 +4743,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.pcgamearchive.org/juegos/the-x-files-the-game-bigbox/</loc>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/the-x-files-the-game-bigbox/img/001.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/the-x-files-the-game-bigbox/img/002.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/the-x-files-the-game-bigbox/img/003.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/the-x-files-the-game-bigbox/img/004.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.pcgamearchive.org/juegos/tilt-bigbox/</loc>
     <image:image>
       <image:loc>https://www.pcgamearchive.org/juegos/tilt-bigbox/img/001.jpg</image:loc>
@@ -4967,18 +5016,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-bigbox/</loc>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-bigbox/img/001.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-bigbox/img/002.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-bigbox/img/003.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.pcgamearchive.org/juegos/battle-isle-the-andosia-war-bigbox/</loc>
     <image:image>
       <image:loc>https://www.pcgamearchive.org/juegos/battle-isle-the-andosia-war-bigbox/img/001.jpg</image:loc>
@@ -5156,18 +5193,6 @@
     </image:image>
     <image:image>
       <image:loc>https://www.pcgamearchive.org/juegos/age-of-empires-edicion-coleccionistas-bigbox/img/003.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.pcgamearchive.org/juegos/iron-assault-bigbox/</loc>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/iron-assault-bigbox/img/001.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/iron-assault-bigbox/img/002.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/iron-assault-bigbox/img/003.jpg</image:loc>
     </image:image>
   </url>
   <url>
@@ -5390,18 +5415,6 @@
     </image:image>
     <image:image>
       <image:loc>https://www.pcgamearchive.org/juegos/ubik-bigbox/img/002.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-collectors-edition-bigbox/</loc>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-collectors-edition-bigbox/img/001.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-collectors-edition-bigbox/img/002.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/myst-iii-exile-collectors-edition-bigbox/img/003.jpg</image:loc>
     </image:image>
   </url>
   <url>
@@ -5867,18 +5880,6 @@
     </image:image>
     <image:image>
       <image:loc>https://www.pcgamearchive.org/juegos/carmageddon-ii-carpocalypse-now-bigbox/img/003.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.pcgamearchive.org/juegos/cutthroats-terror-on-the-high-seas-bigbox/</loc>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/cutthroats-terror-on-the-high-seas-bigbox/img/001.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/cutthroats-terror-on-the-high-seas-bigbox/img/002.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/cutthroats-terror-on-the-high-seas-bigbox/img/003.jpg</image:loc>
     </image:image>
   </url>
   <url>
