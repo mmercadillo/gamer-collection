@@ -1,10 +1,13 @@
+**Versión:** 2.1  
+**Fecha:** 01/12/2026
+
 ## Propósito
 
 Las guías de ejecución de PC Game Archive documentan cómo conseguir que una **edición física concreta conservada por el archivo** pueda instalarse y ejecutarse en un sistema actual de forma reproducible.
 
 No son tutoriales genéricos sobre un título. Siempre que sea posible parten de una copia de trabajo derivada del máster de preservación de la pieza y dejan constancia del entorno exacto en el que el procedimiento ha sido validado.
 
-> Preservar y ejecutar son procesos distintos. El máster de preservación no se modifica para conseguir compatibilidad.
+> Preservar y ejecutar forman parte del mismo proceso integral, con activos y resultados independientes. El máster de preservación no se modifica para conseguir compatibilidad.
 
 El registro interno y el documento público de preservación se preparan y revisan antes de iniciar las pruebas de compatibilidad. La instalación y la jugabilidad se comprueban sobre una copia de trabajo verificada.
 
@@ -221,6 +224,26 @@ Siempre que sea viable se comprobará que:
 
 Si la repetición obliga a realizar un paso no documentado, la guía todavía no está terminada.
 
+## Entorno portable: requisitos y validación
+
+Seleccionar la vía más simple compatible con la plataforma observada: ejecución nativa, motor compatible o emulación. Cuando exista una base validada, utilizar una copia de su versión exacta. No reconstruir sistemas ni repetir pruebas de la base sin motivo; registrar diferencias y dependencias particulares. No atribuir versiones a bases aún no inventariadas.
+
+El portable de referencia debe incluir o identificar:
+
+- Identificador de edición, versión del portable, fecha, base y versión (o justificación de no usarla), referencias al máster y a la copia de trabajo.
+- Runtime, configuración efectiva, medios necesarios, procedencia de componentes, requisitos del anfitrión y dependencias externas.
+- Un punto de entrada único, normalmente `JUGAR.bat`, que resuelva su propia ubicación, cite rutas y no dependa del directorio actual; rutas relativas para recursos controlados por el paquete.
+- Instrucciones de uso, ubicación y recuperación de guardados, limitaciones y resultados de pruebas. No exigir estructura idéntica a todos los motores.
+- Referencia conservada preferentemente como ZIP/RAR con SHA-256 externo anotado en el registro. Si se conserva sin comprimir, inventario y SHA-256 de sus archivos. No se exige manifiesto JSON ni herramienta propia.
+
+Prueba mínima: trasladar una copia a otra ruta, preferiblemente con espacios; arrancar desde un directorio de trabajo diferente y sin depender de rutas de origen ni del máster; comprobar partida representativa, medios necesarios y guardado/carga cuando proceda. No repetir toda la matriz si la prueba de traslado no afecta otros subsistemas. Si hay otro equipo compatible disponible, probarlo y registrar su configuración; si no, declarar el alcance de un único anfitrión. Una dependencia externa declarada puede permitir ejecución, pero impide calificar el paquete como autocontenido.
+
+Cerrar el emulador y congelar una referencia limpia tras validar. Para un paquete, calcular y contrastar el SHA-256 antes de restaurar, extraer sin errores en otra ubicación y comprobar arranque. Para una carpeta sin empaquetar, contrastar inventario y hashes (faltantes, añadidos o alterados) al restaurar. Utilizar Explorador, PowerShell y compresor habitual. Registrar evidencia, fechas y copias independientes existentes. Usar copias mutables para jugar; no exigir hashes originales de archivos de guardado o discos virtuales modificados por el uso. No modificar la referencia congelada: publicar una nueva versión interna si cambia. Mantener invitados obsoletos aislados de Internet; no distribuir software, sistemas, claves ni componentes sin autorización.
+
+### Estados de portabilidad y custodia
+
+Portabilidad: `pendiente`, `en_preparacion`, `validado_mismo_anfitrion`, `validado_otro_anfitrion`, `con_limitaciones`, `no_viable`, `no_aplicable`. Registrar siempre alcance real, dependencias y limitaciones, incluso si hay un estado resumido. Custodia: registrar separadamente referencia congelada, integridad comprobada, restauración comprobada y copias independientes confirmadas, con fechas y evidencia; lo no realizado queda pendiente. No confundir un archivo comprimido con una copia de seguridad independiente.
+
 ## Estructura mínima de una guía pública
 
 Una guía de ejecución debe contener al menos:
@@ -262,6 +285,8 @@ El juego puede ejecutarse, pero existen limitaciones relevantes que impiden cons
 Tras las pruebas realizadas no se ha conseguido una ejecución utilizable en el entorno documentado.
 
 El estado siempre debe interpretarse junto con la matriz funcional y la fecha de prueba.
+
+La portabilidad se evalúa por separado según los criterios anteriores. Una guía puede ser funcional aunque el entorno portable esté pendiente. Referenciar la documentación transversal de la base en lugar de repetir su instalación.
 
 ## Criterio de actualización
 

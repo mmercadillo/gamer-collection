@@ -73,7 +73,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
   gtag('config','G-SQN0WTMVP3',{page_location:window.PCGA_TRACKING_LOCATION});
 }
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Estándar de preservación digital de PC Game Archive","description":"Metodología versionada de PC Game Archive para identificar, caracterizar, adquirir, verificar y conservar digitalmente una pieza física sin confundir preservación con compatibilidad.","datePublished":"2026-10-04","dateModified":"2026-11-15","url":"https://www.pcgamearchive.org/documentacion/preservacion/estandar-preservacion-digital/","publisher":{"@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Estándar de preservación digital de PC Game Archive","description":"Metodología versionada de PC Game Archive para identificar, caracterizar, adquirir, verificar y conservar digitalmente una pieza física sin confundir preservación con compatibilidad.","datePublished":"2026-10-04","dateModified":"2026-12-01","url":"https://www.pcgamearchive.org/documentacion/preservacion/estandar-preservacion-digital/","publisher":{"@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.pcgamearchive.org/"},{"@type":"ListItem","position":2,"name":"Documentación","item":"https://www.pcgamearchive.org/documentacion/"},{"@type":"ListItem","position":3,"name":"Preservación digital","item":"https://www.pcgamearchive.org/documentacion/preservacion/"},{"@type":"ListItem","position":4,"name":"Estándar de preservación digital de PC Game Archive","item":"https://www.pcgamearchive.org/documentacion/preservacion/estandar-preservacion-digital/"}]}</script>
 </head>
 <body>
@@ -139,22 +139,31 @@ if(window.PCGA_ANALYTICS_ENABLED){
     <p class="eyebrow">Preservación digital</p>
     <h1>Estándar de preservación digital de PC Game Archive</h1>
     <p class="lead">Metodología versionada de PC Game Archive para identificar, caracterizar, adquirir, verificar y conservar digitalmente una pieza física sin confundir preservación con compatibilidad.</p>
-    <p class="count">Publicado: 4 de octubre de 2026 · Última revisión: 15 de noviembre de 2026</p>
+    <p class="count">Publicado: 4 de octubre de 2026 · Última revisión: 1 de diciembre de 2026</p>
   </section>
   <section class="wrap">
-    <article class="content-card landing-editorial documentation-article"><p><strong>Versión vigente:</strong> 2.0 <strong>Fecha de entrada en vigor:</strong> 15/11/2026</p>
+    <article class="content-card landing-editorial documentation-article"><p><strong>Versión vigente:</strong> 3.0 <strong>Fecha de entrada en vigor:</strong> 01/12/2026</p>
 <h2>Propósito</h2>
 <p>Este estándar define cómo debe abordar PC Game Archive la preservación digital de una pieza física. Su finalidad es obtener una representación verificable del soporte original y conservar evidencia suficiente para comprender, repetir y auditar el proceso en el futuro.</p>
 <blockquote><p>La preservación no comienza eligiendo un formato de imagen. Comienza caracterizando la pieza y el soporte físico concreto.</p></blockquote>
 <h2>Principios obligatorios</h2>
 <ul>
 <li><strong>La metodología es común; la evidencia es específica de cada pieza.</strong> Dos ediciones del mismo juego pueden requerir tratamientos distintos.</li>
-<li><strong>Preservación y ejecución son procesos diferentes.</strong> El máster se crea para conservar el soporte; la copia de trabajo se utiliza para instalar, probar o adaptar el juego.</li>
+<li><strong>Preservación y ejecución son etapas de un proceso integral, con activos y estados independientes.</strong> El máster se crea para conservar el soporte; la copia de trabajo se utiliza para instalar, probar o adaptar el juego.</li>
 <li><strong>El máster de preservación no se modifica.</strong> Parches, wrappers, conversiones o pruebas se realizan sobre derivados.</li>
 <li><strong>No se presupone que una ISO sea suficiente.</strong> El resultado de la adquisición puede necesitar varios ficheros, descriptores, subcanales, datos de posición, logs u otra información auxiliar.</li>
 <li><strong>Las protecciones y características especiales forman parte de la caracterización técnica.</strong> Deben documentarse porque pueden condicionar la lectura, la verificación y la futura reproducción.</li>
 <li><strong>Toda decisión debe ser justificable.</strong> Debe quedar registrado por qué se eligieron un método, una herramienta y un formato concretos.</li>
 </ul>
+<h2>Preservación integral: flujo ordinario</h2>
+<ol>
+<li>Identificar y caracterizar cada soporte de la edición.</li>
+<li>Adquirir, revisar logs y estructura, calcular SHA-256, fijar el máster y revisar su documentación antes de probar.</li>
+<li>Verificar la copia de trabajo, seleccionar y clonar un entorno base validado cuando proceda; instalar y ajustar solo lo necesario.</li>
+<li>Validar funcionalidad y traslado; congelar el portable de referencia, verificar su integridad, restauración y custodia.</li>
+<li>Completar el expediente y la guía pública, enlazar con la ficha y publicar los resultados comprobados.</li>
+</ol>
+<p>Cada etapa admite pausa y reanudación. Una adquisición válida no pierde su estado por una limitación de ejecución. La portabilidad es el objetivo ordinario, no una obligación de emular ni motivo para inventar resultados. Una única lectura sin errores registrados y con estructura coherente es suficiente según el método definido; repetir solo ante evidencia de anomalía. Registrar una sola vez cada dato y referenciar logs, manifiestos, documentación transversal y matriz funcional en vez de copiarlos.</p>
 <h2>Flujo normalizado</h2>
 <pre><code>PIEZA FÍSICA
     ↓
@@ -174,7 +183,11 @@ ALMACENAMIENTO + COPIAS DE SEGURIDAD
     ↓
 DERIVADO / COPIA DE TRABAJO
     ↓
-INSTALACIÓN, PRUEBAS Y COMPATIBILIDAD</code></pre>
+INSTALACIÓN, PRUEBAS Y COMPATIBILIDAD
+    ↓
+PORTABLE DE REFERENCIA / EXCEPCIÓN DOCUMENTADA
+    ↓
+CUSTODIA Y DOCUMENTACIÓN FINAL</code></pre>
 <h2>1. Identificación de la pieza</h2>
 <p>Antes de leer el soporte debe identificarse la edición concreta conservada. Se registrará, cuando esté disponible:</p>
 <ul>
@@ -275,7 +288,7 @@ INSTALACIÓN, PRUEBAS Y COMPATIBILIDAD</code></pre>
 <h2>8. Copia o derivado de trabajo</h2>
 <p>Preparar y revisar el registro interno y el documento público de preservación antes de iniciar las pruebas de compatibilidad. Para instalar, montar, convertir, parchear o modificar contenidos, crear una copia de trabajo derivada del máster y verificar sus hashes respecto al origen antes de utilizarla.</p>
 <p>Debe mantenerse la trazabilidad:</p>
-<pre><code>PIEZA → MÁSTER → DERIVADO DE TRABAJO → GUÍA DE EJECUCIÓN</code></pre>
+<pre><code>PIEZA → MÁSTER → DERIVADO DE TRABAJO → ENTORNO VALIDADO → GUÍA DE EJECUCIÓN</code></pre>
 <p>Una guía de compatibilidad debe indicar de qué máster o registro de preservación procede su copia de trabajo.</p>
 <h2>9. Almacenamiento y copias de seguridad</h2>
 <p>El estándar de PC Game Archive exige separar conceptualmente:</p>
@@ -332,6 +345,10 @@ INSTALACIÓN, PRUEBAS Y COMPATIBILIDAD</code></pre>
 <li>☐ Existe un registro de preservación asociado a la pieza.</li>
 </ul>
 <p>Si cualquiera de estos puntos no puede cumplirse, el registro debe reflejarlo y no presentará la pieza como <code>verificada</code>.</p>
+<h2>12 bis. Cierre integral y estados independientes</h2>
+<p>La calificación de adquisición de la sección 11 se conserva sin cambios. Registrar por separado funcionalidad (según la guía de ejecución), portabilidad y custodia. La integridad SHA-256 no demuestra fidelidad física ni jugabilidad. Los datos omitidos, sustituidos o reconstruidos se identifican con alcance, procedencia y método; no se califican como adquisición fiel verificada. Un derivado funcional puede conservarse con sus límites explícitos.</p>
+<p>El cierre integral requiere adquisición documentada, funcionalidad evaluada con pruebas representativas, portable validado o excepción justificada, referencia final verificable y restaurable, custodia acreditada y documentación vinculada. Si faltan pruebas esenciales o copias independientes, registrar pendiente o cierre de alcance parcial, sin declarar cierre integral. Una excepción no equivale a portabilidad validada. Los expedientes históricos mantienen su versión original y no se recalifican automáticamente.</p>
+<p>Los criterios de construcción y prueba del portable se definen en el <a href="../../guias/estandar-guias-ejecucion-compatibilidad/" rel="noopener noreferrer">Estándar de guías de ejecución y compatibilidad</a>. No duplicar allí los hashes de adquisición: referenciar el registro y su manifiesto.</p>
 <h2>13. Qué no publica necesariamente PC Game Archive</h2>
 <p>Documentar una adquisición no implica distribuir públicamente su contenido. PC Game Archive puede publicar metodología, metadatos, hashes, logs seleccionados, incidencias y evidencia de preservación sin ofrecer descargas de software protegido.</p>
 <h2>Versionado del estándar</h2>
@@ -345,6 +362,12 @@ INSTALACIÓN, PRUEBAS Y COMPATIBILIDAD</code></pre>
 </ul>
 <p>Los registros ya cerrados <strong>no se reescriben para simular que aplicaron la versión nueva</strong>. Solo se revisarán si se realiza una nueva adquisición o una reverificación formal, que deberá quedar documentada como una nueva intervención.</p>
 <h2>Historial de versiones</h2>
+<h3>3.0 — 01/12/2026</h3>
+<ul>
+<li>Integra adquisición, compatibilidad, portabilidad y custodia en un flujo común.</li>
+<li>Conserva los estados técnicos de adquisición y el método de lectura condicionada de 2.0.</li>
+<li>Añade criterios de cierre integral sin recalificar expedientes históricos.</li>
+</ul>
 <h3>2.0 — 15/11/2026</h3>
 <p>Introduce la adquisición única cuando el log y la estructura permiten continuar, condiciona la repetición a incidencias que puedan afectar a la imagen y sitúa la documentación de preservación antes de las pruebas de compatibilidad.</p>
 <h3>1.0 — 05/10/2026</h3>

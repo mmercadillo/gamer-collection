@@ -1,5 +1,5 @@
-**Versión vigente:** 2.0  
-**Fecha de entrada en vigor:** 15/11/2026
+**Versión vigente:** 3.0  
+**Fecha de entrada en vigor:** 01/12/2026
 
 ## Propósito
 
@@ -10,11 +10,21 @@ Este estándar define cómo debe abordar PC Game Archive la preservación digita
 ## Principios obligatorios
 
 - **La metodología es común; la evidencia es específica de cada pieza.** Dos ediciones del mismo juego pueden requerir tratamientos distintos.
-- **Preservación y ejecución son procesos diferentes.** El máster se crea para conservar el soporte; la copia de trabajo se utiliza para instalar, probar o adaptar el juego.
+- **Preservación y ejecución son etapas de un proceso integral, con activos y estados independientes.** El máster se crea para conservar el soporte; la copia de trabajo se utiliza para instalar, probar o adaptar el juego.
 - **El máster de preservación no se modifica.** Parches, wrappers, conversiones o pruebas se realizan sobre derivados.
 - **No se presupone que una ISO sea suficiente.** El resultado de la adquisición puede necesitar varios ficheros, descriptores, subcanales, datos de posición, logs u otra información auxiliar.
 - **Las protecciones y características especiales forman parte de la caracterización técnica.** Deben documentarse porque pueden condicionar la lectura, la verificación y la futura reproducción.
 - **Toda decisión debe ser justificable.** Debe quedar registrado por qué se eligieron un método, una herramienta y un formato concretos.
+
+## Preservación integral: flujo ordinario
+
+1. Identificar y caracterizar cada soporte de la edición.
+2. Adquirir, revisar logs y estructura, calcular SHA-256, fijar el máster y revisar su documentación antes de probar.
+3. Verificar la copia de trabajo, seleccionar y clonar un entorno base validado cuando proceda; instalar y ajustar solo lo necesario.
+4. Validar funcionalidad y traslado; congelar el portable de referencia, verificar su integridad, restauración y custodia.
+5. Completar el expediente y la guía pública, enlazar con la ficha y publicar los resultados comprobados.
+
+Cada etapa admite pausa y reanudación. Una adquisición válida no pierde su estado por una limitación de ejecución. La portabilidad es el objetivo ordinario, no una obligación de emular ni motivo para inventar resultados. Una única lectura sin errores registrados y con estructura coherente es suficiente según el método definido; repetir solo ante evidencia de anomalía. Registrar una sola vez cada dato y referenciar logs, manifiestos, documentación transversal y matriz funcional en vez de copiarlos.
 
 ## Flujo normalizado
 
@@ -38,6 +48,10 @@ ALMACENAMIENTO + COPIAS DE SEGURIDAD
 DERIVADO / COPIA DE TRABAJO
     ↓
 INSTALACIÓN, PRUEBAS Y COMPATIBILIDAD
+    ↓
+PORTABLE DE REFERENCIA / EXCEPCIÓN DOCUMENTADA
+    ↓
+CUSTODIA Y DOCUMENTACIÓN FINAL
 ```
 
 ## 1. Identificación de la pieza
@@ -165,7 +179,7 @@ Preparar y revisar el registro interno y el documento público de preservación 
 Debe mantenerse la trazabilidad:
 
 ```text
-PIEZA → MÁSTER → DERIVADO DE TRABAJO → GUÍA DE EJECUCIÓN
+PIEZA → MÁSTER → DERIVADO DE TRABAJO → ENTORNO VALIDADO → GUÍA DE EJECUCIÓN
 ```
 
 Una guía de compatibilidad debe indicar de qué máster o registro de preservación procede su copia de trabajo.
@@ -232,6 +246,14 @@ Una pieza solo puede declararse **preservada y verificada** cuando se cumplen to
 
 Si cualquiera de estos puntos no puede cumplirse, el registro debe reflejarlo y no presentará la pieza como `verificada`.
 
+## 12 bis. Cierre integral y estados independientes
+
+La calificación de adquisición de la sección 11 se conserva sin cambios. Registrar por separado funcionalidad (según la guía de ejecución), portabilidad y custodia. La integridad SHA-256 no demuestra fidelidad física ni jugabilidad. Los datos omitidos, sustituidos o reconstruidos se identifican con alcance, procedencia y método; no se califican como adquisición fiel verificada. Un derivado funcional puede conservarse con sus límites explícitos.
+
+El cierre integral requiere adquisición documentada, funcionalidad evaluada con pruebas representativas, portable validado o excepción justificada, referencia final verificable y restaurable, custodia acreditada y documentación vinculada. Si faltan pruebas esenciales o copias independientes, registrar pendiente o cierre de alcance parcial, sin declarar cierre integral. Una excepción no equivale a portabilidad validada. Los expedientes históricos mantienen su versión original y no se recalifican automáticamente.
+
+Los criterios de construcción y prueba del portable se definen en el [Estándar de guías de ejecución y compatibilidad](../../guias/estandar-guias-ejecucion-compatibilidad/). No duplicar allí los hashes de adquisición: referenciar el registro y su manifiesto.
+
 ## 13. Qué no publica necesariamente PC Game Archive
 
 Documentar una adquisición no implica distribuir públicamente su contenido. PC Game Archive puede publicar metodología, metadatos, hashes, logs seleccionados, incidencias y evidencia de preservación sin ofrecer descargas de software protegido.
@@ -251,6 +273,12 @@ Criterio de versionado:
 Los registros ya cerrados **no se reescriben para simular que aplicaron la versión nueva**. Solo se revisarán si se realiza una nueva adquisición o una reverificación formal, que deberá quedar documentada como una nueva intervención.
 
 ## Historial de versiones
+
+### 3.0 — 01/12/2026
+
+- Integra adquisición, compatibilidad, portabilidad y custodia en un flujo común.
+- Conserva los estados técnicos de adquisición y el método de lectura condicionada de 2.0.
+- Añade criterios de cierre integral sin recalificar expedientes históricos.
 
 ### 2.0 — 15/11/2026
 

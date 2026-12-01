@@ -23,6 +23,8 @@ Este entorno aplica el [Estándar de preservación digital de PC Game Archive](/
 
 La ficha del entorno no sustituye la evidencia específica registrada para cada pieza: cada preservación conserva el hardware, firmware, herramienta, versión, parámetros, velocidad, reintentos, logs y resultados realmente utilizados.
 
+La custodia integral incluye además las bases y referencias portables congeladas, sus manifiestos y copias independientes cuando se hayan constituido y comprobado.
+
 ## Hardware de referencia
 
 - **Equipo:** HP ProLiant DL360e Gen8.
@@ -75,7 +77,7 @@ CARACTERIZACIÓN
       ↓
 ADQUISICIÓN 01
       ↓
-ADQUISICIÓN 02
+REPETICIÓN SOLO SI JUSTIFICADA
       ↓
 VERIFICACIÓN
       ↓
@@ -91,8 +93,8 @@ PCGA-LAB-01
 ## Reglas de operación
 
 1. Cada soporte se caracteriza antes de seleccionar el método de adquisición.
-2. Cuando el procedimiento lo permite, se realizan dos adquisiciones independientes.
-3. Si las adquisiciones no coinciden, el máster no se declara válido hasta resolver la discrepancia.
+2. Una adquisición sin errores registrados y con estructura coherente permite continuar; repetir solo ante anomalía justificada según el estándar vigente.
+3. Si se repite la adquisición y las lecturas no coinciden, el máster no se declara válido hasta resolver la discrepancia.
 4. El mínimo propio de integridad de PC Game Archive es SHA-256.
 5. El máster constituido se mantiene inmutable.
 6. Nunca se instala, monta, parchea o prueba directamente desde el máster.

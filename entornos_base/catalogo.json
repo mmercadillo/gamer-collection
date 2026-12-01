@@ -1,0 +1,69 @@
+{
+  "version_esquema": 1,
+  "fecha": "2026-12-01",
+  "entornos": [
+    {
+      "id": "PCGA-DOS",
+      "version": null,
+      "estado": "procedimiento_validado_master_pendiente",
+      "runtime": "DOSBox Staging 0.83.0",
+      "plataforma": "DOS emulado",
+      "evidencias": [
+        "documentacion/fuentes/guia-kingmaker-la-busqueda-de-la-corona-bigbox-windows-10.md",
+        "documentacion/fuentes/guia-indiana-jones-and-the-fate-of-atlantis-bigbox-windows-10-portable.md"
+      ],
+      "master": null,
+      "pendientes": [
+        "Identificar distribución completa y perfil neutro sin juego",
+        "Validar arranque y traslado de la base",
+        "Inventariar, congelar y verificar restauración"
+      ]
+    },
+    {
+      "id": "PCGA-WIN31",
+      "version": null,
+      "estado": "procedimiento_validado_master_pendiente",
+      "runtime": "DOSBox Staging 0.83.0",
+      "plataforma": "Windows 3.1 ES",
+      "evidencias": [
+        "documentacion/fuentes/tecnica-windows-31-dosbox-staging-portable.md",
+        "documentacion/fuentes/tecnica-quicktime-212-windows-31-dosbox-staging.md"
+      ],
+      "master": null,
+      "pendientes": [
+        "Identificar copia base sin juegos y perfil efectivo",
+        "Confirmar S3, SB16 y audio digital; CD-DA según perfil",
+        "Inventariar, congelar y verificar restauración",
+        "MIDI del anfitrión y otros equipos no generalizados"
+      ]
+    },
+    {
+      "id": "PCGA-WIN95",
+      "version": "1.0.0",
+      "estado": "master_verificado_documentalmente",
+      "runtime": "DOSBox-X 2026.10.01 MinGW SDL2 x64 portable",
+      "plataforma": "Windows 95 OSR 2.5 inglés 4.00.950 C",
+      "evidencias": [
+        "documentacion/fuentes/tecnica-windows-95-dosbox-x-portable.md",
+        "CAMBIOS_PCGA_WIN95_2026-11-29.md"
+      ],
+      "master": {
+        "id": "PCGA-WIN95-MASTER",
+        "archivo": "PCGA-WIN95-MASTER-1.0.0.rar",
+        "sha256": "9408C1FB55D439C61A07A4BD6A8491C5167C21E87700F973CED11A8F65A53E5E",
+        "fecha": "2026-11-29",
+        "archivos": 191,
+        "bytes": 5024181170,
+        "bytes_paquete": 787287842,
+        "restauracion": "confirmada en registro histórico",
+        "traslado": "mismo anfitrión",
+        "custodia": "copia en servidor verificada según registro histórico"
+      },
+      "pendientes": [
+        "Validar derivación reducida de ejecución",
+        "Validar juegos concretos y otros anfitriones",
+        "Glide, OpenGL, DirectInput, geometrías y expulsión de disquetes, CD-DA desde unidad vacía"
+      ]
+    }
+  ]
+}

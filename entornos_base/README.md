@@ -1,0 +1,35 @@
+# PC Game Archive — Catálogo operativo de entornos base
+
+**F19.3 · 01/12/2026.** Inventario documental; no contiene binarios ni rutas privadas. `entornos_base/catalogo.json` es la fuente de verdad de identificadores, versiones, estado y referencias. Este documento explica su uso; no requiere una ficha adicional por juego.
+
+## Selección rápida
+
+| Plataforma observada | Base preferente | Criterio |
+|---|---|---|
+| DOS | PCGA-DOS | DOSBox Staging 0.83.0; ajustar ciclos, montaje y audio solo según el título. |
+| Windows 3.1 | PCGA-WIN31 | Windows 3.1 ES, S3, SB16; CD-DA según necesidad; QuickTime 2.1.2 opcional. |
+| Windows 95 | PCGA-WIN95 | MASTER 1.0.0; S3, Voodoo, SB16, DirectX 8.0 (4.08.00.0400); no asumir soporte universal. |
+| Otra plataforma o ejecución nativa | Sin base obligatoria | Elegir por evidencia del juego; registrar runtime o requisitos reales. |
+
+## Uso habitual por juego
+
+1. Identificar la plataforma a partir de la copia de trabajo verificada.
+2. Consultar el catálogo y localizar la versión exacta en el almacenamiento privado. Si no está formalizada, utilizar una copia de trabajo conocida y registrar versión real del runtime y procedencia, sin declarar un MASTER inexistente.
+3. Verificar el SHA-256 del paquete o inventario y hashes de la base antes de extraer o copiar a una carpeta independiente. Nunca arrancar la referencia ni usar enlaces físicos a ficheros mutables.
+4. Instalar el juego; conservar únicamente cambios específicos, medios de ejecución necesarios y configuración efectiva. No introducir QuickTime u otras dependencias por rutina. No eliminar componentes del perfil Win95 hasta validar el derivado.
+5. Probar, trasladar y congelar el portable según los estándares vigentes. Registrar ID y versión de base (o pendiente), referencia de adquisición y diferencias en el registro de ejecución existente.
+
+## Formalizar una base una sola vez
+
+- Identificar la carpeta real, runtime/build, invitado, perfil, componentes y procedencia/licencias. Retirar juegos y datos personales de la copia candidata, no de referencias anteriores.
+- Cerrar el emulador, comprobar arranque, controles y funciones base pertinentes, traslado a otra carpeta y ausencia de dependencias de rutas originales. Aislar invitados antiguos de Internet.
+- Congelar como paquete ZIP/RAR y registrar su SHA-256 externo; verificarlo antes de restaurar en carpeta independiente, extraer sin errores y probar arranque. Si se conserva sin empaquetar, inventariar y cotejar hashes de archivos. Usar herramientas habituales, sin scripts propios. Registrar resultado, fecha, alcance y custodia. Asignar 1.0.0 solo al completar el proceso; preservar versiones anteriores.
+- Actualizar el catálogo con las referencias a evidencias, sin duplicar manifiestos ni pruebas en cada expediente. Versionar cambios incompatibles como mayor, ampliaciones compatibles como menor y correcciones como parche.
+
+## Evidencia y límites
+
+- DOS: Kingmaker valida traslado local; Indiana Jones valida traslado a otro equipo según operador. Son juegos concretos, no un máster neutro certificado.
+- Windows 3.1: la guía transversal documenta S3, SB16, WAV y CD-DA; QuickTime es ampliación opcional. La salida MIDI Win32 depende del anfitrión; no se ha validado en otros equipos. Falta acreditar el paquete base congelado.
+- Windows 95: el registro del 29/11 acredita congelación, restauración y traslado local del MASTER. El archivo comprimido y el disco virtual no están en el ZIP de código; sus hashes son transcripciones documentales, no verificaciones nuevas. La plantilla reducida propuesta aún requiere prueba propia. No se presupone compatibilidad con juegos ni otros anfitriones.
+
+Los binarios, sistemas comerciales, claves y paquetes de juegos se conservan privadamente, sujetos a derechos y licencias. No añadirlos al repositorio público. La documentación transversal existente es la receta de construcción; no se vuelve a copiar aquí.

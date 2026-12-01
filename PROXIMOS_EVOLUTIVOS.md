@@ -3,7 +3,7 @@
 Documento vivo para registrar, ordenar y mantener los próximos evolutivos de PC Game Archive. Contiene únicamente trabajos abiertos en el backlog; las capacidades implantadas se conservan en el histórico y la actividad recurrente se gestiona como operación continua.
 
 **Base de referencia:** biblioteca documental escalable, F17 y F18 cerradas, guías transversales de Windows 3.1 y QuickTime 2.1.2 incorporadas.  
-**Última actualización:** 28/11/2026  
+**Última actualización:** 01/12/2026  
 **Fuentes de revisión:** `PROXIMOS_EVOLUTIVOS(1).md`, `pcgamearchive.zip`, última entrega `pcgamearchive_quicktime_imagenes_corregidas.zip`, registros de cambios y resultados de las sesiones del laboratorio. La implementación registrada no equivale a una comprobación del despliegue público ni de la recepción efectiva de eventos GA4.
 
 ---
@@ -54,6 +54,16 @@ La pérdida del archivo digital, sus fuentes documentales o los másteres es un 
 ---
 
 ## P1 — Alta prioridad
+
+### EV-18 — F19: preservación integral y entornos portables
+
+**Tipo:** Técnico / documental / preservación  
+**Estado:** F19.1 y F19.2 aceptadas; F19.3 aceptada provisionalmente; F19.4 descartada; F19.5 aceptada; F19.6 en curso.
+
+Unificar el proceso por edición, conservar másteres independientes, reutilizar bases versionadas y generar referencias portables verificadas cuando sea viable. Ver `DISENO_FASE_19_PRESERVACION_INTEGRAL.md`. Dependencias: EV-01 y EV-06. F19.6 (pilotos) en curso y F19.7 (integración y cierre) pendiente; F19.8 fusionada con F19.7. Catálogo: `entornos_base/catalogo.json`; DOS y Win31 pendientes de formalización; Win95 MASTER 1.0.0 acreditado documentalmente. F19.2 introduce estándar de preservación 3.0 y criterios de ejecución/portabilidad 2.1 tras F19.5; despliegue pendiente. Revisión documental de Indiana Jones (DOS) y Lode Runner (Win31) realizada; custodia y restauración de sus portables pendientes de acreditar. Piloto de juego Win95 pendiente de selección.
+
+**Criterio de cierre:** estándares y procedimientos aprobados, bases inventariadas, integridad y procedimiento manual validados, sin scripts propios obligatorios, pilotos DOS/Win31/Win95 documentados, restauración y portabilidad comprobadas con sus límites, publicación y aceptación diferenciadas.
+
 
 ### EV-02 — Analítica documental avanzada (GA4)
 
@@ -355,7 +365,7 @@ Para cerrar un evolutivo: alcance acordado, cambios identificados, pruebas perti
 ## Próxima secuencia recomendada
 
 1. Confirmar la cobertura de conservación y recuperación (EV-01); resolver cualquier carencia crítica detectada.
-2. Abordar la analítica documental avanzada (EV-02) como siguiente evolutivo funcional de la web, aprovechando la arquitectura recién consolidada.
+2. Priorizar F19 (EV-18) como evolución metodológica del laboratorio; mantener EV-01 como dependencia crítica. Abordar la analítica documental avanzada (EV-02) como siguiente evolutivo funcional de la web, aprovechando la arquitectura recién consolidada.
 3. Avanzar la formalización de incorporaciones (EV-03) en paralelo si surgen casos reales, y consolidar el flujo de publicación (EV-04).
 4. Planificar el inventario y la priorización de piezas (EV-05); ampliar las guías reutilizables (EV-06) conforme al trabajo del laboratorio.
 5. Seleccionar mejoras P2 según los datos obtenidos. Reevaluar P3 únicamente al cumplirse sus condiciones de activación.

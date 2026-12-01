@@ -80,7 +80,7 @@ Su presencia no implica que todas las piezas deban utilizarlo. Cada guía docume
 
 PCGA-LAB-01 sigue el principio de **mínima intervención**:
 
-1. probar primero ejecución nativa;
+1. probar ejecución nativa cuando la plataforma lo admita o clonar la base validada adecuada;
 2. registrar el resultado;
 3. introducir un único cambio cada vez;
 4. documentar qué problema resuelve;
@@ -116,11 +116,13 @@ MONTAJE
       ↓
 INSTALACIÓN
       ↓
-EJECUCIÓN NATIVA
+EJECUCIÓN NATIVA O BASE VALIDADA
       ↓
 AJUSTES SOLO SI SON NECESARIOS
       ↓
 MATRIZ FUNCIONAL
+      ↓
+VALIDACIÓN PORTABLE / EXCEPCIÓN
       ↓
 GUÍA REPRODUCIBLE
 ```

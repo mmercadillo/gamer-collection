@@ -73,7 +73,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
   gtag('config','G-SQN0WTMVP3',{page_location:window.PCGA_TRACKING_LOCATION});
 }
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Estándar de guías de ejecución y compatibilidad","description":"Criterios de PC Game Archive para documentar de forma reproducible cómo instalar, ajustar, probar y ejecutar una edición física concreta en sistemas actuales.","datePublished":"2026-10-04","dateModified":"2026-11-15","url":"https://www.pcgamearchive.org/documentacion/guias/estandar-guias-ejecucion-compatibilidad/","publisher":{"@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Estándar de guías de ejecución y compatibilidad","description":"Criterios de PC Game Archive para documentar de forma reproducible cómo instalar, ajustar, probar y ejecutar una edición física concreta en sistemas actuales.","datePublished":"2026-10-04","dateModified":"2026-12-01","url":"https://www.pcgamearchive.org/documentacion/guias/estandar-guias-ejecucion-compatibilidad/","publisher":{"@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.pcgamearchive.org/"},{"@type":"ListItem","position":2,"name":"Documentación","item":"https://www.pcgamearchive.org/documentacion/"},{"@type":"ListItem","position":3,"name":"Guías de ejecución","item":"https://www.pcgamearchive.org/documentacion/guias/"},{"@type":"ListItem","position":4,"name":"Estándar de guías de ejecución y compatibilidad","item":"https://www.pcgamearchive.org/documentacion/guias/estandar-guias-ejecucion-compatibilidad/"}]}</script>
 </head>
 <body>
@@ -139,13 +139,14 @@ if(window.PCGA_ANALYTICS_ENABLED){
     <p class="eyebrow">Guías de ejecución</p>
     <h1>Estándar de guías de ejecución y compatibilidad</h1>
     <p class="lead">Criterios de PC Game Archive para documentar de forma reproducible cómo instalar, ajustar, probar y ejecutar una edición física concreta en sistemas actuales.</p>
-    <p class="count">Publicado: 4 de octubre de 2026 · Última revisión: 15 de noviembre de 2026</p>
+    <p class="count">Publicado: 4 de octubre de 2026 · Última revisión: 1 de diciembre de 2026</p>
   </section>
   <section class="wrap">
-    <article class="content-card landing-editorial documentation-article"><h2>Propósito</h2>
+    <article class="content-card landing-editorial documentation-article"><p><strong>Versión:</strong> 2.1 <strong>Fecha:</strong> 01/12/2026</p>
+<h2>Propósito</h2>
 <p>Las guías de ejecución de PC Game Archive documentan cómo conseguir que una <strong>edición física concreta conservada por el archivo</strong> pueda instalarse y ejecutarse en un sistema actual de forma reproducible.</p>
 <p>No son tutoriales genéricos sobre un título. Siempre que sea posible parten de una copia de trabajo derivada del máster de preservación de la pieza y dejan constancia del entorno exacto en el que el procedimiento ha sido validado.</p>
-<blockquote><p>Preservar y ejecutar son procesos distintos. El máster de preservación no se modifica para conseguir compatibilidad.</p></blockquote>
+<blockquote><p>Preservar y ejecutar forman parte del mismo proceso integral, con activos y resultados independientes. El máster de preservación no se modifica para conseguir compatibilidad.</p></blockquote>
 <p>El registro interno y el documento público de preservación se preparan y revisan antes de iniciar las pruebas de compatibilidad. La instalación y la jugabilidad se comprueban sobre una copia de trabajo verificada.</p>
 <h2>Principios obligatorios</h2>
 <h3>1. La edición concreta es parte del resultado</h3>
@@ -318,6 +319,20 @@ GUÍA PUBLICABLE</code></pre>
 <li>el resultado final coincide con la matriz de validación.</li>
 </ol>
 <p>Si la repetición obliga a realizar un paso no documentado, la guía todavía no está terminada.</p>
+<h2>Entorno portable: requisitos y validación</h2>
+<p>Seleccionar la vía más simple compatible con la plataforma observada: ejecución nativa, motor compatible o emulación. Cuando exista una base validada, utilizar una copia de su versión exacta. No reconstruir sistemas ni repetir pruebas de la base sin motivo; registrar diferencias y dependencias particulares. No atribuir versiones a bases aún no inventariadas.</p>
+<p>El portable de referencia debe incluir o identificar:</p>
+<ul>
+<li>Identificador de edición, versión del portable, fecha, base y versión (o justificación de no usarla), referencias al máster y a la copia de trabajo.</li>
+<li>Runtime, configuración efectiva, medios necesarios, procedencia de componentes, requisitos del anfitrión y dependencias externas.</li>
+<li>Un punto de entrada único, normalmente <code>JUGAR.bat</code>, que resuelva su propia ubicación, cite rutas y no dependa del directorio actual; rutas relativas para recursos controlados por el paquete.</li>
+<li>Instrucciones de uso, ubicación y recuperación de guardados, limitaciones y resultados de pruebas. No exigir estructura idéntica a todos los motores.</li>
+<li>Referencia conservada preferentemente como ZIP/RAR con SHA-256 externo anotado en el registro. Si se conserva sin comprimir, inventario y SHA-256 de sus archivos. No se exige manifiesto JSON ni herramienta propia.</li>
+</ul>
+<p>Prueba mínima: trasladar una copia a otra ruta, preferiblemente con espacios; arrancar desde un directorio de trabajo diferente y sin depender de rutas de origen ni del máster; comprobar partida representativa, medios necesarios y guardado/carga cuando proceda. No repetir toda la matriz si la prueba de traslado no afecta otros subsistemas. Si hay otro equipo compatible disponible, probarlo y registrar su configuración; si no, declarar el alcance de un único anfitrión. Una dependencia externa declarada puede permitir ejecución, pero impide calificar el paquete como autocontenido.</p>
+<p>Cerrar el emulador y congelar una referencia limpia tras validar. Para un paquete, calcular y contrastar el SHA-256 antes de restaurar, extraer sin errores en otra ubicación y comprobar arranque. Para una carpeta sin empaquetar, contrastar inventario y hashes (faltantes, añadidos o alterados) al restaurar. Utilizar Explorador, PowerShell y compresor habitual. Registrar evidencia, fechas y copias independientes existentes. Usar copias mutables para jugar; no exigir hashes originales de archivos de guardado o discos virtuales modificados por el uso. No modificar la referencia congelada: publicar una nueva versión interna si cambia. Mantener invitados obsoletos aislados de Internet; no distribuir software, sistemas, claves ni componentes sin autorización.</p>
+<h3>Estados de portabilidad y custodia</h3>
+<p>Portabilidad: <code>pendiente</code>, <code>en_preparacion</code>, <code>validado_mismo_anfitrion</code>, <code>validado_otro_anfitrion</code>, <code>con_limitaciones</code>, <code>no_viable</code>, <code>no_aplicable</code>. Registrar siempre alcance real, dependencias y limitaciones, incluso si hay un estado resumido. Custodia: registrar separadamente referencia congelada, integridad comprobada, restauración comprobada y copias independientes confirmadas, con fechas y evidencia; lo no realizado queda pendiente. No confundir un archivo comprimido con una copia de seguridad independiente.</p>
 <h2>Estructura mínima de una guía pública</h2>
 <p>Una guía de ejecución debe contener al menos:</p>
 <ol>
@@ -346,6 +361,7 @@ GUÍA PUBLICABLE</code></pre>
 <h3>No funcional</h3>
 <p>Tras las pruebas realizadas no se ha conseguido una ejecución utilizable en el entorno documentado.</p>
 <p>El estado siempre debe interpretarse junto con la matriz funcional y la fecha de prueba.</p>
+<p>La portabilidad se evalúa por separado según los criterios anteriores. Una guía puede ser funcional aunque el entorno portable esté pendiente. Referenciar la documentación transversal de la base en lugar de repetir su instalación.</p>
 <h2>Criterio de actualización</h2>
 <p>Una guía debe revisarse cuando cambie cualquiera de estos elementos de forma relevante:</p>
 <ul>
