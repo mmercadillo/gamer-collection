@@ -1,22 +1,37 @@
 {
   "version_esquema": 1,
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "entornos": [
     {
       "id": "PCGA-DOS",
-      "version": null,
-      "estado": "procedimiento_validado_master_pendiente",
-      "runtime": "DOSBox Staging 0.83.0",
+      "version": "1.0.0",
+      "estado": "master_verificado_documentalmente",
+      "runtime": "DOSBox Staging 0.83.0 (7b400)",
       "plataforma": "DOS emulado",
       "evidencias": [
+        "entornos_base/PCGA-DOS-MASTER-1.0.0.md",
         "documentacion/fuentes/guia-kingmaker-la-busqueda-de-la-corona-bigbox-windows-10.md",
         "documentacion/fuentes/guia-indiana-jones-and-the-fate-of-atlantis-bigbox-windows-10-portable.md"
       ],
-      "master": null,
+      "master": {
+        "id": "PCGA-DOS-MASTER",
+        "archivo": "PCGA_DOS_MASTER_v1.0.0.rar",
+        "sha256": "5B5D6E6E2DFC449EFCE49F6D2A49C0073D70503B027E14C84CA02D639F7B1906",
+        "fecha": "2026-12-02",
+        "archivos": 870,
+        "bytes_paquete": 37868609,
+        "manifiesto": "MANIFEST-SHA256.csv",
+        "bytes_manifiesto": 116091,
+        "sha256_externo": "PCGA_DOS_MASTER_v1.0.0.rar.sha256",
+        "restauracion": "arranque funcional y siete directorios confirmados por operador",
+        "traslado": "mismo anfitrión",
+        "custodia": "copia en servidor y SHA-256 externo confirmados por operador"
+      },
       "pendientes": [
-        "Identificar distribución completa y perfil neutro sin juego",
-        "Validar arranque y traslado de la base",
-        "Inventariar, congelar y verificar restauración"
+        "Reproducción efectiva de sonido y música con juegos concretos",
+        "Validación en otro anfitrión de la base neutra",
+        "Cotejo individual del manifiesto tras restauración no acreditado",
+        "Copia de seguridad independiente no acreditada"
       ]
     },
     {

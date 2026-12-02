@@ -1,6 +1,6 @@
 # PC Game Archive — Catálogo operativo de entornos base
 
-**F19.3 · 01/12/2026.** Inventario documental; no contiene binarios ni rutas privadas. `entornos_base/catalogo.json` es la fuente de verdad de identificadores, versiones, estado y referencias. Este documento explica su uso; no requiere una ficha adicional por juego.
+**F19.6 · 02/12/2026.** Inventario documental; no contiene binarios ni rutas privadas. `entornos_base/catalogo.json` es la fuente de verdad de identificadores, versiones, estado y referencias. Este documento explica su uso; no requiere una ficha adicional por juego.
 
 ## Selección rápida
 
@@ -19,6 +19,10 @@
 4. Instalar el juego; conservar únicamente cambios específicos, medios de ejecución necesarios y configuración efectiva. No introducir QuickTime u otras dependencias por rutina. No eliminar componentes del perfil Win95 hasta validar el derivado.
 5. Probar, trasladar y congelar el portable según los estándares vigentes. Registrar ID y versión de base (o pendiente), referencia de adquisición y diferencias en el registro de ejecución existente.
 
+## Estructura común y custodia
+
+El servidor PCGA-MASTER-01 conserva exclusivamente tres clases de activos definitivos: `MASTERS/` (por slug de edición, con logs de adquisición asociados), `ENTORNOS_BASE/` (DOS, WIN31, WIN95, etc.) y `PORTABLES/` (por slug de edición). No crear `TRABAJO/` ni `EVIDENCIAS/` como directorios independientes del servidor; trabajar sobre copias locales y conservar los registros en el proyecto. Cada entorno base tendrá los siete subdirectorios obligatorios `configuracion`, `discos`, `drivers`, `emulador`, `evidencias`, `herramientas`, `medios`, aunque estén vacíos; conservarlos al comprimir. Mantener `Arrancar.bat` cuando corresponda, `MANIFEST-SHA256.csv` interno y, para el paquete comprimido, su fichero externo `.sha256` junto al archivo. Respetar los nombres históricos de referencias existentes. Esta estructura obligatoria corresponde a las bases, no impone reorganizar los componentes internos de los emuladores ni todos los portables de juego.
+
 ## Formalizar una base una sola vez
 
 - Identificar la carpeta real, runtime/build, invitado, perfil, componentes y procedencia/licencias. Retirar juegos y datos personales de la copia candidata, no de referencias anteriores.
@@ -28,7 +32,7 @@
 
 ## Evidencia y límites
 
-- DOS: Kingmaker valida traslado local; Indiana Jones valida traslado a otro equipo según operador. Son juegos concretos, no un máster neutro certificado.
+- DOS: MASTER 1.0.0 formalizado el 02/12/2026; ver [registro técnico](PCGA-DOS-MASTER-1.0.0.md). Traslado local, restauración funcional y custodia confirmados. Kingmaker e Indiana Jones aportan precedentes de juegos concretos, no pruebas adicionales de esta base.
 - Windows 3.1: la guía transversal documenta S3, SB16, WAV y CD-DA; QuickTime es ampliación opcional. La salida MIDI Win32 depende del anfitrión; no se ha validado en otros equipos. Falta acreditar el paquete base congelado.
 - Windows 95: el registro del 29/11 acredita congelación, restauración y traslado local del MASTER. El archivo comprimido y el disco virtual no están en el ZIP de código; sus hashes son transcripciones documentales, no verificaciones nuevas. La plantilla reducida propuesta aún requiere prueba propia. No se presupone compatibilidad con juegos ni otros anfitriones.
 

@@ -41,11 +41,11 @@ Inventario operativo vigente: `entornos_base/catalogo.json` y `entornos_base/REA
 
 | ID propuesto o existente | Tecnología | Evidencia actual | Pendiente |
 |---|---|---|---|
-| PCGA-DOS (propuesto) | DOSBox Staging 0.83.0 | Casos DOS documentados | Inventariar y congelar base común; versión por asignar |
+| PCGA-DOS | DOSBox Staging 0.83.0 (7b400) | MASTER 1.0.0 restaurado y custodiado el 02/12/2026 | Audio efectivo y otros anfitriones pendientes |
 | PCGA-WIN31 (propuesto) | Windows 3.1 ES / DOSBox Staging 0.83.0 | Guía transversal, S3, SB16, CD-DA; QuickTime opcional | Confirmar referencia física, manifiesto y restauración; versión por asignar |
 | PCGA-WIN95 (existente) | Windows 95 OSR 2.5 / DOSBox-X 2026.10.01 | MASTER 1.0.0 congelado y restaurado según registro 29/11 | Derivación portable de juego, otros anfitriones y pruebas pendientes de la guía |
 
-No introducir por defecto QuickTime, DirectX u otros componentes por comodidad: conservar el perfil base real y registrar dependencias específicas. No crear versiones ficticias de DOS o Win31. Cada base tiene identificador, versión, perfil, inventario, manifiesto, requisitos de anfitrión, licencia/procedencia, matriz de pruebas y limitaciones. Los perfiles de hardware y software deben quedar fijados. Cambios incompatibles incrementan versión mayor, capacidades compatibles menor y correcciones parche; las versiones publicadas internamente no se sobrescriben. Una nueva base no obliga a reconstruir portables anteriores.
+No introducir por defecto QuickTime, DirectX u otros componentes por comodidad: conservar el perfil base real y registrar dependencias específicas. DOS 1.0.0 acreditado; no crear versiones ficticias de Win31. Cada base tiene identificador, versión, perfil, inventario, manifiesto, requisitos de anfitrión, licencia/procedencia, matriz de pruebas y limitaciones. Los perfiles de hardware y software deben quedar fijados. Cambios incompatibles incrementan versión mayor, capacidades compatibles menor y correcciones parche; las versiones publicadas internamente no se sobrescriben. Una nueva base no obliga a reconstruir portables anteriores.
 
 ## 5. Contrato lógico del portable
 
@@ -68,7 +68,7 @@ La disposición es lógica y adaptable: DOSBox Staging puede exigir drives/c y r
 
 Registrar la trazabilidad en los registros Markdown existentes: pieza, versión, fecha, base, runtime, medios, cambios, pruebas y límites. No exigir esquema JSON por portable ni herramientas propias. Conservar preferentemente un ZIP o RAR cerrado, calcular su SHA-256 externo y contrastarlo antes de extraer; comprobar extracción sin errores y arranque restaurado. Si se conserva una carpeta sin paquete, inventariar y calcular hashes de sus archivos con herramientas habituales. Los hashes de copias de ejecución pueden cambiar al jugar; no compararlas como referencias congeladas.
 
-Propuesta de almacenamiento privado por clase: referencias de soporte / bases / portables por ID de pieza y versión / trabajo temporal / evidencias. No imponer migración ni rutas absolutas hasta inventariar almacenamiento real. Vincular con EV-01 (copias independientes, integridad periódica y restauraciones) y EV-06 (bases reutilizables). No usar enlaces físicos a referencias inmutables para archivos que se modificarán. Evaluar coste de duplicación antes de automatizar deduplicación; priorizar restauración independiente y evitar dependencias de versiones no fijadas.
+El servidor PCGA-MASTER-01 conserva exclusivamente tres clases de activos definitivos: `MASTERS/` (por slug de edición, con logs de adquisición asociados), `ENTORNOS_BASE/` (DOS, WIN31, WIN95, etc.) y `PORTABLES/` (por slug de edición). No crear `TRABAJO/` ni `EVIDENCIAS/` como directorios independientes del servidor; trabajar sobre copias locales y conservar los registros en el proyecto. Cada entorno base tendrá los siete subdirectorios obligatorios `configuracion`, `discos`, `drivers`, `emulador`, `evidencias`, `herramientas`, `medios`, aunque estén vacíos; conservarlos al comprimir. Mantener `Arrancar.bat` cuando corresponda, `MANIFEST-SHA256.csv` interno y, para el paquete comprimido, su fichero externo `.sha256` junto al archivo. Respetar los nombres históricos de referencias existentes. Esta estructura obligatoria corresponde a las bases, no impone reorganizar los componentes internos de los emuladores ni todos los portables de juego. Vincular con EV-01 (copias independientes, integridad periódica y restauraciones) y EV-06 (bases reutilizables). No usar enlaces físicos a referencias inmutables para archivos que se modificarán. Evaluar coste de duplicación antes de automatizar deduplicación; priorizar restauración independiente y evitar dependencias de versiones no fijadas.
 
 ## 7. Estados independientes y cierre
 
@@ -96,7 +96,7 @@ F19.1 y F19.2 aceptadas; F19.3 aceptada provisionalmente; F19.4 descartada; F19.
 
 ## Decisión aprobada: simplicidad operativa
 
-Máximo rigor documental, mínima complejidad operativa. Cinco etapas ordinarias; documentar una vez y referenciar, usar herramientas habituales y comandos puntuales, sin scripts propios obligatorios, evitar comprobaciones redundantes y utilizar bases validadas. No imponer emulación ni una disposición física única. Mantener revisión de preservación antes de ejecución y estados independientes.
+Máximo rigor documental, mínima complejidad operativa. Cinco etapas ordinarias; documentar una vez y referenciar, usar herramientas habituales y comandos puntuales, sin scripts propios obligatorios, evitar comprobaciones redundantes y utilizar bases validadas. No imponer emulación ni una disposición física única a los portables de juego; estructura común obligatoria de siete directorios para las bases. Mantener revisión de preservación antes de ejecución y estados independientes.
 
 ## Seguimiento F19.6 — 01/12/2026
 
@@ -112,3 +112,7 @@ Siguiente acción: seleccionar una pieza Win95. Reutilizar evidencias DOS/Win31,
 ## Revisión operativa previa al piloto F19.6 (01/12/2026)
 
 Se consolida el prompt maestro integral en su ruta existente y se reduce el prompt de inicio a la URL y una instrucción. Se mantienen los estándares 3.0/2.1, las dos plantillas, el inventario de herramientas y la exclusión de F19.4. Pendiente de validación por el usuario y del piloto real; no acredita nuevas pruebas.
+
+## Seguimiento F19.6 — 02/12/2026
+
+PCGA-DOS MASTER 1.0.0 formalizado, restaurado y custodiado según confirmaciones del operador. Ver `entornos_base/PCGA-DOS-MASTER-1.0.0.md`. Se aprueba la estructura de tres directorios de custodia y siete subdirectorios de bases. Siguiente acción: consolidar PCGA-WIN31; después continuar pilotos. F19.6 sigue abierta. Los pendientes históricos de portables de juego no se consideran resueltos por la base DOS.

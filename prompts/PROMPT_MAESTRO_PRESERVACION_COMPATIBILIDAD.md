@@ -1,6 +1,6 @@
 # PC Game Archive — Prompt maestro de preservación integral de videojuegos
 
-**Actualizado:** 01/12/2026 — F19.6, revisión operativa previa al piloto.
+**Actualizado:** 02/12/2026 — F19.6, MASTER DOS y estructura de custodia.
 
 **Uso:** este documento debe aplicarse cada vez que se aborde una nueva edición física, desde su preservación digital hasta su entorno de ejecución portable, salvo alcance parcial expresamente indicado.
 
@@ -29,6 +29,8 @@
 5. Completar el expediente y la guía pública, enlazar con la ficha y publicar los resultados comprobados.
 
 Cada etapa admite pausa y reanudación. Una adquisición válida no pierde su estado por una limitación de ejecución. La portabilidad es el objetivo ordinario, no una obligación de emular ni motivo para inventar resultados. Una única lectura sin errores registrados y con estructura coherente es suficiente según el método definido; repetir solo ante evidencia de anomalía. Registrar una sola vez cada dato y referenciar logs, manifiestos, documentación transversal y matriz funcional en vez de copiarlos.
+
+El servidor PCGA-MASTER-01 conserva exclusivamente tres clases de activos definitivos: `MASTERS/` (por slug de edición, con logs de adquisición asociados), `ENTORNOS_BASE/` (DOS, WIN31, WIN95, etc.) y `PORTABLES/` (por slug de edición). No crear `TRABAJO/` ni `EVIDENCIAS/` como directorios independientes del servidor; trabajar sobre copias locales y conservar los registros en el proyecto. Cada entorno base tendrá los siete subdirectorios obligatorios `configuracion`, `discos`, `drivers`, `emulador`, `evidencias`, `herramientas`, `medios`, aunque estén vacíos; conservarlos al comprimir. Mantener `Arrancar.bat` cuando corresponda, `MANIFEST-SHA256.csv` interno y, para el paquete comprimido, su fichero externo `.sha256` junto al archivo. Respetar los nombres históricos de referencias existentes. Esta estructura obligatoria corresponde a las bases, no impone reorganizar los componentes internos de los emuladores ni todos los portables de juego.
 
 Antes de elegir una base, consultar `entornos_base/catalogo.json` y su README. Usar la versión acreditada y una copia independiente; si no existe MASTER formalizado, registrar el punto de partida real sin inventar versión ni bloquear la prueba. Documentar solo los cambios específicos del juego.
 
@@ -472,7 +474,7 @@ No declarar `funciona completamente` si quedan subsistemas relevantes sin probar
 
 ## Elegir y reutilizar la base antes de instalar
 
-Consultar `entornos_base/catalogo.json` y `entornos_base/README.md`. DOS: PCGA-DOS / DOSBox Staging 0.83.0; Windows 3.1: PCGA-WIN31 / DOSBox Staging 0.83.0; Windows 95: PCGA-WIN95 / DOSBox-X 2026.10.01, MASTER 1.0.0 según registro histórico. El catálogo prevalece para versiones y estados; DOS y Win31 todavía no tienen máster común formalizado. No inventar hashes ni versiones. Para otras plataformas, considerar ejecución nativa, ScummVM u otra alternativa acreditada. No forzar emulación cuando no aporta valor.
+Consultar `entornos_base/catalogo.json` y `entornos_base/README.md`. DOS: PCGA-DOS / DOSBox Staging 0.83.0; Windows 3.1: PCGA-WIN31 / DOSBox Staging 0.83.0; Windows 95: PCGA-WIN95 / DOSBox-X 2026.10.01, MASTER 1.0.0 según registro histórico. El catálogo prevalece para versiones y estados; DOS MASTER 1.0.0 formalizado; Win31 pendiente. No inventar hashes ni versiones. Para otras plataformas, considerar ejecución nativa, ScummVM u otra alternativa acreditada. No forzar emulación cuando no aporta valor.
 
 Verificar la referencia de base (SHA-256 del paquete o inventario y hashes) antes de copiar o extraer a carpeta independiente. Nunca arrancar el máster. Si falta una base formalizada, identificar la copia de partida real y registrar el límite. Referenciar las guías transversales; instalar solo el juego y las dependencias necesarias. Aislar sistemas invitados obsoletos de Internet. Registrar el runtime real, la base y los cambios específicos.
 
@@ -480,7 +482,7 @@ Verificar la referencia de base (SHA-256 del paquete o inventario y hashes) ante
 
 1. Preparar un punto de entrada único, normalmente JUGAR.bat si procede; usar rutas relativas y documentar requisitos externos, medios y guardados. No imponer estructura de carpetas artificial.
 2. Validar funcionalidad representativa según sección 9; trasladar a otra carpeta, probar desde otro directorio de trabajo sin acceso al origen y comprobar partida, medios, guardado y carga cuando proceda. Otro equipo solo si está disponible; no confundir traslado local con validación en otro anfitrión.
-3. Cerrar el emulador y conservar una referencia limpia independiente como ZIP/RAR. Calcular SHA-256 externo con Get-FileHash. Verificarlo antes de extraer sin errores en otra carpeta y comprobar arranque. Si no se comprime, inventariar y cotejar hashes de archivos al restaurar.
+3. Cerrar el emulador y conservar una referencia limpia independiente como ZIP/RAR. Calcular SHA-256 externo con Get-FileHash y conservar el fichero `.sha256` junto al paquete en custodia. Verificarlo antes de extraer sin errores en otra carpeta y comprobar arranque. Si no se comprime, inventariar y cotejar hashes de archivos al restaurar.
 4. Registrar fecha, versión del portable, referencia al máster y base, resultado de restauración y copias independientes realmente comprobadas. Un paquete no constituye por sí solo una copia de seguridad. Jugar únicamente sobre copias mutables. No alterar la referencia congelada: una modificación implica nueva versión interna.
 
 Aplicar estados de portabilidad del estándar 2.1: `pendiente`, `en_preparacion`, `validado_mismo_anfitrion`, `validado_otro_anfitrion`, `con_limitaciones`, `no_viable`, `no_aplicable`. Registrar custodia por separado (referencia, integridad, restauración, copias independientes). Usar el registro de ejecución existente; el de preservación referencia el resultado. No declarar cierre integral si faltan evidencias esenciales o copias independientes; se admite cierre parcial y excepción justificada sin convertirla en portabilidad validada.
