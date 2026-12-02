@@ -101171,5 +101171,567 @@
     "video_intro": false,
     "video_intro_fecha": "",
     "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-02",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Sega Rally 2 Championship",
+    "url": "juegos/sega-rally-2-championship-jewelcase/",
+    "plataforma": [
+      "Win95",
+      "Win98"
+    ],
+    "formato": "Jewel Case",
+    "genero": [
+      "Conducción",
+      "Carreras arcade",
+      "Rally",
+      "Deportes de motor"
+    ],
+    "desarrollador": [
+      "Sega AM Annex",
+      "Sega AM3"
+    ],
+    "distribuidor": [
+      "Sega Enterprises",
+      "Empire Interactive",
+      "Dinamic Multimedia"
+    ],
+    "ean": [],
+    "descripcion": "Sega Rally 2 Championship es la segunda entrega de la emblemática saga de conducción de Sega, publicada originalmente en recreativas en 1998 sobre la placa Sega Model 3 y adaptada a PC en 1999. El título amplía la fórmula del primer Sega Rally Championship mediante nuevos vehículos, circuitos, condiciones meteorológicas y superficies con diferentes características de adherencia, combinando la accesibilidad de la conducción arcade con elementos de simulación automovilística. La versión para PC incorpora 17 circuitos y 21 modelos de automóviles, modalidades Arcade, Contrarreloj y Campeonato de 10 Años, además de multijugador para dos participantes en un mismo ordenador y competición mediante red local. Su apartado técnico destaca por los gráficos tridimensionales acelerados, efectos de partículas, sonido tridimensional y compatibilidad con dispositivos de conducción con Force Feedback, tanto volantes como joysticks. La selección de vehículos incluye modelos históricos y contemporáneos del mundo de los rallyes, como el Lancia Stratos HF, cuya decoración de Alitalia protagoniza la identidad visual de esta edición. Esta distribución española para Windows 95 y Windows 98 fue comercializada por Dinamic Multimedia bajo licencia de Empire Interactive y con el sello Sega PC. Su presentación física consiste en un estuche Jewel Case acompañado de un embalaje comercial exterior de plástico transparente tipo blíster de gran formato, con información comercial en castellano. Esta particular presentación constituye un elemento de interés documental para estudiar los formatos de distribución física de videojuegos de PC en España durante finales de los años noventa. Se clasifica como Jewel Case ante la ausencia de una categoría específica para blíster en el catálogo. El código EAN, el año exacto de comercialización de esta edición española, el contenido interior completo y el idioma del software quedan pendientes de verificación.",
+    "incluye": [
+      "Blíster exterior de plástico de gran formato",
+      "Carátula exterior en castellano",
+      "Estuche Jewel Case",
+      "CD-ROM"
+    ],
+    "serie": [
+      "Todos",
+      "Jewel Case",
+      "Dinamic multimedia"
+    ],
+    "tags": [
+      "Sega Rally",
+      "Sega Rally 2",
+      "Sega Rally Championship",
+      "Sega Enterprises",
+      "Sega AM3",
+      "Sega AM Annex",
+      "Sega PC",
+      "Empire Interactive",
+      "Dinamic Multimedia",
+      "Empire Sport",
+      "Sega Model 3",
+      "Conversión de recreativa",
+      "Recreativas de los 90",
+      "Campeonato Mundial de Rallyes",
+      "World Rally Championship",
+      "WRC",
+      "Lancia Stratos HF",
+      "Alitalia",
+      "Subaru Impreza",
+      "Mitsubishi Lancer Evolution",
+      "Toyota Corolla WRC",
+      "Automovilismo",
+      "Derrapajes",
+      "Contrarreloj",
+      "Campeonato de 10 años",
+      "Gráficos 3D",
+      "Aceleración 3D",
+      "DirectX",
+      "Force Feedback",
+      "Sonido 3D",
+      "Volante",
+      "Joystick",
+      "Multijugador local",
+      "Multijugador en red",
+      "Sega Rally Global Net Ranking",
+      "Windows 95",
+      "Windows 98",
+      "PC CD-ROM",
+      "Edición española",
+      "Jewel Case",
+      "Blíster",
+      "Embalaje comercial",
+      "Distribución española de videojuegos",
+      "PC clásico",
+      "Coleccionismo PC",
+      "Preservación de videojuegos"
+    ],
+    "anio": "",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-02",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Motocross Mania",
+    "url": "juegos/motocross-mania-2-cddvd/",
+    "plataforma": [
+      "Win98",
+      "WinMe",
+      "Win2000",
+      "WinXP"
+    ],
+    "formato": "DVD Case",
+    "genero": [
+      "Carreras",
+      "Motociclismo",
+      "Motocross",
+      "Simulación deportiva",
+      "Conducción arcade",
+      "Deportes de motor"
+    ],
+    "desarrollador": [
+      "Deibus Studios Ltd."
+    ],
+    "distribuidor": [
+      "Market Way",
+      "Take-Two Interactive",
+      "On Deck Interactive"
+    ],
+    "ean": [
+      "8423817601710",
+      "5026555038225"
+    ],
+    "descripcion": "Motocross Mania es un videojuego de carreras de motocross desarrollado por el estudio británico Deibus Studios y publicado originalmente para PC en 2000 por On Deck Interactive, con participación de Take-Two Interactive en su distribución internacional. El título pertenece a la generación de simuladores deportivos de principios de los años 2000 que combinaron gráficos tridimensionales, conducción arcade y elementos de simulación física para recrear competiciones de motociclismo todoterreno. El jugador puede competir en diferentes disciplinas, entre ellas motocross, supercross y pruebas de estilo libre, recorriendo circuitos con saltos, curvas pronunciadas, desniveles y superficies irregulares. Su sistema de conducción incorpora aceleración, frenado, inclinación de la motocicleta y control del equilibrio durante los saltos, permitiendo ejecutar acrobacias y maniobras aéreas. Ofrece distintos circuitos, motocicletas y modalidades de competición, con pruebas individuales y carreras contra otros pilotos. Entre sus características destacan los escenarios tridimensionales, las condiciones variables de los trazados, las animaciones de los motoristas y la representación de la física de las suspensiones y los aterrizajes. El juego utiliza tecnología gráfica compatible con Direct3D y aceleración 3D, representativa de los títulos deportivos para Windows de aquella época. Esta edición física destinada al mercado español fue comercializada bajo el sello Market Way, con presencia de las marcas Deibus, On Deck Interactive y Take-Two Interactive. Se presenta en estuche DVD Case con un CD-ROM y manual impreso en castellano. La contraportada documenta requisitos de Windows 98, Windows Millennium, Windows 2000 y compatibilidad con Windows XP, procesador Pentium II a 266 MHz, 64 MB de RAM y tarjeta gráfica compatible con Direct3D. Su interés para la preservación reside tanto en el registro de una producción británica de motocross de comienzos del siglo XXI como en la conservación de una edición española localizada, representativa de las distribuciones económicas en estuche DVD que se popularizaron durante la transición del mercado de videojuegos de PC hacia formatos físicos más compactos. La ejecución en sistemas modernos puede requerir ajustes de compatibilidad gráfica, especialmente relacionados con Direct3D y la reproducción de audio desde el CD original.",
+    "incluye": [
+      "Estuche plástico DVD Case",
+      "Carátula impresa en castellano",
+      "1 CD-ROM original",
+      "Manual de instrucciones impreso en castellano"
+    ],
+    "serie": [
+      "Todos",
+      "DVD Case",
+      "Market way"
+    ],
+    "tags": [
+      "Motocross Mania",
+      "Deibus Studios",
+      "Market Way",
+      "On Deck Interactive",
+      "Take-Two Interactive",
+      "motocross clásico",
+      "supercross",
+      "freestyle motocross",
+      "motociclismo todoterreno",
+      "carreras de motos",
+      "acrobacias aéreas",
+      "saltos y piruetas",
+      "circuitos de tierra",
+      "física de motocicletas",
+      "simulación de conducción",
+      "deportes extremos",
+      "motores 3D",
+      "Direct3D",
+      "aceleración gráfica 3D",
+      "Windows 98",
+      "Windows Millennium",
+      "Windows 2000",
+      "Windows XP",
+      "PC CD-ROM",
+      "edición española",
+      "manual en castellano",
+      "DVD Case",
+      "videojuegos de 2000",
+      "PC clásico",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "edición física"
+    ],
+    "anio": "",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Reedición",
+      "Budget"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-02",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Big Scale Racing",
+    "url": "juegos/big-scale-racing-cddvd/",
+    "plataforma": [
+      "Win98",
+      "WinMe",
+      "Win2000",
+      "WinXP"
+    ],
+    "formato": "DVD Case",
+    "genero": [
+      "Conducción",
+      "Carreras",
+      "Simulación de conducción",
+      "Carreras arcade",
+      "Simulación de radiocontrol"
+    ],
+    "desarrollador": [
+      "BumbleBeast"
+    ],
+    "distribuidor": [
+      "HD Interactive",
+      "Friendware"
+    ],
+    "ean": [],
+    "descripcion": "Big Scale Racing es un videojuego de carreras y simulación de vehículos radiocontrolados desarrollado por el estudio neerlandés BumbleBeast y publicado originalmente en 2002 por HD Interactive. Su propuesta se centra en las competiciones de automóviles a escala 1:5, una modalidad de automodelismo que reproduce las características de vehículos de competición reales mediante modelos de radiocontrol de gran tamaño. A diferencia de los juegos de velocidad convencionales, combina una conducción accesible de estilo arcade con un modelo físico orientado a reproducir el comportamiento de estos pequeños automóviles, incluyendo la respuesta de la dirección, la aceleración, las inercias y la dinámica del vehículo. El jugador puede competir contra adversarios controlados por inteligencia artificial o participar en carreras multijugador, con distintas clases de coches y circuitos inspirados en instalaciones de automodelismo. Entre sus características destacan diez coches o clases diferentes, condiciones atmosféricas variables, carreras individuales, campeonatos y pruebas multijugador. Incorpora competición para dos participantes mediante pantalla dividida y partidas en red local de hasta ocho jugadores, además de opciones de juego por Internet. La presentación utiliza gráficos tridimensionales y permite experimentar las carreras desde distintas perspectivas, reproduciendo el entorno de los circuitos a escala reducida. Su planteamiento ofrece una alternativa a los simuladores de automovilismo tradicionales y a los juegos de carreras arcade más conocidos de comienzos del siglo XXI. Esta edición física española para PC, comercializada en estuche DVD y distribuida por Friendware bajo el sello HD Interactive, incluye documentación en castellano y conserva una muestra representativa de los videojuegos europeos de conducción especializados publicados durante la expansión del mercado doméstico del CD-ROM. Su interés documental reside especialmente en la recreación del automodelismo radiocontrolado, una disciplina escasamente representada en los videojuegos comerciales, así como en sus modalidades multijugador locales y en red, características relevantes para estudiar y preservar las experiencias de juego de PC de principios de los años 2000.",
+    "incluye": [
+      "Estuche DVD Case",
+      "1 CD-ROM del juego",
+      "Manual del usuario en castellano"
+    ],
+    "serie": [
+      "Todos",
+      "DVD Case"
+    ],
+    "tags": [
+      "Big Scale Racing",
+      "BSR",
+      "BumbleBeast",
+      "HD Interactive",
+      "Friendware",
+      "automodelismo",
+      "radiocontrol",
+      "coches radiocontrolados",
+      "RC Cars",
+      "escala 1:5",
+      "simulación de vehículos",
+      "física de conducción",
+      "carreras de coches",
+      "competición automovilística",
+      "videojuegos de conducción",
+      "circuitos de radiocontrol",
+      "coches en miniatura",
+      "multijugador local",
+      "pantalla dividida",
+      "multijugador LAN",
+      "multijugador online",
+      "campeonatos",
+      "inteligencia artificial",
+      "gráficos 3D",
+      "Direct3D",
+      "DirectX",
+      "Windows 98",
+      "Windows Millennium",
+      "Windows 2000",
+      "Windows XP",
+      "PC CD-ROM",
+      "edición española",
+      "juego en castellano",
+      "manual en castellano",
+      "DVD Case",
+      "videojuego europeo",
+      "videojuegos de 2002",
+      "PC clásico",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "edición física"
+    ],
+    "anio": "",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-02",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Moto Racer 3: Gold Edition",
+    "url": "juegos/moto-racer-3-gold-edition-cddvd/",
+    "plataforma": [
+      "Win98",
+      "WinMe",
+      "Win2000",
+      "WinXP"
+    ],
+    "formato": "DVD Case",
+    "genero": [
+      "Conducción",
+      "Carreras de motos",
+      "Carreras arcade",
+      "Simulación de motociclismo",
+      "Deportes de motor",
+      "Motocross",
+      "Trial"
+    ],
+    "desarrollador": [
+      "Delphine Software International"
+    ],
+    "distribuidor": [
+      "Nobilis",
+      "Nobilis Ibérica"
+    ],
+    "ean": [
+      "3760137140648"
+    ],
+    "descripcion": "Moto Racer 3: Gold Edition es una reedición ampliada y revisada del videojuego de carreras de motocicletas Moto Racer 3, desarrollado originalmente por Delphine Software International y publicado en 2001. Esta versión Gold Edition, comercializada en 2006 por Nobilis, recupera la tercera entrega de la conocida saga de motociclismo para PC e introduce mejoras técnicas, correcciones de errores y contenido adicional. El juego combina conducción arcade con distintas disciplinas del motociclismo, incluyendo velocidad en circuito, carreras urbanas con tráfico, motocross, supercross, trial y estilo libre. Cada modalidad presenta características de conducción diferenciadas, desde la velocidad y el control sobre asfalto hasta los saltos, las acrobacias y los recorridos sobre terrenos accidentados. Su propuesta destaca por reunir varias especialidades del motociclismo en un mismo título, con una jugabilidad accesible y orientada a la acción. La Gold Edition incorpora tres circuitos adicionales, correspondientes a las modalidades de velocidad, supercross y motocross, junto con nuevos contenidos y una revisión del motor del juego para mejorar su estabilidad y funcionamiento bajo Windows XP. También se optimizaron elementos de la interfaz y los menús. Esta edición española pertenece a la colección económica NEO Juegos de Nobilis Ibérica, comercializada en formato DVD Case con soporte CD-ROM y manual en castellano. La distribución incorporaba una promoción de Panda Software que ofrecía tres meses gratuitos de Panda Antivirus Titanium 2006. Desde el punto de vista histórico, Moto Racer 3: Gold Edition representa la recuperación comercial de una de las últimas producciones de Delphine Software International, estudio francés especialmente conocido por títulos como Another World, Flashback y la propia saga Moto Racer. Su interés documental reside tanto en las modificaciones introducidas respecto al lanzamiento original como en su pertenencia a las colecciones económicas de videojuegos para PC comercializadas en España durante la segunda mitad de los años 2000.",
+    "incluye": [
+      "Estuche DVD Case de plástico rojo",
+      "CD-ROM original de Moto Racer 3: Gold Edition",
+      "Manual de instrucciones en castellano"
+    ],
+    "serie": [
+      "Todos",
+      "DVD Case"
+    ],
+    "tags": [
+      "Moto Racer",
+      "Moto Racer 3",
+      "Gold Edition",
+      "Delphine Software International",
+      "Delphine Software",
+      "Nobilis",
+      "Nobilis Ibérica",
+      "NEO Juegos",
+      "Panda Software",
+      "Panda Antivirus Titanium 2006",
+      "motociclismo",
+      "carreras de motocicletas",
+      "conducción arcade",
+      "simulación de motos",
+      "velocidad",
+      "motocross",
+      "supercross",
+      "trial",
+      "freestyle",
+      "tráfico urbano",
+      "acrobacias",
+      "circuitos de carreras",
+      "multidisciplina",
+      "juego de carreras",
+      "videojuego francés",
+      "reedición mejorada",
+      "edición Gold",
+      "edición española",
+      "manual en castellano",
+      "Windows XP",
+      "Windows 2000",
+      "PC CD-ROM",
+      "DVD Case",
+      "colección económica",
+      "videojuegos de los 2000",
+      "PC clásico",
+      "edición física",
+      "coleccionismo PC",
+      "preservación de videojuegos"
+    ],
+    "anio": "2006",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Reedición",
+      "Budget"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-02",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Atari: 80 Classic Games in One!",
+    "url": "juegos/atari-80-classic-games-in-one-cddvd/",
+    "plataforma": [
+      "Win98",
+      "WinMe",
+      "Win2000",
+      "WinXP"
+    ],
+    "formato": "DVD Case",
+    "genero": [
+      "Compilación",
+      "Arcade",
+      "Acción",
+      "Shoot 'em up",
+      "Puzzle",
+      "Deportes"
+    ],
+    "desarrollador": [
+      "Digital Eclipse Software"
+    ],
+    "distribuidor": [
+      "Atari Interactive",
+      "Atari Europe"
+    ],
+    "ean": [],
+    "descripcion": "Atari: 80 Classic Games in One! es una recopilación desarrollada por Digital Eclipse Software y publicada originalmente en 2003 por Atari, con distribución europea desde 2004. Reúne 80 videojuegos históricos de la compañía, distribuidos entre 18 títulos de máquinas recreativas y 62 juegos de la consola Atari 2600. Incluye obras fundamentales de la historia del videojuego como Pong, Asteroids, Asteroids Deluxe, Centipede, Millipede, Missile Command, Battlezone, Tempest, Crystal Castles, Lunar Lander, Adventure y Yars' Revenge. Mediante técnicas de emulación, la recopilación reproduce las mecánicas, gráficos y sonidos de los sistemas originales, adaptando su ejecución a ordenadores Windows mediante DirectX y DirectDraw. Permite ejecutar los juegos directamente desde el CD-ROM sin necesidad de una instalación completa. Esta edición física europea en formato DVD Case incorpora documentación multilingüe y acceso al manual electrónico incluido en el disco. Su relevancia documental reside tanto en la conservación del catálogo histórico de Atari como en representar una iniciativa comercial de recuperación del patrimonio videolúdico de los años setenta y ochenta anterior a la generalización de las plataformas de distribución digital. Los idiomas catalogados corresponden a los materiales físicos y no implican necesariamente la localización del software. El EAN y el año exacto de fabricación de esta tirada quedan pendientes de confirmación, así como la identificación de posibles sistemas de protección y las pruebas de compatibilidad y preservación del ejemplar.",
+    "incluye": [
+      "Estuche DVD Case",
+      "Carátula original",
+      "1 CD-ROM",
+      "Hoja multilingüe de instrucciones de acceso al manual electrónico",
+      "Manual electrónico incluido en el CD-ROM"
+    ],
+    "serie": [
+      "Todos",
+      "DVD Case"
+    ],
+    "tags": [
+      "Atari",
+      "Atari Interactive",
+      "Atari Europe",
+      "Digital Eclipse Software",
+      "Atari 2600",
+      "Atari Anthology",
+      "Pong",
+      "Asteroids",
+      "Centipede",
+      "Millipede",
+      "Missile Command",
+      "Battlezone",
+      "Tempest",
+      "Crystal Castles",
+      "Lunar Lander",
+      "Adventure",
+      "Yars' Revenge",
+      "Máquinas recreativas",
+      "Emulación",
+      "Gráficos vectoriales",
+      "DirectX",
+      "DirectDraw",
+      "Historia del videojuego",
+      "Videojuegos de los años 70",
+      "Videojuegos de los años 80",
+      "Recopilación de clásicos",
+      "Edición europea",
+      "Documentación multilingüe",
+      "PEGI 3",
+      "PC CD-ROM",
+      "DVD Case",
+      "Preservación digital",
+      "Patrimonio videolúdico",
+      "Coleccionismo PC"
+    ],
+    "anio": "",
+    "mercado": [
+      "Europa"
+    ],
+    "idioma": [
+      "Inglés",
+      "Francés",
+      "Alemán",
+      "Español",
+      "Italiano",
+      "Neerlandés",
+      "Portugués",
+      "Danés",
+      "Finés",
+      "Noruego",
+      "Sueco",
+      "Multilingüe"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Colección",
+      "Compilación"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
   }
 ]

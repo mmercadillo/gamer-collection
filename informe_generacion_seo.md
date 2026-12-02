@@ -1,23 +1,23 @@
 # Informe de generación SEO
 
-- Fecha: 2026-12-02T11:05:20
-- Juegos en catálogo: 1625
-- Incorporaciones con fecha documentada: 76
+- Fecha: 2026-12-02T13:06:25
+- Juegos en catálogo: 1630
+- Incorporaciones con fecha documentada: 81
 - URLs duplicadas detectadas: 3
 - URLs inválidas omitidas: 0
-- Desarrolladores con página/landing indexable: 165
-- Distribuidores con página/landing indexable: 113
-- Géneros con página/landing indexable: 173
+- Desarrolladores con página/landing indexable: 166
+- Distribuidores con página/landing indexable: 114
+- Géneros con página/landing indexable: 176
 - Plataformas con página/landing indexable: 13
 - Formatos con página/landing indexable: 3
-- Años documentados: 128 fichas (7.9%); entidades indexables: 0
-- Mercados documentados: 397 fichas (24.4%); entidades indexables: 8
-- Idiomas documentados: 310 fichas (19.1%); entidades indexables: 7
-- Soportes documentados: 399 fichas (24.6%); entidades indexables: 5
-- Tipos de edición documentados: 240 fichas (14.8%); entidades indexables: 9
+- Años documentados: 129 fichas (7.9%); entidades indexables: 0
+- Mercados documentados: 402 fichas (24.7%); entidades indexables: 8
+- Idiomas documentados: 315 fichas (19.3%); entidades indexables: 8
+- Soportes documentados: 404 fichas (24.8%); entidades indexables: 5
+- Tipos de edición documentados: 243 fichas (14.9%); entidades indexables: 9
 - Páginas estáticas del catálogo: 68
-- Fichas con imágenes documentales detectadas: 1621
-- Imágenes documentales incluidas en el sitemap: 2751
+- Fichas con imágenes documentales detectadas: 1626
+- Imágenes documentales incluidas en el sitemap: 2761
 
 ## Observaciones
 
