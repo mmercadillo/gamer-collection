@@ -42,10 +42,10 @@ Inventario operativo vigente: `entornos_base/catalogo.json` y `entornos_base/REA
 | ID propuesto o existente | Tecnología | Evidencia actual | Pendiente |
 |---|---|---|---|
 | PCGA-DOS | DOSBox Staging 0.83.0 (7b400) | MASTER 1.0.0 restaurado y custodiado el 02/12/2026 | Audio efectivo y otros anfitriones pendientes |
-| PCGA-WIN31 (propuesto) | Windows 3.1 ES / DOSBox Staging 0.83.0 | Guía transversal, S3, SB16, CD-DA; QuickTime opcional | Confirmar referencia física, manifiesto y restauración; versión por asignar |
+| PCGA-WIN31 | Windows 3.1 ES / DOSBox Staging 0.83.0 (7b400) | MASTER 1.0.0 restaurado y custodiado el 03/12/2026; S3, WAV y MIDI validados | CD-DA y otros anfitriones pendientes |
 | PCGA-WIN95 (existente) | Windows 95 OSR 2.5 / DOSBox-X 2026.10.01 | MASTER 1.0.0 congelado y restaurado según registro 29/11 | Derivación portable de juego, otros anfitriones y pruebas pendientes de la guía |
 
-No introducir por defecto QuickTime, DirectX u otros componentes por comodidad: conservar el perfil base real y registrar dependencias específicas. DOS 1.0.0 acreditado; no crear versiones ficticias de Win31. Cada base tiene identificador, versión, perfil, inventario, manifiesto, requisitos de anfitrión, licencia/procedencia, matriz de pruebas y limitaciones. Los perfiles de hardware y software deben quedar fijados. Cambios incompatibles incrementan versión mayor, capacidades compatibles menor y correcciones parche; las versiones publicadas internamente no se sobrescriben. Una nueva base no obliga a reconstruir portables anteriores.
+No introducir por defecto QuickTime, DirectX u otros componentes por comodidad: conservar el perfil base real y registrar dependencias específicas. DOS, Win31 y Win95 1.0.0 acreditados documentalmente; no asignar versiones sin evidencia. Cada base tiene identificador, versión, perfil, inventario, manifiesto, requisitos de anfitrión, licencia/procedencia, matriz de pruebas y limitaciones. Los perfiles de hardware y software deben quedar fijados. Cambios incompatibles incrementan versión mayor, capacidades compatibles menor y correcciones parche; las versiones publicadas internamente no se sobrescriben. Una nueva base no obliga a reconstruir portables anteriores.
 
 ## 5. Contrato lógico del portable
 
@@ -116,3 +116,7 @@ Se consolida el prompt maestro integral en su ruta existente y se reduce el prom
 ## Seguimiento F19.6 — 02/12/2026
 
 PCGA-DOS MASTER 1.0.0 formalizado, restaurado y custodiado según confirmaciones del operador. Ver `entornos_base/PCGA-DOS-MASTER-1.0.0.md`. Se aprueba la estructura de tres directorios de custodia y siete subdirectorios de bases. Siguiente acción: consolidar PCGA-WIN31; después continuar pilotos. F19.6 sigue abierta. Los pendientes históricos de portables de juego no se consideran resueltos por la base DOS.
+
+## Seguimiento F19.6 — 03/12/2026
+
+PCGA-WIN31 MASTER 1.0.0 formalizado, restaurado y custodiado según confirmaciones del operador. Ver `entornos_base/PCGA-WIN31-MASTER-1.0.0.md`. Las tres bases iniciales quedan formalizadas. F19.6 continúa abierta: no se acredita por ello la custodia de portables de juego ni el piloto Win95.

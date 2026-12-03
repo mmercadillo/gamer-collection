@@ -1,6 +1,6 @@
 # PC Game Archive — Prompt maestro de preservación integral de videojuegos
 
-**Actualizado:** 02/12/2026 — F19.6, MASTER DOS y estructura de custodia.
+**Actualizado:** 03/12/2026 — F19.6, tres entornos base formalizados.
 
 **Uso:** este documento debe aplicarse cada vez que se aborde una nueva edición física, desde su preservación digital hasta su entorno de ejecución portable, salvo alcance parcial expresamente indicado.
 
@@ -474,7 +474,7 @@ No declarar `funciona completamente` si quedan subsistemas relevantes sin probar
 
 ## Elegir y reutilizar la base antes de instalar
 
-Consultar `entornos_base/catalogo.json` y `entornos_base/README.md`. DOS: PCGA-DOS / DOSBox Staging 0.83.0; Windows 3.1: PCGA-WIN31 / DOSBox Staging 0.83.0; Windows 95: PCGA-WIN95 / DOSBox-X 2026.10.01, MASTER 1.0.0 según registro histórico. El catálogo prevalece para versiones y estados; DOS MASTER 1.0.0 formalizado; Win31 pendiente. No inventar hashes ni versiones. Para otras plataformas, considerar ejecución nativa, ScummVM u otra alternativa acreditada. No forzar emulación cuando no aporta valor.
+Consultar `entornos_base/catalogo.json` y `entornos_base/README.md`. DOS: PCGA-DOS / DOSBox Staging 0.83.0; Windows 3.1: PCGA-WIN31 / DOSBox Staging 0.83.0; Windows 95: PCGA-WIN95 / DOSBox-X 2026.10.01, MASTER 1.0.0 según registro histórico. El catálogo prevalece para versiones y estados; DOS y Win31 MASTER 1.0.0 formalizados y custodiados; consultar sus registros para límites y evidencia. No inventar hashes ni versiones. Para otras plataformas, considerar ejecución nativa, ScummVM u otra alternativa acreditada. No forzar emulación cuando no aporta valor.
 
 Verificar la referencia de base (SHA-256 del paquete o inventario y hashes) antes de copiar o extraer a carpeta independiente. Nunca arrancar el máster. Si falta una base formalizada, identificar la copia de partida real y registrar el límite. Referenciar las guías transversales; instalar solo el juego y las dependencias necesarias. Aislar sistemas invitados obsoletos de Internet. Registrar el runtime real, la base y los cambios específicos.
 

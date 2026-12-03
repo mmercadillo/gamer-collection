@@ -1,13 +1,13 @@
 # PC Game Archive — Catálogo operativo de entornos base
 
-**F19.6 · 02/12/2026.** Inventario documental; no contiene binarios ni rutas privadas. `entornos_base/catalogo.json` es la fuente de verdad de identificadores, versiones, estado y referencias. Este documento explica su uso; no requiere una ficha adicional por juego.
+**F19.6 · 03/12/2026.** Inventario documental; no contiene binarios ni rutas privadas. `entornos_base/catalogo.json` es la fuente de verdad de identificadores, versiones, estado y referencias. Este documento explica su uso; no requiere una ficha adicional por juego.
 
 ## Selección rápida
 
 | Plataforma observada | Base preferente | Criterio |
 |---|---|---|
 | DOS | PCGA-DOS | DOSBox Staging 0.83.0; ajustar ciclos, montaje y audio solo según el título. |
-| Windows 3.1 | PCGA-WIN31 | Windows 3.1 ES, S3, SB16; CD-DA según necesidad; QuickTime 2.1.2 opcional. |
+| Windows 3.1 | PCGA-WIN31 | MASTER 1.0.0, Windows 3.1 ES, S3, SB16; CD-DA según necesidad; QuickTime 2.1.2 opcional. |
 | Windows 95 | PCGA-WIN95 | MASTER 1.0.0; S3, Voodoo, SB16, DirectX 8.0 (4.08.00.0400); no asumir soporte universal. |
 | Otra plataforma o ejecución nativa | Sin base obligatoria | Elegir por evidencia del juego; registrar runtime o requisitos reales. |
 
@@ -33,7 +33,7 @@ El servidor PCGA-MASTER-01 conserva exclusivamente tres clases de activos defini
 ## Evidencia y límites
 
 - DOS: MASTER 1.0.0 formalizado el 02/12/2026; ver [registro técnico](PCGA-DOS-MASTER-1.0.0.md). Traslado local, restauración funcional y custodia confirmados. Kingmaker e Indiana Jones aportan precedentes de juegos concretos, no pruebas adicionales de esta base.
-- Windows 3.1: la guía transversal documenta S3, SB16, WAV y CD-DA; QuickTime es ampliación opcional. La salida MIDI Win32 depende del anfitrión; no se ha validado en otros equipos. Falta acreditar el paquete base congelado.
+- Windows 3.1: la guía transversal documenta S3, SB16, WAV y CD-DA; QuickTime es ampliación opcional. La salida MIDI Win32 depende del anfitrión; no se ha validado en otros equipos. MASTER 1.0.0 formalizado el 03/12/2026; ver [registro técnico](PCGA-WIN31-MASTER-1.0.0.md). WAV, MIDI, traslado local, restauración y custodia confirmados; CD-DA pendiente en esta base.
 - Windows 95: el registro del 29/11 acredita congelación, restauración y traslado local del MASTER. El archivo comprimido y el disco virtual no están en el ZIP de código; sus hashes son transcripciones documentales, no verificaciones nuevas. La plantilla reducida propuesta aún requiere prueba propia. No se presupone compatibilidad con juegos ni otros anfitriones.
 
 Los binarios, sistemas comerciales, claves y paquetes de juegos se conservan privadamente, sujetos a derechos y licencias. No añadirlos al repositorio público. La documentación transversal existente es la receta de construcción; no se vuelve a copiar aquí.

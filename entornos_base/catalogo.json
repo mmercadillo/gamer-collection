@@ -1,6 +1,6 @@
 {
   "version_esquema": 1,
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "entornos": [
     {
       "id": "PCGA-DOS",
@@ -36,20 +36,34 @@
     },
     {
       "id": "PCGA-WIN31",
-      "version": null,
-      "estado": "procedimiento_validado_master_pendiente",
-      "runtime": "DOSBox Staging 0.83.0",
+      "version": "1.0.0",
+      "estado": "master_verificado_documentalmente",
+      "runtime": "DOSBox Staging 0.83.0 (7b400)",
       "plataforma": "Windows 3.1 ES",
       "evidencias": [
+        "entornos_base/PCGA-WIN31-MASTER-1.0.0.md",
         "documentacion/fuentes/tecnica-windows-31-dosbox-staging-portable.md",
         "documentacion/fuentes/tecnica-quicktime-212-windows-31-dosbox-staging.md"
       ],
-      "master": null,
+      "master": {
+        "id": "PCGA-WIN31-MASTER",
+        "archivo": "PCGA_WIN31_MASTER_v1.0.0.rar",
+        "sha256": "2BF2BA11F6F0CEE0F7B555BD069624327836568F70CE7EBF1A444518296F548D",
+        "fecha": "2026-12-03",
+        "archivos": 1275,
+        "bytes_paquete": 47966520,
+        "manifiesto": "MANIFEST-SHA256.csv",
+        "bytes_manifiesto": 159605,
+        "sha256_externo": "PCGA_WIN31_MASTER_v1.0.0.rar.sha256",
+        "restauracion": "ambos modos de arranque y siete directorios confirmados por operador",
+        "traslado": "mismo anfitrión",
+        "custodia": "copia en servidor y SHA-256 externo confirmados por operador"
+      },
       "pendientes": [
-        "Identificar copia base sin juegos y perfil efectivo",
-        "Confirmar S3, SB16 y audio digital; CD-DA según perfil",
-        "Inventariar, congelar y verificar restauración",
-        "MIDI del anfitrión y otros equipos no generalizados"
+        "CD-DA con juego concreto",
+        "MIDI y portabilidad en otro anfitrión",
+        "Cotejo individual del manifiesto tras restauración no acreditado",
+        "Copia de seguridad independiente no acreditada"
       ]
     },
     {
