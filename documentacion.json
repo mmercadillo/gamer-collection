@@ -47,6 +47,7 @@
       ],
       "tecnologias": [
         "DOSBox Staging",
+        "Windows 3.1",
         "QuickTime 2.1.2"
       ],
       "herramientas": [
@@ -71,6 +72,7 @@
       ],
       "tecnologias": [
         "DOSBox Staging",
+        "Windows 3.1",
         "QuickTime 2.1.2"
       ],
       "herramientas": [
@@ -450,7 +452,7 @@
     "descripcion": "Hardware, unidad óptica, software y reglas operativas del entorno de referencia con el que PC Game Archive crea y verifica sus másteres de preservación.",
     "url": "documentacion/laboratorio/pcga-master-01/",
     "contenido": "documentacion/fuentes/pcga-master-01.md",
-    "actualizado": "2026-10-18",
+    "actualizado": "2026-12-01",
     "facetas": {
       "temas": [
         "Preservación",
@@ -466,7 +468,7 @@
     "descripcion": "Hardware, software y criterios de prueba del entorno de referencia utilizado para instalar, ejecutar y validar juegos conservados por PC Game Archive.",
     "url": "documentacion/laboratorio/pcga-lab-01/",
     "contenido": "documentacion/fuentes/pcga-lab-01.md",
-    "actualizado": "2026-10-18",
+    "actualizado": "2026-12-01",
     "facetas": {
       "temas": [
         "Compatibilidad",
@@ -568,7 +570,7 @@
     "descripcion": "Criterios de PC Game Archive para documentar de forma reproducible cómo instalar, ajustar, probar y ejecutar una edición física concreta en sistemas actuales.",
     "url": "documentacion/guias/estandar-guias-ejecucion-compatibilidad/",
     "contenido": "documentacion/fuentes/estandar-guias-ejecucion-compatibilidad.md",
-    "actualizado": "2026-11-15",
+    "actualizado": "2026-12-01",
     "facetas": {
       "temas": [
         "Metodología",
@@ -584,7 +586,7 @@
     "descripcion": "Metodología versionada de PC Game Archive para identificar, caracterizar, adquirir, verificar y conservar digitalmente una pieza física sin confundir preservación con compatibilidad.",
     "url": "documentacion/preservacion/estandar-preservacion-digital/",
     "contenido": "documentacion/fuentes/estandar-preservacion-digital.md",
-    "actualizado": "2026-11-15",
+    "actualizado": "2026-12-01",
     "facetas": {
       "temas": [
         "Metodología",

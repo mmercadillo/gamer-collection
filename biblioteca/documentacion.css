@@ -15,3 +15,27 @@
 .doc-pagination{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin:24px 0 0}.doc-empty{padding:18px;background:#fff;border:1px solid var(--bd);border-radius:12px}.doc-filter-panel[hidden]{display:none}
 .doc-search-line input:focus-visible,.doc-filter-panel select:focus-visible,.doc-filter-panel button:focus-visible,.doc-pagination a:focus-visible,.doc-area-nav a:focus-visible{outline:2px solid #111;outline-offset:3px}
 @media(max-width:520px){.doc-search-line{flex-direction:column}.doc-search-line .button{width:100%}.doc-global-search,.doc-filter-panel{padding:13px}.doc-filter-actions{align-items:stretch;flex-direction:column}.doc-area-nav a{font-size:12px;padding:7px 9px}.doc-compact-list .documentation-entry{padding:13px}}
+
+/* F19.7.1: tres accesos editoriales, sin cambiar los índices existentes. */
+.doc-hub-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.doc-hub-grid .documentation-card{min-width:0;overflow-wrap:anywhere}
+.doc-hub-grid h3{font-size:22px;line-height:1.2;margin:0 0 8px}
+.doc-hub-links{list-style:none;padding:0;margin:auto 0 0;width:100%}
+.doc-hub-links li{border-top:1px solid var(--bd);scroll-margin-top:160px}
+.doc-hub-links a{display:block;padding:9px 0;font-weight:700;font-size:14px;text-decoration:none}
+.doc-hub-links a:hover{text-decoration:underline}
+.doc-hub-links a:focus-visible{outline:2px solid #111;outline-offset:3px}
+@media(max-width:900px){.doc-hub-grid{grid-template-columns:1fr}}
+
+/* F19.7.2: agrupación por edición física. */
+.doc-game-list{display:grid;gap:16px}
+.doc-game-edition{display:grid;grid-template-columns:180px minmax(0,1fr);gap:22px;border:1px solid var(--bd);border-radius:18px;background:#fff;padding:20px;align-items:start}
+.doc-game-photo{display:block;width:100%;aspect-ratio:4/3;background:var(--soft);border-radius:10px;overflow:hidden}
+.doc-game-photo img{width:100%;height:100%;object-fit:contain;display:block}
+.doc-game-content{min-width:0;overflow-wrap:anywhere}
+.doc-game-content h2{font-size:22px;line-height:1.25;margin:0 0 6px}
+.doc-game-content h3{font-size:15px;margin:14px 0 4px}
+.doc-game-content ul{padding-left:20px;margin:0 0 12px}
+.doc-game-content li{margin:5px 0}
+.doc-game-content .text-link-strong{display:inline-block;margin-top:8px}
+@media(max-width:600px){.doc-game-edition{grid-template-columns:1fr;padding:15px;gap:12px}.doc-game-photo{max-width:180px}.doc-game-content h2{font-size:19px}}

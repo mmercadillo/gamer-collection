@@ -111,6 +111,23 @@ class TestDocumentacionTecnica(unittest.TestCase):
             self.assertTrue(any(href.endswith('documentacion/historia/') for href in Page(path).hrefs))
             self.assertTrue((out/'documentacion/historia/index.html').is_file())
 
+    def test_hub_editorial_areas(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            web.generate_documentation_hub(self.documents, out, BASE.rstrip('/'))
+            html = (out/'documentacion/index.html').read_text(encoding='utf-8')
+            self.assertEqual(html.count('class="documentation-card"'), 3)
+            groups = dict(re.findall(r'<article class="documentation-card" id="area-([^" ]+)"><p class="eyebrow">(\d+) documentos?</p>', html))
+            self.assertEqual(int(groups['videojuegos']), sum(bool(d.get('juegos')) for d in self.documents))
+            self.assertEqual(int(groups['ejecucion']), sum(not d.get('juegos') and d['categoria']=='tecnica' for d in self.documents))
+            self.assertEqual(sum(map(int, groups.values())), len(self.documents))
+            self.assertIn('action="../documentacion/buscar/"', html)
+            self.assertIn('Últimas publicaciones', html)
+            self.assertEqual(Page(out/'documentacion/index.html').canonical, BASE+'documentacion/')
+            for d in self.documents:
+                if not d.get('juegos') and d['categoria'] in ('preservacion','guias'):
+                    self.assertIn('../'+d['url'], html)
+
     def test_independent_output_images(self):
         games=web.load_json(ROOT/'juegos.json')
         with tempfile.TemporaryDirectory() as tmp:

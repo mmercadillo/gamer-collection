@@ -92,7 +92,7 @@ Mantener ficha como nodo y documentacion.json como fuente de relaciones. Reutili
 | F19.6 Pilotos | Un juego DOS, uno Win31 y uno Win95; reutilizar casos anteriores cuando haya evidencias; verificar traslado, arranque, guardados y restauración; registrar límites |
 | F19.7 Integración y cierre | Integrar estándares y guías, validar generación, navegación, SEO y sitemap; aceptación, ZIP completo y backlog; despliegue separado |
 
-F19.1 y F19.2 aceptadas; F19.3 aceptada provisionalmente; F19.4 descartada; F19.5 aceptada. F19.6 en curso; F19.7 pendiente. No certificar activos no inspeccionados ni modificar registros retrospectivamente.
+F19.1 y F19.2 aceptadas; F19.3 aceptada provisionalmente; F19.4 descartada; F19.5 aceptada. F19.6 en curso; F19.7 reorganización implementada, pendiente de aceptación final de F19.7.4. No certificar activos no inspeccionados ni modificar registros retrospectivamente.
 
 ## Decisión aprobada: simplicidad operativa
 
@@ -120,3 +120,7 @@ PCGA-DOS MASTER 1.0.0 formalizado, restaurado y custodiado según confirmaciones
 ## Seguimiento F19.6 — 03/12/2026
 
 PCGA-WIN31 MASTER 1.0.0 formalizado, restaurado y custodiado según confirmaciones del operador. Ver `entornos_base/PCGA-WIN31-MASTER-1.0.0.md`. Las tres bases iniciales quedan formalizadas. F19.6 continúa abierta: no se acredita por ello la custodia de portables de juego ni el piloto Win95.
+
+## F19.7 — Reorganización de la biblioteca documental (03/12/2026)
+
+La portada se organiza en Videojuegos, Entornos de ejecución y Preservación y metodología. Se conservan las categorías internas, los índices, las URL, el buscador y las relaciones de `documentacion.json`. F19.7.1: portada validada; F19.7.2: índice por edición validado; F19.7.3: índices por plataforma y metodología validados por el operador; F19.7.4: validación técnica completada, pendiente de aceptación final del operador. F19.6 continúa abierta; no se certifican pilotos pendientes. Tras cada entrega se espera la validación del operador y la actualización de `pcgamearchive.zip` antes de iniciar la siguiente.

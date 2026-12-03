@@ -414,6 +414,9 @@ DOCUMENTATION_CATEGORIES = {
 DOCUMENTATION_PAGE_SIZE = 24
 DOCUMENTATION_AREA_ROUTES = {key: f"documentacion/{'entornos' if key == 'laboratorio' else key}/" for key in DOCUMENTATION_CATEGORIES}
 DOCUMENTATION_SEARCH_ROUTE = "documentacion/buscar/"
+DOCUMENTATION_GAMES_ROUTE = "documentacion/videojuegos/"
+DOCUMENTATION_EXECUTION_ROUTE = "documentacion/ejecucion/"
+DOCUMENTATION_METHOD_ROUTE = "documentacion/metodologia/"
 DOCUMENTATION_FACETS = {"tecnologias", "formatos_imagen", "herramientas", "estado", "temas"}
 
 
@@ -467,7 +470,7 @@ def load_documentation(path: Path) -> list[dict[str, Any]]:
             raise ValueError(
                 f"La URL documental de {doc_id!r} debe ser canónica, relativa y terminar en '/': {url!r}."
             )
-        if url in {"documentacion/", DOCUMENTATION_SEARCH_ROUTE, *DOCUMENTATION_AREA_ROUTES.values()} or any(url.startswith(route + "pagina/") for route in DOCUMENTATION_AREA_ROUTES.values()) or url.startswith(DOCUMENTATION_SEARCH_ROUTE) or url in urls:
+        if url in {"documentacion/", DOCUMENTATION_SEARCH_ROUTE, DOCUMENTATION_GAMES_ROUTE, DOCUMENTATION_EXECUTION_ROUTE, DOCUMENTATION_METHOD_ROUTE, *DOCUMENTATION_AREA_ROUTES.values()} or any(url.startswith(route + "pagina/") for route in DOCUMENTATION_AREA_ROUTES.values()) or url.startswith(DOCUMENTATION_SEARCH_ROUTE) or url in urls:
             raise ValueError(f"URL documental duplicada o reservada: {url!r}.")
         related_games = item.get("juegos", []) or []
         if not isinstance(related_games, list) or any(not isinstance(v, str) or not v.strip() for v in related_games):
@@ -2276,20 +2279,135 @@ def documentation_category_links(documents: list[dict[str, Any]], prefix: str, a
 def generate_documentation_hub(documents: list[dict[str, Any]], out: Path, base_url: str) -> None:
     route = "documentacion/"
     prefix = rel_prefix_for(route + "index.html")
+    # Las áreas de portada son una vista editorial; las categorías, rutas y
+    # relaciones del índice siguen siendo la fuente de verdad.
+    game_docs = [d for d in documents if d.get("juegos")]
+    environment_docs = [d for d in documents if not d.get("juegos") and d["categoria"] == "tecnica"]
+    method_docs = [d for d in documents if not d.get("juegos") and d["categoria"] != "tecnica"]
+    areas = (
+        ("videojuegos", "Videojuegos", "Preservación, instalación y ejecución de las ediciones físicas del archivo.", game_docs),
+        ("ejecucion", "Entornos de ejecución", "Prepara sistemas clásicos, emuladores, controladores y componentes para volver a jugar.", environment_docs),
+        ("metodologia", "Preservación y metodología", "Conoce los estándares, procedimientos de digitalización y el laboratorio de PC Game Archive.", method_docs),
+    )
     counts = Counter(d["categoria"] for d in documents)
-    cards = "".join(f'<article class="documentation-card" id="area-{key}"><p class="eyebrow">{counts[key]} {"documento" if counts[key] == 1 else "documentos"}</p>'
-                    f'<h2><a href="{prefix}{DOCUMENTATION_AREA_ROUTES[key]}">{h(cfg["label"])}</a></h2><p>{h(cfg["description"])}</p>'
-                    f'<a class="text-link-strong" href="{prefix}{DOCUMENTATION_AREA_ROUTES[key]}">Explorar sección →</a></article>'
-                    for key, cfg in DOCUMENTATION_CATEGORIES.items() if counts[key])
+    used_anchors = set()
+    cards = []
+    for key, label, description, items in areas:
+        if not items:
+            continue
+        links = []
+        if key == "videojuegos":
+            links.append(f'<li><a href="{prefix}{DOCUMENTATION_GAMES_ROUTE}">Consultar videojuegos documentados</a></li>')
+        elif key == "ejecucion":
+            links.append(f'<li><a href="{prefix}{DOCUMENTATION_EXECUTION_ROUTE}">Consultar entornos por plataforma</a></li>')
+        elif key == "metodologia":
+            links.append(f'<li><a href="{prefix}{DOCUMENTATION_METHOD_ROUTE}">Consultar estándares y procedimientos</a></li>')
+        area_counts = Counter(d["categoria"] for d in items)
+        for category, cfg in DOCUMENTATION_CATEGORIES.items():
+            if not area_counts[category]:
+                continue
+            # En metodología, los documentos generales de categorías mixtas
+            # enlazan directamente con su artículo, no con los casos de juego.
+            if key == "metodologia" and area_counts[category] != counts[category]:
+                for d in sorted((d for d in items if d["categoria"] == category), key=lambda d: d["titulo"].casefold()):
+                    links.append(f'<li><a href="{prefix}{h(d["url"])}">{h(d["titulo"])}</a></li>')
+            else:
+                anchor = f' id="area-{category}"' if category not in used_anchors else ""
+                used_anchors.add(category)
+                links.append(f'<li{anchor}><a href="{prefix}{DOCUMENTATION_AREA_ROUTES[category]}">{h(cfg["label"])}</a></li>')
+        cards.append(f'<article class="documentation-card" id="area-{key}"><p class="eyebrow">{len(items)} {"documento" if len(items) == 1 else "documentos"}</p>'
+                     f'<h3>{h(label)}</h3><p>{h(description)}</p><ul class="doc-hub-links">{"".join(links)}</ul></article>')
+    cards_html = "".join(cards)
     recent = sorted(documents, key=lambda d: (d["fecha"], d["titulo"].casefold(), d["id"]), reverse=True)[:5]
-    desc = "Biblioteca documental de PC Game Archive: preservación digital, guías de ejecución, procedimientos técnicos y entornos de referencia."
+    desc = "Conservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos."
     body = f'''<main><section class="wrap page-head"><nav class="breadcrumbs" aria-label="Migas de pan"><a href="{home_href(prefix)}">Inicio</a> / Documentación</nav>
-    <p class="eyebrow">Conocimiento reproducible del archivo</p><h1>Biblioteca documental</h1><p class="lead">{h(desc)}</p><p class="count">{len(documents)} documentos publicados · {len([v for v in counts.values() if v])} áreas documentales</p>{documentation_search_form(prefix)}</section>
-    <section class="wrap documentation-section"><h2>Áreas documentales</h2><div class="documentation-grid">{cards}</div></section>
+    <p class="eyebrow">Conocimiento reproducible del archivo</p><h1>Biblioteca documental</h1><p class="lead">{h(desc)}</p><p class="count">{len(documents)} documentos publicados · {len(cards)} áreas documentales</p>{documentation_search_form(prefix)}</section>
+    <section class="wrap documentation-section"><h2>Áreas documentales</h2><div class="documentation-grid doc-hub-grid">{cards_html}</div></section>
     <section class="wrap documentation-section"><h2>Últimas publicaciones</h2><div class="documentation-list doc-compact-list">{"".join(documentation_entry(d, prefix) for d in recent)}</div></section></main>'''
     target = out / route / "index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(layout("Biblioteca documental · PC Game Archive", desc, abs_url(base_url, route), route, body, prefix=prefix, subtitle="Preservación, compatibilidad y documentación técnica", jsonld=[{"@context":"https://schema.org", "@type":"CollectionPage", "name":"Biblioteca documental", "description":desc, "url":abs_url(base_url, route)}, documentation_breadcrumb_jsonld(base_url)]).replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/documentacion.css" />\n</head>', 1), encoding="utf-8")
+
+
+def generate_documentation_games(documents: list[dict[str, Any]], games: list[dict[str, Any]], out: Path, base_url: str) -> None:
+    """Índice por edición física; las relaciones explícitas son la única fuente."""
+    route = DOCUMENTATION_GAMES_ROUTE
+    prefix = rel_prefix_for(route + "index.html")
+    index = build_documentation_game_index(documents)
+    lookup = {g["url"]: g for g in games if g.get("url")}
+    related_games = sorted((lookup[u] for u in index if u in lookup), key=lambda g: (text(g.get("titulo")).casefold(), g["url"]))
+    cards = []
+    for game in related_games:
+        url = game["url"]
+        title = text(game.get("titulo"))
+        img = resolved_primary_image(game)
+        details = " · ".join(filter(None, (text(game.get("formato"), ""), text(game.get("mercado"), ""), text(game.get("idioma"), ""))))
+        items = index[url]
+        links = []
+        for category, cfg in DOCUMENTATION_CATEGORIES.items():
+            group = [d for d in items if d["categoria"] == category]
+            if not group:
+                continue
+            docs = "".join(f'<li><a href="{prefix}{h(d["url"])}">{h(d["titulo"])}</a></li>' for d in group)
+            links.append(f'<h3>{h(cfg["label"])}</h3><ul>{docs}</ul>')
+        cards.append(f'''<article class="doc-game-edition" data-edition="{h(url)}">
+<a class="doc-game-photo" href="{h(game_href(game, prefix))}"><img src="{h(img)}" alt="{h(edition_image_label(game, kind="cover"))}" width="420" height="315" loading="lazy" decoding="async" {image_fallback_attributes(game, img)}></a>
+<div class="doc-game-content"><h2><a href="{h(game_href(game, prefix))}">{h(title)}</a></h2><p class="count">{h(details)} · Ficha #{h(str(game.get("num") or ""))}</p>{"".join(links)}<a class="text-link-strong" href="{h(game_href(game, prefix))}">Consultar ficha del videojuego →</a></div></article>''')
+    desc = "Consulta la preservación digital y las guías de ejecución de cada edición física documentada en PC Game Archive."
+    document_count = sum(bool(d.get("juegos")) for d in documents)
+    body = f'''<main><section class="wrap page-head"><nav class="breadcrumbs" aria-label="Migas de pan"><a href="{home_href(prefix)}">Inicio</a> / <a href="{prefix}documentacion/">Documentación</a> / Videojuegos</nav><h1>Videojuegos documentados</h1><p class="lead">{h(desc)}</p><p class="count">{len(cards)} ediciones físicas · {document_count} documentos</p>{documentation_search_form(prefix)}</section>
+<section class="wrap documentation-section"><div class="doc-game-list">{"".join(cards) or "<p>No hay ediciones documentadas.</p>"}</div></section></main>'''
+    crumbs = documentation_breadcrumb_jsonld(base_url)
+    crumbs["itemListElement"].append({"@type":"ListItem", "position":3, "name":"Videojuegos", "item":abs_url(base_url, route)})
+    html = layout("Videojuegos documentados · PC Game Archive", desc, abs_url(base_url, route), "documentacion/", body, prefix=prefix, subtitle="Biblioteca documental", jsonld=[{"@context":"https://schema.org", "@type":"CollectionPage", "name":"Videojuegos documentados", "url":abs_url(base_url, route), "description":desc}, crumbs])
+    target = out / route / "index.html"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(html.replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/documentacion.css" />\n</head>', 1), encoding="utf-8")
+
+
+def documentation_transversal_groups(documents: list[dict[str, Any]]) -> tuple[dict, dict]:
+    """Agrupación editorial sin duplicar registros ni inferir soporte de un juego."""
+    execution = {}
+    method = {"Estándares": [], "Procedimientos y otros documentos": [], "Infraestructura": []}
+    for d in documents:
+        if d.get("juegos"):
+            continue
+        if d["categoria"] == "tecnica":
+            technologies = d.get("facetas", {}).get("tecnologias", [])
+            platforms = sorted({t for t in technologies if re.fullmatch(r"(?:MS-DOS|Windows [0-9][A-Za-z0-9. ]*|Windows XP|Windows Vista|ScummVM)", t, re.IGNORECASE)}, key=str.casefold)
+            # Una guía multiplataforma aparece una sola vez en el grupo común.
+            label = platforms[0] if len(platforms) == 1 else "Otros entornos y herramientas"
+            execution.setdefault(label, []).append(d)
+        else:
+            group = "Infraestructura" if d["categoria"] == "laboratorio" else "Estándares" if d["id"].startswith("estandar-") else "Procedimientos y otros documentos"
+            method[group].append(d)
+    def platform_order(label):
+        if label == "MS-DOS": return (0, 0, label)
+        m = re.match(r"Windows (\d+)", label)
+        if m: return (1, int(m.group(1)), label)
+        return (2, 0, label)
+    return dict(sorted(execution.items(), key=lambda item: platform_order(item[0]))), {k:v for k,v in method.items() if v}
+
+
+def generate_documentation_transversal(documents: list[dict[str, Any]], out: Path, base_url: str) -> None:
+    execution, method = documentation_transversal_groups(documents)
+    for route, title, desc, groups in (
+        (DOCUMENTATION_EXECUTION_ROUTE, "Entornos de ejecución", "Guías para preparar sistemas clásicos, emuladores y componentes. Consulta los procedimientos publicados por plataforma.", execution),
+        (DOCUMENTATION_METHOD_ROUTE, "Preservación y metodología", "Estándares, procedimientos e infraestructura utilizados para conservar y documentar videojuegos físicos de PC.", method),
+    ):
+        prefix = rel_prefix_for(route + "index.html")
+        sections = []
+        for label, items in groups.items():
+            entries = "".join(documentation_entry(d, prefix) for d in sorted(items, key=lambda d: (bool(d.get("referencias_documentales")), d["titulo"].casefold(), d["id"])))
+            sections.append(f'<section class="wrap documentation-section doc-transversal-group"><h2>{h(label)}</h2><p class="count">{len(items)} {"documento" if len(items)==1 else "documentos"}</p><div class="documentation-list doc-compact-list">{entries}</div></section>')
+        count = sum(map(len, groups.values()))
+        body = f'''<main><section class="wrap page-head"><nav class="breadcrumbs" aria-label="Migas de pan"><a href="{home_href(prefix)}">Inicio</a> / <a href="{prefix}documentacion/">Documentación</a> / {h(title)}</nav><h1>{h(title)}</h1><p class="lead">{h(desc)}</p><p class="count">{count} documentos</p>{documentation_search_form(prefix)}</section>{"".join(sections) or '<section class="wrap documentation-section"><p>No hay documentos publicados en esta área.</p></section>'}</main>'''
+        crumbs = documentation_breadcrumb_jsonld(base_url)
+        crumbs["itemListElement"].append({"@type":"ListItem", "position":3, "name":title, "item":abs_url(base_url, route)})
+        html = layout(f"{title} · PC Game Archive", desc, abs_url(base_url, route), "documentacion/", body, prefix=prefix, subtitle="Biblioteca documental", jsonld=[{"@context":"https://schema.org", "@type":"CollectionPage", "name":title, "url":abs_url(base_url, route), "description":desc}, crumbs])
+        target = out / route / "index.html"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(html.replace("</head>", f'<link rel="stylesheet" href="{prefix}assets/css/documentacion.css" />\n</head>', 1), encoding="utf-8")
 
 
 def documentation_static_pagination(key: str, page: int, total: int, prefix: str) -> str:
@@ -3726,6 +3844,13 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
 def generate_sitemap(games: list[dict[str, Any]], documents: list[dict[str, Any]], news: list[dict[str, Any]], out: Path, base_url: str, gallery_index: dict[str, list[str]] | None = None) -> None:
     urls = ["", "series.html", "contacto.html", "proyecto/", "vender-videojuegos-pc-antiguos/", "apoyar/", "novedades/", "documentacion/", "videos/"] + [p["filename"] for p in SEO_LANDING_PAGES]
     urls.extend(documentation_area_routes(documents))
+    if any(d.get("juegos") for d in documents):
+        urls.append(DOCUMENTATION_GAMES_ROUTE)
+    execution, method = documentation_transversal_groups(documents)
+    if execution:
+        urls.append(DOCUMENTATION_EXECUTION_ROUTE)
+    if method:
+        urls.append(DOCUMENTATION_METHOD_ROUTE)
     urls.extend(document["url"] for document in documents)
     urls.extend(item["url"] for item in news if item["contenido"])
     incorporation_count = len(dated_incorporations(games))
@@ -4018,6 +4143,8 @@ def main() -> int:
     generate_news_articles(news, out, project_root, args.base_url)
     generate_documentation_hub(documents, out, args.base_url)
     generate_documentation_library(documents, games, out, args.base_url)
+    generate_documentation_games(documents, games, out, args.base_url)
+    generate_documentation_transversal(documents, out, args.base_url)
     generate_videos(games, out, args.base_url, gallery_index)
     generate_documentation_pages(documents, games, out, project_root, args.base_url)
     generate_incorporations(games, out, args.base_url)
