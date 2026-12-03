@@ -1,5 +1,37 @@
 [
   {
+    "id": "tecnica-windows-98-se-dosbox-x-portable",
+    "titulo": "Windows 98 SE en ordenadores actuales: guía completa con DOSBox-X portable",
+    "categoria": "tecnica",
+    "fecha": "2026-12-03",
+    "descripcion": "Construye Windows 98 SE con DOSBox-X, DirectX 9.0c, S3, Sound Blaster 16 y 3dfx Voodoo. Configura el arranque portable, verifica la integridad y conserva un máster restaurable.",
+    "url": "documentacion/tecnica/windows-98-se-dosbox-x-portable/",
+    "contenido": "documentacion/fuentes/tecnica-windows-98-se-dosbox-x-portable.md",
+    "actualizado": "2026-12-03",
+    "referencias_documentales": [
+      "tecnica-windows-95-dosbox-x-portable"
+    ],
+    "facetas": {
+      "temas": [
+        "Emulación",
+        "Multimedia",
+        "Compatibilidad",
+        "Portabilidad",
+        "Preservación"
+      ],
+      "tecnologias": [
+        "DOSBox-X",
+        "Windows 98",
+        "DirectX",
+        "3dfx Voodoo"
+      ],
+      "herramientas": [
+        "DOSBox-X",
+        "WinRAR"
+      ]
+    }
+  },
+  {
     "id": "tecnica-windows-95-dosbox-x-portable",
     "titulo": "Windows 95 en ordenadores actuales: guía completa con DOSBox-X portable",
     "categoria": "tecnica",

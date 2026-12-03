@@ -93,6 +93,37 @@
         "Validar juegos concretos y otros anfitriones",
         "Glide, OpenGL, DirectInput, geometrías y expulsión de disquetes, CD-DA desde unidad vacía"
       ]
+    },
+    {
+      "id": "PCGA-WIN98SE",
+      "version": "1.0.0",
+      "estado": "master_verificado_documentalmente",
+      "runtime": "DOSBox-X 2026.10.01 MinGW SDL2 x64 portable",
+      "plataforma": "Windows 98 Segunda edición ES 4.10.2222 A",
+      "evidencias": [
+        "entornos_base/PCGA-WIN98SE-MASTER-1.0.0.md",
+        "documentacion/fuentes/tecnica-windows-98-se-dosbox-x-portable.md"
+      ],
+      "master": {
+        "id": "PCGA-WIN98SE-MASTER",
+        "archivo": "PCGA_WIN98SE_MASTER_v1.0.0.rar",
+        "sha256": "50BF3C9F594427C72068827122A147B4AC040AB74B478817A1FFCE91FFE7417E",
+        "fecha": "2026-12-03",
+        "archivos": 189,
+        "bytes_paquete": 838885319,
+        "manifiesto": "MANIFEST-SHA256.csv",
+        "bytes_manifiesto": 20881,
+        "sha256_externo": "PCGA_WIN98SE_MASTER_v1.0.0.rar.sha256",
+        "restauracion": "extracción y cotejo de manifiesto confirmados por operador; arranque de la copia extraída no confirmado expresamente",
+        "traslado": "mismo anfitrión, ambos lanzadores",
+        "custodia": "SHA-256 del RAR en servidor confirmado por operador"
+      },
+      "pendientes": [
+        "Glide, OpenGL y CD-DA con juegos concretos",
+        "Validación en otro anfitrión y rendimiento",
+        "Arranque específico de la copia extraída del RAR",
+        "Copia de seguridad independiente no acreditada"
+      ]
     }
   ]
 }

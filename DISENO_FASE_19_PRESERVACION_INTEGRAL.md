@@ -123,4 +123,8 @@ PCGA-WIN31 MASTER 1.0.0 formalizado, restaurado y custodiado según confirmacion
 
 ## F19.7 — Reorganización de la biblioteca documental (03/12/2026)
 
-La portada se organiza en Videojuegos, Entornos de ejecución y Preservación y metodología. Se conservan las categorías internas, los índices, las URL, el buscador y las relaciones de `documentacion.json`. F19.7.1: portada validada; F19.7.2: índice por edición validado; F19.7.3: índices por plataforma y metodología validados por el operador; F19.7.4: validación técnica completada, pendiente de aceptación final del operador. F19.6 continúa abierta; no se certifican pilotos pendientes. Tras cada entrega se espera la validación del operador y la actualización de `pcgamearchive.zip` antes de iniciar la siguiente.
+La portada se organiza en Videojuegos, Entornos de ejecución y Preservación y metodología. Se conservan las categorías internas, los índices, las URL, el buscador y las relaciones de `documentacion.json`. F19.7.1: portada validada; F19.7.2: índice por edición validado; F19.7.3: índices por plataforma y metodología validados por el operador; F19.7.4: validación técnica y aceptación final del operador completadas; F19.7 cerrada. F19.6 continúa abierta; no se certifican pilotos pendientes. Tras cada entrega se espera la validación del operador y la actualización de `pcgamearchive.zip` antes de iniciar la siguiente.
+
+## Ampliación de bases — 03/12/2026
+
+PCGA-WIN98SE MASTER 1.0.0 formalizado; ver `entornos_base/PCGA-WIN98SE-MASTER-1.0.0.md`. Cuatro bases disponibles; siguiente objetivo PCGA-WINXP, pendiente de selección de tecnología y pruebas. F19.6 permanece abierta para videojuegos reales.

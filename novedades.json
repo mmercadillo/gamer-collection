@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-03",
+    "titulo": "Windows 98 SE vuelve a la vida: nuestro cuarto entorno base",
+    "descripcion": "Publicamos la guía de PCGA-WIN98SE: Windows 98 Segunda edición con DOSBox-X, DirectX 9.0c, Sound Blaster 16 y 3dfx Voodoo. Documentamos la instalación, las pruebas gráficas y sonoras, el arranque portable y la conservación del máster con SHA-256.",
+    "url": "documentacion/tecnica/windows-98-se-dosbox-x-portable/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-11-29",
     "titulo": "Windows 95 vuelve a la vida: guía completa de nuestro entorno portable",
     "descripcion": "Publicamos la guía de construcción de PCGA-WIN95: Windows 95 OSR 2.5 con DOSBox-X, aceleración 3dfx Voodoo, Sound Blaster 16, DirectX y montaje en caliente de CD-ROM ISO y BIN/CUE. Documentamos también la protección de disquetes, la fidelidad visual 4:3 y la conservación verificable de la imagen maestra.",
