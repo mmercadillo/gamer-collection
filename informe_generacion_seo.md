@@ -1,23 +1,23 @@
 # Informe de generación SEO
 
-- Fecha: 2026-12-04T11:05:53
+- Fecha: 2026-12-05T10:09:26
 - Juegos en catálogo: 1630
 - Incorporaciones con fecha documentada: 81
-- URLs duplicadas detectadas: 3
+- URLs duplicadas detectadas: 4
 - URLs inválidas omitidas: 0
 - Desarrolladores con página/landing indexable: 166
 - Distribuidores con página/landing indexable: 114
-- Géneros con página/landing indexable: 176
+- Géneros con página/landing indexable: 177
 - Plataformas con página/landing indexable: 13
 - Formatos con página/landing indexable: 3
-- Años documentados: 129 fichas (7.9%); entidades indexables: 0
-- Mercados documentados: 402 fichas (24.7%); entidades indexables: 8
-- Idiomas documentados: 315 fichas (19.3%); entidades indexables: 8
-- Soportes documentados: 404 fichas (24.8%); entidades indexables: 5
-- Tipos de edición documentados: 243 fichas (14.9%); entidades indexables: 9
+- Años documentados: 131 fichas (8.0%); entidades indexables: 0
+- Mercados documentados: 406 fichas (24.9%); entidades indexables: 9
+- Idiomas documentados: 319 fichas (19.6%); entidades indexables: 8
+- Soportes documentados: 408 fichas (25.0%); entidades indexables: 5
+- Tipos de edición documentados: 247 fichas (15.2%); entidades indexables: 9
 - Páginas estáticas del catálogo: 68
-- Fichas con imágenes documentales detectadas: 1626
-- Imágenes documentales incluidas en el sitemap: 2761
+- Fichas con imágenes documentales detectadas: 1625
+- Imágenes documentales incluidas en el sitemap: 2762
 
 ## Observaciones
 
@@ -52,5 +52,6 @@
 ## URLs duplicadas
 
 - `juegos/the-rise-and-rule-of-ancient-empires-bigbox/`
+- `juegos/kings-quest-vi-bigbox/`
 - `juegos/terratopia-jewelcase/`
 - `juegos/megarace-jewelcase/`

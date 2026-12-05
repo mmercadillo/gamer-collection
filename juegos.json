@@ -24285,6 +24285,469 @@
     "video_intro_duracion": ""
   },
   {
+    "num": "000273",
+    "ig": "https://www.instagram.com/p/Dgj4gqkiBOE",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "King's Quest IV: The Perils of Rosella",
+    "url": "juegos/kings-quest-iv-bigbox/",
+    "plataforma": [
+      "MsDos"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Aventura gráfica",
+      "Aventura de fantasía",
+      "Aventura con parser de texto",
+      "Puzzle",
+      "Exploración"
+    ],
+    "desarrollador": [
+      "Sierra On-Line"
+    ],
+    "distribuidor": [
+      "Sierra On-Line"
+    ],
+    "ean": [],
+    "descripcion": "King's Quest IV: The Perils of Rosella es la cuarta entrega de la histórica saga de aventuras gráficas creada por Roberta Williams para Sierra On-Line. Publicado originalmente en 1988, constituye uno de los títulos más importantes de la evolución técnica y narrativa de las aventuras para compatibles IBM PC. La historia comienza cuando el rey Graham sufre un grave ataque cardíaco y su hija Rosella debe viajar al reino fantástico de Tamir para encontrar una fruta mágica capaz de salvarle la vida. Durante su aventura, Rosella también deberá ayudar al hada Genesta a recuperar un talismán robado por la malvada Lolotte, explorando un mundo inspirado en cuentos tradicionales, mitología y folclore fantástico. La cuarta entrega introdujo una protagonista femenina en la serie principal y desarrolló una estructura de exploración con acontecimientos dependientes del ciclo de día y noche, personajes con diferentes motivaciones, peligros mortales y numerosos enigmas interrelacionados. Desde el punto de vista tecnológico, King's Quest IV representa un hito por estrenar el motor Sierra Creative Interpreter (SCI), sucesor del Adventure Game Interpreter (AGI). SCI permitió escenarios gráficos EGA de 320 × 200 píxeles y 16 colores, una animación más elaborada, nuevas posibilidades de interacción y compatibilidad con dispositivos musicales avanzados como Roland MT-32, AdLib y otros sintetizadores. La composición musical, realizada por William Goldstein, aportó una dimensión cinematográfica especialmente destacada para un videojuego de 1988. El sistema de interacción todavía utilizaba instrucciones escritas mediante un parser de texto, combinado con movimiento del personaje mediante teclado o ratón, antes de la adopción de interfaces completamente point and click por Sierra. Esta edición norteamericana en caja grande de cartón para MS-DOS conserva un especial interés documental por incluir simultáneamente los soportes originales de 3,5 y 5,25 pulgadas, una práctica comercial característica del periodo de transición entre ambos formatos. Los disquetes de 3,5 pulgadas muestran la versión 1.006.004, correspondiente a una revisión del intérprete SCI publicada en agosto de 1989. La edición también conserva el libro de pistas de Sierra y su visor rojo para revelar las soluciones impresas mediante un sistema de ocultación visual. El embalaje incorpora referencias promocionales a las ventas de la serie y a la importancia de Roberta Williams como creadora de aventuras gráficas. King's Quest IV ocupa un lugar fundamental en la historia del videojuego por su contribución a la consolidación de la aventura narrativa, su evolución tecnológica, su diseño audiovisual y la transición de Sierra hacia producciones de mayor complejidad gráfica y musical.",
+    "incluye": [
+      "Caja grande de cartón Big Box",
+      "8 disquetes de 5,25 pulgadas",
+      "4 disquetes de 3,5 pulgadas",
+      "Fundas protectoras originales Sierra para disquetes",
+      "Libro de pistas King's Quest IV Hint Book",
+      "Visor rojo Adventure Window para revelar pistas",
+      "Tarjeta de referencia para aventuras animadas 3-D de Sierra",
+      "Hoja de instrucciones para realizar copias de seguridad de los disquetes",
+      "Tarjeta de registro de garantía Sierra",
+      "Sobre de registro de garantía Sierra",
+      "Carta informativa de Sierra",
+      "Documentación técnica adicional",
+      "Folleto publicitario de Sierra Stereo Entertainment Software",
+      "Publicidad del libro The Official Book of King's Quest",
+      "Material promocional de Sierra"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "King's Quest",
+      "King's Quest IV",
+      "The Perils of Rosella",
+      "Rosella",
+      "Rey Graham",
+      "Tamir",
+      "Genesta",
+      "Lolotte",
+      "Roberta Williams",
+      "Ken Williams",
+      "Sierra On-Line",
+      "Sierra",
+      "William Goldstein",
+      "Sierra Creative Interpreter",
+      "SCI",
+      "SCI0",
+      "motor SCI",
+      "SCI versión 1.006.004",
+      "aventuras clásicas de Sierra",
+      "parser de texto",
+      "introducción animada",
+      "ciclo día y noche",
+      "fantasía medieval",
+      "cuentos de hadas",
+      "música MIDI",
+      "Roland MT-32",
+      "AdLib",
+      "EGA",
+      "CGA",
+      "Tandy",
+      "IBM PC",
+      "MS-DOS",
+      "disquetes de 3,5 pulgadas",
+      "disquetes de 5,25 pulgadas",
+      "doble formato de disquetes",
+      "libro de pistas",
+      "Hint Book",
+      "Adventure Window",
+      "protección mediante manual",
+      "edición norteamericana",
+      "juego en inglés",
+      "Big Box PC",
+      "caja de cartón",
+      "aventura gráfica de 1988",
+      "PC clásico",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "historia de las aventuras gráficas"
+    ],
+    "anio": "",
+    "mercado": [
+      "Estados Unidos"
+    ],
+    "idioma": [
+      "Inglés"
+    ],
+    "soporte": [
+      "Disquete 3,5\"",
+      "Disquete 5,25\""
+    ],
+    "tipo_edicion": [
+      "Reedición"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000274",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "King's Quest V: Absence Makes the Heart Go Yonder!",
+    "url": "juegos/kings-quest-v-bigbox/",
+    "plataforma": [
+      "MsDos"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Aventura gráfica",
+      "Point and click",
+      "Fantasía",
+      "Aventura",
+      "Puzzle"
+    ],
+    "desarrollador": [
+      "Sierra On-Line"
+    ],
+    "distribuidor": [
+      "Sierra On-Line"
+    ],
+    "ean": [
+      "0020626843065"
+    ],
+    "descripcion": "King's Quest V: Absence Makes the Heart Go Yonder! es la quinta entrega de la histórica saga de aventuras gráficas creada por Roberta Williams para Sierra On-Line. Publicado originalmente en noviembre de 1990, representa uno de los momentos decisivos en la evolución tecnológica y comercial de las aventuras gráficas para ordenadores personales. La historia comienza cuando el rey Graham descubre que su castillo de Daventry y toda su familia han desaparecido misteriosamente. Guiado por Cedric, un búho parlante que lo acompaña durante su viaje, Graham deberá atravesar tierras fantásticas, resolver enigmas y enfrentarse al poderoso hechicero Mordack para recuperar a sus seres queridos. El juego abandona la interfaz tradicional de comandos escritos utilizada en las entregas anteriores y adopta un sistema de interacción gráfica mediante iconos y ratón, facilitando la exploración de escenarios y la manipulación de objetos. Fue una de las primeras grandes producciones de Sierra en utilizar la evolución SCI1 de su motor Sierra Creative Interpreter, con gráficos VGA de 320 × 200 píxeles y 256 colores, escenarios ilustrados de gran detalle y animaciones que reforzaban su presentación de cuento interactivo. También destacó por su banda sonora y por la posibilidad de utilizar dispositivos de sonido como AdLib, Sound Blaster y Roland MT-32. Esta edición norteamericana en caja grande corresponde a la versión original de 256 colores para IBM PC y compatibles MS-DOS, distribuida en disquetes de alta densidad de 3,5 pulgadas. La documentación y las etiquetas identifican expresamente la variante de 256 colores, diferenciándola de la edición contemporánea de 16 colores y de la posterior versión en CD-ROM con voces digitalizadas. El ejemplar conserva el característico libro ilustrado con apariencia de volumen antiguo, los soportes magnéticos originales y documentación de Sierra relacionada con el registro y la garantía del producto. La versión en disquetes incorpora un sistema de protección anticopia basado en información de la documentación impresa, necesaria para resolver determinadas situaciones de la aventura. King's Quest V es una obra fundamental en la historia de Sierra y de la aventura gráfica estadounidense, tanto por su popularización del control mediante ratón como por su ambiciosa presentación audiovisual. Su edición original en soporte magnético constituye un testimonio especialmente relevante de la transición desde las aventuras gráficas basadas en comandos hacia las grandes producciones point and click de principios de los años noventa.",
+    "incluye": [
+      "Caja exterior de cartón Big Box",
+      "Libro ilustrado con apariencia de volumen antiguo",
+      "10 disquetes de 3,5 pulgadas de la versión de 256 colores",
+      "Disquete adicional Dual Drive Startup",
+      "Fundas individuales de papel para disquetes con logotipo de Sierra",
+      "Documentación impresa de Sierra On-Line",
+      "Tarjeta de registro y garantía",
+      "Formulario de solicitud de actualización a la versión de 256 colores"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "King's Quest",
+      "King's Quest V",
+      "Absence Makes the Heart Go Yonder",
+      "Roberta Williams",
+      "Sierra On-Line",
+      "Sierra Creative Interpreter",
+      "SCI1",
+      "Rey Graham",
+      "King Graham",
+      "Cedric",
+      "Daventry",
+      "Mordack",
+      "aventura gráfica clásica",
+      "cuento interactivo",
+      "fantasía medieval",
+      "aventura de Sierra",
+      "interfaz de iconos",
+      "control mediante ratón",
+      "VGA",
+      "256 colores",
+      "320x200",
+      "AdLib",
+      "Sound Blaster",
+      "Roland MT-32",
+      "MS-DOS",
+      "IBM PC compatibles",
+      "disquetes de 3,5 pulgadas",
+      "disquetes de alta densidad",
+      "versión original en disquetes",
+      "versión de 256 colores",
+      "protección anticopia mediante documentación",
+      "edición norteamericana",
+      "edición en inglés",
+      "lanzamiento original",
+      "Sierra clásica",
+      "aventuras de los años 90",
+      "1990",
+      "Big Box PC",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "preservación de disquetes",
+      "software histórico",
+      "DOSBox"
+    ],
+    "anio": "1990",
+    "mercado": [
+      "Estados Unidos",
+      "Canadá",
+      "Norteamérica"
+    ],
+    "idioma": [
+      "Inglés"
+    ],
+    "soporte": [
+      "Disquete 3,5\""
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000275",
+    "ig": "",
+    "video_intro": false,
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "King’s Quest VI: Heir Today, Gone Tomorrow",
+    "url": "juegos/kings-quest-vi-bigbox/",
+    "plataforma": [
+      "MsDos"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Aventura gráfica",
+      "Point and click",
+      "Fantasía",
+      "Aventura narrativa",
+      "Puzzle"
+    ],
+    "desarrollador": [
+      "Sierra On-Line"
+    ],
+    "distribuidor": [
+      "Sierra On-Line"
+    ],
+    "ean": [],
+    "descripcion": "King's Quest VI: Heir Today, Gone Tomorrow es la sexta entrega de la histórica saga de aventuras gráficas creada por Roberta Williams para Sierra On-Line. Publicado originalmente en 1992, fue diseñado por Roberta Williams y Jane Jensen, y está considerado uno de los títulos más destacados de la edad dorada de las aventuras gráficas para PC. La historia continúa los acontecimientos de King's Quest V y sigue al príncipe Alexander, hijo del rey Graham, en su viaje hacia las misteriosas Islas Verdes para reencontrarse con la princesa Cassima. Tras naufragar, Alexander descubre un archipiélago dividido por conflictos políticos, intrigas palaciegas y fuerzas sobrenaturales, dominado por las ambiciones del visir Abdul Alhazred. La aventura combina exploración, conversaciones, resolución de enigmas y elementos inspirados en cuentos populares, mitología y literatura fantástica. Una de sus características más innovadoras es su estructura parcialmente no lineal, que permite resolver determinados obstáculos mediante procedimientos alternativos y alcanzar diferentes desenlaces. El juego distingue especialmente entre una ruta más breve y otra más extensa, con desafíos adicionales que amplían significativamente la historia. Desarrollado con el motor Sierra Creative Interpreter, en su generación SCI1.1, utiliza gráficos VGA de 256 colores, escenarios ilustrados con gran detalle, animaciones de personajes y una interfaz gráfica basada en iconos que permite interactuar mediante el ratón. Su dirección artística incorporó técnicas de captura y digitalización de actores para determinadas animaciones, contribuyendo a una presentación especialmente elaborada para los estándares de 1992. La banda sonora, con más de dos horas de música original según la documentación comercial, reforzó su carácter cinematográfico y aprovechó las posibilidades de los sistemas de sonido para PC de la época. King's Quest VI también destaca por su transición posterior al formato CD-ROM, cuya edición ampliada incorporó actuaciones vocales y otros elementos multimedia. La edición física catalogada corresponde a la distribución norteamericana original en caja grande de cartón para MS-DOS, con gráficos VGA y EGA y nueve disquetes de alta densidad de 3,5 pulgadas. Su presentación conserva la identidad visual clásica de Sierra y el subtítulo Heir Today, Gone Tomorrow, un juego de palabras relacionado con la sucesión monárquica y el destino del protagonista. Esta versión en disquetes representa una etapa especialmente relevante de la evolución de las aventuras gráficas, inmediatamente anterior a la consolidación comercial del CD-ROM, cuando las grandes producciones narrativas exigían numerosas unidades de almacenamiento magnético. Su importancia documental reside tanto en la sofisticación narrativa y tecnológica alcanzada por Sierra como en la conservación de una distribución original basada en disquetes, con materiales impresos fundamentales para comprender la experiencia de instalación, juego y protección anticopia de principios de los años noventa.",
+    "incluye": [
+      "Caja de cartón Big Box",
+      "Caja interior de cartón",
+      "9 disquetes de 3,5 pulgadas HD",
+      "Manual y guía de instrucciones de King's Quest VI",
+      "Hoja de información y contactos de Sierra On-Line"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "King's Quest",
+      "King's Quest VI",
+      "Heir Today Gone Tomorrow",
+      "Sierra On-Line",
+      "Sierra",
+      "Roberta Williams",
+      "Jane Jensen",
+      "Príncipe Alexander",
+      "Princesa Cassima",
+      "Islas Verdes",
+      "Land of the Green Isles",
+      "Abdul Alhazred",
+      "Daventry",
+      "Sierra Creative Interpreter",
+      "SCI1.1",
+      "SCI Engine",
+      "VGA",
+      "EGA",
+      "256 colores",
+      "AdLib",
+      "Sound Blaster",
+      "Roland MT-32",
+      "MS-DOS",
+      "IBM PC compatibles",
+      "disquetes de 3,5 pulgadas",
+      "disquetes HD",
+      "nueve disquetes",
+      "edición norteamericana",
+      "edición original",
+      "versión en disquetes",
+      "aventuras Sierra",
+      "aventura gráfica clásica",
+      "cuentos de hadas",
+      "fantasía medieval",
+      "múltiples finales",
+      "narrativa no lineal",
+      "animación digitalizada",
+      "protección mediante documentación",
+      "juegos de 1992",
+      "años 90",
+      "Big Box PC",
+      "retro PC",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "preservación de disquetes",
+      "patrimonio del videojuego"
+    ],
+    "anio": "1992",
+    "mercado": [
+      "Estados Unidos",
+      "Norteamérica"
+    ],
+    "idioma": [
+      "Inglés"
+    ],
+    "soporte": [
+      "Disquete 3,5\""
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000276",
+    "ig": "",
+    "video_intro": false,
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "King’s Quest VI: Heir Today, Gone Tomorrow",
+    "url": "juegos/kings-quest-vi-bigbox/",
+    "plataforma": [
+      "MsDos"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Aventura gráfica",
+      "Point and click",
+      "Fantasía",
+      "Aventura narrativa",
+      "Puzzle"
+    ],
+    "desarrollador": [
+      "Sierra On-Line"
+    ],
+    "distribuidor": [
+      "Sierra On-Line",
+      "MCM Software"
+    ],
+    "ean": [],
+    "descripcion": "King's Quest VI: Heir Today, Gone Tomorrow es la sexta entrega de la histórica saga de aventuras gráficas King's Quest, desarrollada y publicada originalmente por Sierra On-Line en 1992. Creado bajo la dirección de Roberta Williams, con una destacada participación de Jane Jensen en el diseño y la escritura, el juego está considerado uno de los momentos culminantes de la serie y una de las aventuras más representativas de la edad dorada del género en PC. La historia sigue al príncipe Alexander, que emprende un viaje hacia las misteriosas Islas Verdes para reencontrarse con la princesa Cassima, a quien conoció durante los acontecimientos de King's Quest V. Tras naufragar, Alexander descubre un archipiélago formado por varias islas con culturas, criaturas y reglas propias, inspirado en cuentos tradicionales, mitología, literatura fantástica y relatos clásicos. La aventura introduce una estructura considerablemente más flexible que sus predecesoras, con decisiones que afectan al desarrollo de la historia, numerosos acontecimientos opcionales y dos grandes caminos de resolución, conocidos como el camino corto y el camino largo. Su diseño combina exploración, conversaciones, resolución de enigmas, interacción con personajes y situaciones que requieren observación y pensamiento lateral. Técnicamente utiliza el motor Sierra Creative Interpreter (SCI), con gráficos VGA de 256 colores, escenarios ilustrados de gran detalle, animaciones elaboradas y una banda sonora que aprovecha las capacidades de las tarjetas de sonido de la época, incluidas AdLib, Sound Blaster y Roland MT-32. También destacó por su introducción cinematográfica y por una presentación narrativa considerablemente más ambiciosa que la de entregas anteriores. La versión original distribuida en disquetes se diferencia de la posterior edición en CD-ROM, que incorporó voces digitalizadas durante la aventura, una introducción ampliada y contenido audiovisual adicional. Esta edición española en caja grande, comercializada por MCM Software bajo licencia de Sierra On-Line, corresponde a la distribución para IBM PC y compatibles mediante diez disquetes de 3,5 pulgadas. El embalaje incorpora textos comerciales en castellano y anuncia expresamente que el juego está completamente traducido. Su importancia documental reside tanto en la conservación de una de las obras fundamentales de Sierra como en representar las primeras grandes localizaciones comerciales de aventuras gráficas al mercado español, durante la transición entre el soporte magnético y el CD-ROM.",
+    "incluye": [
+      "Caja exterior de cartón Big Box",
+      "10 disquetes de 3,5 pulgadas",
+      "Guía ilustrada Guidebook to the Land of the Green Isles",
+      "Documentación impresa de Sierra",
+      "Sobre protector de MCM Software"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "King's Quest",
+      "King's Quest VI",
+      "Heir Today Gone Tomorrow",
+      "Sierra On-Line",
+      "MCM Software",
+      "Roberta Williams",
+      "Jane Jensen",
+      "Prince Alexander",
+      "Princesa Cassima",
+      "Islas Verdes",
+      "Land of the Green Isles",
+      "Sierra Creative Interpreter",
+      "SCI",
+      "VGA",
+      "256 colores",
+      "AdLib",
+      "Sound Blaster",
+      "Roland MT-32",
+      "MS-DOS",
+      "IBM PC compatibles",
+      "disquetes 3,5 pulgadas",
+      "versión en disquetes",
+      "edición española",
+      "traducción al castellano",
+      "localización española",
+      "fantasía clásica",
+      "cuentos de hadas",
+      "aventuras Sierra",
+      "múltiples finales",
+      "narrativa ramificada",
+      "camino corto y camino largo",
+      "aventuras gráficas de los 90",
+      "Big Box PC",
+      "edición física",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "software clásico",
+      "1992"
+    ],
+    "anio": "",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "Disquete 3,5\""
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
     "num": "000000",
     "ig": "",
     "titulo": "Indiana Jones and the Fate of Atlantis",
@@ -29981,222 +30444,6 @@
     ],
     "ean": [],
     "descripcion": "Adaptación digital del juego de mesa homónimo, lanzada en 1998 para Windows. Los jugadores toman el rol de un grupo de detectives de Scotland Yard que persiguen a Mister X por Londres, usando tickets de transporte (taxi, bus, metro) y deducción lógica. El juego incluye un modo mejorado que añade elementos de aventura (interrogatorios y recolección de pistas), y permite jugar tanto contra la IA como en multijugador LAN/Internet.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Big Box"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "King's Quest IV: The Perils of Rosella",
-    "url": "juegos/kings-quest-iv-bigbox/",
-    "plataforma": [
-      "MsDos",
-      "Win3.x",
-      "Win95"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Aventura gráfica",
-      "Point and click",
-      "Fantasía"
-    ],
-    "desarrollador": [
-      "Sierra On-Line"
-    ],
-    "distribuidor": [
-      "Sierra On-Line"
-    ],
-    "ean": [],
-    "descripcion": "Aventura gráfica lanzada en septiembre de 1988. Estrena el motor SCI (Sierra Creative Interpreter), presenta a Rosella como primera heroína principal y fue uno de los primeros juegos para PC compatibles con tarjeta de sonido (AdLib, MT‑32), gráficos a 320×200 EGA/VGA y ciclo día‑noche con límite de 24 horas en la historia. Rosella viaja al reino de Tamir para salvar a su padre y rescatar un talismán de la malvada bruja Lolotte  .",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Big Box"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "King’s Quest VI: Heir Today, Gone Tomorrow",
-    "url": "juegos/kings-quest-vi-bigbox/",
-    "plataforma": [
-      "MsDos",
-      "Win3.x",
-      "Win95"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Aventura gráfica",
-      "Point and click",
-      "Fantasía"
-    ],
-    "desarrollador": [
-      "Sierra On-Line"
-    ],
-    "distribuidor": [
-      "Sierra On-Line"
-    ],
-    "ean": [],
-    "descripcion": "Sexta entrega de la saga, lanzada originalmente el 13 de octubre de 1992 para MsDos y más tarde adaptada a Windows (CD‑ROM) en 1993. Considerada el punto más alto de la serie por su introducción cinematográfica en 3D, doblaje profesional (con la voz de Robby Benson como el príncipe Alexandre), y narrativa profundamente ramificada. La trama sigue a Alexandre en su viaje entre las Islas Verdes para rescatar a la princesa Cassima, con múltiples finales según tu recorrido y decisiones.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Big Box"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "King's Quest V: Absence Makes the Heart Go Yonder!",
-    "url": "juegos/kings-quest-v-bigbox/",
-    "plataforma": [
-      "MsDos",
-      "Win3.x",
-      "Win95"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Aventura gráfica",
-      "Point and click",
-      "Fantasía"
-    ],
-    "desarrollador": [
-      "Sierra On-Line"
-    ],
-    "distribuidor": [
-      "Sierra On-Line"
-    ],
-    "ean": [],
-    "descripcion": "Quinta entrega de la saga, lanzada el 9 de noviembre de 1990 para MsDos y posteriormente adaptada a Win3.x. Marca un salto visual con gráficos VGA a 256 colores y primer uso de interfaz gráfica point‑&‑click en la serie, reemplazando el parser de texto. La historia sigue al rey Graham tras el rapto de su familia por el hechicero Mordack, y debe rescatarles en la tierra de Serenia con la ayuda del búho Cedric. Se publicaron versiones en disquetes (EGA/VGA) y CD‑ROM con voces e introduce música digital, sonido AdLib/MT‑32 y resolución 320×200  .",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Big Box"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "King's Quest VI: Heir Today, Gone Tomorrow",
-    "url": "juegos/kings-quest-vi-2-bigbox/",
-    "plataforma": [
-      "MsDos",
-      "Win3.x",
-      "Win95"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Aventura gráfica",
-      "Point and click",
-      "Fantasía"
-    ],
-    "desarrollador": [
-      "Sierra On-Line"
-    ],
-    "distribuidor": [
-      "Sierra On-Line"
-    ],
-    "ean": [],
-    "descripcion": "Sexta entrega de la saga, lanzada originalmente el 13 de octubre de 1992 para MsDos y más tarde adaptada a Windows (CD‑ROM) en 1993. Considerada el punto más alto de la serie por su introducción cinematográfica en 3D, doblaje profesional (con la voz de Robby Benson como el príncipe Alexandre), y narrativa profundamente ramificada. La trama sigue a Alexandre en su viaje entre las Islas Verdes para rescatar a la princesa Cassima, con múltiples finales según tu recorrido y decisiones.",
     "incluye": [],
     "serie": [
       "Todos",

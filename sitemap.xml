@@ -361,6 +361,7 @@
   <url><loc>https://www.pcgamearchive.org/distribuidores/city-interactive/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/cryo-interactive-entertainment/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/interplay-productions/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/distribuidores/mcm-software/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/midway-games/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/system-4-de-espana/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/talonsoft/</loc></url>
@@ -370,7 +371,6 @@
   <url><loc>https://www.pcgamearchive.org/distribuidores/fox-interactive/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/infogrames-multimedia/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/kalypso-media/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/distribuidores/mcm-software/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/monte-cristo-multimedia/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/proein-soft-line/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/proein-software/</loc></url>
@@ -421,8 +421,8 @@
   <url><loc>https://www.pcgamearchive.org/generos/gestion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/arcade/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/futbol/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/shooter-en-primera-persona/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/puzzle/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/shooter-en-primera-persona/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/conduccion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/wargame/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/misterio/</loc></url>
@@ -485,13 +485,13 @@
   <url><loc>https://www.pcgamearchive.org/generos/aventura-cinematografica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/carreras-arcade/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/estrategia-deportiva/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/exploracion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/militar/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/motociclismo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/shoot-em-up/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-aerea/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-de-combate-aereo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/cyberpunk/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/exploracion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/formula-1/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/guerra/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/manager-deportivo/</loc></url>
@@ -531,6 +531,7 @@
   <url><loc>https://www.pcgamearchive.org/generos/accion-en-primera-persona/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/accion-en-tercera-persona/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/accion-y-aventura/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/aventura-narrativa/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/aventura-para-adultos/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/construccion-de-imperios/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/disparos-en-primera-persona/</loc></url>
@@ -587,9 +588,9 @@
   <url><loc>https://www.pcgamearchive.org/plataformas/windows-vista/</loc></url>
   <url><loc>https://www.pcgamearchive.org/plataformas/win7/</loc></url>
   <url><loc>https://www.pcgamearchive.org/plataformas/win8/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/plataformas/win3-x/</loc></url>
   <url><loc>https://www.pcgamearchive.org/plataformas/win10/</loc></url>
   <url><loc>https://www.pcgamearchive.org/plataformas/winnt/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/plataformas/win3-x/</loc></url>
   <url><loc>https://www.pcgamearchive.org/plataformas/macos/</loc></url>
   <url><loc>https://www.pcgamearchive.org/formatos/</loc></url>
   <url><loc>https://www.pcgamearchive.org/formatos/dvd-case/</loc></url>
@@ -599,9 +600,10 @@
   <url><loc>https://www.pcgamearchive.org/mercados/italia/</loc></url>
   <url><loc>https://www.pcgamearchive.org/mercados/reino-unido/</loc></url>
   <url><loc>https://www.pcgamearchive.org/mercados/estados-unidos/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/mercados/norteamerica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/mercados/francia/</loc></url>
   <url><loc>https://www.pcgamearchive.org/mercados/alemania/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/mercados/norteamerica/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/mercados/canada/</loc></url>
   <url><loc>https://www.pcgamearchive.org/idiomas/</loc></url>
   <url><loc>https://www.pcgamearchive.org/idiomas/espanol/</loc></url>
   <url><loc>https://www.pcgamearchive.org/idiomas/ingles/</loc></url>
@@ -3916,6 +3918,57 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/img/003.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/img/004.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/img/005.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/img/006.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pcgamearchive.org/juegos/kings-quest-v-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-v-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-v-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-v-bigbox/img/003.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-v-bigbox/img/004.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-bigbox/img/003.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-bigbox/img/004.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.pcgamearchive.org/juegos/indiana-jones-and-the-fate-of-atlantis-bigbox/</loc>
     <image:image>
       <image:loc>https://www.pcgamearchive.org/juegos/indiana-jones-and-the-fate-of-atlantis-bigbox/img/001.jpg</image:loc>
@@ -5047,57 +5100,6 @@
     </image:image>
     <image:image>
       <image:loc>https://www.pcgamearchive.org/juegos/scotland-yard-a-la-busqueda-de-mister-x-2-bigbox/img/003.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/</loc>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/img/001.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/img/002.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/img/003.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-iv-bigbox/img/004.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-bigbox/</loc>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-bigbox/img/001.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-bigbox/img/002.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-bigbox/img/003.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.pcgamearchive.org/juegos/kings-quest-v-bigbox/</loc>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-v-bigbox/img/001.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-v-bigbox/img/002.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-v-bigbox/img/003.jpg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-2-bigbox/</loc>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-2-bigbox/img/001.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-2-bigbox/img/002.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.pcgamearchive.org/juegos/kings-quest-vi-2-bigbox/img/003.jpg</image:loc>
     </image:image>
   </url>
   <url>
