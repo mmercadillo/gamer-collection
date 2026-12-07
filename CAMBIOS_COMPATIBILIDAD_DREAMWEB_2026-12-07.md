@@ -1,0 +1,3 @@
+# DreamWeb — documentación y estandarización (07/12/2026)
+
+Base: revisión R03 de preservación. Añadidos guía pública, registro interno y BAT textual; ficha, índice documental y Novedades actualizados. Estándar de ejecución 2.2, prompt maestro, plantilla y catálogo operativo de bases alineados con distribución raíz/sistema/medios. El MASTER 1.0.0 conserva su identidad y hash: no se ha creado un nuevo binario. No se modifica la guía de preservación aprobada ni se incluyen imágenes, juego, emulador ni ZIP comercial. Custodia del portable y arranque tras extracción final no confirmados; véase registro interno.

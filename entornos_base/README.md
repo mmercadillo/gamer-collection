@@ -22,7 +22,7 @@
 
 ## Estructura común y custodia
 
-El servidor PCGA-MASTER-01 conserva exclusivamente tres clases de activos definitivos: `MASTERS/` (por slug de edición, con logs de adquisición asociados), `ENTORNOS_BASE/` (DOS, WIN31, WIN95, etc.) y `PORTABLES/` (por slug de edición). No crear `TRABAJO/` ni `EVIDENCIAS/` como directorios independientes del servidor; trabajar sobre copias locales y conservar los registros en el proyecto. Cada entorno base tendrá los siete subdirectorios obligatorios `configuracion`, `discos`, `drivers`, `emulador`, `evidencias`, `herramientas`, `medios`, aunque estén vacíos; conservarlos al comprimir. Mantener `Arrancar.bat` cuando corresponda, `MANIFEST-SHA256.csv` interno y, para el paquete comprimido, su fichero externo `.sha256` junto al archivo. Respetar los nombres históricos de referencias existentes. Esta estructura obligatoria corresponde a las bases, no impone reorganizar los componentes internos de los emuladores ni todos los portables de juego.
+El servidor PCGA-MASTER-01 conserva exclusivamente tres clases de activos definitivos: `MASTERS/` (por slug de edición, con logs de adquisición asociados), `ENTORNOS_BASE/` (DOS, WIN31, WIN95, etc.) y `PORTABLES/` (por slug de edición). No crear `TRABAJO/` ni `EVIDENCIAS/` como directorios independientes del servidor; trabajar sobre copias locales y conservar los registros en el proyecto. Cada entorno base tendrá los siete subdirectorios obligatorios `configuracion`, `discos`, `drivers`, `emulador`, `evidencias`, `herramientas`, `medios`, aunque estén vacíos; conservarlos al comprimir. Mantener `Arrancar.bat` cuando corresponda, `MANIFEST-SHA256.csv` interno y, para el paquete comprimido, su fichero externo `.sha256` junto al archivo. Respetar los nombres históricos de referencias existentes. Esta estructura corresponde a las bases congeladas. Los nuevos derivados aplican la arquitectura de distribución 2.2 descrita en el estándar de guías; no se modifican retrospectivamente las bases ni los portables históricos.
 
 ## Formalizar una base una sola vez
 
@@ -40,3 +40,14 @@ El servidor PCGA-MASTER-01 conserva exclusivamente tres clases de activos defini
 - Windows 98 SE: ver [registro técnico](PCGA-WIN98SE-MASTER-1.0.0.md). Cotejo de manifiesto tras extracción, traslado local y custodia confirmados; arranque específico tras extracción pendiente de confirmación.
 
 Los binarios, sistemas comerciales, claves y paquetes de juegos se conservan privadamente, sujetos a derechos y licencias. No añadirlos al repositorio público. La documentación transversal existente es la receta de construcción; no se vuelve a copiar aquí.
+
+## Distribución de nuevos derivados (07/12/2026)
+
+### Arquitectura de distribución orientada al usuario (2.2)
+
+Para nuevos portables de juego, usar por defecto una raíz con el slug de la edición y solo tres entradas visibles: `Arrancar.bat`, `sistema/` y `medios/`. Dentro de `sistema` conservar configuración, discos/instalación, drivers, emulador, evidencias y herramientas según proceda; dentro de `medios` las copias de instalación y su manifiesto. Mantener el manifiesto global `sistema/MANIFEST-SHA256.csv` con rutas relativas a la raíz del paquete, excluyendo el propio CSV. Si no existen medios, conservar la carpeta vacía cuando el compresor lo permita. Las bases maestras congeladas y los portables históricos no se reorganizan retroactivamente; conservar la estructura interna exigida por cada motor y documentar excepciones.
+
+El lanzador resuelve su directorio con `%~dp0` y establece `sistema` como directorio de trabajo (en DOSBox, `cd /d "%~dp0sistema"`); el acceso a medios hermanos se resuelve con `..\medios`. Separar configuración de juego e instalación cuando corresponda; menú Jugar / Instalar o reinstalar / Salir, advertencia y confirmación antes de sobrescribir datos. El usuario no debe entrar en carpetas técnicas. Usar copias de trabajo de medios y protección de escritura cuando el método lo permita. El patrón se validó con DreamWeb (DOSBox Staging 0.83.0); su aplicación a otros motores requiere comprobar las rutas y funciones afectadas.
+
+Antes de congelar, cerrar el runtime, validar arranque desde raíz y acceso a medios, reinstalar en copia desechable si procede, comprobar traslado y cotejar tras extracción todos los tamaños y hashes (y recuento incluido el manifiesto). Registrar el SHA-256 externo y comprobarlo en destino; verificar arranque del paquete extraído y custodia por separado. Mantener copias mutables para jugar. No publicar software comercial ni claves sin autorización.
+

@@ -2,7 +2,6 @@
   {
     "num": "000001",
     "ig": "https://www.instagram.com/p/DVbn-SlCEGe",
-    "video_intro": false,
     "fecha_incorporacion": "",
     "procedencia": {
       "tipo": "",
@@ -78,10 +77,11 @@
     ],
     "tipo_edicion": [],
     "preservacion": {
-      "resumen": ""
+      "resumen": "Conjunto digital consolidado de cinco imágenes sectoriales IMA de 1.474.560 bytes cada una, con manifiesto SHA-256. Instalación y ejecución en castellano con DOSBox Staging 0.83.0, sonido, jugabilidad y guardado/carga comprobados."
     },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro": true,
+    "video_intro_fecha": "2026-12-07",
+    "video_intro_duracion": "PT4M26S"
   },
   {
     "num": "000002",

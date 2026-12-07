@@ -1,5 +1,24 @@
 [
   {
+    "fecha": "2026-12-07",
+    "titulo": "DreamWeb vuelve a funcionar: guía de ejecución portable",
+    "descripcion": "Publicamos la guía de instalación y ejecución de la edición española Big Box de DreamWeb con DOSBox Staging. Hemos comprobado el sonido, la jugabilidad y las partidas guardadas, con un lanzador que permite jugar o reinstalar desde los cinco disquetes digitalizados.",
+    "url": "documentacion/guias/dreamweb-bigbox-dosbox-staging-portable/",
+    "destacado": true
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "DreamWeb: revive su introducción original",
+    "descripcion": "Regresamos al oscuro universo cyberpunk de DreamWeb (1994) con su introducción original en castellano, capturada desde la edición española Big Box conservada en PC Game Archive y ejecutada mediante DOSBox Staging. Una inquietante secuencia que recuperamos para preservar la memoria audiovisual de las aventuras gráficas de los años 90.",
+    "url": "juegos/dreamweb-bigbox/"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "DreamWeb: preservación digital de sus cinco disquetes",
+    "descripcion": "Publicamos el documento de preservación de la edición española Big Box de DreamWeb. Recoge el contenido de los cinco disquetes de 3,5 pulgadas, las características de las imágenes sectoriales IMA y sus huellas SHA-256.",
+    "url": "documentacion/preservacion/dreamweb-bigbox/"
+  },
+  {
     "fecha": "2026-12-03",
     "titulo": "Windows 98 SE vuelve a la vida: nuestro cuarto entorno base",
     "descripcion": "Publicamos la guía de PCGA-WIN98SE: Windows 98 Segunda edición con DOSBox-X, DirectX 9.0c, Sound Blaster 16 y 3dfx Voodoo. Documentamos la instalación, las pruebas gráficas y sonoras, el arranque portable y la conservación del máster con SHA-256.",

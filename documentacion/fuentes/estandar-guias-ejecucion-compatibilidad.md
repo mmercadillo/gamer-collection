@@ -1,5 +1,5 @@
-**Versión:** 2.1  
-**Fecha:** 01/12/2026
+**Versión:** 2.2  
+**Fecha:** 07/12/2026
 
 ## Propósito
 
@@ -232,13 +232,21 @@ El portable de referencia debe incluir o identificar:
 
 - Identificador de edición, versión del portable, fecha, base y versión (o justificación de no usarla), referencias al máster y a la copia de trabajo.
 - Runtime, configuración efectiva, medios necesarios, procedencia de componentes, requisitos del anfitrión y dependencias externas.
-- Un punto de entrada único, normalmente `JUGAR.bat`, que resuelva su propia ubicación, cite rutas y no dependa del directorio actual; rutas relativas para recursos controlados por el paquete.
+- Un punto de entrada único, normalmente `Arrancar.bat`, que resuelva su propia ubicación, cite rutas y no dependa del directorio actual; rutas relativas para recursos controlados por el paquete.
 - Instrucciones de uso, ubicación y recuperación de guardados, limitaciones y resultados de pruebas. No exigir estructura idéntica a todos los motores.
 - Referencia conservada preferentemente como ZIP/RAR con SHA-256 externo anotado en el registro. Si se conserva sin comprimir, inventario y SHA-256 de sus archivos. No se exige manifiesto JSON ni herramienta propia.
 
 Prueba mínima: trasladar una copia a otra ruta, preferiblemente con espacios; arrancar desde un directorio de trabajo diferente y sin depender de rutas de origen ni del máster; comprobar partida representativa, medios necesarios y guardado/carga cuando proceda. No repetir toda la matriz si la prueba de traslado no afecta otros subsistemas. Si hay otro equipo compatible disponible, probarlo y registrar su configuración; si no, declarar el alcance de un único anfitrión. Una dependencia externa declarada puede permitir ejecución, pero impide calificar el paquete como autocontenido.
 
 Cerrar el emulador y congelar una referencia limpia tras validar. Para un paquete, calcular y contrastar el SHA-256 antes de restaurar, extraer sin errores en otra ubicación y comprobar arranque. Para una carpeta sin empaquetar, contrastar inventario y hashes (faltantes, añadidos o alterados) al restaurar. Utilizar Explorador, PowerShell y compresor habitual. Registrar evidencia, fechas y copias independientes existentes. Usar copias mutables para jugar; no exigir hashes originales de archivos de guardado o discos virtuales modificados por el uso. No modificar la referencia congelada: publicar una nueva versión interna si cambia. Mantener invitados obsoletos aislados de Internet; no distribuir software, sistemas, claves ni componentes sin autorización.
+
+### Arquitectura de distribución orientada al usuario (2.2)
+
+Para nuevos portables de juego, usar por defecto una raíz con el slug de la edición y solo tres entradas visibles: `Arrancar.bat`, `sistema/` y `medios/`. Dentro de `sistema` conservar configuración, discos/instalación, drivers, emulador, evidencias y herramientas según proceda; dentro de `medios` las copias de instalación y su manifiesto. Mantener el manifiesto global `sistema/MANIFEST-SHA256.csv` con rutas relativas a la raíz del paquete, excluyendo el propio CSV. Si no existen medios, conservar la carpeta vacía cuando el compresor lo permita. Las bases maestras congeladas y los portables históricos no se reorganizan retroactivamente; conservar la estructura interna exigida por cada motor y documentar excepciones.
+
+El lanzador resuelve su directorio con `%~dp0` y establece `sistema` como directorio de trabajo (en DOSBox, `cd /d "%~dp0sistema"`); el acceso a medios hermanos se resuelve con `..\medios`. Separar configuración de juego e instalación cuando corresponda; menú Jugar / Instalar o reinstalar / Salir, advertencia y confirmación antes de sobrescribir datos. El usuario no debe entrar en carpetas técnicas. Usar copias de trabajo de medios y protección de escritura cuando el método lo permita. El patrón se validó con DreamWeb (DOSBox Staging 0.83.0); su aplicación a otros motores requiere comprobar las rutas y funciones afectadas.
+
+Antes de congelar, cerrar el runtime, validar arranque desde raíz y acceso a medios, reinstalar en copia desechable si procede, comprobar traslado y cotejar tras extracción todos los tamaños y hashes (y recuento incluido el manifiesto). Registrar el SHA-256 externo y comprobarlo en destino; verificar arranque del paquete extraído y custodia por separado. Mantener copias mutables para jugar. No publicar software comercial ni claves sin autorización.
 
 ### Estados de portabilidad y custodia
 

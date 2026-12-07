@@ -2591,6 +2591,13 @@ def generate_videos(games: list[dict[str, Any]], out: Path, base_url: str, galle
 
 
 
+def archive_update_date(properties: dict[str, Any], news: list[dict[str, Any]]) -> str:
+    """Fecha editorial más reciente; reserva histórica si no hay novedades."""
+    if news:
+        return max(item["_fecha"] for item in news).isoformat()
+    return str(properties["ultima_actualizacion"])
+
+
 def generate_index(games: list[dict[str, Any]], properties: dict[str, Any], news: list[dict[str, Any]], out: Path, base_url: str) -> None:
     bigbox = sum(1 for g in games if g.get("formato") == "Big Box")
     dvd_case = sum(1 for g in games if g.get("formato") == "DVD Case")
@@ -2642,7 +2649,8 @@ def generate_index(games: list[dict[str, Any]], properties: dict[str, Any], news
     series_values = sorted({str(s) for g in games for s in (g.get("serie") or []) if str(s).strip()}, key=str.lower)
     series_options = "\n          ".join(f'<option value="{h(s)}">{h(s)}</option>' for s in series_values)
     desc = "Archivo y colección de videojuegos clásicos de PC en formato Big Box, MS-DOS y Windows. Preservación, catálogo y documentación de ediciones físicas retro."
-    last_update = format_spanish_date(properties["ultima_actualizacion"])
+    last_update_iso = archive_update_date(properties, news)
+    last_update = format_spanish_date(last_update_iso)
     body = f'''<main>
 <script>
 (function(){{
@@ -2668,7 +2676,7 @@ def generate_index(games: list[dict[str, Any]], properties: dict[str, Any], news
       <h1>Archivo físico de videojuegos de PC</h1>
       <p class="home-mission">{h(SITE_MISSION)}</p>
       <p class="lead">Catálogo documental de ediciones físicas para PC, con especial atención a Big Box, MS-DOS, Windows clásicos, distribución española y preservación del soporte original.</p>
-      <p class="last-update">Última actualización del archivo · <time datetime="{h(properties['ultima_actualizacion'])}">{h(last_update)}</time></p>
+      <p class="last-update">Última actualización del archivo · <time datetime="{h(last_update_iso)}">{h(last_update)}</time></p>
     </div>
     <aside class="stats-card" aria-label="Resumen del catálogo por formato">
       <strong>{bigbox}</strong><span>ediciones Big Box</span>

@@ -48,3 +48,7 @@ Se corrigió el nombre erróneo `dicos` a `discos` durante la prueba de montaje;
 ## Límites
 
 No se ha acreditado cotejo individual de los 870 hashes tras la extracción, reproducción efectiva de audio/MIDI, prueba de otro anfitrión de esta base neutra ni copia de seguridad independiente. La evidencia es la salida de PowerShell y las confirmaciones/capturas de la sesión, no una inspección independiente del RAR por el asistente. Los precedentes con juegos no sustituyen estas comprobaciones. No publicar el paquete; usar copias independientes de la referencia. La configuración de cada juego se adapta sobre su copia.
+
+## Convención de derivados desde 07/12/2026
+
+El MASTER 1.0.0 sigue congelado con su hash y estructura originales. Al crear un juego nuevo, preparar desde el inicio la raíz por slug, trasladar los componentes técnicos de la copia a `sistema`, disponer imágenes de trabajo en `medios` y lanzar desde `Arrancar.bat` en raíz con `cd /d "%~dp0sistema"`. Usar `..\medios` para montaje y separar configuraciones de juego/instalación. Véase estándar de ejecución 2.2 y guía DreamWeb. No se ha construido ni validado un nuevo RAR maestro.

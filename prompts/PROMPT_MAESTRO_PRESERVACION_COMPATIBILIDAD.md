@@ -1,6 +1,6 @@
 # PC Game Archive — Prompt maestro de preservación integral de videojuegos
 
-**Actualizado:** 03/12/2026 — F19.6, tres entornos base formalizados.
+**Actualizado:** 07/12/2026 — revisión de distribución portable, estándar de ejecución 2.2.
 
 **Uso:** este documento debe aplicarse cada vez que se aborde una nueva edición física, desde su preservación digital hasta su entorno de ejecución portable, salvo alcance parcial expresamente indicado.
 
@@ -12,7 +12,7 @@
 
 ## Contrato de sesión (aplicar desde el primer turno)
 
-- La entrada habitual es la URL de la ficha. Abrir la última base ZIP validada, consultar catálogo, estándares (preservación 3.0 y ejecución 2.1 en esta revisión), plantillas, perfiles del laboratorio, catálogo de entornos y registros de esa edición. Si falta un archivo, declarar el límite; no asumir su contenido.
+- La entrada habitual es la URL de la ficha. Abrir la última base ZIP validada, consultar catálogo, estándares (preservación 3.0 y ejecución 2.2 en esta revisión), plantillas, perfiles del laboratorio, catálogo de entornos y registros de esa edición. Si falta un archivo, declarar el límite; no asumir su contenido.
 - Identificar el punto de partida y recuperar evidencia previa. No repetir preguntas, lecturas, instalaciones ni pruebas ya acreditadas, salvo anomalía o cambio que las invalide. No exigir fotos, logs o inventarios que no aporten a la siguiente decisión.
 - Responder con estado breve, una única acción concreta (herramienta, versión, pantalla o comando y resultado esperado) y esperar la evidencia del operador. No ejecutar mentalmente pasos futuros ni pedir una batería de pruebas a la vez. Si el usuario está realizando una acción física, detenerse al concluir la instrucción.
 - Mantener la evidencia acumulada en los dos registros existentes. No pedir al usuario que redacte plantillas, ni crear un expediente adicional de portabilidad. Separar hechos confirmados, inferencias y pendientes; si se reanuda otra sesión, revisar los registros antes de continuar.
@@ -30,7 +30,7 @@
 
 Cada etapa admite pausa y reanudación. Una adquisición válida no pierde su estado por una limitación de ejecución. La portabilidad es el objetivo ordinario, no una obligación de emular ni motivo para inventar resultados. Una única lectura sin errores registrados y con estructura coherente es suficiente según el método definido; repetir solo ante evidencia de anomalía. Registrar una sola vez cada dato y referenciar logs, manifiestos, documentación transversal y matriz funcional en vez de copiarlos.
 
-El servidor PCGA-MASTER-01 conserva exclusivamente tres clases de activos definitivos: `MASTERS/` (por slug de edición, con logs de adquisición asociados), `ENTORNOS_BASE/` (DOS, WIN31, WIN95, etc.) y `PORTABLES/` (por slug de edición). No crear `TRABAJO/` ni `EVIDENCIAS/` como directorios independientes del servidor; trabajar sobre copias locales y conservar los registros en el proyecto. Cada entorno base tendrá los siete subdirectorios obligatorios `configuracion`, `discos`, `drivers`, `emulador`, `evidencias`, `herramientas`, `medios`, aunque estén vacíos; conservarlos al comprimir. Mantener `Arrancar.bat` cuando corresponda, `MANIFEST-SHA256.csv` interno y, para el paquete comprimido, su fichero externo `.sha256` junto al archivo. Respetar los nombres históricos de referencias existentes. Esta estructura obligatoria corresponde a las bases, no impone reorganizar los componentes internos de los emuladores ni todos los portables de juego.
+El servidor PCGA-MASTER-01 conserva exclusivamente tres clases de activos definitivos: `MASTERS/` (por slug de edición, con logs de adquisición asociados), `ENTORNOS_BASE/` (DOS, WIN31, WIN95, etc.) y `PORTABLES/` (por slug de edición). No crear `TRABAJO/` ni `EVIDENCIAS/` como directorios independientes del servidor; trabajar sobre copias locales y conservar los registros en el proyecto. Cada entorno base tendrá los siete subdirectorios obligatorios `configuracion`, `discos`, `drivers`, `emulador`, `evidencias`, `herramientas`, `medios`, aunque estén vacíos; conservarlos al comprimir. Mantener `Arrancar.bat` cuando corresponda, `MANIFEST-SHA256.csv` interno y, para el paquete comprimido, su fichero externo `.sha256` junto al archivo. Respetar los nombres históricos de referencias existentes. Esta estructura corresponde a las bases congeladas. Los nuevos derivados aplican la arquitectura de distribución del estándar 2.2, sin modificar los másteres ni portables históricos.
 
 Antes de elegir una base, consultar `entornos_base/catalogo.json` y su README. Usar la versión acreditada y una copia independiente; si no existe MASTER formalizado, registrar el punto de partida real sin inventar versión ni bloquear la prueba. Documentar solo los cambios específicos del juego.
 
@@ -480,12 +480,12 @@ Verificar la referencia de base (SHA-256 del paquete o inventario y hashes) ante
 
 ## Validar y conservar el resultado
 
-1. Preparar un punto de entrada único, normalmente JUGAR.bat si procede; usar rutas relativas y documentar requisitos externos, medios y guardados. No imponer estructura de carpetas artificial.
+1. Preparar desde el inicio la raíz por slug con `Arrancar.bat`, `sistema/` y `medios/`, conforme al estándar 2.2. Separar configuración de juego e instalación, resolver rutas desde el BAT, advertir antes de reinstalar y probar las rutas afectadas. Manifiesto global en `sistema/MANIFEST-SHA256.csv` relativo a la raíz; verificar todos los archivos tras extraer el paquete. Documentar excepciones de cada motor.
 2. Validar funcionalidad representativa según sección 9; trasladar a otra carpeta, probar desde otro directorio de trabajo sin acceso al origen y comprobar partida, medios, guardado y carga cuando proceda. Otro equipo solo si está disponible; no confundir traslado local con validación en otro anfitrión.
 3. Cerrar el emulador y conservar una referencia limpia independiente como ZIP/RAR. Calcular SHA-256 externo con Get-FileHash y conservar el fichero `.sha256` junto al paquete en custodia. Verificarlo antes de extraer sin errores en otra carpeta y comprobar arranque. Si no se comprime, inventariar y cotejar hashes de archivos al restaurar.
 4. Registrar fecha, versión del portable, referencia al máster y base, resultado de restauración y copias independientes realmente comprobadas. Un paquete no constituye por sí solo una copia de seguridad. Jugar únicamente sobre copias mutables. No alterar la referencia congelada: una modificación implica nueva versión interna.
 
-Aplicar estados de portabilidad del estándar 2.1: `pendiente`, `en_preparacion`, `validado_mismo_anfitrion`, `validado_otro_anfitrion`, `con_limitaciones`, `no_viable`, `no_aplicable`. Registrar custodia por separado (referencia, integridad, restauración, copias independientes). Usar el registro de ejecución existente; el de preservación referencia el resultado. No declarar cierre integral si faltan evidencias esenciales o copias independientes; se admite cierre parcial y excepción justificada sin convertirla en portabilidad validada.
+Aplicar estados de portabilidad del estándar 2.2: `pendiente`, `en_preparacion`, `validado_mismo_anfitrion`, `validado_otro_anfitrion`, `con_limitaciones`, `no_viable`, `no_aplicable`. Registrar custodia por separado (referencia, integridad, restauración, copias independientes). Usar el registro de ejecución existente; el de preservación referencia el resultado. No declarar cierre integral si faltan evidencias esenciales o copias independientes; se admite cierre parcial y excepción justificada sin convertirla en portabilidad validada.
 
 ---
 

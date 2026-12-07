@@ -1,5 +1,48 @@
 [
   {
+    "id": "guia-dreamweb-bigbox-dosbox-staging-portable",
+    "titulo": "DreamWeb: instalar y jugar en Windows con DOSBox Staging portable",
+    "categoria": "guias",
+    "fecha": "2026-12-07",
+    "descripcion": "Instalación desde cinco disquetes, sonido Sound Blaster 16, juego en castellano y lanzador portable con menú de juego y reinstalación.",
+    "url": "documentacion/guias/dreamweb-bigbox-dosbox-staging-portable/",
+    "juegos": [
+      "juegos/dreamweb-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/guia-dreamweb-bigbox-dosbox-staging-portable.md",
+    "actualizado": "2026-12-07",
+    "facetas": {
+      "tecnologias": [
+        "DOSBox Staging"
+      ]
+    }
+  },
+  {
+    "id": "preservacion-dreamweb-bigbox",
+    "titulo": "Preservación digital de DreamWeb — edición española Big Box",
+    "categoria": "preservacion",
+    "fecha": "2026-12-07",
+    "descripcion": "Caracterización de cinco disquetes y documentación del conjunto de imágenes sectoriales IMA con SHA-256.",
+    "url": "documentacion/preservacion/dreamweb-bigbox/",
+    "juegos": [
+      "juegos/dreamweb-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/preservacion-dreamweb-bigbox.md",
+    "actualizado": "2026-12-07",
+    "facetas": {
+      "formatos_imagen": [
+        "IMA"
+      ],
+      "herramientas": [
+        "WinImage",
+        "DMDE"
+      ],
+      "estado": [
+        "Conjunto digital consolidado"
+      ]
+    }
+  },
+  {
     "id": "tecnica-windows-98-se-dosbox-x-portable",
     "titulo": "Windows 98 SE en ordenadores actuales: guía completa con DOSBox-X portable",
     "categoria": "tecnica",
@@ -602,7 +645,7 @@
     "descripcion": "Criterios de PC Game Archive para documentar de forma reproducible cómo instalar, ajustar, probar y ejecutar una edición física concreta en sistemas actuales.",
     "url": "documentacion/guias/estandar-guias-ejecucion-compatibilidad/",
     "contenido": "documentacion/fuentes/estandar-guias-ejecucion-compatibilidad.md",
-    "actualizado": "2026-12-01",
+    "actualizado": "2026-12-07",
     "facetas": {
       "temas": [
         "Metodología",

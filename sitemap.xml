@@ -22,11 +22,13 @@
   <url><loc>https://www.pcgamearchive.org/documentacion/videojuegos/</loc></url>
   <url><loc>https://www.pcgamearchive.org/documentacion/ejecucion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/documentacion/metodologia/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/documentacion/preservacion/dreamweb-bigbox/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/documentacion/guias/estandar-guias-ejecucion-compatibilidad/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/documentacion/guias/dreamweb-bigbox-dosbox-staging-portable/</loc></url>
   <url><loc>https://www.pcgamearchive.org/documentacion/tecnica/windows-98-se-dosbox-x-portable/</loc></url>
   <url><loc>https://www.pcgamearchive.org/documentacion/laboratorio/pcga-master-01/</loc></url>
   <url><loc>https://www.pcgamearchive.org/documentacion/laboratorio/pcga-lab-01/</loc></url>
   <url><loc>https://www.pcgamearchive.org/documentacion/preservacion/estandar-preservacion-digital/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/documentacion/guias/estandar-guias-ejecucion-compatibilidad/</loc></url>
   <url><loc>https://www.pcgamearchive.org/documentacion/tecnica/windows-95-dosbox-x-portable/</loc></url>
   <url><loc>https://www.pcgamearchive.org/documentacion/preservacion/in-the-1st-degree-asesinato-en-primer-grado-bigbox/</loc></url>
   <url><loc>https://www.pcgamearchive.org/documentacion/tecnica/windows-31-dosbox-staging-portable/</loc></url>
@@ -13857,6 +13859,7 @@
       <image:loc>https://www.pcgamearchive.org/juegos/shogun-total-war-the-mongol-invasion-cddvd/img/002.jpg</image:loc>
     </image:image>
   </url>
+  <url><loc>https://www.pcgamearchive.org/videos/dreamweb-bigbox/</loc></url>
   <url><loc>https://www.pcgamearchive.org/videos/loom-bigbox/</loc></url>
   <url><loc>https://www.pcgamearchive.org/videos/grim-fandango-bigbox/</loc></url>
   <url><loc>https://www.pcgamearchive.org/videos/panzer-commander-wwii-tank-simulator-bigbox/</loc></url>

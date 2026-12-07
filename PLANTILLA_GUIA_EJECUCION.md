@@ -46,11 +46,11 @@ Valores: Correcto / Correcto con limitaciones / No funcional / No probado / No a
 ## 4. Portable
 
 - ID y versión, referencia a máster y base, cambios respecto a esta, requisitos y dependencias externas:
-- Punto de entrada, rutas relativas, ubicación de guardados y medios necesarios:
+- Punto de entrada `Arrancar.bat` en raíz, estructura `sistema/` y `medios/` (o excepción), rutas relativas, ubicación de guardados y medios necesarios; configuración separada y confirmación de reinstalación:
 - Traslado a otra ruta (espacios si viable), arranque desde otro directorio de trabajo sin acceso al origen, partida/medios/guardado/carga: resultados y evidencia:
 - Otro anfitrión compatible: resultado o no probado; alcance y limitaciones:
 - Estado de portabilidad (según estándar):
-- Referencia limpia congelada: fecha, SHA-256 externo del paquete o inventario y hashes de carpeta:
+- Referencia limpia congelada: fecha, SHA-256 externo del paquete, inventario `sistema/MANIFEST-SHA256.csv` relativo a la raíz y cotejo tras extracción (o inventario y hashes de carpeta):
 - Restauración independiente: fecha, hash del paquete y extracción sin errores (o inventario/hashes de carpeta), arranque; copias de seguridad confirmadas y evidencia:
 
 ## 5. Cierre y guía pública
