@@ -101980,5 +101980,804 @@
     "video_intro": false,
     "video_intro_fecha": "",
     "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-07",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Hollywood Monsters",
+    "url": "juegos/hollywood-monsters-jewelcase/",
+    "plataforma": [
+      "Win95",
+      "Win98"
+    ],
+    "formato": "Jewel Case",
+    "genero": [
+      "Aventura gráfica",
+      "Point and click",
+      "Comedia",
+      "Misterio",
+      "Aventura de investigación"
+    ],
+    "desarrollador": [
+      "Pendulo Studios"
+    ],
+    "distribuidor": [
+      "Dinamic Multimedia"
+    ],
+    "ean": [
+      "8426239090322"
+    ],
+    "descripcion": "Hollywood Monsters es una aventura gráfica española desarrollada por Pendulo Studios y publicada por Dinamic Multimedia en 1997. Ambientada en una versión ficticia del Hollywood de los años cincuenta, donde los monstruos clásicos del cine de terror son auténticas criaturas que trabajan como actores, combina investigación detectivesca, humor absurdo y una extensa sucesión de enigmas. La historia comienza cuando Sue Bergman, periodista del periódico The Quill, desaparece mientras cubre una celebración organizada por el productor cinematográfico Otto Hannover. Su compañero Ron Ashman deberá investigar lo sucedido y descubrir una conspiración relacionada con las grandes estrellas del cine fantástico. La aventura permite controlar a ambos periodistas en distintos momentos y visitar numerosos escenarios inspirados en la iconografía del terror clásico, desde mansiones y castillos hasta localizaciones internacionales. Su sistema de juego recupera la tradición point and click de LucasArts mediante una interfaz de verbos, inventario de objetos, conversaciones y puzles basados en combinaciones y situaciones humorísticas. Técnicamente destaca por sus escenarios bidimensionales dibujados a mano, personajes de estética caricaturesca, animaciones detalladas y abundantes diálogos digitalizados con voces en castellano. La banda sonora incorpora el tema musical Enigmas, interpretado por el grupo español La Unión, una colaboración singular entre la industria discográfica y el videojuego nacional de los noventa. Hollywood Monsters fue una de las producciones más representativas de la recuperación del desarrollo español para PC durante la segunda mitad de aquella década, consolidando la trayectoria iniciada por Pendulo Studios con Igor: Objetivo Uikokahonia y anticipando el reconocimiento internacional que alcanzaría posteriormente con la saga Runaway. Esta edición española de Dinamic Multimedia en formato Jewel Case conserva el CD-ROM comercial original para Windows 95 y 98, con presentación y documentación exterior en castellano. Su preservación resulta especialmente relevante por las particularidades de ejecución de los videojuegos Windows de 16 y 32 bits de finales de los noventa, la dependencia de componentes multimedia y DirectX de la época y la posible presencia de pistas de audio reproducibles desde el soporte óptico original.",
+    "incluye": [
+      "Estuche Jewel Case",
+      "CD-ROM original de Hollywood Monsters",
+      "Carátula frontal",
+      "Carátula posterior"
+    ],
+    "serie": [
+      "Todos",
+      "Jewel Case",
+      "Dinamic multimedia"
+    ],
+    "tags": [
+      "Hollywood Monsters",
+      "Pendulo Studios",
+      "Dinamic Multimedia",
+      "videojuego español",
+      "desarrollo español",
+      "aventura gráfica española",
+      "aventuras gráficas clásicas",
+      "humor absurdo",
+      "parodia cinematográfica",
+      "cine de terror clásico",
+      "monstruos de Hollywood",
+      "Frankenstein",
+      "Drácula",
+      "Hombre Invisible",
+      "hombre lobo",
+      "La Momia",
+      "Ron Ashman",
+      "Sue Bergman",
+      "Otto Hannover",
+      "The Quill",
+      "La Unión",
+      "Enigmas",
+      "banda sonora original",
+      "doblaje en castellano",
+      "voces digitalizadas",
+      "gráficos 2D",
+      "animación tradicional",
+      "interfaz de verbos",
+      "inventario de objetos",
+      "puzles",
+      "investigación detectivesca",
+      "Windows 95",
+      "Windows 98",
+      "DirectX",
+      "SVGA",
+      "Sound Blaster",
+      "CD-ROM",
+      "edición española",
+      "Jewel Case",
+      "formato físico PC",
+      "PC clásico",
+      "años 90",
+      "1997",
+      "preservación digital",
+      "coleccionismo PC",
+      "historia del videojuego español",
+      "Igor Objetivo Uikokahonia",
+      "Runaway"
+    ],
+    "anio": "1997",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-07",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Warhammer: Mark of Chaos",
+    "url": "juegos/warhammer-mark-of-chaos-cddvd/",
+    "plataforma": [
+      "Win2000",
+      "WinXP"
+    ],
+    "formato": "DVD Case",
+    "genero": [
+      "Estrategia en tiempo real",
+      "Táctica en tiempo real",
+      "Estrategia militar",
+      "Fantasía",
+      "Wargame"
+    ],
+    "desarrollador": [
+      "Black Hole Entertainment"
+    ],
+    "distribuidor": [
+      "Deep Silver",
+      "Koch Media",
+      "Namco Bandai Games"
+    ],
+    "ean": [
+      "4020628500863"
+    ],
+    "descripcion": "Warhammer: Mark of Chaos es un videojuego de estrategia y táctica en tiempo real desarrollado por el estudio húngaro Black Hole Entertainment y publicado en 2006 por Namco Bandai Games y Deep Silver. Ambientado en el universo fantástico de Warhammer Fantasy Battles, creado por Games Workshop, traslada al PC los grandes enfrentamientos entre ejércitos del Viejo Mundo, combinando batallas multitudinarias, gestión de tropas, progresión de héroes y elementos inspirados en el juego de miniaturas original. La historia se desarrolla después de la Gran Guerra contra el Caos y presenta dos campañas principales que permiten combatir desde perspectivas enfrentadas: las fuerzas del Imperio y sus aliados frente a los ejércitos del Caos. El juego incorpora cuatro grandes facciones, Imperio, Altos Elfos, Caos y Skaven, con unidades y estilos de combate diferenciados. A diferencia de los juegos de estrategia centrados en la construcción de bases y la recolección de recursos, Mark of Chaos concede especial protagonismo a la organización previa del ejército, la composición de las unidades, la moral, las formaciones, el posicionamiento táctico y las habilidades de los héroes. Su sistema de combate permite enfrentamientos a gran escala con numerosas unidades simultáneas, mientras que los personajes principales pueden adquirir experiencia, mejorar sus habilidades y equiparse con objetos. Técnicamente destacó por sus escenarios tridimensionales, modelos detallados, efectos ambientales, animaciones de combate y una presentación cinematográfica especialmente ambiciosa para su época. La secuencia de introducción, producida por Digic Pictures, se convirtió en uno de los elementos audiovisuales más reconocibles del título. Esta edición física europea para PC en DVD-ROM, distribuida bajo el sello Deep Silver, corresponde a una presentación en caja DVD con manual de instrucciones en castellano. El ejemplar conserva además un distintivo comercial de edición limitada 'Chaos Version', exclusiva de la cadena GAME, que permite identificar una variante promocional específica de su distribución minorista. Warhammer: Mark of Chaos representa una adaptación significativa del universo de Games Workshop al videojuego de estrategia para PC durante la década de 2000, anterior a la expansión de las grandes adaptaciones digitales modernas de Warhammer Fantasy.",
+    "incluye": [
+      "Caja DVD Case",
+      "DVD-ROM del juego",
+      "Manual de instrucciones en castellano",
+      "Carátula original",
+      "Distintivo comercial Limited Edition Chaos Version exclusivo de GAME"
+    ],
+    "serie": [
+      "Todos",
+      "DVD Case"
+    ],
+    "tags": [
+      "Warhammer",
+      "Warhammer Fantasy Battles",
+      "Warhammer Mark of Chaos",
+      "Games Workshop",
+      "Black Hole Entertainment",
+      "Namco Bandai Games",
+      "Deep Silver",
+      "Koch Media",
+      "Digic Pictures",
+      "Viejo Mundo",
+      "Old World",
+      "Imperio",
+      "Altos Elfos",
+      "Skaven",
+      "Guerreros del Caos",
+      "Chaos",
+      "Imperio de Sigmar",
+      "batallas multitudinarias",
+      "combate táctico",
+      "ejércitos de fantasía",
+      "juego de miniaturas",
+      "héroes y unidades",
+      "formaciones militares",
+      "progresión de héroes",
+      "campaña narrativa",
+      "multijugador",
+      "gráficos 3D",
+      "fantasía épica",
+      "fantasía oscura",
+      "Windows XP",
+      "Windows 2000",
+      "DirectX 9",
+      "PC DVD-ROM",
+      "DVD Case",
+      "edición europea",
+      "manual en castellano",
+      "GAME",
+      "GAME Exclusive",
+      "Limited Edition",
+      "Chaos Version",
+      "edición limitada",
+      "videojuegos 2006",
+      "estrategia PC clásica",
+      "coleccionismo PC",
+      "preservación videojuegos",
+      "formato físico PC"
+    ],
+    "anio": "2006",
+    "mercado": [
+      "Europa",
+      "España"
+    ],
+    "idioma": [
+      "Español",
+      "Inglés"
+    ],
+    "soporte": [
+      "DVD-ROM"
+    ],
+    "tipo_edicion": [
+      "Edición limitada"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-07",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Empires: Los albores de la era moderna",
+    "url": "juegos/empires-los-albores-de-la-era-moderna-2-cddvd/",
+    "plataforma": [
+      "Win98",
+      "WinMe",
+      "Win2000",
+      "WinXP"
+    ],
+    "formato": "DVD Case",
+    "genero": [
+      "Estrategia en tiempo real",
+      "RTS",
+      "Estrategia histórica",
+      "Estrategia militar",
+      "Construcción de imperios",
+      "Gestión de recursos"
+    ],
+    "desarrollador": [
+      "Stainless Steel Studios"
+    ],
+    "distribuidor": [
+      "Activision"
+    ],
+    "ean": [],
+    "descripcion": "Empires: Los albores de la era moderna, conocido internacionalmente como Empires: Dawn of the Modern World, es un videojuego de estrategia en tiempo real desarrollado por Stainless Steel Studios y publicado por Activision en 2003. Diseñado bajo la dirección de Rick Goodman, uno de los creadores originales de Age of Empires y fundador de Stainless Steel Studios, constituye una evolución de las propuestas de estrategia histórica que el estudio había desarrollado previamente con Empire Earth. A diferencia de este último, que recorría una extensa cronología desde la prehistoria hasta un futuro de ciencia ficción, Empires concentra su desarrollo en aproximadamente mil años de historia, desde la Edad Media hasta la Segunda Guerra Mundial. El jugador puede dirigir civilizaciones históricas como Inglaterra, Francia, Alemania, Rusia, China, Corea y Estados Unidos, con unidades, edificios, tecnologías y capacidades militares diferenciadas según la época. Su sistema estratégico combina recolección de recursos, construcción de asentamientos, investigación tecnológica, organización de ejércitos y enfrentamientos terrestres, navales y aéreos. Las campañas históricas recrean conflictos y acontecimientos vinculados a figuras y periodos como Ricardo Corazón de León, el almirante Yi Sun-sin y la Segunda Guerra Mundial. El apartado técnico emplea escenarios y unidades tridimensionales, cámara con zoom y grandes formaciones militares, incorporando efectos visuales y animaciones que reforzaban la escala de los enfrentamientos. También dispone de modalidades multijugador y escaramuzas contra la inteligencia artificial. Comercializado en España como Los albores de la era moderna, el título representa una de las últimas grandes producciones de Stainless Steel Studios, compañía especialmente vinculada a la evolución de la estrategia histórica para PC durante los primeros años del siglo XXI. Esta edición física española en estuche DVD Case se distribuye en dos CD-ROM e incluye documentación impresa en castellano, como el manual y una hoja de referencia con información sobre unidades, detectores y edificios. Su interés documental reside tanto en la localización española como en su pertenencia a la etapa de transición del mercado de videojuegos de PC desde las grandes cajas de cartón hacia los estuches comerciales compactos.",
+    "incluye": [
+      "Estuche DVD Case",
+      "2 CD-ROM originales (Disco 1 y Disco 2)",
+      "Manual de instrucciones en castellano",
+      "Hoja de referencia de unidades, detectores y edificios"
+    ],
+    "serie": [
+      "Todos",
+      "DVD Case"
+    ],
+    "tags": [
+      "Empires",
+      "Empires Dawn of the Modern World",
+      "Los albores de la era moderna",
+      "Stainless Steel Studios",
+      "Activision",
+      "Rick Goodman",
+      "Empire Earth",
+      "Age of Empires",
+      "estrategia histórica",
+      "RTS clásico",
+      "civilizaciones históricas",
+      "Edad Media",
+      "Renacimiento",
+      "Edad Moderna",
+      "Segunda Guerra Mundial",
+      "campañas históricas",
+      "combates terrestres",
+      "combates navales",
+      "combates aéreos",
+      "batallas a gran escala",
+      "construcción de bases",
+      "árbol tecnológico",
+      "gestión económica",
+      "multijugador",
+      "gráficos 3D",
+      "DirectX",
+      "Windows 98",
+      "Windows XP",
+      "PC CD-ROM",
+      "doble CD-ROM",
+      "edición española",
+      "manual en castellano",
+      "juego localizado",
+      "DVD Case",
+      "videojuegos de 2003",
+      "PC clásico",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "formato físico"
+    ],
+    "anio": "2003",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-07",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Disney Fairies: La Aventura de Campanilla",
+    "url": "juegos/disney-fairies-la-aventura-de-campanilla-cddvd/",
+    "plataforma": [
+      "WinXP",
+      "Windows Vista",
+      "Win7"
+    ],
+    "formato": "DVD Case",
+    "genero": [
+      "Aventura",
+      "Aventura de exploración",
+      "Puzles",
+      "Minijuegos",
+      "Fantasía",
+      "Infantil"
+    ],
+    "desarrollador": [
+      "Gamestar (China) Ltd."
+    ],
+    "distribuidor": [
+      "Disney Interactive Studios"
+    ],
+    "ean": [],
+    "descripcion": "Disney Fairies: La Aventura de Campanilla es un videojuego de aventura y exploración desarrollado por Gamestar y publicado por Disney Interactive Studios en 2010 para PC. Basado en el universo de Disney Fairies, la franquicia derivada del personaje de Campanilla de Peter Pan, permite descubrir el mágico mundo de la Hondonada de las Hadas, situado en el País de Nunca Jamás. El juego propone una experiencia de fantasía orientada al público infantil, combinando exploración de escenarios tridimensionales, interacción con personajes, resolución de pequeños puzles y actividades relacionadas con los distintos talentos de las hadas. El jugador puede controlar a cinco hadas, cada una especializada en una habilidad diferente: artesanía, luz, agua, animales y jardinería. La aventura incluye encuentros con criaturas mágicas, búsqueda de objetos ocultos y diferentes misiones que permiten avanzar por la historia. Una vez completada la campaña principal, se desbloquean siete minijuegos adicionales con sus propios desafíos. Su diseño prioriza la accesibilidad, la exploración y la resolución de problemas mediante una presentación visual colorida inspirada en las películas de animación de Disney Fairies. Técnicamente pertenece a la generación de videojuegos infantiles para Windows XP, Windows Vista y Windows 7, con gráficos tridimensionales y tecnología DirectX 9.0c. Esta edición física destinada al mercado español se presenta en estuche DVD Case, con carátula y manual de instrucciones en castellano y distribución mediante DVD-ROM. Resulta especialmente interesante desde el punto de vista documental por representar la expansión de las franquicias cinematográficas infantiles de Disney hacia el videojuego doméstico para PC durante los primeros años de la década de 2010. Su comercialización física precedió a la posterior distribución digital del título, realizada en 2014, y constituye un ejemplo de los productos interactivos familiares que acompañaban a las grandes franquicias de animación de la época.",
+    "incluye": [
+      "Estuche DVD Case",
+      "DVD-ROM del juego",
+      "Manual de instrucciones en castellano",
+      "Carátula impresa en castellano"
+    ],
+    "serie": [
+      "Todos",
+      "DVD Case"
+    ],
+    "tags": [
+      "Disney Fairies",
+      "La Aventura de Campanilla",
+      "Tinker Bell's Adventure",
+      "Tinker Bell",
+      "Campanilla",
+      "Disney",
+      "Disney Interactive Studios",
+      "Gamestar",
+      "Peter Pan",
+      "País de Nunca Jamás",
+      "Hondonada de las Hadas",
+      "Pixie Hollow",
+      "Hadas Disney",
+      "Fantasía infantil",
+      "Animación Disney",
+      "Adaptación cinematográfica",
+      "Exploración 3D",
+      "Puzles infantiles",
+      "Minijuegos",
+      "Aventura familiar",
+      "Videojuegos infantiles",
+      "Un jugador",
+      "DirectX 9.0c",
+      "Windows XP",
+      "Windows Vista",
+      "Windows 7",
+      "PC DVD-ROM",
+      "DVD Case",
+      "Edición española",
+      "Manual en castellano",
+      "Juego en castellano",
+      "Videojuegos de 2010",
+      "Edición física PC",
+      "Coleccionismo PC",
+      "Preservación videojuegos"
+    ],
+    "anio": "2010",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español",
+      "Inglés"
+    ],
+    "soporte": [
+      "DVD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-07",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Microsoft Flight Simulator 2004: Cien años de aviación",
+    "url": "juegos/microsoft-flight-simulator-2004-cien-anos-de-aviacion-cddvd/",
+    "plataforma": [
+      "Win98",
+      "WinMe",
+      "Win2000",
+      "WinXP"
+    ],
+    "formato": "DVD Case",
+    "genero": [
+      "Simulación",
+      "Simulador de vuelo",
+      "Simulación civil",
+      "Simulación aeronáutica"
+    ],
+    "desarrollador": [
+      "Microsoft Game Studios",
+      "ACES Studio"
+    ],
+    "distribuidor": [
+      "Microsoft Game Studios"
+    ],
+    "ean": [],
+    "descripcion": "Microsoft Flight Simulator 2004: Cien años de aviación es un simulador de vuelo civil desarrollado por el equipo de Flight Simulator de Microsoft y publicado por Microsoft Game Studios en 2003. Conocido también como Flight Simulator 9 o FS2004, esta entrega conmemora el centenario del primer vuelo motorizado y controlado de los hermanos Wright, realizado el 17 de diciembre de 1903, mediante una propuesta que combina simulación aeronáutica contemporánea e historia de la aviación. El programa permite pilotar una amplia selección de aeronaves, desde aparatos históricos como el Wright Flyer y el Spirit of St. Louis hasta aviones de aviación general y modelos comerciales modernos, entre ellos el Boeing 747-400. Su propuesta se centra en reproducir procedimientos de vuelo, navegación, instrumentación, comunicaciones con el control de tráfico aéreo y condiciones meteorológicas variables. Incorpora cabinas virtuales tridimensionales, sistemas de navegación VOR, ILS y GPS, planificación de rutas, vuelos instrumentales y visuales, lecciones de instrucción y escenarios históricos inspirados en grandes hitos de la aviación. Entre sus principales avances técnicos destacó un motor meteorológico mejorado, capaz de representar frentes, nubosidad multicapa, precipitaciones y condiciones atmosféricas dinámicas, además de permitir la descarga de información meteorológica real. También amplió la representación del terreno, la iluminación y los efectos ambientales, reforzando la sensación de vuelo sobre escenarios geográficos de alcance mundial. La edición española, comercializada con el subtítulo Cien años de aviación, presenta una localización al castellano y distribuye el programa en cuatro CD-ROM dentro de un estuche DVD Case, acompañado de documentación impresa. Flight Simulator 2004 ocupa un lugar destacado en la historia de la simulación aeronáutica para PC por su equilibrio entre accesibilidad y realismo, su extensa comunidad de usuarios y la gran cantidad de aeronaves, escenarios y complementos desarrollados por terceros. Constituye una referencia documental de la simulación civil de comienzos del siglo XXI y una de las últimas grandes entregas de la serie compatibles oficialmente con Windows 98.",
+    "incluye": [
+      "Estuche DVD Case",
+      "Manual de instrucciones en castellano",
+      "4 CD-ROM originales numerados del 1 al 4"
+    ],
+    "serie": [
+      "Todos",
+      "DVD Case"
+    ],
+    "tags": [
+      "Microsoft Flight Simulator",
+      "Flight Simulator 2004",
+      "Flight Simulator 9",
+      "FS2004",
+      "FS9",
+      "A Century of Flight",
+      "Cien años de aviación",
+      "Microsoft",
+      "Microsoft Game Studios",
+      "ACES Studio",
+      "historia de la aviación",
+      "centenario de la aviación",
+      "hermanos Wright",
+      "Wright Flyer",
+      "Spirit of St. Louis",
+      "Charles Lindbergh",
+      "aviación civil",
+      "aviación histórica",
+      "aviación comercial",
+      "simulación realista",
+      "cabina virtual 3D",
+      "instrumentación aeronáutica",
+      "control de tráfico aéreo",
+      "ATC",
+      "navegación aérea",
+      "GPS",
+      "ILS",
+      "VOR",
+      "meteorología dinámica",
+      "meteorología real",
+      "vuelos instrumentales",
+      "vuelos visuales",
+      "Boeing 747-400",
+      "multijugador",
+      "complementos de terceros",
+      "add-ons",
+      "Windows 98",
+      "Windows Me",
+      "Windows 2000",
+      "Windows XP",
+      "PC CD-ROM",
+      "4 CD-ROM",
+      "edición española",
+      "software en castellano",
+      "Microsoft España",
+      "DVD Case",
+      "edición física PC",
+      "simuladores clásicos",
+      "videojuegos de 2003",
+      "preservación PC",
+      "coleccionismo PC"
+    ],
+    "anio": "2003",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "fecha_incorporacion": "2026-12-07",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Microsoft Flight Simulator X: Professional Edition",
+    "url": "juegos/microsoft-flight-simulator-x-professional-edition-cddvd/",
+    "plataforma": [
+      "WinXP",
+      "Windows Vista",
+      "Win7"
+    ],
+    "formato": "DVD Case",
+    "genero": [
+      "Simulación",
+      "Simulador de vuelo",
+      "Simulación de aviación civil",
+      "Simulación de aviación comercial"
+    ],
+    "desarrollador": [
+      "Aces Game Studio"
+    ],
+    "distribuidor": [
+      "Microsoft Game Studios",
+      "Microsoft"
+    ],
+    "ean": [
+      "0882224258081"
+    ],
+    "descripcion": "Microsoft Flight Simulator X: Professional Edition es una edición ampliada de la décima entrega principal de la histórica serie de simulación aérea de Microsoft, desarrollada por Aces Game Studio y publicada en 2006. Concebido como sucesor de Microsoft Flight Simulator 2004: A Century of Flight, supuso una importante evolución tecnológica de la franquicia gracias a un motor gráfico renovado, escenarios más detallados, condiciones meteorológicas dinámicas, tráfico aéreo controlado por inteligencia artificial y una representación global del terreno apoyada en datos geográficos y aeroportuarios. El simulador permite pilotar aeronaves de aviación general, comercial, histórica y acrobática, con modelos de vuelo diferenciados, instrumentación funcional y procedimientos de navegación inspirados en la aviación real. Entre sus novedades destacan las misiones estructuradas con objetivos y recompensas, los tutoriales interactivos, las comunicaciones con el control de tráfico aéreo y las posibilidades de vuelo multijugador. La Professional Edition, comercializada en otros mercados como Deluxe Edition, amplía el contenido de la edición estándar con un total de 24 aeronaves, más de 50 misiones, aeropuertos de mayor detalle y funcionalidades adicionales como la cabina de cristal Garmin G1000 en determinadas aeronaves, herramientas de desarrollo SDK y la posibilidad de compartir cabina durante sesiones multijugador. El título se publicó originalmente para Windows XP y fue uno de los grandes referentes de la transición hacia Windows Vista, con soporte gráfico DirectX 9 y actualizaciones posteriores relacionadas con DirectX 10. Esta edición física española de Microsoft Flight Simulator X: Professional Edition pertenece a la línea Games for Windows y se distribuyó en estuche DVD Case con dos DVD-ROM, documentación en castellano y clave de producto para su activación. Constituye una pieza especialmente relevante para documentar la evolución de los simuladores de vuelo domésticos, la distribución de grandes producciones de PC en DVD y los sistemas de activación comercial de mediados de los años 2000. Su preservación requiere considerar tanto los soportes ópticos originales como los mecanismos de instalación, activación y compatibilidad con sistemas operativos posteriores.",
+    "incluye": [
+      "Estuche DVD Case original Games for Windows",
+      "DVD-ROM Disco 1",
+      "DVD-ROM Disco 2",
+      "Guía de referencia rápida en castellano",
+      "Folleto de información privilegiada de Microsoft Flight Simulator X",
+      "Etiqueta adhesiva con clave de producto"
+    ],
+    "serie": [
+      "Todos",
+      "DVD Case",
+      "Games for windows"
+    ],
+    "tags": [
+      "Microsoft Flight Simulator",
+      "Microsoft Flight Simulator X",
+      "Flight Simulator X Professional Edition",
+      "FSX",
+      "FSX Professional",
+      "Microsoft Game Studios",
+      "Aces Game Studio",
+      "Microsoft",
+      "Games for Windows",
+      "aviación civil",
+      "aviación comercial",
+      "aviación general",
+      "simulación aérea",
+      "simulador de vuelo realista",
+      "simuladores clásicos de PC",
+      "cabina de vuelo",
+      "Garmin G1000",
+      "instrumentación aeronáutica",
+      "navegación aérea",
+      "control de tráfico aéreo",
+      "ATC",
+      "aeropuertos internacionales",
+      "meteorología dinámica",
+      "misiones de vuelo",
+      "multijugador",
+      "cabina compartida",
+      "SDK",
+      "DirectX 9",
+      "DirectX 10",
+      "Windows XP",
+      "Windows Vista",
+      "Windows 7",
+      "edición española",
+      "documentación en castellano",
+      "DVD-ROM",
+      "doble DVD",
+      "DVD Case",
+      "clave de producto",
+      "activación de software",
+      "edición física PC",
+      "preservación digital",
+      "coleccionismo PC",
+      "2006"
+    ],
+    "anio": "2006",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "DVD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original",
+      "Edición especial"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000000",
+    "ig": "",
+    "titulo": "Shogun: Total War - The Mongol Invasion",
+    "url": "juegos/shogun-total-war-the-mongol-invasion-cddvd/",
+    "plataforma": [
+      "Win95",
+      "Win98",
+      "WinMe",
+      "Win2000"
+    ],
+    "formato": "DVD Case",
+    "genero": [
+      "Estrategia por turnos",
+      "Táctica en tiempo real",
+      "Estrategia histórica",
+      "Estrategia militar",
+      "Wargame",
+      "Expansión"
+    ],
+    "desarrollador": [
+      "The Creative Assembly"
+    ],
+    "distribuidor": [
+      "Electronic Arts"
+    ],
+    "ean": [
+      "8414185050149"
+    ],
+    "descripcion": "Shogun: Total War - The Mongol Invasion es la expansión oficial del primer Shogun: Total War, desarrollada por The Creative Assembly y publicada por Electronic Arts en 2001. Ambientada en las invasiones mongolas de Japón durante el siglo XIII, plantea una historia alternativa en la que las fuerzas del Imperio mongol, bajo el dominio de Kublai Kan, consiguen establecerse en territorio japonés. El jugador puede dirigir a los invasores mongoles o asumir la defensa del archipiélago frente a sus ejércitos, explorando uno de los grandes escenarios hipotéticos de la historia militar medieval. La expansión conserva la estructura característica del primer Total War, combinando un mapa estratégico por turnos dedicado a la administración territorial, el movimiento de ejércitos y la gestión económica con batallas tácticas en tiempo real protagonizadas por cientos de soldados. Incorpora nuevas campañas, unidades militares, escenarios históricos y posibilidades tácticas, incluyendo fuerzas de caballería mongola, tropas de apoyo coreanas y nuevas unidades japonesas. Entre sus incorporaciones destacan las armas de pólvora, las nuevas condiciones de victoria y las campañas ambientadas en las invasiones mongolas de 1274 y 1281. Su sistema de combate mantiene la importancia del terreno, la moral, las formaciones, la fatiga y la dirección de las tropas, elementos que distinguieron a Total War de los juegos de estrategia tradicionales. Desde el punto de vista tecnológico, utiliza el motor original de Shogun: Total War y sus sistemas de representación de grandes formaciones militares sobre campos de batalla tridimensionales. Esta edición física española para PC CD-ROM, comercializada por Electronic Arts bajo el sello EA Games, se presenta en estuche DVD Case con documentación en castellano y constituye una pieza representativa de las primeras expansiones independientes de la franquicia Total War. Su ejecución requiere disponer del videojuego original Shogun: Total War. La expansión posee especial relevancia documental por ampliar el alcance histórico del título fundacional de la saga, anticipando la combinación de campañas militares, gestión estratégica y batallas multitudinarias que caracterizaría a entregas posteriores como Medieval: Total War y Rome: Total War.",
+    "incluye": [
+      "Estuche DVD Case",
+      "CD-ROM de expansión",
+      "Manual o folleto de expansión en castellano"
+    ],
+    "serie": [
+      "Todos",
+      "DVD Case"
+    ],
+    "tags": [
+      "Shogun Total War",
+      "The Mongol Invasion",
+      "Total War",
+      "Creative Assembly",
+      "Electronic Arts",
+      "EA Games",
+      "estrategia histórica",
+      "estrategia militar",
+      "Japón feudal",
+      "Japón medieval",
+      "Imperio mongol",
+      "invasiones mongolas de Japón",
+      "Kublai Kan",
+      "samuráis",
+      "clanes japoneses",
+      "caballería mongola",
+      "guerra medieval",
+      "historia alternativa",
+      "batallas multitudinarias",
+      "campaña estratégica",
+      "gestión territorial",
+      "combate táctico",
+      "multijugador",
+      "expansión oficial",
+      "juego base requerido",
+      "DirectX",
+      "gráficos 3D",
+      "Windows 95",
+      "Windows 98",
+      "Windows Me",
+      "Windows 2000",
+      "PC CD-ROM",
+      "edición española",
+      "manual en castellano",
+      "DVD Case",
+      "videojuegos de 2001",
+      "estrategia clásica de PC",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "PC Game Archive"
+    ],
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": "",
+    "fecha_incorporacion": "2026-12-07",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "anio": "2001",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    }
   }
 ]
