@@ -1,9 +1,9 @@
 # Informe de generación SEO
 
-- Fecha: 2026-12-07T13:32:53
+- Fecha: 2026-12-08T09:08:32
 - Juegos en catálogo: 1637
 - Incorporaciones con fecha documentada: 88
-- URLs duplicadas detectadas: 4
+- URLs duplicadas detectadas: 3
 - URLs inválidas omitidas: 0
 - Desarrolladores con página/landing indexable: 166
 - Distribuidores con página/landing indexable: 114
@@ -16,8 +16,8 @@
 - Soportes documentados: 415 fichas (25.4%); entidades indexables: 5
 - Tipos de edición documentados: 254 fichas (15.5%); entidades indexables: 10
 - Páginas estáticas del catálogo: 69
-- Fichas con imágenes documentales detectadas: 1632
-- Imágenes documentales incluidas en el sitemap: 2776
+- Fichas con imágenes documentales detectadas: 1633
+- Imágenes documentales incluidas en el sitemap: 2780
 
 ## Observaciones
 
@@ -52,6 +52,5 @@
 ## URLs duplicadas
 
 - `juegos/the-rise-and-rule-of-ancient-empires-bigbox/`
-- `juegos/kings-quest-vi-bigbox/`
 - `juegos/terratopia-jewelcase/`
 - `juegos/megarace-jewelcase/`
