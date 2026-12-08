@@ -128,3 +128,7 @@ La portada se organiza en Videojuegos, Entornos de ejecución y Preservación y 
 ## Ampliación de bases — 03/12/2026
 
 PCGA-WIN98SE MASTER 1.0.0 formalizado; ver `entornos_base/PCGA-WIN98SE-MASTER-1.0.0.md`. Cuatro bases disponibles; siguiente objetivo PCGA-WINXP, pendiente de selección de tecnología y pruebas. F19.6 permanece abierta para videojuegos reales.
+
+## Seguimiento F19.6 — 08/12/2026
+
+PCGA-WINXP MASTER 1.0.0 formalizado, extracción cotejada sin errores y custodia de RAR y SHA-256 externo confirmada por el operador; ver `entornos_base/PCGA-WINXP-MASTER-1.0.0.md`. Cinco bases disponibles. F19.6 permanece abierta para videojuegos reales; no se acredita el cotejo del RAR en servidor, el arranque específico tras extracción ni la portabilidad a otro anfitrión.

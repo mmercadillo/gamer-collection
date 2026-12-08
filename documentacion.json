@@ -1,5 +1,34 @@
 [
   {
+    "id": "tecnica-windows-xp-qemu-portable",
+    "titulo": "Windows XP en ordenadores actuales: guía completa con QEMU portable",
+    "categoria": "tecnica",
+    "fecha": "2026-12-08",
+    "descripcion": "Construye Windows XP SP3 con QEMU, QBochs y sonido AC97. Configura el arranque portable, valida DirectDraw y DirectSound y conserva un máster restaurable para juegos sin aceleración 3D por hardware.",
+    "url": "documentacion/tecnica/windows-xp-qemu-portable/",
+    "contenido": "documentacion/fuentes/tecnica-windows-xp-qemu-portable.md",
+    "actualizado": "2026-12-08",
+    "facetas": {
+      "temas": [
+        "Emulación",
+        "Compatibilidad",
+        "Portabilidad",
+        "Preservación"
+      ],
+      "tecnologias": [
+        "QEMU",
+        "Windows XP",
+        "DirectX",
+        "QBochs"
+      ],
+      "herramientas": [
+        "QEMU",
+        "WinRAR",
+        "Dependencies"
+      ]
+    }
+  },
+  {
     "id": "guia-dreamweb-bigbox-dosbox-staging-portable",
     "titulo": "DreamWeb: instalar y jugar en Windows con DOSBox Staging portable",
     "categoria": "guias",

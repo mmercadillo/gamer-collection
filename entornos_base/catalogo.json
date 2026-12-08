@@ -1,6 +1,6 @@
 {
   "version_esquema": 1,
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-08",
   "entornos": [
     {
       "id": "PCGA-DOS",
@@ -123,6 +123,37 @@
         "Validación en otro anfitrión y rendimiento",
         "Arranque específico de la copia extraída del RAR",
         "Copia de seguridad independiente no acreditada"
+      ]
+    },
+    {
+      "id": "PCGA-WINXP",
+      "version": "1.0.0",
+      "estado": "master_verificado_documentalmente",
+      "runtime": "QEMU-3dfx-arch 10.1.2-2 (10.1.2.r612.4e6c782) UCRT64",
+      "plataforma": "Windows XP Professional SP3 ES x86",
+      "evidencias": [
+        "entornos_base/PCGA-WINXP-MASTER-1.0.0.md",
+        "documentacion/fuentes/tecnica-windows-xp-qemu-portable.md"
+      ],
+      "master": {
+        "id": "PCGA-WINXP-MASTER",
+        "archivo": "PCGA_WINXP_MASTER_v1.0.0.rar",
+        "sha256": "B563504464F3FC7AB1E452BD7A254A5274AB7A1F427944F703F3129E3602AEF6",
+        "fecha": "2026-12-08",
+        "archivos": 1055,
+        "bytes": 4911209868,
+        "bytes_paquete": 2169725366,
+        "manifiesto": "MANIFEST-SHA256.csv",
+        "bytes_manifiesto": 127010,
+        "sha256_externo": "PCGA_WINXP_MASTER_v1.0.0.rar.sha256",
+        "restauracion": "1055 archivos cotejados, 1056 extraídos incluyendo manifiesto, cero errores; arranque tras extracción no confirmado",
+        "traslado": "mismo anfitrión, ambos lanzadores",
+        "custodia": "RAR y SHA-256 externo guardados en servidor según operador; cotejo en destino no acreditado"
+      },
+      "pendientes": [
+        "Validación en otro anfitrión y juegos concretos",
+        "Arranque específico de la copia extraída del RAR",
+        "Cotejo SHA-256 en servidor y copia independiente no acreditados"
       ]
     }
   ]

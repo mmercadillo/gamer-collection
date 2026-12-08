@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-08",
+    "titulo": "Windows XP vuelve a la vida: quinto entorno base de PC Game Archive",
+    "descripcion": "Publicamos la guía de construcción de Windows XP Professional SP3 con QEMU portable, controlador QBochs y sonido AC97. Un entorno base sin aceleración 3D por hardware, con DirectDraw y DirectSound probados, arranque a pantalla completa y un máster restaurado y cotejado mediante SHA-256.",
+    "url": "documentacion/tecnica/windows-xp-qemu-portable/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-12-07",
     "titulo": "DreamWeb vuelve a funcionar: guía de ejecución portable",
     "descripcion": "Publicamos la guía de instalación y ejecución de la edición española Big Box de DreamWeb con DOSBox Staging. Hemos comprobado el sonido, la jugabilidad y las partidas guardadas, con un lanzador que permite jugar o reinstalar desde los cinco disquetes digitalizados.",
