@@ -24748,6 +24748,897 @@
     "video_intro_duracion": ""
   },
   {
+    "num": "000277",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Centipede",
+    "url": "juegos/centipede-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Acción",
+      "Arcade",
+      "Shoot 'em up",
+      "Disparos en tercera persona",
+      "Acción en 3D"
+    ],
+    "desarrollador": [
+      "Leaping Lizard Software"
+    ],
+    "distribuidor": [
+      "Hasbro Interactive",
+      "Atari Interactive",
+      "Electronic Arts Software"
+    ],
+    "ean": [
+      "5023117479021"
+    ],
+    "descripcion": "Centipede es una reinterpretación tridimensional del clásico arcade de Atari de 1981, desarrollada por Leaping Lizard Software y publicada por Hasbro Interactive en 1998. Lanzado para ordenadores compatibles con Windows 95 y Windows 98, recupera el enfrentamiento contra gigantescos ciempiés y otras criaturas del juego original, trasladándolo a escenarios tridimensionales de fantasía con nuevas mecánicas de combate, exploración y defensa. La aventura transcurre en el mundo de Weedom, donde los habitantes de pequeñas aldeas se encuentran amenazados por una invasión de insectos monstruosos. El jugador controla una máquina de combate equipada con diferentes armas y debe proteger los asentamientos, rescatar a sus habitantes y eliminar oleadas de enemigos, incluidos ciempiés, arañas y otras criaturas. Frente a la estructura de pantalla fija del arcade original, esta versión incorpora escenarios tridimensionales, desplazamiento libre por los niveles, objetivos de misión y una perspectiva de acción más dinámica. Conserva elementos reconocibles de la recreativa, como los hongos destructibles y el comportamiento segmentado de los ciempiés, combinándolos con un diseño audiovisual propio de finales de los años noventa. Técnicamente utiliza gráficos 3D con soporte para aceleradoras compatibles con 3Dfx, aunque también permite utilizar configuraciones gráficas menos avanzadas. La edición física europea en caja de cartón presenta los logotipos de Atari y Hasbro Interactive, textos comerciales en inglés, francés, español, neerlandés y sueco, y distribución española identificada mediante una etiqueta de Electronic Arts Software. Su publicación resulta especialmente significativa dentro de la historia comercial de Atari, al pertenecer a la primera etapa de recuperación de sus propiedades intelectuales por Hasbro Interactive tras la adquisición de los activos de Atari en 1998. Constituye un ejemplo representativo de la tendencia de finales de los noventa a recuperar grandes éxitos de las recreativas mediante versiones tridimensionales para PC y consolas. Desde el punto de vista de la preservación, destaca por su dependencia del entorno Windows 9x, de las tecnologías gráficas DirectX y del soporte físico CD-ROM, características relevantes para documentar su funcionamiento en sistemas contemporáneos.",
+    "incluye": [
+      "Caja exterior de cartón Big Box",
+      "CD-ROM del juego en estuche jewel case",
+      "Manual de instrucciones",
+      "Documentación impresa adicional",
+      "Tarjeta de registro o atención al usuario de Electronic Arts Software"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Centipede",
+      "Centipede 3D",
+      "Atari",
+      "Atari Interactive",
+      "Hasbro Interactive",
+      "Leaping Lizard Software",
+      "Electronic Arts Software",
+      "remake de videojuego clásico",
+      "recreativas de los años 80",
+      "arcade clásico",
+      "arcade de Atari",
+      "shoot em up",
+      "acción tridimensional",
+      "juego de disparos",
+      "insectos gigantes",
+      "ciempiés",
+      "arañas",
+      "Weedom",
+      "fantasía",
+      "defensa de aldeas",
+      "gráficos 3D",
+      "aceleración gráfica",
+      "3Dfx",
+      "DirectX 5",
+      "Windows 95",
+      "Windows 98",
+      "Pentium",
+      "PC CD-ROM",
+      "edición europea",
+      "distribución española",
+      "caja multilingüe",
+      "Big Box PC",
+      "videojuegos de 1998",
+      "retro PC",
+      "historia de Atari",
+      "preservación de videojuegos",
+      "coleccionismo PC",
+      "videojuego físico"
+    ],
+    "anio": "1998",
+    "mercado": [
+      "España",
+      "Europa"
+    ],
+    "idioma": [
+      "Inglés",
+      "Francés",
+      "Español",
+      "Neerlandés",
+      "Sueco"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000278",
+    "ig": "",
+    "video_intro": false,
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Space Bucks",
+    "url": "juegos/space-bucks-bigbox/",
+    "plataforma": [
+      "Win3.x",
+      "Win95"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Simulación económica",
+      "Estrategia empresarial",
+      "Gestión de recursos",
+      "Simulación comercial",
+      "Ciencia ficción"
+    ],
+    "desarrollador": [
+      "Impressions Games"
+    ],
+    "distribuidor": [
+      "Sierra On-Line",
+      "Coktel Educative Multimedia"
+    ],
+    "ean": [
+      "3348542008656"
+    ],
+    "descripcion": "Space Bucks es un videojuego de simulación económica y estrategia empresarial desarrollado por Impressions Games y publicado originalmente por Sierra On-Line en 1996. Diseñado por David Lester, responsable también de Air Bucks, traslada la gestión de una compañía de transportes al ámbito de la ciencia ficción, proponiendo la creación de un imperio comercial interplanetario. El jugador comienza con una nave y un puerto estelar y debe expandir progresivamente su red de transporte mediante la adquisición y personalización de naves, construcción de instalaciones, planificación de rutas comerciales y negociación con diferentes civilizaciones alienígenas. La rentabilidad depende del equilibrio entre capacidad de carga, costes operativos, demanda de mercancías y competencia empresarial. Además de las operaciones comerciales, incorpora inversiones bursátiles, investigación tecnológica, sabotajes, piratería espacial y acciones hostiles contra compañías rivales. Su interfaz gráfica para Windows 3.1 y Windows 95 combina mapas galácticos, pantallas de administración, representación de puertos espaciales y herramientas de diseño de naves. Space Bucks pertenece a la etapa de expansión de Impressions Games dentro de Sierra, cuando el estudio experimentaba con simuladores económicos antes de consolidar su prestigio mediante los grandes juegos de construcción de ciudades históricas. Esta edición española en caja grande, comercializada bajo la línea Sierra Originals y distribuida por Coktel Educative Multimedia, contiene el software original en inglés acompañado de un manual traducido al castellano. Su presentación física documenta una modalidad de localización parcial habitual en el mercado español de PC de mediados de los años noventa, además de conservar un ejemplo singular de simulación económica espacial anterior a la popularización de los grandes juegos de gestión empresarial modernos.",
+    "incluye": [
+      "Caja de cartón Big Box",
+      "CD-ROM del juego en estuche jewel case",
+      "Manual de instrucciones en español",
+      "Hoja de referencia de tipos de planetas",
+      "Tarjeta de inscripción Sierra Number 1 Club"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Space Bucks",
+      "Impressions Games",
+      "Sierra On-Line",
+      "Sierra Originals",
+      "Coktel Educative",
+      "David Lester",
+      "Air Bucks",
+      "simulación económica espacial",
+      "comercio interplanetario",
+      "imperio galáctico",
+      "rutas comerciales",
+      "transporte de mercancías",
+      "gestión empresarial",
+      "construcción de puertos espaciales",
+      "personalización de naves",
+      "civilizaciones alienígenas",
+      "competencia empresarial",
+      "mercado bursátil",
+      "piratería espacial",
+      "estrategia de los años 90",
+      "Windows 3.1",
+      "Windows 95",
+      "PC CD-ROM",
+      "versión original en inglés",
+      "manual en castellano",
+      "edición española",
+      "reedición económica",
+      "Big Box PC",
+      "videojuego físico",
+      "coleccionismo PC",
+      "preservación digital"
+    ],
+    "anio": "",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español",
+      "Inglés"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Reedición",
+      "Budget",
+      "Colección"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000279",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "S.C.A.R.S.",
+    "url": "juegos/scars-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Carreras arcade",
+      "Combate vehicular",
+      "Carreras futuristas",
+      "Acción",
+      "Multijugador"
+    ],
+    "desarrollador": [
+      "Vivid Image"
+    ],
+    "distribuidor": [
+      "Ubi Soft"
+    ],
+    "ean": [
+      "3362932259350"
+    ],
+    "descripcion": "S.C.A.R.S. (Super Computer Animal Racing Simulation) es un videojuego de carreras arcade y combate vehicular desarrollado por el estudio británico Vivid Image y publicado por Ubi Soft en 1998 para PC, PlayStation y Nintendo 64. Ambientado en un futuro de ciencia ficción, plantea competiciones protagonizadas por vehículos inspirados en animales salvajes, diseñados por superordenadores y equipados con diferentes capacidades y armamento. Su propuesta combina velocidad, enfrentamientos directos, recogida de potenciadores y conducción sobre circuitos tridimensionales con desniveles, saltos y obstáculos. El juego ofrece nueve vehículos de características diferenciadas, nueve circuitos ambientados en escenarios futuristas y cuatro modalidades de competición, con desafíos individuales y enfrentamientos multijugador. Destaca por su apartado gráfico en 3D, sus efectos de iluminación en tiempo real y un sistema de conducción orientado a la accesibilidad y la acción inmediata, representativo de los juegos de carreras de combate de finales de los noventa. La versión para PC incorpora opciones de competición entre dos jugadores y pertenece a una generación de títulos que buscaban trasladar al ordenador la experiencia arcade de las consolas. Esta edición física comercializada en España por Ubi Soft conserva una presentación en caja grande de cartón, con textos exteriores en español e italiano y documentación bilingüe. Su interés documental reside tanto en la producción europea de Vivid Image como en su distribución multiplataforma durante la expansión de los motores gráficos tridimensionales y del formato CD-ROM en los videojuegos de PC.",
+    "incluye": [
+      "Caja de cartón Big Box",
+      "CD-ROM del juego",
+      "Estuche jewel case",
+      "Manual de instrucciones en español e italiano",
+      "Hoja de encuesta o registro de usuario"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "S.C.A.R.S.",
+      "SCARS",
+      "Super Computer Animal Racing Simulation",
+      "Vivid Image",
+      "Ubi Soft",
+      "Ubisoft",
+      "carreras de combate",
+      "combate vehicular",
+      "vehículos armados",
+      "coches inspirados en animales",
+      "arcade de los 90",
+      "carreras futuristas",
+      "ciencia ficción",
+      "gráficos 3D",
+      "iluminación en tiempo real",
+      "potenciadores",
+      "power-ups",
+      "pantalla dividida",
+      "multijugador local",
+      "Windows 95",
+      "Windows 98",
+      "PC CD-ROM",
+      "edición española",
+      "edición bilingüe",
+      "manual español italiano",
+      "1998",
+      "Big Box PC",
+      "videojuegos europeos",
+      "coleccionismo PC",
+      "preservación de videojuegos",
+      "videojuegos físicos"
+    ],
+    "anio": "1998",
+    "mercado": [
+      "España",
+      "Italia"
+    ],
+    "idioma": [
+      "Español",
+      "Italiano"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000280",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Tribes 2",
+    "url": "juegos/tribes-2-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98",
+      "WinMe",
+      "WinNT",
+      "Win2000"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Acción",
+      "Disparos en primera persona",
+      "FPS",
+      "Shooter multijugador",
+      "Acción táctica",
+      "Ciencia ficción",
+      "Combate por equipos"
+    ],
+    "desarrollador": [
+      "Dynamix"
+    ],
+    "distribuidor": [
+      "Sierra On-Line",
+      "Havas Interactive España"
+    ],
+    "ean": [],
+    "descripcion": "Tribes 2 es un videojuego de disparos en primera persona desarrollado por Dynamix y publicado por Sierra On-Line en 2001 como continuación de Starsiege: Tribes. Ambientado en el año 3941, dentro del universo de ciencia ficción Metaltech, presenta un conflicto entre distintas tribus humanas y la amenaza de la Horda BioDerm, una raza creada mediante ingeniería genética. Su propuesta se aleja del enfrentamiento individual característico de otros shooters de la época para centrarse en grandes batallas multijugador organizadas por equipos, con capacidad anunciada de hasta 62 participantes. Los jugadores pueden adoptar distintas armaduras, equipamientos y funciones tácticas, utilizando armas futuristas, vehículos terrestres y aéreos, torretas defensivas y estaciones de suministro. Una de sus características más reconocibles es el sistema de propulsión mediante jetpack, combinado con la posibilidad de deslizarse por pendientes, que favorece desplazamientos rápidos y combates de gran movilidad sobre extensos escenarios tridimensionales. El juego incluye modalidades competitivas basadas en objetivos, como la captura de bandera, y una campaña de entrenamiento individual destinada a familiarizar al usuario con sus mecánicas. Utiliza el motor gráfico Torque, desarrollado a partir de la tecnología de Dynamix, con escenarios exteriores de gran extensión, condiciones meteorológicas variables y soporte para aceleración gráfica 3D. Su diseño, basado en la coordinación entre jugadores, las clases de armadura y el combate con vehículos, constituye un antecedente destacado de los shooters multijugador de gran escala. Esta edición española en caja grande para PC CD-ROM, comercializada bajo los sellos Sierra y Dynamix, incluye documentación en castellano y pertenece al periodo de expansión del juego competitivo por Internet a comienzos del siglo XXI. Tiene especial interés documental por su dependencia histórica de servicios multijugador, sus requisitos de compatibilidad con sistemas Windows clásicos y la importancia de conservar tanto el software original como sus actualizaciones y posibilidades de funcionamiento en servidores comunitarios.",
+    "incluye": [
+      "Caja de cartón Big Box",
+      "CD-ROM original",
+      "Estuche jewel case con carátula",
+      "Manual de instrucciones en castellano",
+      "Tarjeta de referencia rápida en castellano",
+      "Documentación impresa de registro"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Tribes",
+      "Tribes 2",
+      "Starsiege",
+      "Starsiege Tribes",
+      "Metaltech",
+      "Dynamix",
+      "Sierra",
+      "Sierra On-Line",
+      "Sierra Studios",
+      "Havas Interactive",
+      "Torque Engine",
+      "Torque Game Engine",
+      "Loki Entertainment",
+      "BioDerm",
+      "Blood Eagle",
+      "Children of the Phoenix",
+      "Diamond Sword",
+      "Starwolf",
+      "jetpack",
+      "skiing",
+      "captura de bandera",
+      "Capture the Flag",
+      "combate con vehículos",
+      "batallas multijugador",
+      "juego por equipos",
+      "multijugador online",
+      "servidores dedicados",
+      "juego en red",
+      "LAN",
+      "Internet",
+      "acción futurista",
+      "armaduras futuristas",
+      "combate de ciencia ficción",
+      "escenarios abiertos",
+      "aceleración gráfica 3D",
+      "DirectX",
+      "Windows 95",
+      "Windows 98",
+      "Windows NT",
+      "Windows 2000",
+      "PC CD-ROM",
+      "edición española",
+      "manual en castellano",
+      "clave de CD",
+      "caja grande",
+      "Big Box PC",
+      "videojuegos de 2001",
+      "PC clásico",
+      "coleccionismo PC",
+      "preservación digital",
+      "preservación de videojuegos",
+      "compatibilidad Windows clásico"
+    ],
+    "anio": "2001",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000281",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Dark Vengeance",
+    "url": "juegos/dark-vengeance-bigbox/",
+    "plataforma": [
+      "Win95"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Acción",
+      "Aventura de acción",
+      "Hack and slash",
+      "Fantasía oscura",
+      "Acción en tercera persona",
+      "Combate cuerpo a cuerpo"
+    ],
+    "desarrollador": [
+      "Reality Bytes"
+    ],
+    "distribuidor": [
+      "GT Interactive Software"
+    ],
+    "ean": [],
+    "descripcion": "Dark Vengeance es un videojuego de acción y aventura en tercera persona desarrollado por Reality Bytes y publicado por GT Interactive Software en 1998 para Windows 95. Ambientado en un universo de fantasía oscura, presenta un conflicto entre las criaturas de la noche y los habitantes de la superficie, en un mundo amenazado por la llegada de una oscuridad capaz de someter a todos los seres vivos. Su propuesta combina exploración de escenarios tridimensionales, enfrentamientos cuerpo a cuerpo, armas, hechizos y elementos de aventura, siguiendo una línea próxima a los juegos de acción tridimensional de finales de los noventa. El jugador puede elegir entre distintos personajes con capacidades y estilos de combate diferenciados, utilizando técnicas ofensivas, movimientos especiales y poderes mágicos para enfrentarse a enemigos y superar los desafíos de la campaña. Técnicamente destacó por sus personajes humanoides animados en 3D, escenarios con texturas detalladas, iluminación ambiental y combates concebidos para aprovechar las posibilidades gráficas de los ordenadores multimedia de su generación. Incorpora además un componente multijugador mediante red local o conexión de red, con enfrentamientos individuales y por equipos para un máximo anunciado de 32 participantes. Su desarrollo refleja la transición del videojuego de acción para PC hacia entornos completamente tridimensionales y sistemas de combate que buscaban combinar la espectacularidad visual con la precisión de los enfrentamientos cercanos. Esta edición física europea en formato Big Box, comercializada por GT Interactive para Windows 95 en CD-ROM, presenta una contraportada multilingüe en inglés, alemán, español, francés e italiano, característica de las distribuciones paneuropeas de finales de los años noventa. Constituye una pieza de interés documental para la preservación de producciones de acción 3D menos conocidas de aquella generación, especialmente por su tecnología gráfica, sus funciones multijugador y su dependencia del entorno Windows y las bibliotecas multimedia originales.",
+    "incluye": [
+      "Caja de cartón Big Box",
+      "Manual de instrucciones impreso",
+      "CD-ROM del juego en estuche Jewel Case",
+      "Sobre o tarjeta de registro postal de GT Interactive Software"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Dark Vengeance",
+      "Reality Bytes",
+      "GT Interactive",
+      "GT Interactive Software",
+      "fantasía oscura",
+      "dark fantasy",
+      "combate medieval",
+      "armas y hechizos",
+      "combate cuerpo a cuerpo",
+      "acción tridimensional",
+      "aventura 3D",
+      "personajes en 3D",
+      "gráficos tridimensionales",
+      "aceleración gráfica 3D",
+      "Direct3D",
+      "DirectX",
+      "multijugador",
+      "multijugador LAN",
+      "hasta 32 jugadores",
+      "deathmatch",
+      "combate por equipos",
+      "Windows 95",
+      "PC CD-ROM",
+      "Reality Bytes Inc",
+      "GT Interactive Europe",
+      "edición europea",
+      "edición multilingüe",
+      "caja multilingüe",
+      "big box PC",
+      "juegos de 1998",
+      "videojuegos de los años 90",
+      "PC clásico",
+      "coleccionismo PC",
+      "edición física",
+      "preservación de videojuegos",
+      "preservación PC"
+    ],
+    "anio": "1998",
+    "mercado": [
+      "Europa"
+    ],
+    "idioma": [
+      "Inglés",
+      "Español",
+      "Francés",
+      "Alemán",
+      "Italiano"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000282",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Tank Racer",
+    "url": "juegos/tank-racer-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Carreras",
+      "Carreras arcade",
+      "Combate con vehículos",
+      "Acción",
+      "Conducción arcade"
+    ],
+    "desarrollador": [
+      "Glass Ghost",
+      "Simis"
+    ],
+    "distribuidor": [
+      "Grolier Interactive",
+      "Virgin Interactive Entertainment España"
+    ],
+    "ean": [],
+    "descripcion": "Tank Racer es un videojuego de carreras arcade y combate con vehículos desarrollado por Glass Ghost, equipo vinculado al estudio británico Simis, y publicado originalmente por Grolier Interactive en 1999 para PC y PlayStation. Su propuesta sustituye los automóviles convencionales por tanques armados que compiten en circuitos tridimensionales repletos de obstáculos, rampas, saltos, peligros y oportunidades para atacar a los adversarios. Lejos de la simulación militar, el juego apuesta por una conducción rápida, exagerada y humorística, donde la habilidad al volante resulta tan importante como el empleo del armamento. Los participantes pueden seleccionar entre quince tanques con distintas características y competir en veintiocho pistas ambientadas en escenarios variados. El título incorpora modalidades de competición individual, campeonatos y enfrentamientos multijugador. Entre sus opciones destacan las carreras contra otros participantes y las batallas en arenas, donde el objetivo consiste en destruir los vehículos enemigos. Su apartado técnico utiliza gráficos poligonales tridimensionales, escenarios con desniveles y efectos visuales que refuerzan la sensación de velocidad y destrucción. La combinación de conducción arcade y combate vehicular lo sitúa dentro de la corriente de juegos de acción motorizada que adquirió popularidad durante la segunda mitad de los años noventa. Esta edición física española en caja grande, comercializada bajo la marca Grolier Interactive y acompañada de documentación de Virgin Interactive Entertainment España, presenta textos comerciales en castellano y conserva el soporte original en CD-ROM. Constituye un ejemplo representativo de las producciones europeas de carreras alternativas para PC de finales de los noventa, especialmente interesante para documentar la evolución de los juegos de combate con vehículos, el multijugador local y las ediciones físicas españolas del periodo Windows 95 y Windows 98.",
+    "incluye": [
+      "Caja de cartón Big Box",
+      "Estuche Jewel Case con carátula original",
+      "CD-ROM del juego",
+      "Hoja de registro o documentación de Virgin Interactive Entertainment España"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Tank Racer",
+      "Glass Ghost",
+      "Simis",
+      "Grolier Interactive",
+      "Virgin Interactive",
+      "Virgin Interactive España",
+      "carreras de tanques",
+      "tank racing",
+      "vehicular combat",
+      "combate con vehículos",
+      "tanques",
+      "vehículos armados",
+      "carreras arcade",
+      "arcade racing",
+      "multijugador",
+      "multijugador local",
+      "modo batalla",
+      "campeonatos",
+      "combate en arenas",
+      "gráficos 3D",
+      "gráficos poligonales",
+      "Windows 95",
+      "Windows 98",
+      "DirectX",
+      "videojuegos de 1999",
+      "videojuegos británicos",
+      "edición española",
+      "totalmente en castellano",
+      "PC CD-ROM",
+      "Big Box",
+      "caja grande",
+      "juego físico PC",
+      "PC clásico",
+      "retro PC",
+      "coleccionismo PC",
+      "preservación de videojuegos"
+    ],
+    "anio": "",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000283",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Phoenix: Deep Space Resurrection",
+    "url": "juegos/phoenix-deep-space-resurrection-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Acción",
+      "Combate espacial",
+      "Simulación de combate espacial",
+      "Shoot 'em up",
+      "Aventura cinematográfica",
+      "Ciencia ficción"
+    ],
+    "desarrollador": [
+      "Team17 Software Limited"
+    ],
+    "distribuidor": [
+      "MicroProse",
+      "Hasbro Interactive",
+      "Proein",
+      "Leader"
+    ],
+    "ean": [],
+    "descripcion": "Phoenix: Deep Space Resurrection es un videojuego de acción y combate espacial desarrollado por el estudio británico Team17 Software y publicado en 1999 bajo el sello MicroProse, durante su etapa de integración en Hasbro Interactive. La obra representa una de las incursiones más ambiciosas de Team17 fuera de su conocida franquicia Worms, combinando enfrentamientos espaciales tridimensionales con una narración detectivesca de inspiración cinematográfica. La historia sigue a Beck, un policía atormentado por la muerte de su antiguo compañero, que se ve involucrado en una investigación desarrollada en un entorno futurista poblado por fuerzas alienígenas y conflictos interplanetarios. Su argumento incorpora elementos propios del cine negro de los años cuarenta, como la culpabilidad, las conspiraciones y los dilemas personales del protagonista. El juego combina secuencias narrativas y conversaciones con misiones de combate espacial en tiempo real, permitiendo pilotar diferentes naves y utilizar un amplio arsenal de armamento. Su campaña comprende aproximadamente 65 misiones, con objetivos variados y una estructura narrativa que puede adaptarse a determinadas decisiones del jugador. Desde el punto de vista tecnológico, Phoenix utiliza gráficos tridimensionales, aceleración gráfica mediante Direct3D y efectos audiovisuales característicos de los simuladores espaciales de finales de los noventa. Aunque comparte elementos con títulos como Wing Commander y FreeSpace, adopta un planteamiento más próximo a la acción arcade y concede especial importancia a la progresión cinematográfica. Esta edición física europea en formato Big Box presenta una distribución multilingüe destinada a distintos mercados continentales, con textos comerciales en español, francés e italiano y presencia de los sellos Team17, MicroProse, Proein y Leader. Su conservación posee interés documental por tratarse de una producción poco habitual dentro del catálogo histórico de Team17 y por representar la evolución de los juegos de combate espacial durante la transición hacia los motores gráficos tridimensionales acelerados por hardware.",
+    "incluye": [
+      "Caja de cartón Big Box",
+      "Estuche jewel case para CD-ROM",
+      "2 CD-ROM",
+      "Manual de instrucciones impreso"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Phoenix",
+      "Phoenix Deep Space Resurrection",
+      "Team17",
+      "Team17 Software",
+      "MicroProse",
+      "Hasbro Interactive",
+      "Proein",
+      "Leader",
+      "combate espacial 3D",
+      "simulación espacial",
+      "space combat",
+      "space shooter",
+      "naves espaciales",
+      "combate interplanetario",
+      "ciencia ficción futurista",
+      "cine negro",
+      "film noir",
+      "detective espacial",
+      "narrativa ramificada",
+      "misiones espaciales",
+      "campaña para un jugador",
+      "gráficos tridimensionales",
+      "aceleración gráfica",
+      "Direct3D",
+      "DirectX",
+      "Windows 95",
+      "Windows 98",
+      "juegos de 1999",
+      "edición europea",
+      "edición multilingüe",
+      "edición española",
+      "edición francesa",
+      "edición italiana",
+      "PC CD-ROM",
+      "doble CD-ROM",
+      "Big Box PC",
+      "videojuegos físicos",
+      "PC clásico",
+      "coleccionismo PC",
+      "preservación digital",
+      "historia del videojuego"
+    ],
+    "anio": "1999",
+    "mercado": [
+      "España",
+      "Francia",
+      "Italia",
+      "Europa"
+    ],
+    "idioma": [
+      "Español",
+      "Francés",
+      "Italiano",
+      "Inglés"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000284",
+    "ig": "",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Back to Baghdad",
+    "url": "juegos/back-to-baghdad-bigbox/",
+    "plataforma": [
+      "MsDos"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Simulación de vuelo",
+      "Simulación de combate aéreo",
+      "Simulación militar",
+      "Simulación de vuelo de combate"
+    ],
+    "desarrollador": [
+      "Military Simulations, Inc."
+    ],
+    "distribuidor": [
+      "Military Simulations, Inc.",
+      "Proein Soft Line"
+    ],
+    "ean": [
+      "0760480059614"
+    ],
+    "descripcion": "Back to Baghdad: The Ultimate Desert Storm Simulation es un simulador de combate aéreo desarrollado y publicado por Military Simulations, Inc. en 1996 para ordenadores compatibles IBM PC con MS-DOS. Ambientado en Oriente Próximo tras la Guerra del Golfo de 1991, permite pilotar un cazabombardero General Dynamics F-16C Fighting Falcon Block 50 en operaciones militares sobre Irak. Su propuesta se aleja de los simuladores de vuelo de orientación arcade para ofrecer una experiencia de elevada complejidad técnica, con especial atención a los procedimientos de pilotaje, la aviónica, los sistemas de navegación, el radar, la adquisición de objetivos y el empleo de armamento aire-aire y aire-tierra. El juego reproduce instrumentación y sistemas característicos del F-16C, incluyendo pantallas multifunción, indicadores de vuelo y controles avanzados. Su motor gráfico utiliza representación tridimensional del terreno y datos geográficos basados en imágenes de satélite para recrear regiones del territorio iraquí, una característica especialmente ambiciosa para un simulador doméstico de mediados de los años noventa. La documentación comercial anunciaba numerosas misiones de combate inspiradas en operaciones militares reales, con escenarios de interceptación, bombardeo y ataque a objetivos terrestres. El título también destacó por su exigente curva de aprendizaje y por ofrecer opciones de visualización avanzada de la instrumentación, incluido el uso de una segunda pantalla mediante hardware compatible. Back to Baghdad pertenece a una generación de simuladores militares especializados que perseguían acercar al jugador doméstico procedimientos y sistemas propios de la aviación de combate moderna, compartiendo contexto histórico con títulos como Falcon 3.0 y Su-27 Flanker. Esta edición española en caja grande fue comercializada por Proein Soft Line en formato CD-ROM, con presentación exterior en castellano y distintivo de manual en castellano. El ejemplar conserva documentación técnica dedicada al F-16C Block 50, lo que refuerza su valor documental para estudiar la simulación militar de alta fidelidad y la distribución española de videojuegos especializados durante la década de 1990.",
+    "incluye": [
+      "Caja de cartón Big Box",
+      "CD-ROM original Back to Baghdad",
+      "Manual de vuelo F-16C Block 50 Flight Manual",
+      "Hoja de referencia de controles y comandos"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Back to Baghdad",
+      "Back to Baghdad The Ultimate Desert Storm Simulation",
+      "Military Simulations Inc",
+      "MSI",
+      "Proein",
+      "Proein Soft Line",
+      "F-16",
+      "F-16C Block 50",
+      "Fighting Falcon",
+      "General Dynamics",
+      "US Air Force",
+      "aviación militar",
+      "combate aéreo moderno",
+      "simulación de alta fidelidad",
+      "simulador hardcore",
+      "Guerra del Golfo",
+      "Operación Tormenta del Desierto",
+      "Desert Storm",
+      "Irak",
+      "Bagdad",
+      "Oriente Próximo",
+      "aviónica militar",
+      "radar de combate",
+      "misiones aire-aire",
+      "misiones aire-tierra",
+      "imágenes de satélite",
+      "terreno tridimensional",
+      "cabina de vuelo",
+      "instrumentación de vuelo",
+      "MS-DOS",
+      "DOSBox",
+      "SVGA",
+      "CD-ROM",
+      "edición española",
+      "manual en castellano",
+      "simuladores de los años 90",
+      "1996",
+      "Big Box PC",
+      "juego físico PC",
+      "coleccionismo PC",
+      "preservación digital",
+      "videojuegos clásicos de PC"
+    ],
+    "anio": "1996",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español",
+      "Inglés"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
     "num": "000000",
     "ig": "",
     "titulo": "Indiana Jones and the Fate of Atlantis",
@@ -25929,56 +26820,6 @@
     ],
     "tags": [
       "Big Box"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Back to Baghdad",
-    "url": "juegos/back-to-baghdad-bigbox/",
-    "plataforma": [
-      "MsDos"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Combate aéreo"
-    ],
-    "desarrollador": [
-      "Military Simulations"
-    ],
-    "distribuidor": [
-      "Military Simulations"
-    ],
-    "ean": [],
-    "descripcion": "Simulador de vuelo táctico lanzado en 1995 para MsDos. Pilotas un F‑16 en misiones aéreas sobre Irak, basadas en imágenes satelitales del Departamento de Defensa de EE.UU. Incluye 40 misiones 'one‑off', modelado realista del avión y su aviónica con renderer software.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Precintado"
     ],
     "anio": "",
     "mercado": [],
@@ -31898,165 +32739,6 @@
         "x": ""
       }
     },
-    "titulo": "S.C.A.R.S.",
-    "url": "juegos/scars-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Carreras",
-      "Arcade"
-    ],
-    "desarrollador": [
-      "Vivid Image"
-    ],
-    "distribuidor": [
-      "Ubi Soft"
-    ],
-    "ean": [],
-    "descripcion": "S.C.A.R.S. (Super Computer Animal Racing Simulator) es un juego de carreras arcade en el que los vehículos tienen forma de animales mecanizados. El título ofrece circuitos coloridos, armas para combatir a los rivales y un estilo desenfadado similar a otros juegos de karting de la época.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Precintado"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Tank Racer",
-    "url": "juegos/tank-racer-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Carreras",
-      "Acción"
-    ],
-    "desarrollador": [
-      "Simis"
-    ],
-    "distribuidor": [
-      "Grolier Interactive",
-      "Interplay Entertainment"
-    ],
-    "ean": [],
-    "descripcion": "Tank Racer es un juego de carreras arcade en el que los jugadores compiten utilizando tanques en lugar de coches. Ofrece circuitos variados, armamento para combatir a los rivales y un tono humorístico que mezcla velocidad y destrucción.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Precintado",
-      "Multijugador"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Centipede",
-    "url": "juegos/centipede-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Acción",
-      "Shooter",
-      "Arcade"
-    ],
-    "desarrollador": [
-      "Leaping Lizard Software"
-    ],
-    "distribuidor": [
-      "Hasbro Interactive"
-    ],
-    "ean": [],
-    "descripcion": "Centipede es un remake en 3D del clásico arcade de Atari. Mantiene la mecánica original de disparar contra ciempiés, arañas y otros insectos, pero añade gráficos poligonales, nuevos modos de juego y niveles variados, combinando nostalgia con un estilo más moderno.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Precintado"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
     "titulo": "UBIK",
     "url": "juegos/ubik-bigbox/",
     "plataforma": [
@@ -32214,166 +32896,6 @@
         "x": ""
       }
     },
-    "titulo": "Space Bucks",
-    "url": "juegos/space-bucks-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Estrategia",
-      "Simulación económica"
-    ],
-    "desarrollador": [
-      "Impressions Games"
-    ],
-    "distribuidor": [
-      "Sierra On-Line"
-    ],
-    "ean": [],
-    "descripcion": "Space Bucks es un juego de estrategia y simulación en el que el jugador gestiona una compañía de transporte espacial. El objetivo es construir una red comercial entre planetas, establecer rutas de carga y pasajeros, negociar contratos y competir con corporaciones rivales para convertirse en el líder del comercio interplanetario.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Precintado"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Dark Vengeance",
-    "url": "juegos/dark-vengeance-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Acción",
-      "Hack & Slash"
-    ],
-    "desarrollador": [
-      "Reality Bytes"
-    ],
-    "distribuidor": [
-      "GT Interactive"
-    ],
-    "ean": [],
-    "descripcion": "Dark Vengeance es un juego de acción en tercera persona ambientado en un mundo de fantasía oscura. El jugador puede elegir entre tres héroes diferentes, cada uno con habilidades únicas, y enfrentarse a hordas de enemigos en niveles llenos de combates y exploración.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Precintado"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Tribes 2",
-    "url": "juegos/tribes-2-bigbox/",
-    "plataforma": [
-      "Win98",
-      "WinMe",
-      "Win2000",
-      "WinXP"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Acción",
-      "Shooter en primera persona"
-    ],
-    "desarrollador": [
-      "Dynamix"
-    ],
-    "distribuidor": [
-      "Sierra On-Line"
-    ],
-    "ean": [],
-    "descripcion": "Tribes 2 es un shooter en primera persona multijugador masivo que continúa la saga Starsiege: Tribes. Introduce vehículos terrestres y aéreos, batallas en grandes mapas abiertos, clases personalizables y un fuerte enfoque en el juego en equipo. Fue pionero en su momento en la experiencia online de gran escala.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Precintado",
-      "Multijugador",
-      "Online"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
     "titulo": "Pete Sampras Tennis",
     "url": "juegos/pete-sampras-tennis-bigbox/",
     "plataforma": [
@@ -32400,58 +32922,6 @@
     ],
     "tags": [
       "Codemasters Classics",
-      "Precintado"
-    ],
-    "anio": "",
-    "mercado": [],
-    "idioma": [],
-    "soporte": [],
-    "tipo_edicion": [],
-    "preservacion": {
-      "resumen": ""
-    },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000000",
-    "ig": "",
-    "video_intro": false,
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Phoenix",
-    "url": "juegos/phoenix-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Shooter",
-      "Acción"
-    ],
-    "desarrollador": [
-      "Team 17"
-    ],
-    "distribuidor": [
-      "GSC Game World"
-    ],
-    "ean": [],
-    "descripcion": "Phoenix es un videojuego de acción y disparos en 3D para PC, ambientado en un universo de ciencia ficción. El jugador controla una nave espacial y debe enfrentarse a oleadas de enemigos en combates rápidos y explosivos, combinando mecánicas de shooter clásico con un estilo visual propio de finales de los años 90.",
-    "incluye": [],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
       "Precintado"
     ],
     "anio": "",
