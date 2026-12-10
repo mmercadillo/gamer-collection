@@ -1,5 +1,29 @@
 [
   {
+    "id": "preservacion-leather-goddesses-of-phobos-2-bigbox",
+    "titulo": "Preservación digital de Leather Goddesses of Phobos! 2 — edición Big Box",
+    "categoria": "preservacion",
+    "fecha": "2026-12-10",
+    "descripcion": "Adquisición propia de 19 disquetes de 720 KiB y verificación masiva de imágenes IMA con SHA-256.",
+    "url": "documentacion/preservacion/leather-goddesses-of-phobos-2-bigbox/",
+    "juegos": [
+      "juegos/leather-goddesses-of-phobos-2-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/preservacion-leather-goddesses-of-phobos-2-bigbox.md",
+    "actualizado": "2026-12-10",
+    "facetas": {
+      "formatos_imagen": [
+        "IMA"
+      ],
+      "herramientas": [
+        "WinImage"
+      ],
+      "estado": [
+        "Conjunto digital consolidado"
+      ]
+    }
+  },
+  {
     "id": "tecnica-windows-xp-qemu-portable",
     "titulo": "Windows XP en ordenadores actuales: guía completa con QEMU portable",
     "categoria": "tecnica",

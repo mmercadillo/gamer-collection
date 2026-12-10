@@ -1,10 +1,10 @@
 # PC Game Archive — Procedimiento operativo de preservación y portabilidad de juegos en disquete
 
-**Versión:** 0.19 (en consolidación) · 07/12/2026
+**Versión:** 0.20 (en consolidación) · 10/12/2026
 
 **Alcance:** ediciones físicas de PC en disquetes de 3,5 pulgadas legibles mediante el laboratorio Windows. Otros formatos, geometrías especiales o soportes con errores requieren evaluación específica. Documento transversal, sin resultados de juegos concretos.
 
-**Referencias normativas internas:** `prompts/PROMPT_MAESTRO_PRESERVACION_COMPATIBILIDAD.md` (F19.6), `documentacion/fuentes/estandar-preservacion-digital.md` (3.0), estándar de guías de ejecución (2.1), `PLANTILLA_REGISTRO_PRESERVACION.md`, `PLANTILLA_GUIA_EJECUCION.md` y diseño F19. Este procedimiento complementa, no sustituye, dichos documentos.
+**Referencias normativas internas:** `prompts/PROMPT_MAESTRO_PRESERVACION_COMPATIBILIDAD.md` (F19.6), `documentacion/fuentes/estandar-preservacion-digital.md` (3.0), estándar de guías de ejecución (2.2), `PLANTILLA_REGISTRO_PRESERVACION.md`, `PLANTILLA_GUIA_EJECUCION.md` y diseño F19. Este procedimiento complementa, no sustituye, dichos documentos.
 
 ## Reglas de ejecución
 
@@ -190,6 +190,33 @@ $sha256 = Get-FileHash -LiteralPath $imagen.FullName -Algorithm SHA256 -ErrorAct
 
 La secuencia de guardado y cálculo ha sido validada; la parametrización anterior generaliza el script ejecutado, sin haber sido probada literalmente con variables genéricas.
 
+### P06.5. Adquisición en bloque y verificación masiva — validada
+
+Para conjuntos numerosos, realizar P06.1–P06.3 por soporte, cotejando directorio y numeración y deteniéndose ante cualquier error. Diferir P06.4 hasta guardar todas las imágenes. Comprobar los nombres esperados, tamaño individual y acumulado, calcular SHA-256 y detectar duplicados; investigar cualquier discrepancia antes de aceptar. Para geometría convencional de 720 KiB, el tamaño esperado es 737.280 bytes. La verificación masiva no sustituye la comprobación de errores durante cada lectura.
+
+```powershell
+$ErrorActionPreference = 'Stop'
+$prefijo = 'JUEGO'
+$cantidad = 19 # adaptar al inventario
+$bytes = 737280 # adaptar a la geometría
+$resultados = foreach ($i in 1..$cantidad) {
+    $nombre = '{0}_DISCO_{1:D2}.IMA' -f $prefijo, $i
+    $f = Get-Item -LiteralPath $nombre
+    if ($f.Length -ne $bytes) { throw "Tamaño incorrecto: $nombre" }
+    [PSCustomObject]@{ Archivo=$nombre; Bytes=$f.Length; SHA256=(Get-FileHash -LiteralPath $f.FullName -Algorithm SHA256).Hash }
+}
+$resultados | Format-Table -AutoSize | Out-String -Width 220
+if (($resultados | Measure-Object Bytes -Sum).Sum -ne ($cantidad * $bytes)) { throw 'Total incorrecto' }
+if (@($resultados | Group-Object SHA256 | Where-Object Count -gt 1).Count) { throw 'Duplicados: investigar antes de consolidar' }
+$resultados | ForEach-Object { '{0} *{1}' -f $_.SHA256.ToLowerInvariant(), $_.Archivo } | Set-Content -LiteralPath '.\SHA256SUMS.txt' -Encoding ASCII
+```
+
+Ejemplo generalizado a partir de la secuencia ejecutada con éxito; no se ha ejecutado literalmente. El manifiesto se genera con los hashes obtenidos, sin repetir lecturas físicas.
+
+### P06.6. Depósito del máster
+
+Guardar las imágenes sin comprimir y `SHA256SUMS.txt` en `MASTERS/<slug>/` del servidor, con logs de adquisición cuando existan. No crear RAR ni hash externo del RAR para másteres de juegos. Los paquetes comprimidos y su `.sha256` externo corresponden a entornos base/portables según su estándar. Confirmar depósito y comprobar hashes en destino antes de dar por verificada la copia. Mantener el máster inmutable; usar una copia de trabajo verificada para ejecución. El depósito fue confirmado en la sesión; la comprobación en destino queda pendiente.
+
 ## P07. Recuperación de soportes problemáticos — secuencia ejecutada, recuperación no conseguida
 
 ### P07.1. Preparación
@@ -354,3 +381,5 @@ Estas etapas reflejan el flujo del prompt maestro; no constituyen todavía instr
 - 0.18: valida interpretación de rangos del registro de DMDE; documenta recuperación individual ensayada sin mejora acreditada, discrepancias de LBA y criterio de suspensión y escalado. Hardware alternativo pendiente de evaluación.
 
 - 0.19: incorpora P09, contraste criptográfico y sectorial de referencias externas, consolidación sin reconstrucción redundante y manifiesto. Distingue adquisición propia de referencia funcional; restauración física pendiente.
+
+- 0.20: incorpora verificación masiva de imágenes de 720 KiB, manifiesto y aclaración de depósito de másteres sin compresión.
