@@ -1,5 +1,23 @@
 [
   {
+    "id": "guia-leather-goddesses-of-phobos-2-bigbox-dosbox-staging-portable",
+    "titulo": "Leather Goddesses of Phobos! 2: instalación y ejecución portable con DOSBox Staging",
+    "categoria": "guias",
+    "fecha": "2026-12-10",
+    "descripcion": "Instalación desde 19 disquetes, música FM, voces digitalizadas, partidas guardadas y lanzador portable con menú de juego y reinstalación.",
+    "url": "documentacion/guias/leather-goddesses-of-phobos-2-bigbox-dosbox-staging-portable/",
+    "juegos": [
+      "juegos/leather-goddesses-of-phobos-2-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/guia-leather-goddesses-of-phobos-2-bigbox-dosbox-staging-portable.md",
+    "actualizado": "2026-12-10",
+    "facetas": {
+      "tecnologias": [
+        "DOSBox Staging"
+      ]
+    }
+  },
+  {
     "id": "preservacion-leather-goddesses-of-phobos-2-bigbox",
     "titulo": "Preservación digital de Leather Goddesses of Phobos! 2 — edición Big Box",
     "categoria": "preservacion",

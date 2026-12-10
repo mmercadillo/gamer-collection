@@ -405,7 +405,7 @@ En Windows pueden utilizarse, entre otros:
 
 ```powershell
 Get-ComputerInfo |
-  Select-Object WindowsProductName,WindowsVersion,OsBuildNumber
+  Select-Object WindowsProductName,WindowsVersion,OsName,OsVersion,OsBuildNumber,OsArchitecture
 ```
 
 ```powershell
@@ -546,7 +546,7 @@ registros_compatibilidad/
 documentacion/fuentes/
 ```
 
-La guía pública contiene el procedimiento reproducible validado.
+La guía pública contiene el procedimiento reproducible validado. Registrar obligatoriamente en cada nueva experiencia, tanto en el registro interno como en la guía pública, el sistema operativo anfitrión, su edición, versión comercial, compilación y arquitectura, comprobados en el equipo real de pruebas. Si falta algún dato, solicitarlo antes del cierre; no inferirlo de una sesión anterior.
 
 ---
 
@@ -648,7 +648,7 @@ Una pieza no está terminada hasta que, según el alcance acordado, se cumpla:
 
 ## Compatibilidad
 
-- [ ] Entorno exacto registrado.
+- [ ] Entorno exacto registrado; edición, versión, compilación y arquitectura del SO anfitrión comprobadas e incluidas en el registro interno y la guía pública.
 - [ ] Instalación probada.
 - [ ] Procedimiento final reproducible.
 - [ ] Matriz funcional completada.

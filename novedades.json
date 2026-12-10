@@ -1,10 +1,23 @@
 [
   {
     "fecha": "2026-12-10",
+    "titulo": "Leather Goddesses of Phobos! 2 vuelve a funcionar: guía portable",
+    "descripcion": "Tras digitalizar sus 19 disquetes, hemos instalado esta edición Big Box y comprobado su ejecución, música y partidas guardadas. Publicamos el procedimiento reproducible con DOSBox Staging y un lanzador para jugar o acceder a la instalación original.",
+    "url": "documentacion/guias/leather-goddesses-of-phobos-2-bigbox-dosbox-staging-portable/",
+    "destacado": true
+  },
+  {
+    "fecha": "2026-12-10",
     "titulo": "Preservados los 19 disquetes de Leather Goddesses of Phobos! 2",
     "descripcion": "Documentamos la adquisición sectorial de los 19 soportes originales de esta edición Big Box, con imágenes IMA de 720 KiB y manifiesto SHA-256.",
     "url": "documentacion/preservacion/leather-goddesses-of-phobos-2-bigbox/",
     "destacado": true
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Leather Goddesses of Phobos! 2: introducción original",
+    "descripcion": "Recuperamos la introducción original de esta aventura de Infocom de 1992, capturada desde nuestra edición española Big Box tras preservar sus 19 disquetes originales y validar su ejecución mediante DOSBox Staging.",
+    "url": "juegos/leather-goddesses-of-phobos-2-bigbox/"
   },
   {
     "fecha": "2026-12-08",

@@ -86,7 +86,6 @@
   {
     "num": "000002",
     "ig": "https://www.instagram.com/p/DVeJdACCB61/",
-    "video_intro": false,
     "fecha_incorporacion": "",
     "procedencia": {
       "tipo": "",
@@ -156,10 +155,11 @@
     ],
     "tipo_edicion": [],
     "preservacion": {
-      "resumen": "Adquisición propia de 19 imágenes sectoriales IMA de 737.280 bytes cada una, con tamaños verificados y manifiesto SHA-256."
+      "resumen": "Adquisición propia de 19 imágenes sectoriales IMA de 737.280 bytes cada una, con tamaños verificados y manifiesto SHA-256. Instalación original y ejecución con DOSBox Staging 0.83.0, música y guardado/carga comprobados; interferencias localizadas en la voz en off inicial."
     },
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro": true,
+    "video_intro_fecha": "2026-12-10",
+    "video_intro_duracion": "PT4M35S"
   },
   {
     "num": "000003",

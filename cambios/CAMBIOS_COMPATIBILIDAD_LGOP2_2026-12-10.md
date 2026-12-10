@@ -1,0 +1,5 @@
+# Leather Goddesses of Phobos! 2 — compatibilidad (10/12/2026)
+
+Base: pcgamearchive.zip del proyecto, con preservación ya integrada. Añadidos guía pública, registro interno y lanzador textual. Actualizados índice documental, resumen de ficha y Novedades. Se conserva el documento de preservación existente. Excepción registrada: manifiesto global en raíz del portable congelado. Custodia del RAR verificada; extracción funcional del RAR final y otro anfitrión pendientes. No se incluyen binarios comerciales ni referencias a otros juegos como fuentes técnicas.
+
+Validación local: generación de 1.637 juegos, 35 documentos y 47 novedades; enlace ficha ↔ guía, enlace a preservación, índices de guías y videojuegos, Novedades, canonical y sitemap comprobados. Regresiones: 3 pruebas de documentación por videojuegos, 13 de documentación técnica y 4 de documentación transversal, todas correctas. El ZIP mantiene el alcance del proyecto de origen, sin imágenes de fichas ni páginas de juegos generadas masivamente; ejecutar generar_web.py para regenerarlas en el entorno de despliegue.

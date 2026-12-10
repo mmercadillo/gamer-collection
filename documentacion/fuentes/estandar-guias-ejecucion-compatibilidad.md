@@ -29,7 +29,7 @@ El máster de preservación debe permanecer inmutable y verificable.
 
 La guía debe registrar, como mínimo cuando sea relevante:
 
-- sistema operativo y versión;
+- sistema operativo anfitrión, edición, versión comercial, compilación y arquitectura (obligatorios);
 - arquitectura;
 - hardware que pueda condicionar el resultado;
 - resolución y configuración gráfica relevante;
@@ -127,7 +127,7 @@ Registrar el entorno real de prueba.
 Como mínimo:
 
 - sistema operativo;
-- versión/build cuando sea relevante;
+- versión y compilación del sistema operativo (obligatorias);
 - arquitectura de 32 o 64 bits;
 - CPU/GPU cuando condicionen la compatibilidad;
 - memoria cuando sea relevante;
