@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-12",
+    "titulo": "Preservación digital de Gabriel Knight 3: tres CD-ROM",
+    "descripcion": "Digitalizamos los tres CD-ROM en BIN/CUE y verificamos los 19 archivos del máster mediante SHA-256 en el servidor. Documentamos las limitaciones de adquisición de subcanales y pregap.",
+    "url": "documentacion/preservacion/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-12-10",
     "titulo": "Leather Goddesses of Phobos! 2 vuelve a funcionar: guía portable",
     "descripcion": "Tras digitalizar sus 19 disquetes, hemos instalado esta edición Big Box y comprobado su ejecución, música y partidas guardadas. Publicamos el procedimiento reproducible con DOSBox Staging y un lanzador para jugar o acceder a la instalación original.",

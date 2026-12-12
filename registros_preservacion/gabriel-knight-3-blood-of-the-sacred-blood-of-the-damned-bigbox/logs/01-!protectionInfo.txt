@@ -1,0 +1,27 @@
+D:\_user1.cab\ereg.dll: Executable-Based Online Registration 3.1.76.0
+D:\_user1.cab\ereg3201.dll: Executable-Based Online Registration 2.0.0
+D:\DirectX\DXMEDIA\DXM6PTCH.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v4.71.1015.0
+D:\DirectX\DXMEDIA\DXMEDIA.EXE: Embedded Executable, Embedded Executable, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded Executable, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive
+D:\DirectX\DXMEDIA\DXTXTRA.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v4.71.0819.0
+D:\DirectX\DXMEDIA\MPLAYER\ENGLISH\IE4ORLATERREQUIRED\MPIE4FUL.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DirectX\DXMEDIA\MPLAYER\ENGLISH\IE4ORLATERREQUIRED\MPIE4MIN.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DirectX\DXMEDIA\MPLAYER\ENGLISH\IE4ORLATERREQUIRED\MPIE4STD.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DirectX\DXMEDIA\MPLAYER\ENGLISH\NON-IE4\MPFULL.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DirectX\DXMEDIA\MPLAYER\ENGLISH\NON-IE4\MPMIN.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DirectX\DXMEDIA\MPLAYER\ENGLISH\NON-IE4\MPSTD.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DxMedia\DXM6PTCH.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v4.71.1015.0
+D:\DxMedia\DXMEDIA.EXE: Embedded Executable, Embedded Executable, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded Executable, Embedded MS-CAB Archive, Embedded MS-CAB Archive, Embedded MS-CAB Archive
+D:\DxMedia\DXTXTRA.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v4.71.0819.0
+D:\DxMedia\MPLAYER\ENGLISH\IE4ORLATERREQUIRED\MPIE4FUL.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DxMedia\MPLAYER\ENGLISH\IE4ORLATERREQUIRED\MPIE4MIN.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DxMedia\MPLAYER\ENGLISH\IE4ORLATERREQUIRED\MPIE4STD.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DxMedia\MPLAYER\ENGLISH\NON-IE4\MPFULL.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DxMedia\MPLAYER\ENGLISH\NON-IE4\MPMIN.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\DxMedia\MPLAYER\ENGLISH\NON-IE4\MPSTD.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v3.0.0.2701
+D:\ereg.dll: Executable-Based Online Registration 3.1.76.0
+D:\ereg3201.dll: Executable-Based Online Registration 2.0.0
+D:\SETUP.EXE: Wise Installation Wizard Module
+D:\Setup\ar40eng.exe: Embedded MS-CAB Archive
+D:\Setup\ar40eng.exe\ar40eng.exe-embedded_overlay.cab\_user1.cab\WINTDIST.EXE: Embedded MS-CAB Archive, Microsoft CAB SFX v4.71.0030.1
+D:\Setup\ar40eng.exe\ar40eng.exe-embedded_overlay.cab\Reader\Admui316.fon: Wise Installation Wizard Module
+D:\Setup\ar40eng.exe\ar40eng.exe-embedded_overlay.cab\SETUP.EXE: Wise Installation Wizard Module

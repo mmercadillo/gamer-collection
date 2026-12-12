@@ -1,0 +1,79 @@
+Users who wish to submit this information to Redump must ensure that all of the fields below are accurate for the exact media they have.
+Please double-check to ensure that there are no fields that need verification, such as the version or copy protection.
+If there are no fields in need of verification or all fields are accurate, this preamble can be removed before submission.
+
+Disc Identity:
+	System: IBM PC compatible
+	Media Type: CD-ROM
+	Category: Games
+	Title: Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
+	Foreign Title: (OPTIONAL)
+	Disc Number: 3
+	Disc Title: (OPTIONAL)
+	Fully Matching IDs: 71177
+
+Regions and Languages:
+	Regions: Europe
+	Languages: English
+
+Disc Identifiers:
+	Disc Serials: (REQUIRED, IF EXISTS)
+	Editions: (VERIFY THIS) Original
+	Barcodes: (OPTIONAL)
+	Version: (VERIFY THIS) 1.0
+	Error Count: 0
+	Volume Label: GK33
+
+Ring Codes:
+	Layer 0 Mastering Code: (REQUIRED, IF EXISTS)
+	Layer 0 Mastering SID: (REQUIRED, IF EXISTS)
+	Layer 0 Toolstamps: (REQUIRED, IF EXISTS)
+	Layer 0 Mould SIDs: (REQUIRED, IF EXISTS)
+	Layer 0 Additional Moulds: (REQUIRED, IF EXISTS)
+	Label Side Mastering Code: (REQUIRED, IF EXISTS)
+	Label Side Mastering SID: (REQUIRED, IF EXISTS)
+	Label Side Toolstamps: (REQUIRED, IF EXISTS)
+	Label Side Mould SIDs: (REQUIRED, IF EXISTS)
+	Label Side Additional Moulds: (REQUIRED, IF EXISTS)
+	Write Offset: -102
+
+Dump Metadata:
+	Comments: (OPTIONAL)
+	Contents: (OPTIONAL)
+	Protection: No protections found [OMIT LINE FROM SUBMISSION]
+	SBI: 
+	Primary Volume Descriptor (PVD):
+
+0320 : 20 20 20 20 20 20 20 20  20 20 20 20 20 31 39 39                199
+0330 : 39 31 31 30 34 31 32 30  39 34 35 30 30 00 31 39   9110412094500.19
+0340 : 39 39 31 31 30 34 31 32  30 39 34 35 30 30 00 30   99110412094500.0
+0350 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 00   000000000000000.
+0360 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 30   0000000000000000
+0370 : 00 01 00 00 00 00 00 00  00 00 00 00 00 00 00 00   ................
+
+	Cuesheet:
+
+FILE "GABRIEL_KNIGHT_3_DISCO_03.bin" BINARY
+  TRACK 01 MODE1/2352
+    INDEX 01 00:00:00
+
+	Dat:
+
+<rom name="GABRIEL_KNIGHT_3_DISCO_03.bin" size="740534256" crc="91737a6f" md5="d51c2a8ef0ee302d82dd4fda9a7d0377" sha1="65fd202e7fbd7719c842f40a7e298e52fce02b4d" />
+
+	Extras Dat:
+
+Submission Controls:
+	Logs Archive URL: (REQUIRED)
+	Submission Comment: (OPTIONAL)
+
+Dumping Info:
+	Frontend Version: 3.12.0-503218a3515fbc32bf6ebe25d82cd618bfb2e4eb
+	Dumping Program: Redumper (build: b772)
+	Date: 2026-12-11 18:30:52
+	Parameters: disc --skeleton --drive=D --speed=16 --retries=20 --image-path=[ruta local omitida] --image-name=GABRIEL_KNIGHT_3_DISCO_03
+	Manufacturer: HL-DT-ST
+	Model: DVDRAM GTB0N
+	Firmware: FU03 (14/07/31 7U01 ....)
+	Reported Disc Type: CD-ROM
+	C2 Error Count: 0

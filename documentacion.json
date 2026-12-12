@@ -1,5 +1,31 @@
 [
   {
+    "id": "preservacion-gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox",
+    "titulo": "Preservación digital de Gabriel Knight 3: Blood of the Sacred, Blood of the Damned — edición Big Box",
+    "categoria": "preservacion",
+    "fecha": "2026-12-12",
+    "descripcion": "Adquisición RAW de tres CD-ROM en BIN/CUE, verificación SHA-256 en servidor y documentación de las limitaciones de subcanales y pregap.",
+    "url": "documentacion/preservacion/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox/",
+    "juegos": [
+      "juegos/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/preservacion-gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox.md",
+    "actualizado": "2026-12-12",
+    "facetas": {
+      "formatos_imagen": [
+        "BIN/CUE"
+      ],
+      "herramientas": [
+        "Media Preservation Frontend",
+        "Redumper",
+        "IsoBuster"
+      ],
+      "estado": [
+        "Adquisición con limitaciones"
+      ]
+    }
+  },
+  {
     "id": "guia-leather-goddesses-of-phobos-2-bigbox-dosbox-staging-portable",
     "titulo": "Leather Goddesses of Phobos! 2: instalación y ejecución portable con DOSBox Staging",
     "categoria": "guias",

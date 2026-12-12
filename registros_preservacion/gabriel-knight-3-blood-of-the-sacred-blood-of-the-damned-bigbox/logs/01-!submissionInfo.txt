@@ -1,0 +1,78 @@
+Users who wish to submit this information to Redump must ensure that all of the fields below are accurate for the exact media they have.
+Please double-check to ensure that there are no fields that need verification, such as the version or copy protection.
+If there are no fields in need of verification or all fields are accurate, this preamble can be removed before submission.
+
+Disc Identity:
+	System: IBM PC compatible
+	Media Type: CD-ROM
+	Category: Games
+	Title: (REQUIRED)
+	Foreign Title: (OPTIONAL)
+	Disc Number: (OPTIONAL)
+	Disc Title: (OPTIONAL)
+
+Regions and Languages:
+	Regions: SPACE! (CHANGE THIS)
+	Languages: ADD LANGUAGES HERE (ONLY IF YOU TESTED)
+
+Disc Identifiers:
+	Disc Serials: (REQUIRED, IF EXISTS)
+	Editions: (VERIFY THIS) Original
+	Barcodes: (OPTIONAL)
+	Version: (REQUIRED, IF EXISTS)
+	Error Count: 0
+	Volume Label: GK31
+
+Ring Codes:
+	Layer 0 Mastering Code: (REQUIRED, IF EXISTS)
+	Layer 0 Mastering SID: (REQUIRED, IF EXISTS)
+	Layer 0 Toolstamps: (REQUIRED, IF EXISTS)
+	Layer 0 Mould SIDs: (REQUIRED, IF EXISTS)
+	Layer 0 Additional Moulds: (REQUIRED, IF EXISTS)
+	Label Side Mastering Code: (REQUIRED, IF EXISTS)
+	Label Side Mastering SID: (REQUIRED, IF EXISTS)
+	Label Side Toolstamps: (REQUIRED, IF EXISTS)
+	Label Side Mould SIDs: (REQUIRED, IF EXISTS)
+	Label Side Additional Moulds: (REQUIRED, IF EXISTS)
+	Write Offset: -102
+
+Dump Metadata:
+	Comments: (OPTIONAL)
+	Contents: (OPTIONAL)
+	Protection: No protections found [OMIT LINE FROM SUBMISSION]
+	SBI: 
+	Primary Volume Descriptor (PVD):
+
+0320 : 20 20 20 20 20 20 20 20  20 20 20 20 20 31 39 39                199
+0330 : 39 31 31 30 39 31 37 31  32 34 37 30 30 00 31 39   9110917124700.19
+0340 : 39 39 31 31 30 39 31 37  31 32 34 37 30 30 00 30   99110917124700.0
+0350 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 00   000000000000000.
+0360 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 30   0000000000000000
+0370 : 00 01 00 00 00 00 00 00  00 00 00 00 00 00 00 00   ................
+
+	Cuesheet:
+
+FILE "GABRIEL_KNIGHT_3_DISCO_01.bin" BINARY
+  TRACK 01 MODE2/2352
+    INDEX 01 00:00:00
+
+	Dat:
+
+<rom name="GABRIEL_KNIGHT_3_DISCO_01.bin" size="814615200" crc="6b6eba32" md5="6bff3c101aa0f4e95991b143456e6b95" sha1="00e35e94790128fbdaee09890768080e667e08ec" />
+
+	Extras Dat:
+
+Submission Controls:
+	Logs Archive URL: (REQUIRED)
+	Submission Comment: (OPTIONAL)
+
+Dumping Info:
+	Frontend Version: 3.12.0-503218a3515fbc32bf6ebe25d82cd618bfb2e4eb
+	Dumping Program: Redumper (build: b772)
+	Date: 2026-12-11 13:21:05
+	Parameters: disc --skeleton --drive=D --speed=16 --retries=20 --image-path=[ruta local omitida] --image-name=GABRIEL_KNIGHT_3_DISCO_01
+	Manufacturer: HL-DT-ST
+	Model: DVDRAM GTB0N
+	Firmware: FU03 (14/07/31 7U01 ....)
+	Reported Disc Type: CD-ROM
+	C2 Error Count: 0

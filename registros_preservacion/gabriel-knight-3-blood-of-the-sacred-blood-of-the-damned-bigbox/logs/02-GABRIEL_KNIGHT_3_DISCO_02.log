@@ -1,0 +1,110 @@
+=== 2026-12-11 14:42:59 ========================================================
+redumper (build: b772)
+
+arguments: disc --skeleton --drive=D --speed=16 --retries=20 --image-path=[ruta local omitida] --image-name=GABRIEL_KNIGHT_3_DISCO_02
+warning: drive not found in the database
+warning: using generic drive
+
+drive information
+  path: D
+  inquiry: HL-DT-ST - DVDRAM GTB0N (revision level: FU03, vendor specific: 14/07/31 7U01 ....)
+  configuration: GENERIC (read offset: +102, C2 shift: 0, pre-gap start: +0, read method: BE, sector order: DATA_C2_SUB)
+  profile: CD-ROM
+  read speed: 2822 KB
+
+image path: [ruta local omitida]
+image name: GABRIEL_KNIGHT_3_DISCO_02
+
+*** DUMP (time check: 0s)
+
+disc TOC:
+  track 1 {  data }
+    index 01 { LBA:      0, MSF: 00:02:00 }
+  track A {  data }
+    index 01 { LBA: 274332, MSF: 60:59:57 }
+
+warning: unscrambled sector read
+media errors: 
+  SCSI: 0 samples
+  C2: 0 samples
+  Q: 274332
+
+*** DUMP::EXTRA (time check: 4589s)
+
+
+*** PROTECTION (time check: 0s)
+
+protection: none
+
+*** REFINE (time check: 0s)
+
+
+*** DVDKEY (time check: 0s)
+
+
+*** SPLIT (time check: 0s)
+
+correcting P... done
+correcting Q... done
+
+warning: subchannel data is not available, generating TOC index 0 entries
+final TOC:
+  track 1 {  data }
+    index 00 { LBA: [  -150 ..     -1], length:    150, MSF: 00:00:00-00:01:74 }
+    index 01 { LBA: [     0 .. 274181], length: 274182, MSF: 00:02:00-60:57:56 }
+  track A {  data }
+    index 00 { LBA: [274182 .. 274331], length:    150, MSF: 60:57:57-60:59:56 }
+    index 01 { LBA: 274332, MSF: 60:59:57 }
+
+analyzing... done (time: 24s)
+
+data disc detected, offset configuration: 
+  LBA:      0 ->      0, MSF: 00:02:00, count: 274332, offset: -102
+
+non-zero  TOC sample range: [   -88200 .. +161219016]
+non-zero data sample range: [    +9306 .. +161130714]
+Universal Hash (SHA-1): 8b0b3b817476348643fdd9a0c234baa36fcd3c45
+
+disc write offset: -102
+
+warning: incomplete pre-gap (session: 1, unavailable: 150/150)
+warning: lead-in starts with unavailable sector (session: 1)
+checking tracks
+done
+
+writing tracks
+done
+
+CUE [GABRIEL_KNIGHT_3_DISCO_02.cue]:
+FILE "GABRIEL_KNIGHT_3_DISCO_02.bin" BINARY
+  TRACK 01 MODE1/2352
+    INDEX 01 00:00:00
+
+
+*** HASH (time check: 44s)
+
+dat:
+<rom name="GABRIEL_KNIGHT_3_DISCO_02.bin" size="644876064" crc="d097c687" md5="5b2d830811058eba66cefefcbc944a14" sha1="da55bdf3485d1d06538ae46682319d792648fa83" />
+
+*** INFO (time check: 0s)
+
+CD-ROM [GABRIEL_KNIGHT_3_DISCO_02.bin]:
+  sectors count: 274182
+  mode1 sectors: 274182
+
+  REDUMP.INFO errors: 0
+
+ISO9660 [GABRIEL_KNIGHT_3_DISCO_02.bin]:
+  volume identifier: GK32
+  PVD:
+0320 : 20 20 20 20 20 20 20 20  20 20 20 20 20 31 39 39                199
+0330 : 39 31 31 30 34 31 31 32  37 32 36 30 30 00 31 39   9110411272600.19
+0340 : 39 39 31 31 30 34 31 31  32 37 32 36 30 30 00 30   99110411272600.0
+0350 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 00   000000000000000.
+0360 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 30   0000000000000000
+0370 : 00 01 00 00 00 00 00 00  00 00 00 00 00 00 00 00   ................
+
+*** SKELETON (time check: 3s)
+
+
+*** END (time check: 26s)
