@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-13",
+    "titulo": "Windows 98 SE portable v1.1.0: DirectX nativo",
+    "descripcion": "Publicamos un nuevo entorno portable de Windows 98 SE con DirectX 6.1a nativo y 3dfx Voodoo. Validamos DirectDraw, Direct3D, DirectSound y DirectMusic y custodiamos el máster v1.1.0 con SHA-256. La v1.0.0 sigue disponible como guía histórica.",
+    "url": "documentacion/tecnica/windows-98-se-dosbox-x-portable-v1-1-0/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-12-12",
     "titulo": "Preservación digital de Gabriel Knight 3: tres CD-ROM",
     "descripcion": "Digitalizamos los tres CD-ROM en BIN/CUE y verificamos los 19 archivos del máster mediante SHA-256 en el servidor. Documentamos las limitaciones de adquisición de subcanales y pregap.",

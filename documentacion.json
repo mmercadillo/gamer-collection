@@ -1,5 +1,37 @@
 [
   {
+    "id": "tecnica-windows-98-se-dosbox-x-portable-v1-1-0",
+    "titulo": "Windows 98 SE con DOSBox-X portable v1.1.0: DirectX 6.1a nativo",
+    "categoria": "tecnica",
+    "fecha": "2026-12-13",
+    "descripcion": "Construcción de una base limpia de Windows 98 SE con DirectX 6.1a nativo y 3dfx Voodoo. Validación gráfica y sonora, configuración portable y custodia SHA-256 del máster v1.1.0.",
+    "url": "documentacion/tecnica/windows-98-se-dosbox-x-portable-v1-1-0/",
+    "contenido": "documentacion/fuentes/tecnica-windows-98-se-dosbox-x-portable-v1-1-0.md",
+    "actualizado": "2026-12-13",
+    "referencias_documentales": [
+      "tecnica-windows-98-se-dosbox-x-portable"
+    ],
+    "facetas": {
+      "temas": [
+        "Emulación",
+        "Multimedia",
+        "Compatibilidad",
+        "Portabilidad",
+        "Preservación"
+      ],
+      "tecnologias": [
+        "DOSBox-X",
+        "Windows 98",
+        "DirectX",
+        "3dfx Voodoo"
+      ],
+      "herramientas": [
+        "DOSBox-X",
+        "WinRAR"
+      ]
+    }
+  },
+  {
     "id": "preservacion-gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox",
     "titulo": "Preservación digital de Gabriel Knight 3: Blood of the Sacred, Blood of the Damned — edición Big Box",
     "categoria": "preservacion",
