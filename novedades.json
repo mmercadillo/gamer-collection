@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-15",
+    "titulo": "Windows 98 SE con 86Box: nuevo máster de referencia",
+    "descripcion": "Documentamos Windows 98 SE con 86Box, S3 ViRGE y Voodoo2: pruebas DirectDraw, Direct3D y Glide 2.x, ajustes de fluidez y conservación del máster v1.0.0 con SHA-256 verificado en servidor. Glide 3.x queda pendiente.",
+    "url": "documentacion/tecnica/windows-98-se-86box-portable/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-12-13",
     "titulo": "Windows 98 SE portable v1.1.0: DirectX nativo",
     "descripcion": "Publicamos un nuevo entorno portable de Windows 98 SE con DirectX 6.1a nativo y 3dfx Voodoo. Validamos DirectDraw, Direct3D, DirectSound y DirectMusic y custodiamos el máster v1.1.0 con SHA-256. La v1.0.0 sigue disponible como guía histórica.",

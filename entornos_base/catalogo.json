@@ -1,6 +1,6 @@
 {
   "version_esquema": 1,
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-15",
   "entornos": [
     {
       "id": "PCGA-DOS",
@@ -181,6 +181,34 @@
         "Validación en otro anfitrión y juegos concretos",
         "Arranque específico de la copia extraída del RAR",
         "Cotejo SHA-256 en servidor y copia independiente no acreditados"
+      ]
+    },
+    {
+      "id": "PCGA-WIN98SE-86BOX",
+      "version": "1.0.0",
+      "estado": "master_verificado_documentalmente",
+      "runtime": "86Box 6.0 build 9001",
+      "plataforma": "Windows 98 Segunda edición ES 4.10.2222 A",
+      "evidencias": [
+        "entornos_base/PCGA-WIN98SE-86BOX-MASTER-1.0.0.md",
+        "documentacion/fuentes/tecnica-windows-98-se-86box-portable.md"
+      ],
+      "master": {
+        "id": "PCGA-WIN98SE-86BOX-MASTER",
+        "archivo": "PCGA_WIN98_86BOX.rar",
+        "sha256": "C9D3DC854A03A10BB1458D2F7591BFC72B1505DB88D684B3DAE733D68B413576",
+        "fecha": "2026-12-15",
+        "bytes_paquete": 837499482,
+        "sha256_externo": "PCGA_WIN98_86BOX.rar.sha256",
+        "restauracion": "arranque tras extracción no acreditado",
+        "custodia": "SHA-256 del RAR en servidor coincidente, confirmado por operador"
+      },
+      "pendientes": [
+        "Glide 3.x",
+        "Restauración arrancada y traslado independiente",
+        "Configuración congelada y manifiesto interno no cotejados",
+        "Otro anfitrión y juegos concretos",
+        "Capturas originales no recuperadas"
       ]
     }
   ]

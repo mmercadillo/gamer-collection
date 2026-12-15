@@ -10,6 +10,7 @@
 | Windows 3.1 | PCGA-WIN31 | MASTER 1.0.0, Windows 3.1 ES, S3, SB16; CD-DA según necesidad; QuickTime 2.1.2 opcional. |
 | Windows 95 | PCGA-WIN95 | MASTER 1.0.0; S3, Voodoo, SB16, DirectX 8.0 (4.08.00.0400); no asumir soporte universal. |
 | Windows 98 SE | PCGA-WIN98SE | MASTER 1.1.0 preferente como base neutra, DirectX 6.1a nativo; MASTER 1.0.0 alternativa con DirectX 9.0c. DOSBox-X 2026.10.01, S3, Voodoo 3.01.00 y SB16. |
+| Windows 98 SE (alternativa de hardware emulado) | PCGA-WIN98SE-86BOX | MASTER 1.0.0, 86Box, S3 ViRGE/GX2 y Voodoo2; DirectDraw, Direct3D y Glide 2.x comprobados; Glide 3.x pendiente. |
 | Windows XP | PCGA-WINXP | MASTER 1.0.0, QEMU-3dfx-arch 10.1.2-2, XP SP3 x86, QBochs y AC97; DirectDraw por software y DirectSound validados; sin aceleración 3D por hardware. |
 | Otra plataforma o ejecución nativa | Sin base obligatoria | Elegir por evidencia del juego; registrar runtime o requisitos reales. |
 
@@ -55,3 +56,5 @@ Para nuevos portables de juego, usar por defecto una raíz con el slug de la edi
 El lanzador resuelve su directorio con `%~dp0` y establece `sistema` como directorio de trabajo (en DOSBox, `cd /d "%~dp0sistema"`); el acceso a medios hermanos se resuelve con `..\medios`. Separar configuración de juego e instalación cuando corresponda; menú Jugar / Instalar o reinstalar / Salir, advertencia y confirmación antes de sobrescribir datos. El usuario no debe entrar en carpetas técnicas. Usar copias de trabajo de medios y protección de escritura cuando el método lo permita. El patrón se validó con DreamWeb (DOSBox Staging 0.83.0); su aplicación a otros motores requiere comprobar las rutas y funciones afectadas.
 
 Antes de congelar, cerrar el runtime, validar arranque desde raíz y acceso a medios, reinstalar en copia desechable si procede, comprobar traslado y cotejar tras extracción todos los tamaños y hashes (y recuento incluido el manifiesto). Registrar el SHA-256 externo y comprobarlo en destino; verificar arranque del paquete extraído y custodia por separado. Mantener copias mutables para jugar. No publicar software comercial ni claves sin autorización.
+
+- Windows 98 SE / 86Box: [registro técnico](PCGA-WIN98SE-86BOX-MASTER-1.0.0.md). Máster congelado el 15/12/2026, hash en servidor coincidente; restauración arrancada pendiente.

@@ -1,5 +1,34 @@
 [
   {
+    "id": "tecnica-windows-98-se-86box-portable",
+    "titulo": "Windows 98 SE con 86Box: configuración y aceleración 3dfx",
+    "categoria": "tecnica",
+    "fecha": "2026-12-15",
+    "descripcion": "Configuración de Windows 98 SE con 86Box, S3 ViRGE y Voodoo2: instalación, controladores, pruebas DirectDraw, Direct3D y Glide y ajustes de rendimiento.",
+    "url": "documentacion/tecnica/windows-98-se-86box-portable/",
+    "contenido": "documentacion/fuentes/tecnica-windows-98-se-86box-portable.md",
+    "actualizado": "2026-12-15",
+    "facetas": {
+      "temas": [
+        "Emulación",
+        "Compatibilidad",
+        "Portabilidad",
+        "Preservación"
+      ],
+      "tecnologias": [
+        "86Box",
+        "Windows 98",
+        "DirectX",
+        "3dfx",
+        "Glide"
+      ],
+      "herramientas": [
+        "86Box",
+        "WinRAR"
+      ]
+    }
+  },
+  {
     "id": "tecnica-windows-98-se-dosbox-x-portable-v1-1-0",
     "titulo": "Windows 98 SE con DOSBox-X portable v1.1.0: DirectX 6.1a nativo",
     "categoria": "tecnica",
