@@ -227,6 +227,10 @@
       "type": "string",
       "minLength": 1
     },
+    "requisitos_sistema": {
+      "type": "string",
+      "description": "Requisitos originales del sistema indicados en las etiquetas, caja o documentación de la edición física."
+    },
     "incluye": {
       "type": "array",
       "uniqueItems": true,

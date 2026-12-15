@@ -81,7 +81,8 @@
     },
     "video_intro": true,
     "video_intro_fecha": "2026-12-07",
-    "video_intro_duracion": "PT4M26S"
+    "video_intro_duracion": "PT4M26S",
+    "requisitos_sistema": "IBM PC o compatible, 386 o superior, Mínimo 570K de RAM libre, VGA, Unidad de disco de alta densidad, Instalable en disco duro, Controlable por Joysyick, Ratón o Teclado, Soporta Tarjetas de sonido Roland, Adlib o Soundblaster (Altavoz interno soportado sólo para efectos sonoros). IBM PC 3.5\" (HD)."
   },
   {
     "num": "000002",
@@ -159,12 +160,12 @@
     },
     "video_intro": true,
     "video_intro_fecha": "2026-12-10",
-    "video_intro_duracion": "PT4M35S"
+    "video_intro_duracion": "PT4M35S",
+    "requisitos_sistema": "PC y compatibles VGA, EGA. Requiere: 640K, disco duro (18M), AT-286 10MHz o superior. Soporta: AdLib, Sound Blaster, Roland MT-32 y LAPC1, ratón. Contiene discos 3.5\" DD (720K)."
   },
   {
     "num": "000003",
     "ig": "https://www.instagram.com/p/DVigjUGiDIn",
-    "video_intro": false,
     "fecha_incorporacion": "",
     "procedencia": {
       "tipo": "",
@@ -237,8 +238,10 @@
     "preservacion": {
       "resumen": "Adquisición propia de tres CD-ROM en BIN/CUE RAW y 19 archivos verificados mediante SHA-256 en servidor. Limitaciones de subcanales y pregap documentadas; ejecución pendiente."
     },
+    "video_intro": false,
     "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro_duracion": "",
+    "requisitos_sistema": "Windows® 95/98, Pentium® 166 (Pentium 233 without 3D acceleration), 32MB RAM, 4X CD-ROM Drive, 16-bit colour, 4MB PCI Video Card, Windows-compatible Sound Card."
   },
   {
     "num": "000004",

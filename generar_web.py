@@ -1792,7 +1792,7 @@ def build_search_index(games: list[dict[str, Any]]) -> list[dict[str, Any]]:
     index: list[dict[str, Any]] = []
     searchable_fields = (
         "num", "titulo", "plataforma", "formato", "genero", "desarrollador",
-        "distribuidor", "ean", "descripcion", "incluye", "serie", "tags", "preservacion",
+        "distribuidor", "ean", "descripcion", "requisitos_sistema", "incluye", "serie", "tags", "preservacion",
         # Fase 10B: nuevos metadatos. Mientras estén vacíos no alteran el índice
         # generado; cuando se documenten pasan a formar parte de la búsqueda global.
         "anio", "mercado", "idioma", "soporte", "tipo_edicion",
@@ -3801,6 +3801,11 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
                     video_jsonld["duration"] = video_duration
             else:
                 print(f"AVISO SEO vídeo {game_slug}: falta fecha real de publicación; VideoObject omitido.")
+        requisitos_sistema = text(game.get("requisitos_sistema"), "")
+        requisitos_html = (
+            f'<h2>Requisitos del sistema</h2><p>{h(requisitos_sistema)}</p>'
+            if requisitos_sistema else ""
+        )
         body = f'''<main class="wrap game-detail">
   <nav class="breadcrumbs"><a href="{home_href(prefix)}">Inicio</a> / <a href="{h(format_href)}">{h(format_value)}</a> / <span>{h(title)}</span></nav>
   <article class="detail-grid">
@@ -3829,6 +3834,7 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
         <dt>Distribuidor</dt><dd class="tagrow">{distributor_links}</dd>
         <dt>EAN</dt><dd>{h(text(game.get('ean')))}</dd>{extra_metadata_html}
       </dl>
+      {requisitos_html}
       <h2>Contenido de la edición</h2>
       <ul>{''.join(f'<li>{h(x)}</li>' for x in (game.get('incluye') or [])) or '<li>Pendiente de documentación.</li>'}</ul>
       {f'<h2>Preservación</h2><p>{h(preservacion_resumen)}</p>' if preservacion_resumen else ''}
