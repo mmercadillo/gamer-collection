@@ -19,6 +19,15 @@
     </video:video>
   </url>
   <url>
+    <loc>https://www.pcgamearchive.org/videos/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.pcgamearchive.org/juegos/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox/img/001.jpg</video:thumbnail_loc>
+      <video:title>Introducción original de Gabriel Knight 3: Blood of the Sacred, Blood of the Damned</video:title>
+      <video:description>Introducción original de Gabriel Knight 3: Blood of the Sacred, Blood of the Damned conservada por PC Game Archive.</video:description>
+      <video:content_loc>https://www.pcgamearchive.org/videos/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url>
     <loc>https://www.pcgamearchive.org/videos/loom-bigbox/</loc>
     <video:video>
       <video:thumbnail_loc>https://www.pcgamearchive.org/juegos/loom-bigbox/img/001.jpg</video:thumbnail_loc>

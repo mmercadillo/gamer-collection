@@ -1,5 +1,11 @@
 [
   {
+  "fecha": "2026-12-15",
+  "titulo": "Gabriel Knight 3: introducción original",
+  "descripcion": "Recuperamos la introducción original de Gabriel Knight 3 (1999), capturada desde la edición Big Box conservada en PC Game Archive y ejecutada en Windows 98 SE mediante 86Box, con aceleración 3dfx Voodoo2.",
+  "url": "juegos/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox/"
+},
+  {
     "fecha": "2026-12-15",
     "titulo": "Windows 98 SE con 86Box: nuevo máster de referencia",
     "descripcion": "Documentamos Windows 98 SE con 86Box, S3 ViRGE y Voodoo2: pruebas DirectDraw, Direct3D y Glide 2.x, ajustes de fluidez y conservación del máster v1.0.0 con SHA-256 verificado en servidor. Glide 3.x queda pendiente.",

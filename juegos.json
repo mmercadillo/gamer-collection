@@ -238,9 +238,9 @@
     "preservacion": {
       "resumen": "Adquisición propia de tres CD-ROM en BIN/CUE RAW y 19 archivos verificados mediante SHA-256 en servidor. Limitaciones de subcanales y pregap documentadas; ejecución pendiente."
     },
-    "video_intro": false,
-    "video_intro_fecha": "",
-    "video_intro_duracion": "",
+    "video_intro": true,
+    "video_intro_fecha": "2026-12-15",
+    "video_intro_duracion": "PT3M30S",
     "requisitos_sistema": "Windows® 95/98, Pentium® 166 (Pentium 233 without 3D acceleration), 32MB RAM, 4X CD-ROM Drive, 16-bit colour, 4MB PCI Video Card, Windows-compatible Sound Card."
   },
   {
