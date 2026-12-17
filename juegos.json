@@ -25643,8 +25643,7 @@
   },
   {
     "num": "000285",
-    "ig": "",
-    "video_intro": false,
+    "ig": "https://www.instagram.com/p/DhCzhS1CKdA",
     "fecha_incorporacion": "2026-12-13",
     "procedencia": {
       "tipo": "",
@@ -25735,6 +25734,7 @@
     "preservacion": {
       "resumen": ""
     },
+    "video_intro": false,
     "video_intro_fecha": "",
     "video_intro_duracion": ""
   },
