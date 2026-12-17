@@ -646,7 +646,145 @@
       "resumen": ""
     },
     "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro_duracion": "",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "no_especificado",
+          "modo": "Rendimiento documentado",
+          "ram_mb": 16,
+          "otros": "El fabricante advierte de posible lentitud con 16 MB de RAM; no lo declara requisito mínimo.",
+          "fuente": "readme",
+          "seccion": "3.5. El juego se ejecuta con lentitud en un sistema de 16MB"
+        },
+        {
+          "nivel": "recomendado",
+          "ram_mb": 32,
+          "otros": "Recomendación de memoria RAM para mejorar notablemente el rendimiento; no se especifica un perfil recomendado completo.",
+          "fuente": "readme",
+          "seccion": "3.5. El juego se ejecuta con lentitud en un sistema de 16MB"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Dependencia incluida",
+          "nombre": "Microsoft DirectX",
+          "version": "5.0",
+          "detalle": "Aplicación DirectX; versión 5.0 incluida en el CD, instalable después del juego bajo Windows 95. Controladores gráficos y sonoros compatibles con esta versión.",
+          "fuente": "readme",
+          "seccion": "1.1. Microsoft DirectX; 3.3. Controladores de sonido y vídeo con DirectX"
+        },
+        {
+          "categoria": "Dependencia del sistema",
+          "nombre": "Microsoft DirectX",
+          "detalle": "El DirectX incluido en el Service Pack 3 de Windows NT funciona con el juego. No instalar el del CD, pues el README advierte de problemas con los controladores.",
+          "fuente": "readme",
+          "seccion": "2.1 DirectX y Windows NT"
+        },
+        {
+          "categoria": "Dependencia del sistema",
+          "nombre": "Microsoft DirectX",
+          "detalle": "El DirectX incluido en Windows 98 funciona con el juego. No instalar el del CD, pues el README advierte de problemas con los controladores.",
+          "fuente": "readme",
+          "seccion": "2.2 DirectX y Windows 98"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Unidades ópticas",
+          "modelo": "Múltiples unidades CD-ROM y conmutadores de CD",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "El fabricante indica que deberían funcionar; si aparecen problemas, insertar el CD en la unidad óptica con la primera letra asignada.",
+          "fuente": "readme",
+          "seccion": "3.1. Conmutadores-CD y multi-controladores"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Windows 95",
+          "valor": "DirectX 5.0 incluido en el CD; instalador de controladores Dxsetup.exe en el directorio Dxsetup de la raíz del CD.",
+          "fuente": "readme",
+          "seccion": "1.1. Microsoft DirectX"
+        },
+        {
+          "nombre": "Compatibilidad histórica con Windows NT",
+          "valor": "El README indica funcionamiento con el DirectX incluido en Service Pack 3; instalar el DirectX del CD provoca problemas de controladores. No precisa la versión concreta de Windows NT.",
+          "fuente": "readme",
+          "seccion": "2.1 DirectX y Windows NT"
+        },
+        {
+          "nombre": "Compatibilidad histórica con Windows 98",
+          "valor": "El README indica funcionamiento con DirectX incluido en el sistema; no instalar el DirectX del CD.",
+          "fuente": "readme",
+          "seccion": "2.2 DirectX y Windows 98"
+        },
+        {
+          "nombre": "Memoria virtual",
+          "valor": "El fabricante recomienda que Windows 95 administre automáticamente la memoria virtual, sin ajuste manual.",
+          "fuente": "readme",
+          "seccion": "1.3. Configuración de la Memoria Virtual"
+        },
+        {
+          "nombre": "Espacio libre para DirectX",
+          "valor": "15 MB libres en el disco duro o unidad que contiene Windows 95, necesarios para los controladores DirectX; no equivalen al tamaño de instalación del juego.",
+          "fuente": "readme",
+          "seccion": "3.2. DirectX requisitos de espacio en el disco duro"
+        },
+        {
+          "nombre": "Espacio libre durante la ejecución",
+          "valor": "El fabricante advierte de posibles problemas con menos de 15 MB disponibles en disco. No especifica el tamaño instalado del juego.",
+          "fuente": "readme",
+          "seccion": "3.6. En caso de poco espacio de disco"
+        },
+        {
+          "nombre": "Rendimiento en multitarea",
+          "valor": "La ejecución simultánea de otros programas puede ralentizar el juego; el README recomienda cerrarlos antes de ejecutarlo.",
+          "fuente": "readme",
+          "seccion": "3.4. Multitarea"
+        },
+        {
+          "nombre": "Desinstalación",
+          "valor": "Si el grupo Blade Runner permanece en el menú Inicio tras desinstalar, el fabricante indica reiniciar Windows.",
+          "fuente": "readme",
+          "seccion": "1.2. Desinstalar Blade Runner"
+        },
+        {
+          "nombre": "Licencia original",
+          "valor": "Comercial, propietaria; uso personal, limitado y no comercial conforme al documento original.",
+          "fuente": "license",
+          "seccion": "1. Otorgamiento de la licencia; 2. Copyright y limitaciones"
+        },
+        {
+          "nombre": "Copia de seguridad contemplada en la licencia original",
+          "valor": "El texto original contempla, para software personal, una copia de seguridad o archivo, o la transferencia a un único disco duro conservando el original como respaldo. Dato estrictamente documental; no es una interpretación jurídica vigente.",
+          "fuente": "license",
+          "seccion": "2. Copyright y limitaciones"
+        },
+        {
+          "nombre": "Titular y distribuidor indicados",
+          "valor": "Westwood Studios, Inc. y/o sus proveedores; distribución exclusiva por Virgin Interactive Entertainment, Inc.",
+          "fuente": "license",
+          "seccion": "2. Copyright y limitaciones; 3. Derechos limitados del Gobierno de los Estados Unidos de América"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "readme",
+          "tipo": "documentacion_digital_original",
+          "nombre": "README.TXT",
+          "idioma": "Español",
+          "fecha_documento": "1997-10-31",
+          "referencia": "Documento original de Westwood Studios, codificación OEM compatible con CP437/CP850; no consta versión del ejecutable ni disco de procedencia concreto."
+        },
+        {
+          "id": "license",
+          "tipo": "documentacion_digital_original",
+          "nombre": "LICENSE.TXT",
+          "idioma": "Español",
+          "referencia": "Licencia original de Westwood/Virgin, codificación OEM compatible con CP437/CP850. Contiene una referencia a la versión norteamericana en la cláusula 6; la mención no permite identificar por sí sola el mercado de la edición catalogada. No consta disco de procedencia concreto."
+        }
+      ]
+    }
   },
   {
     "num": "000005",
@@ -955,7 +1093,184 @@
       "resumen": ""
     },
     "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro_duracion": "",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "minimo",
+          "sistemas_operativos": [
+            "Windows 95",
+            "Windows 98",
+            "Windows 2000",
+            "Windows ME"
+          ],
+          "almacenamiento_mb": 1200,
+          "graficos": "Tarjeta gráfica certificada DirectX",
+          "cpu": {
+            "modelo": "Pentium II",
+            "frecuencia_mhz": 300
+          },
+          "ram_mb": 64,
+          "memoria_grafica_mb": 8,
+          "unidad_optica": "CD-ROM 4x",
+          "sonido": "Tarjeta compatible con Windows",
+          "otros": "DirectX 7.0a",
+          "fuente": "readme",
+          "seccion": "4. System requirements — Minimum"
+        },
+        {
+          "nivel": "recomendado",
+          "sistemas_operativos": [
+            "Windows 95",
+            "Windows 98",
+            "Windows 2000",
+            "Windows ME"
+          ],
+          "almacenamiento_mb": 1200,
+          "graficos": "Tarjeta gráfica certificada DirectX",
+          "cpu": {
+            "modelo": "Pentium II",
+            "frecuencia_mhz": 450
+          },
+          "ram_mb": 128,
+          "memoria_grafica_mb": 16,
+          "unidad_optica": "CD-ROM 8x",
+          "sonido": "Tarjeta de 16 bits compatible con DirectX",
+          "otros": "Pentium II 450 MHz o superior; 16 MB de memoria gráfica o más; DirectX 7.0a; LAN TCP/IP o conexión a Internet por módem TCP/IP.",
+          "fuente": "readme",
+          "seccion": "4. System requirements — Preferred"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Dependencia mínima",
+          "nombre": "DirectX",
+          "version": "7.0a",
+          "detalle": "Versión mínima requerida.",
+          "fuente": "readme",
+          "seccion": "4. System requirements; 5. DirectX"
+        },
+        {
+          "categoria": "Dependencia incluida",
+          "nombre": "DirectX",
+          "version": "8.0a",
+          "detalle": "Incluido en el CD de instalación; instalable desde Setup, Autorun o Directx/DXSETUP.EXE. El README recomienda reiniciar manualmente una vez concluida la instalación.",
+          "fuente": "readme",
+          "seccion": "5.1) Install DirectX8.0a"
+        },
+        {
+          "categoria": "Dependencia de instalación",
+          "nombre": "DCOM",
+          "version": "1.3",
+          "detalle": "Necesario para instalar DirectX 8.0a en determinadas versiones de Windows 95 que no lo incorporan. Instalador DCOM/DCOM95.EXE.",
+          "fuente": "readme",
+          "seccion": "5.1) Install DirectX8.0a"
+        },
+        {
+          "categoria": "API gráfica",
+          "nombre": "DirectDraw",
+          "detalle": "El README documenta un error de exportación DDRAW.DLL:DirectDrawCreateEx cuando falta la versión mínima de DirectX.",
+          "fuente": "readme",
+          "seccion": "5. DirectX"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Controlador gráfico",
+          "modelo": "NVIDIA Detonator 3",
+          "estado": "incidencias_documentadas",
+          "detalle": "El fabricante advierte de posibles problemas con estos controladores.",
+          "fuente": "readme",
+          "seccion": "6. Hardware compatibility issues"
+        },
+        {
+          "tipo": "Controlador gráfico",
+          "modelo": "NVIDIA Detonator 2",
+          "estado": "compatible",
+          "detalle": "Funcionamiento correcto según el README original frente a posibles problemas con Detonator 3.",
+          "fuente": "readme",
+          "seccion": "6. Hardware compatibility issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Adaptador gráfico 3D primario",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Detección automática; pantalla central negra o distorsionada tras crear el personaje indica posibles problemas de vídeo 3D. Alternativa: modo software (-no3d).",
+          "fuente": "readme",
+          "seccion": "6. Hardware compatibility issues"
+        },
+        {
+          "tipo": "Gráficos y sonido",
+          "modelo": "Hardware no compatible con DirectX",
+          "estado": "incidencias_documentadas",
+          "detalle": "El README advierte de posibles pérdidas de calidad sonora, rendimiento o imposibilidad de ejecutar el juego.",
+          "fuente": "readme",
+          "seccion": "6. Hardware compatibility issues"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Renderizado",
+          "valor": "Aceleración 3D en el adaptador primario si está disponible; modo seguro con renderizado por software.",
+          "fuente": "readme",
+          "seccion": "2. How to START ARCANUM; 6. Hardware compatibility issues"
+        },
+        {
+          "nombre": "Parámetro de ejecución",
+          "valor": "-no3d: iniciar arcanum.exe en modo de renderizado por software.",
+          "fuente": "readme",
+          "seccion": "6. Hardware compatibility issues"
+        },
+        {
+          "nombre": "Instalación y arranque",
+          "valor": "Autoplay o setup.exe desde el CD; acceso desde el menú Inicio de Windows, con entrada adicional Arcanum (safe mode).",
+          "fuente": "readme",
+          "seccion": "2. How to START ARCANUM"
+        },
+        {
+          "nombre": "Modos de combate",
+          "valor": "Posibilidad de cambiar al combate por turnos.",
+          "fuente": "readme",
+          "seccion": "1. Introduction"
+        },
+        {
+          "nombre": "Licencia original",
+          "valor": "Comercial, propietaria; uso personal según el acuerdo original.",
+          "fuente": "eula-txt",
+          "seccion": "1. Limited Use License; 2. Ownership"
+        },
+        {
+          "nombre": "Titular indicado",
+          "valor": "Sierra On-Line, Inc. y sus licenciantes.",
+          "fuente": "eula-txt",
+          "seccion": "2. Ownership"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "readme",
+          "tipo": "documentacion_digital_original",
+          "nombre": "Readme.txt",
+          "idioma": "Inglés",
+          "version_juego": "1.0.6.4",
+          "referencia": "Fecha literal del encabezado: 05/02/2001 (orden día/mes no confirmado). Documento aportado de la edición; disco de procedencia no identificado."
+        },
+        {
+          "id": "eula-txt",
+          "tipo": "documentacion_digital_original",
+          "nombre": "EULA.txt",
+          "idioma": "Inglés",
+          "referencia": "Documento aportado de la edición; disco de procedencia no identificado."
+        },
+        {
+          "id": "eula-doc",
+          "tipo": "documentacion_digital_original",
+          "nombre": "EULA.doc",
+          "idioma": "Inglés",
+          "referencia": "Versión Word del mismo texto de licencia, con diferencias tipográficas. Disco de procedencia no identificado."
+        }
+      ]
+    }
   },
   {
     "num": "000009",
@@ -1033,7 +1348,355 @@
       "resumen": ""
     },
     "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro_duracion": "",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "minimo",
+          "modo": "Juego base",
+          "sistemas_operativos": [
+            "Windows 95",
+            "Windows 98"
+          ],
+          "cpu": {
+            "modelo": "Pentium II",
+            "frecuencia_mhz": 233
+          },
+          "ram_mb": 64,
+          "almacenamiento_mb": 800,
+          "graficos": "Aceleradora 3D y controlador compatibles al 100 % con DirectX 7.0 o posterior",
+          "unidad_optica": "CD-ROM 4× (600 K/s sostenidos), compatible con CD de audio Red Book",
+          "sonido": "Compatible al 100 % con DirectX 7.0 o posterior",
+          "perifericos": [
+            "Ratón compatible con Microsoft y su controlador"
+          ],
+          "otros": "720 MB de datos sin comprimir + 80 MB de archivo de intercambio de Windows. La fuente especifica Windows 95/98 versión estadounidense, pese a estar redactada en castellano, y controladores de 32 bits compatibles para CD-ROM, gráficos, sonido y entrada.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema"
+        },
+        {
+          "nivel": "minimo",
+          "modo": "Multijugador",
+          "otros": "Internet o LAN TCP/IP; módem de 28,8 Kbps o superior compatible con Windows 95/98 para conexión por módem. CD de juego (disco 2) en cada equipo. Windows 95 requiere WinSock 2 adicional; Windows 98 lo incorpora.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Requisitos para partidas multijugador"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "API multimedia",
+          "nombre": "Microsoft DirectX",
+          "version": "7.0 o posterior",
+          "detalle": "Dependencia obligatoria; DirectX 7.0 incluido. Requiere controladores compatibles y aceleración 3D.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema"
+        },
+        {
+          "categoria": "Biblioteca de red",
+          "nombre": "WinSock",
+          "version": "2",
+          "detalle": "Instalación adicional en Windows 95 mediante la pantalla de inicio del CD 1; incluida en Windows 98.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Requisitos para partidas multijugador"
+        },
+        {
+          "categoria": "Protocolo de red",
+          "nombre": "TCP/IP",
+          "detalle": "Protocolo requerido para partidas LAN e Internet. El README advierte que IPX por sí solo no permite conectarse al juego; menciona IPX/SPX en pasos secundarios de diagnóstico.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema; III. Solución de problemas generales · Protocolo TCP/IP para red local"
+        },
+        {
+          "categoria": "Audio óptico",
+          "nombre": "Red Book (CD de audio)",
+          "detalle": "Compatibilidad de la unidad óptica exigida; el procedimiento de diagnóstico comprueba que la unidad pueda reproducir CDs de música. No verifica el número de pistas de audio del juego.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema"
+        },
+        {
+          "categoria": "Servicio en línea histórico",
+          "nombre": "WON.net",
+          "detalle": "Servicio de autenticación y cuentas mencionado en el README. El juego requiere la clave de CD de autenticidad WON; no se ha verificado disponibilidad actual.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Clave de CD y Won.net"
+        },
+        {
+          "categoria": "Visualización de documentación",
+          "nombre": "Internet Explorer 3.1 o Netscape 3.0",
+          "version": "o posterior (respectivamente)",
+          "detalle": "Requisito declarado para visualizar la ayuda y el sitio de Nihilistic, no para el motor del juego.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Sistema de ayuda y enlaces web"
+        },
+        {
+          "categoria": "Motor de juego",
+          "nombre": "Nod",
+          "detalle": "Identificado en el documento al anunciar futuras herramientas de creación de mapas y scripts. No se especifica versión del motor.",
+          "fuente": "readme",
+          "seccion": "VII. Trucos para el narrador"
+        },
+        {
+          "categoria": "Lenguaje de scripting",
+          "nombre": "JavaScript",
+          "detalle": "Se utiliza para secuencias automáticas de las crónicas preconfiguradas, que el narrador puede desactivar. El conjunto avanzado de herramientas de mapas y scripting se anunciaba como futuro; no se afirma que esté incluido en el CD.",
+          "fuente": "readme",
+          "seccion": "VII. Trucos para el narrador"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "3Dfx Voodoo 2",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Admitida; con 1024 × 768 pueden aparecer errores de iluminación. Alternativas originales: 640 × 480 u 800 × 600.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema; II. Problemas relacionados con la tarjeta gráfica y la de sonido · Vídeo"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "3Dfx Voodoo 3",
+          "estado": "compatible",
+          "detalle": "Modelo enumerado por Activision; se requieren controladores compatibles con DirectX 7.0 o posterior.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Tarjetas compatibles"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "3Dfx Voodoo Banshee",
+          "estado": "compatible",
+          "detalle": "Modelo enumerado por Activision; se requieren controladores compatibles con DirectX 7.0 o posterior.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Tarjetas compatibles"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "NVIDIA Riva TNT2",
+          "estado": "compatible",
+          "detalle": "Modelo enumerado por Activision; se requieren controladores compatibles con DirectX 7.0 o posterior.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Tarjetas compatibles"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "NVIDIA GeForce 256",
+          "estado": "compatible",
+          "detalle": "Modelo enumerado por Activision; se requieren controladores compatibles con DirectX 7.0 o posterior.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Tarjetas compatibles"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "NVIDIA Riva TNT",
+          "estado": "compatible",
+          "detalle": "Modelo enumerado por Activision; se requieren controladores compatibles con DirectX 7.0 o posterior.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Tarjetas compatibles"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "Matrox G400",
+          "estado": "compatible",
+          "detalle": "Modelo enumerado por Activision; se requieren controladores compatibles con DirectX 7.0 o posterior.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Tarjetas compatibles"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "ATI Rage 128",
+          "estado": "compatible",
+          "detalle": "Modelo enumerado por Activision; se requieren controladores compatibles con DirectX 7.0 o posterior.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Tarjetas compatibles"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "Matrox G200",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Funciona con el controlador 4.11.01.2410, pero no con el controlador 4.11.01.2520 disponible en el momento del lanzamiento según el README.",
+          "fuente": "readme",
+          "seccion": "II. Problemas relacionados con la tarjeta gráfica y la de sonido · Vídeo"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "Hercules Terminator 2x/I (chipset I-740)",
+          "estado": "incidencias_documentadas",
+          "detalle": "Distorsiones gráficas al representar niebla. El documento indica el parámetro -nofog para desactivar ese efecto.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Niebla"
+        },
+        {
+          "tipo": "Tarjeta de sonido",
+          "modelo": "MX400",
+          "estado": "incidencias_documentadas",
+          "detalle": "Si aparecen ruidos estáticos, el documento recomienda ajustar la aceleración multimedia de Windows al nivel básico (segunda muesca desde la izquierda) y la calidad de conversión de muestreo al nivel intermedio.",
+          "fuente": "readme",
+          "seccion": "II. Problemas relacionados con la tarjeta gráfica y la de sonido · Sonido"
+        },
+        {
+          "tipo": "Unidad óptica",
+          "modelo": "Matsushita con controladores de 1993 o anteriores",
+          "estado": "actualizacion_recomendada",
+          "detalle": "Límite de lectura de 63 minutos del CD, con posibles ralentizaciones y acceso repetido. También se distribuyeron dichos controladores bajo marcas Panasonic, JVC, Reveal, Creative Labs y Plextor; no se atribuye la incidencia a todos sus modelos.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Unidades CD-ROM"
+        },
+        {
+          "tipo": "Procesador",
+          "modelo": "AMD K6",
+          "estado": "incidencias_documentadas",
+          "detalle": "El README indica optimización para Intel y posible funcionamiento incorrecto o problemas de instalación con procesadores AMD; no declara incompatibilidad universal.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Procesadores AMD K6"
+        },
+        {
+          "tipo": "Procesador",
+          "modelo": "Cyrix 6x86 y otros Cyrix",
+          "estado": "incidencias_documentadas",
+          "detalle": "La pregunta del README alude a problemas de instalación; Activision indica que no se han probado estos procesadores y no ofrece información de soporte. No se afirma que sean incompatibles.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Procesadores Cyrix"
+        },
+        {
+          "tipo": "Procesador",
+          "modelo": "NexGen compatible con Pentium",
+          "estado": "incompatible",
+          "detalle": "Ningún procesador NexGen satisface los requisitos mínimos según Activision.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Procesadores NexGen"
+        },
+        {
+          "tipo": "Periféricos de entrada",
+          "modelo": "Joystick y mando de juego",
+          "estado": "incompatible",
+          "detalle": "El fabricante indica que el juego no admite estos periféricos.",
+          "fuente": "readme",
+          "seccion": "IV. Respuestas a las preguntas más frecuentes · Joystick o mando"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Tamaños de instalación",
+          "valor": "Mínima: 720 MB + 80 MB de intercambio (800 MB totales); normal: 945 MB + 80 MB (1025 MB totales); completa: 1,25 GB + 80 MB. Espacio de datos sin comprimir; se mantiene la unidad original para la instalación completa sin convertirla a MB.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema"
+        },
+        {
+          "nombre": "Soporte de instalación y ejecución",
+          "valor": "Disco 1 de instalación, con reproducción automática o SETUP.EXE; disco 2 para jugar. Debe usarse la misma unidad de CD-ROM desde la que se instaló el juego.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Instalación; unidad óptica"
+        },
+        {
+          "nombre": "Clave original de autenticación",
+          "valor": "El README exige una clave de CD de autenticidad WON situada en la parte trasera de la caja según la documentación. No se reproduce ninguna clave ni se identifica un sistema de protección física del disco.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Clave de CD"
+        },
+        {
+          "nombre": "Requisitos de controladores",
+          "valor": "Activision no admite controladores beta, special purpose, reference ni release candidate. Se requieren controladores actualizados compatibles con DirectX 7.0 para los dispositivos de audio, vídeo, entrada y CD-ROM.",
+          "fuente": "readme",
+          "seccion": "I. Requisitos mínimos de sistema · Nota sobre controladores"
+        },
+        {
+          "nombre": "Diagnóstico de la unidad óptica",
+          "valor": "Comprobar disco 2, controladores de CD-ROM de 32 bits y capacidad de reproducir CDs de audio. Los controladores antiguos de 16 bits pueden impedir detectar el CD.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Reconocimiento del disco de juego"
+        },
+        {
+          "nombre": "Configuración gráfica y rendimiento",
+          "valor": "640 × 480 a 16 bits y detalle bajo o muy bajo como alternativa para mejorar el rendimiento. Se contemplan resoluciones de 800 × 600 y 1024 × 768 en las notas de Voodoo 2; no se declara resolución máxima universal.",
+          "resoluciones": [
+            {
+              "ancho": 640,
+              "alto": 480
+            },
+            {
+              "ancho": 800,
+              "alto": 600
+            },
+            {
+              "ancho": 1024,
+              "alto": 768
+            }
+          ],
+          "fuente": "readme",
+          "seccion": "II. Problemas relacionados con la tarjeta gráfica y la de sonido · Vídeo; III. Solución de problemas generales · Rendimiento"
+        },
+        {
+          "nombre": "Instalación y rendimiento",
+          "valor": "La instalación completa puede mejorar el rendimiento; se desaconsejan las unidades comprimidas y se recomienda cerrar aplicaciones innecesarias.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Rendimiento; unidades comprimidas"
+        },
+        {
+          "nombre": "Parámetro de ejecución",
+          "valor": "Vampire.exe admite -nofog para desactivar la niebla cuando causa distorsiones gráficas.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Niebla"
+        },
+        {
+          "nombre": "Incidencias gráficas",
+          "valor": "Alt+Tab puede distorsionar la imagen; el fabricante aconseja reiniciar el juego tras cambiar opciones de apariencia o si se producen distorsiones de color tras perder la conexión a Internet.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · ALT+TAB; cambios de apariencia; desconexión de Internet"
+        },
+        {
+          "nombre": "Gestión de energía",
+          "valor": "El salvapantallas puede reducir el rendimiento y el modo de suspensión puede bloquear el juego. El fabricante recomienda desactivarlos durante la sesión.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Protector de pantalla y suspensión"
+        },
+        {
+          "nombre": "Red y limitaciones de conexión",
+          "valor": "El documento identifica el puerto 27960, TCP y UDP. Activision no ofrece soporte para conexiones mediante proxy o cortafuegos; se registra como dato histórico, sin reproducir ejemplos de modificación del registro ni instrucciones de apertura de puertos.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Proxy o cortafuegos"
+        },
+        {
+          "nombre": "Ubicación de partidas y personajes",
+          "valor": "Saved Games contiene partidas guardadas y «Cripta» contiene personajes multijugador, según la traducción del README. El fabricante contempla copiar y restaurar dichas carpetas tras reinstalar, pero no admite transferencias entre distintos equipos; no se ha comprobado el nombre real de la segunda carpeta.",
+          "fuente": "readme",
+          "seccion": "IV. Respuestas a las preguntas más frecuentes · Copia de seguridad"
+        },
+        {
+          "nombre": "Multijugador y controles",
+          "valor": "Hasta cuatro participantes en general, incluido el narrador. Los controles no son reconfigurables en la versión documentada.",
+          "fuente": "readme",
+          "seccion": "IV. Respuestas a las preguntas más frecuentes · Multijugador; controles"
+        },
+        {
+          "nombre": "Limitaciones de interfaz",
+          "valor": "F11 activa el modo de pantalla completa, en el que generalmente no se muestran los mensajes de otros jugadores. Si desaparece el puntero después de una secuencia, el documento sugiere abrir el panel de búsqueda o activar pantalla completa.",
+          "fuente": "readme",
+          "seccion": "III. Solución de problemas generales · Mensajes en pantalla completa; puntero"
+        },
+        {
+          "nombre": "Herramientas del narrador (Storyteller, ST)",
+          "valor": "Permiten personalizar crónicas en cuatro mapas en blanco, situar objetos y personajes, administrar sesiones, guardar la crónica y desactivar scripts de secuencias automáticas. El documento distingue estas herramientas integradas de un futuro conjunto de herramientas del motor Nod.",
+          "fuente": "readme",
+          "seccion": "IV. Respuestas a las preguntas más frecuentes · Creación de crónica; VII. Trucos para el narrador"
+        },
+        {
+          "nombre": "Documentación de crónicas",
+          "valor": "Se mencionan documentos de diseño de dos crónicas multijugador accesibles desde el menú Inicio; la nota final indica que no estaban traducidos en ese momento. No se han aportado para su análisis.",
+          "fuente": "readme",
+          "seccion": "VII. Trucos para el narrador · Crónicas multijugador"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "readme",
+          "tipo": "documentacion_digital_original",
+          "nombre": "Readme.rtf",
+          "idioma": "Español",
+          "fecha_documento": "2000-05-20",
+          "version_juego": "1.0",
+          "referencia": "Bienvenido al archivo Léeme de Vampire: The Masquerade 1.0 — información de última hora de V:TM Redemption, creado el 20 de mayo de 2000."
+        }
+      ]
+    }
   },
   {
     "num": "000010",
@@ -1118,7 +1781,211 @@
       "resumen": ""
     },
     "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro_duracion": "",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "minimo",
+          "modo": "Juego base",
+          "ram_mb": 8,
+          "otros": "Requisito de RAM indicado en un mensaje interno del juego. No se especifican procesador, espacio en disco ni otros requisitos mínimos en los ficheros aportados.",
+          "fuente": "game",
+          "seccion": "@HERALDWARNING"
+        },
+        {
+          "nivel": "minimo",
+          "modo": "Heraldos diplomáticos animados (3D)",
+          "ram_mb": 16,
+          "otros": "Requisito específico de la función gráfica opcional. Con menos de 16 MB se indica desactivar los heraldos animados; no implica que se necesite una tarjeta aceleradora 3D.",
+          "fuente": "game",
+          "seccion": "@GRAPHICOPTIONS; @HERALDWARNING"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Biblioteca gráfica",
+          "nombre": "Microsoft WinG",
+          "detalle": "Componente necesario para el funcionamiento del juego según el README, instalado después de los archivos del juego. No se indica versión.",
+          "fuente": "readme",
+          "seccion": "Installation Guide"
+        },
+        {
+          "categoria": "Vídeo multimedia",
+          "nombre": "Indeo Video Interactive",
+          "detalle": "Componente necesario según el README, instalado después de los archivos del juego. No se indica versión.",
+          "fuente": "readme",
+          "seccion": "Installation Guide"
+        },
+        {
+          "categoria": "Vídeo multimedia",
+          "nombre": "Video for Windows (VfW)",
+          "detalle": "Los mensajes internos identifican el subsistema y las utilidades de reinstalación y corrección de la configuración de vídeo en el CD. No consta versión.",
+          "fuente": "game",
+          "seccion": "@CODECNOTFOUND; @VFWNOTREGISTERED"
+        },
+        {
+          "categoria": "Producción de animación",
+          "nombre": "MultiTrax",
+          "detalle": "Sistema óptico de captura de movimiento de Adaptive Optics Associates utilizado para obtener movimientos de personajes a partir de actores reales. Tecnología de producción, no requisito de ejecución.",
+          "fuente": "credits",
+          "seccion": "Character motions"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Controlador de vídeo",
+          "modelo": "Controladores gráficos antiguos de Windows",
+          "estado": "incidencias_documentadas",
+          "detalle": "El fabricante vincula los errores General Protection Fault a posibles controladores de vídeo antiguos. Recomienda actualizar el controlador o probar uno de los estándares de Windows; no identifica modelos concretos.",
+          "fuente": "readme",
+          "seccion": "Troubleshooting · 1"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Instalación personalizada",
+          "valor": "La opción Custom permite seleccionar componentes; Required Game Files es obligatorio. Tras la instalación se instalan WinG e Indeo Video Interactive.",
+          "fuente": "readme",
+          "seccion": "Installation Guide"
+        },
+        {
+          "nombre": "Componentes multimedia desde CD-ROM",
+          "valor": "Multimedia Files y Animated Kings pueden utilizarse sin copiarlos al disco duro; el juego solicita el CD cuando son necesarios.",
+          "fuente": "readme",
+          "seccion": "Notes"
+        },
+        {
+          "nombre": "Efectos sonoros",
+          "valor": "Para disponer de efectos sonoros debe seleccionarse Recommended Game Files durante la instalación personalizada. No se admite Play from CD para este componente.",
+          "fuente": "readme",
+          "seccion": "Notes"
+        },
+        {
+          "nombre": "Instalación de Civilopedia",
+          "valor": "La enciclopedia interna debe seleccionarse en la instalación personalizada; no se admite su ejecución directa desde el CD.",
+          "fuente": "readme",
+          "seccion": "Notes"
+        },
+        {
+          "nombre": "Dependencia del CD-ROM",
+          "valor": "Los mensajes internos contemplan continuar la partida sin las prestaciones multimedia adicionales del CD, como música y vídeo. La selección de música exige que el CD esté presente.",
+          "fuente": "game",
+          "seccion": "@CDROMNOTFOUND; @NOPICKMUSIC"
+        },
+        {
+          "nombre": "Reinstalación de componentes de vídeo",
+          "valor": "Si no se encuentran los archivos necesarios para los heraldos animados, el mensaje indica desactivación de esa opción y propone ejecutar setup.exe en la carpeta vfw_rt del CD.",
+          "fuente": "game",
+          "seccion": "@CODECNOTFOUND"
+        },
+        {
+          "nombre": "Corrección de Video for Windows",
+          "valor": "Si la instalación de Video for Windows se completó pero la configuración de vídeo presenta problemas, el mensaje propone ejecutar vfwfix.bat en la ruta civ2\\video del CD.",
+          "fuente": "game",
+          "seccion": "@VFWNOTREGISTERED"
+        },
+        {
+          "nombre": "Opciones audiovisuales y consumo de memoria",
+          "valor": "El archivo define opciones independientes para música, efectos, heraldos animados, Alto Consejo y películas de las maravillas. También incluye una advertencia de inestabilidad por recursos de memoria insuficientes al activar una función.",
+          "fuente": "game",
+          "seccion": "@GRAPHICOPTIONS; @GAMEOPTIONS; @LOWMEMORY"
+        },
+        {
+          "nombre": "Guardado de partidas",
+          "valor": "Los textos internos incluyen la opción de autoguardado cada turno y un aviso de rechazo de partidas en formato obsoleto; no identifican una extensión o versión de formato.",
+          "fuente": "game",
+          "seccion": "@GAMEOPTIONS; @LOADOLDSAVE"
+        },
+        {
+          "nombre": "Personalización mediante archivos de texto",
+          "valor": "RULES.TXT permite editar las reglas y parámetros del juego. El fabricante advierte de posibles fallos al alterar datos fuera de los límites previstos.",
+          "fuente": "rules",
+          "seccion": "Cabecera; @COSMIC; @UNITS"
+        },
+        {
+          "nombre": "Unidades y recursos gráficos personalizados",
+          "valor": "Tres espacios reservados a unidades adicionales definidas por el usuario, con iconos originales por defecto. Los iconos se almacenan en UNITS.GIF.",
+          "fuente": "rules",
+          "seccion": "Notas posteriores a @UNITS"
+        },
+        {
+          "nombre": "Sonido de unidades personalizadas",
+          "valor": "Se identifican los ficheros CUSTOM1.WAV, CUSTOM2.WAV y CUSTOM3.WAV: audio de 8 bits mono. La frecuencia aparece escrita de forma anómala como «220/50hz»; no se normaliza al no aportar una cifra inequívoca.",
+          "fuente": "rules",
+          "seccion": "Notas posteriores a @UNITS"
+        },
+        {
+          "nombre": "Personalización de nombres de ciudades",
+          "valor": "CITY.TXT admite modificar los nombres por defecto; la documentación limita los nombres a 15 caracteres y advierte del riesgo de alterar el archivo.",
+          "fuente": "city",
+          "seccion": "Cabecera"
+        },
+        {
+          "nombre": "Editor de mapas",
+          "valor": "El recurso de interfaz contempla crear, cargar y guardar mapas, generar mapas en blanco o aleatorios, configurar la forma del mundo y la distribución de recursos.",
+          "fuente": "mapmenu",
+          "seccion": "@EDITOR; @MAP; @BRUSH; @TOOLS"
+        },
+        {
+          "nombre": "Edición de escenarios",
+          "valor": "El recurso de interfaz documenta opciones para modificar unidades, ciudades, parámetros de escenario y guardar como escenario.",
+          "fuente": "menu",
+          "seccion": "@CHEAT"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "readme",
+          "tipo": "documentacion_digital_original",
+          "nombre": "README.TXT",
+          "idioma": "Inglés",
+          "referencia": "Sid Meier’s Civilization II ReadMe — Installation Guide, Notes y Troubleshooting.",
+          "fecha_documento": "1996-02-15"
+        },
+        {
+          "id": "game",
+          "tipo": "documentacion_digital_original",
+          "nombre": "GAME.TXT",
+          "idioma": "Español (con algunos textos en otros idiomas)",
+          "referencia": "Civilization Popup Boxes. Recurso original de mensajes y cuadros de diálogo; los registros describen textos presentes, no pruebas de ejecución."
+        },
+        {
+          "id": "rules",
+          "tipo": "documentacion_digital_original",
+          "nombre": "RULES.TXT",
+          "idioma": "Español",
+          "referencia": "Datos del juego Civilization; cabecera y comentarios técnicos de las reglas. Copyright 1995 MicroProse Software."
+        },
+        {
+          "id": "credits",
+          "tipo": "documentacion_digital_original",
+          "nombre": "CREDITS.TXT",
+          "idioma": "Inglés",
+          "referencia": "Civilization II Acknowledgements; créditos técnicos de producción de animaciones."
+        },
+        {
+          "id": "city",
+          "tipo": "documentacion_digital_original",
+          "nombre": "CITY.TXT",
+          "idioma": "Español",
+          "referencia": "Lista de ciudades de Civilization; comentarios de cabecera sobre personalización."
+        },
+        {
+          "id": "mapmenu",
+          "tipo": "documentacion_digital_original",
+          "nombre": "MAPMENU.TXT",
+          "idioma": "Español",
+          "referencia": "Recurso de interfaz del editor de mapas. Copyright 1995 MicroProse Software."
+        },
+        {
+          "id": "menu",
+          "tipo": "documentacion_digital_original",
+          "nombre": "MENU.TXT",
+          "idioma": "Español",
+          "referencia": "Recurso del menú principal; opciones de edición de escenarios. Copyright 1995 MicroProse Software."
+        }
+      ]
+    }
   },
   {
     "num": "000011",
@@ -1201,7 +2068,308 @@
       "resumen": ""
     },
     "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro_duracion": "",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "minimo",
+          "modo": "Un jugador",
+          "sistemas_operativos": [
+            "Windows 95"
+          ],
+          "cpu": {
+            "modelo": "Pentium o compatible",
+            "frecuencia_mhz": 166
+          },
+          "graficos": "Tarjeta de vídeo certificada DirectX",
+          "memoria_grafica_mb": 2,
+          "unidad_optica": "CD-ROM 4x o superior",
+          "sonido": "Tarjeta certificada DirectX",
+          "perifericos": [
+            "Teclado",
+            "Ratón"
+          ],
+          "ram_mb": 16,
+          "almacenamiento_mb": 320,
+          "otros": "DirectX 5.0 o posterior; al menos 2 MB de memoria gráfica.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Necesarios"
+        },
+        {
+          "nivel": "minimo",
+          "modo": "Multijugador",
+          "sistemas_operativos": [
+            "Windows 95"
+          ],
+          "cpu": {
+            "modelo": "Pentium o compatible",
+            "frecuencia_mhz": 166
+          },
+          "graficos": "Tarjeta de vídeo certificada DirectX",
+          "memoria_grafica_mb": 2,
+          "unidad_optica": "CD-ROM 4x o superior",
+          "sonido": "Tarjeta certificada DirectX",
+          "perifericos": [
+            "Teclado",
+            "Ratón"
+          ],
+          "ram_mb": 32,
+          "almacenamiento_mb": 380,
+          "otros": "DirectX 5.0 o posterior; 60 MB adicionales sobre los 320 MB básicos; al menos 2 MB de memoria gráfica.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Necesarios"
+        },
+        {
+          "nivel": "recomendado",
+          "cpu": {
+            "modelo": "Pentium MMX o compatible",
+            "frecuencia_mhz": 200
+          },
+          "ram_mb": 32,
+          "almacenamiento_mb": 570,
+          "graficos": "Tarjeta de vídeo certificada DirectX",
+          "memoria_grafica_mb": 4,
+          "unidad_optica": "CD-ROM 8x o superior",
+          "otros": "570 MB de disco duro o más; al menos 4 MB de memoria gráfica.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Recomendados"
+        },
+        {
+          "nivel": "no_especificado",
+          "modo": "Compatibilidad no oficial",
+          "sistemas_operativos": [
+            "Windows NT 4.0"
+          ],
+          "ram_mb": 32,
+          "otros": "Service Pack 3 para un jugador; Service Pack 4 para multijugador. Posible pérdida de rendimiento por interacción de DirectSound con los temporizadores del sistema.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — WINDOWS NT 4.0"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Motor de juego",
+          "nombre": "BioWare Infinity Engine",
+          "detalle": "Identificado en los créditos legales del README.",
+          "fuente": "readme",
+          "seccion": "6. Información legal"
+        },
+        {
+          "categoria": "Dependencia mínima",
+          "nombre": "DirectX",
+          "version": "5.0",
+          "detalle": "Versión mínima; admitidas versiones posteriores.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema; 1b. Instalación"
+        },
+        {
+          "categoria": "Dependencia incluida",
+          "nombre": "DirectX",
+          "version": "6.0",
+          "detalle": "Instalación opcional al terminar el instalador; aconsejado para resolver problemas gráficos.",
+          "fuente": "readme",
+          "seccion": "1b. Instalación; 3b. Problemas conocidos"
+        },
+        {
+          "categoria": "API de sonido",
+          "nombre": "DirectSound",
+          "detalle": "El README documenta caídas de rendimiento en NT por interacción con los temporizadores del sistema.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — WINDOWS NT 4.0"
+        },
+        {
+          "categoria": "Tecnología de sonido",
+          "nombre": "Creative Environmental Audio",
+          "detalle": "Sonido ambiental opcional; requiere una tarjeta compatible, como Sound Blaster Live!.",
+          "fuente": "readme",
+          "seccion": "2b. Anexo al manual — Sonido"
+        },
+        {
+          "categoria": "Servicio multijugador",
+          "nombre": "GameSpy",
+          "detalle": "Software instalado automáticamente; selección de región desde Baldur's Gate Config.",
+          "fuente": "readme",
+          "seccion": "1b. Instalación; 1d. Programa de configuración"
+        },
+        {
+          "categoria": "Servicio multijugador",
+          "nombre": "HEAT.net",
+          "detalle": "Software incluido en Disc 1 según el README.",
+          "fuente": "readme",
+          "seccion": "1b. Instalación"
+        },
+        {
+          "categoria": "API de red",
+          "nombre": "Winsock",
+          "detalle": "Ante problemas de conexión mediante proxy, se sugiere probar Winsock 1.x en lugar de Winsock 2; no se garantiza la solución.",
+          "fuente": "readme",
+          "seccion": "3b. Problemas conocidos — Varios jugadores: servidores Proxy"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Gráficos",
+          "modelo": "Tarjetas de vídeo con 1 MB",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Posible ejecución, desaconsejada por rendimiento muy bajo. El mínimo oficial es 2 MB.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Notas sobre las tarjetas de vídeo"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Matrox Millennium (1)",
+          "estado": "incidencias_documentadas",
+          "detalle": "La recomendación específica indica activar Software Mirror BLT y Software Transparent BLT.",
+          "fuente": "readme",
+          "seccion": "3b. Problemas conocidos — Errores gráficos"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Permidia (denominación literal del README)",
+          "estado": "incidencias_documentadas",
+          "detalle": "La recomendación específica indica activar Software Standard BLT. No se precisa el modelo exacto del chipset.",
+          "fuente": "readme",
+          "seccion": "3b. Problemas conocidos — Errores gráficos"
+        },
+        {
+          "tipo": "Sonido",
+          "modelo": "Creative Sound Blaster Live!",
+          "estado": "compatible",
+          "detalle": "Citada como ejemplo de tarjeta compatible con la opción Creative Environmental Audio.",
+          "fuente": "readme",
+          "seccion": "2b. Anexo al manual — Sonido"
+        },
+        {
+          "tipo": "Unidad óptica",
+          "modelo": "Creative DVD-ROM 2x",
+          "estado": "incidencias_documentadas",
+          "detalle": "El README indica que la corrección 1.1.4315 resuelve un bloqueo al pulsar el botón de expulsión. No acredita otras funciones de la unidad.",
+          "fuente": "readme",
+          "seccion": "3c. Actualizaciones — Errores solucionados en la versión 1.1.4315"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Historial de versiones",
+          "valor": "1.0.4309 (original); 1.1.4315 (segunda versión, corrección).",
+          "fuente": "readme",
+          "seccion": "1f. Historial de revisiones; 3c. Actualizaciones"
+        },
+        {
+          "nombre": "Modalidades de instalación",
+          "valor": "Mínima, recomendada y personalizada hasta completa. La mínima requiere mantener el CD en la unidad durante la partida. Instalar más áreas reduce los tiempos de carga.",
+          "fuente": "readme",
+          "seccion": "1b. Instalación"
+        },
+        {
+          "nombre": "Instalación completa en Windows 95",
+          "valor": "El README documenta una indicación incorrecta de espacio disponible en particiones mayores de 2 GB; advierte de un posible falso aviso de espacio insuficiente.",
+          "fuente": "readme",
+          "seccion": "1b. Instalación"
+        },
+        {
+          "nombre": "Comprobación de capacidad gráfica",
+          "valor": "El README utiliza 800 × 600 a 24 bits como prueba de capacidad de la tarjeta; no establece esa cifra como resolución de ejecución del juego.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Notas sobre las tarjetas de vídeo"
+        },
+        {
+          "nombre": "Operaciones gráficas por software",
+          "valor": "Alternativas Software Transparent BLT, Software Mirror BLT y Software Standard BLT para problemas de controladores, con posible pérdida de rendimiento. La tabla general indica desactivar, pero las recomendaciones específicas y el texto introductorio indican activar; discrepancia conservada.",
+          "fuente": "readme",
+          "seccion": "3a. Optimización del rendimiento; 3b. Problemas conocidos"
+        },
+        {
+          "nombre": "Configuración del juego",
+          "valor": "Región GameSpy, tamaño de caché en disco y velocidad del juego. Valor predeterminado: 30 actualizaciones de IA por segundo; acelerar puede afectar al rendimiento y al multijugador.",
+          "fuente": "readme",
+          "seccion": "1d. Programa de configuración: Baldur's Gate Config"
+        },
+        {
+          "nombre": "Búsqueda de rutas de IA",
+          "valor": "Baldur.ini, [Program Options], Path Search Nodes=4000. Rango documentado de 2000 a 32000 nodos; aumentar nodos puede afectar a la respuesta a comandos.",
+          "fuente": "readme",
+          "seccion": "x. Qué ha cambiado en la versión 1.1.4315; 3a. Optimización del rendimiento"
+        },
+        {
+          "nombre": "Ajustes de rendimiento",
+          "valor": "Efectos atmosféricos, sombras translúcidas, sonidos de movimiento, brillo/contraste, operaciones BLT por software y modo ventana.",
+          "fuente": "readme",
+          "seccion": "3a. Optimización del rendimiento"
+        },
+        {
+          "nombre": "Multijugador local y serie",
+          "valor": "Posibilidad de crear varios personajes en una partida multijugador sin otros participantes; requiere protocolo de red instalado o conexión SERIE mediante puerto COM.",
+          "fuente": "readme",
+          "seccion": "2b. Anexo al manual — Partidas de varios jugadores sin otros participantes"
+        },
+        {
+          "nombre": "Configuración de tiempos de espera",
+          "valor": "Baldur.ini, [Multiplayer], ClientTimeout=150 (segundos de valor predeterminado); ajuste realizado por el anfitrión.",
+          "fuente": "readme",
+          "seccion": "2b. Anexo al manual — Valores del tiempo de espera en partidas de varios jugadores"
+        },
+        {
+          "nombre": "Incidencias de ejecución",
+          "valor": "En modo ventana puede bajar el rendimiento; al restaurar tras Alt+Tab o Alt+Intro puede haber sonido entrecortado y lentitud temporal. Minimizar durante la carga multijugador puede provocar bloqueos.",
+          "fuente": "readme",
+          "seccion": "3b. Problemas conocidos"
+        },
+        {
+          "nombre": "Incidencias en Windows NT 4.0",
+          "valor": "Problemas intermitentes con protectores de pantalla bajo Service Pack 3; el fabricante recomienda desactivarlos durante la partida.",
+          "fuente": "readme",
+          "seccion": "3b. Problemas conocidos — NT 4.0: Protector de pantalla"
+        },
+        {
+          "nombre": "Sonidos personalizados",
+          "valor": "WAV mono, 22 kHz, 16 bits; nombres de conjunto de hasta siete caracteres; directorio Sounds.",
+          "fuente": "readme",
+          "seccion": "2b. Anexo al manual — Archivos de sonido personalizados"
+        },
+        {
+          "nombre": "Retratos personalizados",
+          "valor": "BMP pequeño de 38 × 60, 8 bits; retrato grande con dimensiones contradictorias de 110 × 170 en la descripción y 110 × 70, 24 bits en el ejemplo. Límite de 255 retratos reconocido desde la corrección.",
+          "fuente": "readme",
+          "seccion": "2b. Anexo al manual — Retratos personalizados; 3c. Actualizaciones"
+        },
+        {
+          "nombre": "Compilador de guiones",
+          "valor": "Documentación ScriptCompiler.doc referenciada en el directorio ScriptCompiler de Disc 1. Su funcionamiento se indica como corregido en 1.1.4315.",
+          "fuente": "readme",
+          "seccion": "2b. Anexo al manual — Líneas de comandos de IA; 3c. Actualizaciones"
+        },
+        {
+          "nombre": "Licencia original",
+          "valor": "Comercial, propietaria; uso personal y no comercial conforme a los términos del documento original.",
+          "fuente": "license",
+          "seccion": "Limitaciones de uso de software y contrato de licencia limitada"
+        },
+        {
+          "nombre": "Titulares indicados",
+          "valor": "Interplay Productions y BioWare Corp.",
+          "fuente": "license",
+          "seccion": "Limitaciones de uso de software y contrato de licencia limitada"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "readme",
+          "tipo": "documentacion_digital_original",
+          "nombre": "ReadMe.txt",
+          "idioma": "Español",
+          "version_juego": "1.1.4315",
+          "referencia": "Archivo Léame y Anexo al Manual, versión de corrección. Disco de procedencia no identificado; sin fecha explícita de documento."
+        },
+        {
+          "id": "license",
+          "tipo": "documentacion_digital_original",
+          "nombre": "License.txt",
+          "idioma": "Español",
+          "referencia": "Licencia y garantía original del producto. Disco de procedencia no identificado."
+        }
+      ]
+    }
   },
   {
     "num": "000012",
@@ -1289,7 +2457,669 @@
       "resumen": ""
     },
     "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro_duracion": "",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "minimo",
+          "modo": "Un jugador",
+          "sistemas_operativos": [
+            "Windows 95",
+            "Windows 98"
+          ],
+          "cpu": {
+            "modelo": "Pentium II o compatible",
+            "frecuencia_mhz": 233
+          },
+          "ram_mb": 32,
+          "almacenamiento_mb": 750,
+          "graficos": "Tarjeta gráfica certificada DirectX",
+          "memoria_grafica_mb": 4,
+          "unidad_optica": "CD-ROM 4x o superior",
+          "sonido": "Tarjeta certificada DirectX",
+          "perifericos": [
+            "Teclado",
+            "Ratón"
+          ],
+          "otros": "DirectX 7.0 o superior; al menos 4 MB de memoria gráfica.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Requerido"
+        },
+        {
+          "nivel": "recomendado",
+          "cpu": {
+            "modelo": "Pentium II o compatible",
+            "frecuencia_mhz": 400
+          },
+          "ram_mb": 64,
+          "almacenamiento_mb": 1200,
+          "graficos": "Tarjeta 3D opcional para efectos de conjuros y fondos",
+          "unidad_optica": "CD-ROM 8x o superior",
+          "otros": "400 MHz o superior; 1200 MB o más de disco.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Recomendado"
+        },
+        {
+          "nivel": "minimo",
+          "modo": "Multijugador",
+          "cpu": {
+            "modelo": "Pentium II o compatible",
+            "frecuencia_mhz": 233
+          },
+          "almacenamiento_mb": 1200,
+          "unidad_optica": "CD-ROM 8x o superior",
+          "graficos": "Aceleración 3D opcional",
+          "ram_mb": 64,
+          "otros": "233 MHz o superior; 1200 MB o más; instalación recomendada o completa; caché en disco de al menos 300 MB; para servidor con más de dos jugadores, 128 MB de RAM.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Mínimo para varios jugadores"
+        },
+        {
+          "nivel": "minimo",
+          "modo": "Servidor de más de dos jugadores",
+          "cpu": {
+            "modelo": "Pentium II o compatible",
+            "frecuencia_mhz": 233
+          },
+          "almacenamiento_mb": 1200,
+          "unidad_optica": "CD-ROM 8x o superior",
+          "graficos": "Aceleración 3D opcional",
+          "ram_mb": 128,
+          "otros": "233 MHz o superior; 1200 MB o más; instalación recomendada o completa; caché en disco de al menos 300 MB.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Mínimo para varios jugadores"
+        },
+        {
+          "nivel": "no_especificado",
+          "modo": "Compatibilidad no oficial",
+          "sistemas_operativos": [
+            "Windows NT 4.0"
+          ],
+          "ram_mb": 64,
+          "otros": "64 MB como mínimo; Service Pack 3, o Service Pack 4 para multijugador. Menor rendimiento debido a la interacción de DirectSound y temporizadores.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Windows NT 4.0 y Windows 2000"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Motor de juego",
+          "nombre": "BioWare Infinity Engine",
+          "fuente": "readme",
+          "seccion": "6. Información legal"
+        },
+        {
+          "categoria": "Dependencia mínima e incluida",
+          "nombre": "DirectX",
+          "version": "7.0",
+          "detalle": "Versión mínima suficiente; instalación ofrecida al terminar el instalador, se admiten versiones posteriores.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema; 1b. Instalación"
+        },
+        {
+          "categoria": "API gráfica",
+          "nombre": "OpenGL",
+          "detalle": "Aceleración 3D opcional para efectos y fondos; el juego no necesita aceleración 3D.",
+          "fuente": "readme",
+          "seccion": "1d. Configuración de Baldur's Gate II; 4c. Compatibilidad 3D"
+        },
+        {
+          "categoria": "Utilidad incluida",
+          "nombre": "GLSetup",
+          "detalle": "Configura los controladores OpenGL; se inicia desde BGConfig.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "categoria": "API de sonido",
+          "nombre": "DirectSound",
+          "detalle": "Interacción con temporizadores de NT 4.0 asociada a menor rendimiento.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Windows NT 4.0 y Windows 2000"
+        },
+        {
+          "categoria": "Tecnología de sonido",
+          "nombre": "EAX",
+          "detalle": "Efectos ambientales, reverberación y posicionamiento de sonido en tarjetas compatibles.",
+          "fuente": "power-users",
+          "seccion": "Environmental Audio"
+        },
+        {
+          "categoria": "Tecnología de sonido",
+          "nombre": "A3D",
+          "detalle": "Efectos ambientales, reverberación y posicionamiento de sonido en tarjetas compatibles.",
+          "fuente": "power-users",
+          "seccion": "Environmental Audio"
+        },
+        {
+          "categoria": "Red",
+          "nombre": "DirectX (protocolo de red)",
+          "detalle": "El README documenta TCP y UDP y requisitos de configuración histórica para proxy.",
+          "fuente": "readme",
+          "seccion": "4d. Varios jugadores usando un servidor proxy"
+        },
+        {
+          "categoria": "Servicio multijugador",
+          "nombre": "GameSpy",
+          "detalle": "Si está instalado, puede iniciarse automáticamente al comenzar una partida TCP/IP; opción Enabled en la sección GameSpy.",
+          "fuente": "power-users",
+          "seccion": "Game Spy"
+        },
+        {
+          "categoria": "Software de comunicación",
+          "nombre": "Roger Wilco",
+          "detalle": "Mencionado en una nota sobre conexiones; el fragmento carece del encabezado correspondiente. No se acredita que esté incluido.",
+          "fuente": "power-users",
+          "seccion": "Fragmento previo a Game Spy"
+        },
+        {
+          "categoria": "Servicio multijugador",
+          "nombre": "Mplay Now",
+          "version": "2.0",
+          "detalle": "Documento de software auxiliar Mplayer.com fechado 13/11/1998; no corresponde a la versión de Baldur's Gate II.",
+          "fuente": "mplayer",
+          "seccion": "Introducción; cierre"
+        },
+        {
+          "categoria": "Servicio multijugador",
+          "nombre": "Mplayer.com Active Communities",
+          "detalle": "Cliente histórico para navegación, chat y lanzamiento de juegos. No se verifica su disponibilidad actual.",
+          "fuente": "mplayer",
+          "seccion": "2) Installing the Mplayer.com Active Communities software"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo Banshee",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Desactivar texturas de 32 bits; posible pantalla negra al volver al escritorio; no funciona correctamente en Windows NT.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo 1",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Desactivar texturas de 32 bits; usar controlador 3dfx OpenGL según la indicación general.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo 2",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Desactivar texturas de 32 bits; usar controlador 3dfx OpenGL según la indicación general.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo 3",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Desactivar texturas de 32 bits; posible pantalla negra al salir por problema de controlador.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo 5",
+          "estado": "incidencias_documentadas",
+          "detalle": "Posible pantalla negra al volver al escritorio por problema de controlador.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "ATI Radeon",
+          "estado": "compatible",
+          "detalle": "Sin problemas conocidos en las pruebas descritas por el fabricante.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "ATI Rage 128",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Fallo al iniciar en modalidad 3D en Windows ME y Windows NT por controlador.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "ATI Rage Fury Maxx",
+          "estado": "compatible",
+          "detalle": "Sin problemas conocidos en las pruebas descritas por el fabricante.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "ATI Rage Pro Turbo",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Rendimiento muy bajo en 3D.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Intel i740",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Rendimiento muy bajo en 3D; el README indica Backwards Compatible 3D=1 en Baldur.ini.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Matrox G200",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Rendimiento muy bajo en 3D; el README indica Backwards Compatible 3D=1 en Baldur.ini.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Matrox G400",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Rendimiento muy bajo en 3D; Backwards Compatible 3D=1. Dual-Head activado reduce mucho el rendimiento.",
+          "fuente": "readme",
+          "seccion": "4a. Mejorar el rendimiento; 4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Number 9",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Rendimiento muy bajo en 3D; el modelo concreto no se especifica.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "NVIDIA TNT",
+          "estado": "compatible",
+          "detalle": "Sin problemas conocidos en las pruebas descritas por el fabricante.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "NVIDIA TNT2",
+          "estado": "compatible",
+          "detalle": "Sin problemas conocidos en las pruebas descritas por el fabricante.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "NVIDIA TNT2 Ultra",
+          "estado": "compatible",
+          "detalle": "Sin problemas conocidos en las pruebas descritas por el fabricante.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "NVIDIA GeForce",
+          "estado": "compatible",
+          "detalle": "Sin problemas conocidos en las pruebas descritas por el fabricante.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "NVIDIA GeForce2",
+          "estado": "compatible",
+          "detalle": "Sin problemas conocidos en las pruebas descritas por el fabricante.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "NVIDIA Rive 128 (denominación literal)",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Rendimiento muy bajo en 3D; se conserva la denominación impresa sin corregirla por inferencia.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3Dlabs Permedia 2",
+          "estado": "sin_aceleracion_3d",
+          "detalle": "3D falla en todos los sistemas operativos según el README, por limitación de la tarjeta.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Rendition V1000",
+          "estado": "solo_software",
+          "detalle": "No existen controladores 3D según la documentación; funciona en modalidad 2D.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Rendition V2x00",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "3D en Windows 95, 98 y ME; no hay controladores para Windows NT o 2000 según el README.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "S3 Savage 4",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "3D no funciona en Windows 95, 98, ME ni NT por controlador; funciona bien en Windows 2000.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "S3 Savage 2000",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Se declara funcionamiento 3D en sistemas descritos literalmente como «pensados para Windows 95», con mención ambigua a un problema del controlador; no se extrapola a otros sistemas.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Matrox Millennium (1)",
+          "estado": "incidencias_documentadas",
+          "detalle": "Activar Software de Espejo y Software Transparente BLT, según la recomendación específica.",
+          "fuente": "readme",
+          "seccion": "4b. Problemas conocidos"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3D Labs Permidia (denominación literal)",
+          "estado": "incidencias_documentadas",
+          "detalle": "Activar Software Estándar BLT. El modelo concreto no se precisa en esta sección.",
+          "fuente": "readme",
+          "seccion": "4b. Problemas conocidos"
+        },
+        {
+          "tipo": "Sonido",
+          "modelo": "Creative Sound Blaster Live!",
+          "estado": "incidencias_documentadas",
+          "detalle": "La barra superior de la utilidad puede interferir con el juego; el fabricante recomienda cerrarla.",
+          "fuente": "readme",
+          "seccion": "4b. Problemas conocidos"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Resolución estándar",
+          "resoluciones": [
+            {
+              "ancho": 800,
+              "alto": 600
+            }
+          ],
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Resoluciones superiores"
+        },
+        {
+          "nombre": "Resoluciones superiores no oficiales (README)",
+          "resoluciones": [
+            {
+              "ancho": 1024,
+              "alto": 768
+            },
+            {
+              "ancho": 1280,
+              "alto": 1024
+            },
+            {
+              "ancho": 1600,
+              "alto": 1200
+            },
+            {
+              "ancho": 2048,
+              "alto": 1600
+            }
+          ],
+          "valor": "Mediante Baldur.ini o BGConfig; pueden causar problemas gráficos y lentitud.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Resoluciones superiores"
+        },
+        {
+          "nombre": "Resoluciones y discrepancia documental",
+          "resoluciones": [
+            {
+              "ancho": 2048,
+              "alto": 1536
+            }
+          ],
+          "valor": "Power Users indica 2048 × 1536 con tarjeta de 32 MB en 3D, frente a 2048 × 1600 del README. Anchuras enumeradas: 640, 800, 1024, 1280, 1600 y 2048. No se resuelve la discrepancia sin pruebas; el fabricante recomienda comprobar modos desde BGConfig.",
+          "fuente": "power-users",
+          "seccion": "3D Support; Display Resolution"
+        },
+        {
+          "nombre": "Windows 2000",
+          "valor": "Sin soporte oficial; resultados satisfactorios en pruebas moderadas del fabricante.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Windows NT 4.0 y Windows 2000"
+        },
+        {
+          "nombre": "Windows ME",
+          "valor": "Pruebas satisfactorias con versiones preliminares; oportunidades limitadas para pruebas completas antes del lanzamiento comercial.",
+          "fuente": "readme",
+          "seccion": "1a. Requisitos del sistema — Windows Millennium"
+        },
+        {
+          "nombre": "Modalidades de instalación",
+          "valor": "Mínima (CD durante la partida), recomendada (menos cambios de CD) y completa (un CD al iniciar, comprobación antipiratería). Instalador Baldur.exe en la raíz del Disco 1.",
+          "fuente": "readme",
+          "seccion": "1b. Instalación"
+        },
+        {
+          "nombre": "Instalación completa en Windows 95",
+          "valor": "Posible falso aviso de espacio insuficiente en particiones mayores de 2 GB; no ocurre con Windows 98 según el README.",
+          "fuente": "readme",
+          "seccion": "1b. Instalación"
+        },
+        {
+          "nombre": "Configuración BGConfig",
+          "valor": "BGConfig.exe permite configurar dificultad, perfiles de rendimiento, atajos, opciones de juego, gráficos y soporte 3D.",
+          "fuente": "readme",
+          "seccion": "1d. Configuración de Baldur's Gate II"
+        },
+        {
+          "nombre": "Renderizado 2D y 3D",
+          "valor": "Modo 2D alternativo; aceleración OpenGL opcional. Para Voodoo, selección 3dfx OpenGL y desactivación de texturas de 32 bits.",
+          "fuente": "readme",
+          "seccion": "4c. Compatibilidad 3D"
+        },
+        {
+          "nombre": "Parámetros de vídeo",
+          "valor": "Baldur.ini [Program Options]: 3D Acceleration=1, 16Bit Textures=1, Full Screen=0. Alt+Intro alterna modos; evitar durante cargas.",
+          "fuente": "power-users",
+          "seccion": "3D Support; Windowed and Full Screen Mode"
+        },
+        {
+          "nombre": "Configuración de pantalla avanzada",
+          "valor": "Display Frequency, Resolution, Screen Position X/Y. El documento advierte contra resoluciones o frecuencias no soportadas por el monitor; recomienda validar desde BGConfig.",
+          "fuente": "power-users",
+          "seccion": "Display Frequency; Display Resolution; Screen Coordinates"
+        },
+        {
+          "nombre": "Operaciones gráficas por software",
+          "valor": "SoftBlt, SoftBltFast, SoftMirrorBlt, SoftSrcKeyBlt y SoftSrcKeyBltFast: aplicables al modo 2D de 16 bits.",
+          "fuente": "power-users",
+          "seccion": "Software Graphics Functions"
+        },
+        {
+          "nombre": "Incidencias BLT",
+          "valor": "Cuadros verdes, sprites invertidos, niebla de guerra irregular, líneas y artefactos del cursor. La tabla dice desactivar rutinas BLT; el texto y ejemplos específicos dicen activar renderizadores, discrepancia conservada.",
+          "fuente": "readme",
+          "seccion": "4b. Problemas conocidos — Errores gráficos"
+        },
+        {
+          "nombre": "Optimización de texturas y sprites",
+          "valor": "Use Mirror FX y Sprite Mirror: uso de memoria del sistema para copias reflejadas y reducción de fotogramas de animación; no se recomienda alterar Sprite Mirror.",
+          "fuente": "power-users",
+          "seccion": "FX Mirroring; Sprite Mirroring"
+        },
+        {
+          "nombre": "Tipografía configurable",
+          "valor": "Font Name permite usar fuentes TrueType de Windows; cambiar la fuente fuerza el modo 2D. Drop Capitals controla las capitulares.",
+          "fuente": "power-users",
+          "seccion": "Changing the Font; Drop Fancy Capital Letters from Text"
+        },
+        {
+          "nombre": "Sonido en Windows NT",
+          "valor": "NT Smooth Sound=1 cambia la prioridad del hilo de sonido para igualarla a la del hilo principal, según el documento avanzado.",
+          "fuente": "power-users",
+          "seccion": "NT Smooth Sound"
+        },
+        {
+          "nombre": "Ajustes de sonido",
+          "valor": "Environmental Audio activa EAX/A3D; volúmenes separados para vídeo, música, voces, ambiente y efectos; opciones Low Mem Sounds reducen sonido ambiental.",
+          "fuente": "power-users",
+          "seccion": "Environmental Audio; Volume Controls; Low Mem sounds 1; Low Mem Sounds 2"
+        },
+        {
+          "nombre": "Ajustes de imagen",
+          "valor": "Gamma Correction (0–5), Brightness Correction (0–40), Translucent Shadows; posibles efectos sobre rendimiento.",
+          "fuente": "power-users",
+          "seccion": "Gamma and Brightness Corrections; Translucent Shadows"
+        },
+        {
+          "nombre": "Búsqueda de caminos",
+          "valor": "Baldur.ini [Program Options]: Path Search Nodes admite 4000–400000 nodos; mayor precisión a costa de rendimiento.",
+          "fuente": "power-users",
+          "seccion": "Path Search Nodes"
+        },
+        {
+          "nombre": "Frecuencia de fotogramas configurable",
+          "valor": "Maximum Frame Rate=30 como valor documentado; intervalo 10–90. Todos los jugadores deben utilizar la misma tasa en multijugador.",
+          "fuente": "power-users",
+          "seccion": "Maximum Framerate"
+        },
+        {
+          "nombre": "Caché en disco",
+          "valor": "[Config] CacheSize=140 como ejemplo documentado; multijugador necesita al menos 300 MB.",
+          "fuente": "power-users",
+          "seccion": "Cache Size"
+        },
+        {
+          "nombre": "Perfiles de rendimiento y efectos",
+          "valor": "Low End Machine y Low End Machine 2 reducen animaciones estáticas; Use 3d Animations permite efectos mejorados en modo 2D; opciones avanzadas de brillos, efectos y transparencia.",
+          "fuente": "power-users",
+          "seccion": "Machine Options; 3D Animations; Casting Glows; VEFVidCells; Force 50% transparency"
+        },
+        {
+          "nombre": "Selección de controlador OpenGL",
+          "valor": "Use GLSetup y GLSetup Driver seleccionan controladores de GLSetup o los predeterminados.",
+          "fuente": "power-users",
+          "seccion": "GL Setup"
+        },
+        {
+          "nombre": "Opciones de diagnóstico",
+          "valor": "Disable Movies permite desactivar vídeos; Debug Mode activa información adicional del motor.",
+          "fuente": "power-users",
+          "seccion": "Disable Movies; Debug Mode"
+        },
+        {
+          "nombre": "Sincronización multijugador",
+          "valor": "Instalación recomendada o completa; caché mínima de 300 MB. Configuraciones de IA y frecuencia de fotogramas sincronizadas entre jugadores.",
+          "fuente": "readme",
+          "seccion": "4d. Varios jugadores"
+        },
+        {
+          "nombre": "Opciones avanzadas multijugador",
+          "valor": "Sección [Multiplayer]: Port, Client Timeout (30–9999 segundos), NoPlayerTimeout y AsyncEnumeration para listado de partidas TCP/IP locales. DirectX puede imponer sus propios tiempos de espera.",
+          "fuente": "power-users",
+          "seccion": "TCP/IP Ports; Multiplayer Timeout; No Multiplayer Timeout; AsynchEnumeration"
+        },
+        {
+          "nombre": "Puertos históricos multijugador",
+          "valor": "2300–2400 y 47624, TCP/UDP entrante y saliente, según el README original; dato documental, no recomendación de apertura de puertos en sistemas actuales.",
+          "fuente": "readme",
+          "seccion": "4d. Varios jugadores usando un servidor proxy"
+        },
+        {
+          "nombre": "Incidencias de escritorio y sonido",
+          "valor": "Alt+Intro o Alt+Tab al minimizar pueden causar sonidos entrecortados y lentitud temporal. Incidencias documentadas con salvapantallas NT SP3 y superposición de la barra de tareas.",
+          "fuente": "readme",
+          "seccion": "4b. Problemas conocidos"
+        },
+        {
+          "nombre": "Retratos personalizados",
+          "valor": "BMP de 38 × 60 (8 bits preferidos; hasta 24 permitidos) y 110 × 170 (ejemplo 24 bits). Directorio Portraits, sufijos S/L. En multijugador se distribuyen manualmente.",
+          "fuente": "readme",
+          "seccion": "2. Cómo jugar e información avanzada — Personalizar retratos"
+        },
+        {
+          "nombre": "Sonidos personalizados",
+          "valor": "WAV mono, 22 kHz, 16 bits; directorio Sounds; hasta siete caracteres de base más sufijo. Lista ampliada respecto al primer Baldur's Gate.",
+          "fuente": "readme",
+          "seccion": "2. Cómo jugar e información avanzada — Archivos de sonidos personalizados"
+        },
+        {
+          "nombre": "Importación de personajes",
+          "valor": "Desde partidas guardadas o archivos CHR de Baldur's Gate, Tales of the Sword Coast o Baldur's Gate II. Directorios Save y Characters; retratos personalizados requieren copia aparte.",
+          "fuente": "readme",
+          "seccion": "2. Cómo jugar e información avanzada — Importar personajes y guardar partidas"
+        },
+        {
+          "nombre": "Recursos de localización",
+          "valor": "Archivo de tipo INI con claves en inglés y traducciones al español de controles, acciones, configuración, importación de atajos y visor de personajes. Incluye nombres de conjuros y códigos de países; no acredita por sí solo idioma de audio.",
+          "fuente": "language",
+          "seccion": "[Keymap Page]; [Keymap Actions]; [Keymap Miscellaneous]; [Keymap Quick Slots]; [Keymap Fixed]; [Import]; [Components]; [Character Viewer]"
+        },
+        {
+          "nombre": "Licencia original",
+          "valor": "Comercial, propietaria; uso personal y no comercial conforme al acuerdo original.",
+          "fuente": "license",
+          "seccion": "Limitaciones del uso del software y licencia limitada"
+        },
+        {
+          "nombre": "Titulares indicados",
+          "valor": "Interplay Entertainment Corp. y BioWare Corp.; distribución y licencia exclusiva de Interplay Entertainment Corp. El documento cita a Virgin Interactive Entertainment España.",
+          "fuente": "license",
+          "seccion": "Limitaciones del uso del software y licencia limitada; créditos legales"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "readme",
+          "tipo": "documentacion_digital_original",
+          "nombre": "Readme.txt",
+          "idioma": "Español",
+          "referencia": "Léame y anexo al manual; copyright 2000, sin fecha de documento ni versión explícita del ejecutable. Disco de procedencia no identificado."
+        },
+        {
+          "id": "power-users",
+          "tipo": "documentacion_digital_original",
+          "nombre": "Power Users.txt",
+          "idioma": "Inglés",
+          "referencia": "BG2 Power User Text: parámetros avanzados de Baldur.ini. Disco de procedencia no identificado."
+        },
+        {
+          "id": "mplayer",
+          "tipo": "documentacion_digital_original",
+          "nombre": "MPlayer.txt",
+          "idioma": "Inglés",
+          "fecha_documento": "1998-11-13",
+          "referencia": "Mplay Now 2.0, servicio auxiliar; fecha del documento de Mplayer.com, no del juego. Disco de procedencia no identificado."
+        },
+        {
+          "id": "language",
+          "tipo": "documentacion_digital_original",
+          "nombre": "language.txt",
+          "idioma": "Español (claves en inglés)",
+          "referencia": "Recursos de localización en formato de configuración; disco de procedencia no identificado."
+        },
+        {
+          "id": "license",
+          "tipo": "documentacion_digital_original",
+          "nombre": "License.txt",
+          "idioma": "Español",
+          "referencia": "Licencia original, reproducida también en el README; disco de procedencia no identificado."
+        }
+      ]
+    }
   },
   {
     "num": "000013",
@@ -1600,7 +3430,270 @@
       "resumen": ""
     },
     "video_intro_fecha": "2026-10-28",
-    "video_intro_duracion": "PT3M16S"
+    "video_intro_duracion": "PT3M16S",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "minimo",
+          "modo": "Sin aceleración 3D",
+          "sistemas_operativos": [
+            "Windows 95",
+            "Windows 98"
+          ],
+          "cpu": {
+            "modelo": "Pentium",
+            "frecuencia_mhz": 133
+          },
+          "ram_mb": 32,
+          "almacenamiento_mb": 130,
+          "unidad_optica": "CD-ROM 4x IDE o SCSI",
+          "sonido": "Tarjeta de 16 bits compatible con Windows 95/98 y DirectX",
+          "perifericos": [
+            "Teclado compatible con Windows 95/98",
+            "Joystick o gamepad (opcionales)"
+          ],
+          "graficos": "Tarjeta gráfica PCI 2D",
+          "memoria_grafica_mb": 2,
+          "otros": "Pentium 133 MHz o más; 32 MB de RAM o más; DirectX 6.0. Instalación: 30 MB; 100 MB adicionales para intercambio y partidas guardadas (130 MB libres en total).",
+          "fuente": "readme",
+          "seccion": "Requerimientos Técnicos; Requerimientos de la Tarjeta Gráfica"
+        },
+        {
+          "nivel": "minimo",
+          "modo": "Con aceleración 3D opcional",
+          "sistemas_operativos": [
+            "Windows 95",
+            "Windows 98"
+          ],
+          "cpu": {
+            "modelo": "Pentium",
+            "frecuencia_mhz": 133
+          },
+          "ram_mb": 32,
+          "almacenamiento_mb": 130,
+          "unidad_optica": "CD-ROM 4x IDE o SCSI",
+          "sonido": "Tarjeta de 16 bits compatible con Windows 95/98 y DirectX",
+          "perifericos": [
+            "Teclado compatible con Windows 95/98",
+            "Joystick o gamepad (opcionales)"
+          ],
+          "graficos": "Aceleradora 3D PCI o AGP",
+          "memoria_grafica_mb": 4,
+          "otros": "Pentium 133 MHz o más; 32 MB de RAM o más; al menos 4 MB de memoria gráfica; DirectX 6.0. Instalación: 30 MB; 100 MB adicionales para intercambio y partidas guardadas (130 MB libres en total).",
+          "fuente": "readme",
+          "seccion": "Requerimientos Técnicos; Aceleración 3D"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Dependencia requerida e incluida",
+          "nombre": "Microsoft DirectX",
+          "version": "6.0",
+          "detalle": "Incluido en el CD; el README indica que debe instalarse para jugar.",
+          "fuente": "readme",
+          "seccion": "Requerimientos Técnicos — DirectX"
+        },
+        {
+          "categoria": "API gráfica",
+          "nombre": "Direct3D",
+          "detalle": "El interruptor 3D selecciona automáticamente tarjetas como Voodoo Graphics o Voodoo2; en su ausencia, activa un adaptador gráfico primario compatible con Direct3D. No se documenta versión independiente de Direct3D ni Glide.",
+          "fuente": "readme",
+          "seccion": "Aceleración 3D"
+        },
+        {
+          "categoria": "Dependencia de documentación",
+          "nombre": "WordPad",
+          "detalle": "Wordpad.exe es necesario para abrir la guía de solución de problemas desde el lanzador; no es una dependencia de ejecución del juego.",
+          "fuente": "grim",
+          "seccion": "Nota sobre el lanzador y WordPad"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo Graphics",
+          "estado": "compatible",
+          "detalle": "Mencionada explícitamente como tarjeta seleccionada automáticamente cuando se habilita aceleración 3D; mínimo general de 4 MB de memoria gráfica.",
+          "fuente": "readme",
+          "seccion": "Aceleración 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo2",
+          "estado": "compatible",
+          "detalle": "Mencionada explícitamente como tarjeta seleccionada automáticamente cuando se habilita aceleración 3D; mínimo general de 4 MB de memoria gráfica.",
+          "fuente": "readme",
+          "seccion": "Aceleración 3D"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Adaptador primario compatible con Direct3D",
+          "estado": "compatible",
+          "detalle": "El interruptor activa la aceleración del adaptador primario compatible cuando no se encuentra una tarjeta del tipo Voodoo; no se identifican modelos concretos.",
+          "fuente": "readme",
+          "seccion": "Aceleración 3D"
+        },
+        {
+          "tipo": "Equipo / utilidad",
+          "modelo": "Compaq Presario con On-Screen Display",
+          "estado": "incidencias_documentadas",
+          "detalle": "La utilidad de botones multimedia puede interferir con el juego. LucasArts recomienda desactivar On-Screen Display mediante Compaq Easy Access.",
+          "fuente": "readme",
+          "seccion": "Compaq Presarios con On-Screen Display"
+        },
+        {
+          "tipo": "Controlador de juego",
+          "modelo": "Microsoft Freestyle Pro",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Puede presentar dificultades de control en ciertas partes del juego por respuesta no estándar; el fabricante propone usar el teclado en esas ocasiones.",
+          "fuente": "readme",
+          "seccion": "Comandos del GamePad/Joystick"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Varias tarjetas gráficas (modelos no especificados)",
+          "estado": "incidencias_documentadas",
+          "detalle": "Se documentan bloqueos o regreso inesperado al escritorio al cambiar de tarea con Alt+Tab, incluso con paleta de miles de colores.",
+          "fuente": "readme",
+          "seccion": "Cambiar de Tarea"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Sistemas operativos soportados",
+          "valor": "Windows 95 y Windows 98; ordenador 100 % compatible con DirectX.",
+          "fuente": "readme",
+          "seccion": "Sistemas operativos soportados"
+        },
+        {
+          "nombre": "Sistemas operativos no soportados",
+          "valor": "MS-DOS, Windows 3.1x, Windows NT 3.x, Windows NT 4.0 y OS/2; no se deduce incompatibilidad en entornos de emulación modernos.",
+          "fuente": "readme",
+          "seccion": "Sistemas operativos soportados"
+        },
+        {
+          "nombre": "Modos de renderizado",
+          "valor": "Sin aceleración 3D (tarjeta 2D de 2 MB) y aceleración 3D opcional (tarjeta de al menos 4 MB). F1, Opciones (O) y tecla 3 para alternar aceleración.",
+          "fuente": "readme",
+          "seccion": "Aceleración 3D"
+        },
+        {
+          "nombre": "Profundidad de color del escritorio",
+          "valor": "High Color de 16 bits como alternativa ante problemas de arranque; el fabricante señala que puede indicar necesidad de actualizar el controlador de vídeo, no un requisito permanente.",
+          "fuente": "readme",
+          "seccion": "Puedes necesitar ajustar la paleta de color del Escritorio al modo de 65000 colores"
+        },
+        {
+          "nombre": "Brillo y gamma",
+          "valor": "Ajuste desde los controladores de la tarjeta y las opciones de brillo del juego; Ctrl+B para control de gamma. Brillo excesivo puede hacer que la imagen parezca pixelada.",
+          "fuente": "readme",
+          "seccion": "Aceleración 3D; Comandos de Teclado"
+        },
+        {
+          "nombre": "Instalación y espacio en disco",
+          "valor": "Autoarranque o Grim.exe desde el Disco A; necesita 30 MB libres para instalar y 100 MB adicionales para intercambio y partidas guardadas.",
+          "fuente": "readme",
+          "seccion": "INSTALANDO GRIM FANDANGO"
+        },
+        {
+          "nombre": "Ejecución desde soporte óptico",
+          "valor": "Requiere introducir un CD; se recomienda ejecutar desde accesos creados por el instalador. La ejecución directa desde el CD se describe como más lenta y con mayor desgaste del lector. No expulsar durante el juego.",
+          "fuente": "readme",
+          "seccion": "EJECUTANDO GRIM FANDANGO; No expulses el CD mientras juegues"
+        },
+        {
+          "nombre": "Incidencias con notificación automática del CD",
+          "valor": "El diálogo de confirmación de expulsión puede quedar oculto tras el juego y aparentar bloqueo; el README recomienda desactivar temporalmente la notificación automática de inserción.",
+          "fuente": "readme",
+          "seccion": "Sistemas con un diálogo de confirmación de expulsión del CD"
+        },
+        {
+          "nombre": "Cambio de tareas",
+          "valor": "El fabricante desaconseja Alt+Tab y Ctrl+Esc durante el juego; problemas gráficos pueden provocar bloqueos o salida al escritorio.",
+          "fuente": "readme",
+          "seccion": "Cambiar de Tarea; CTRL-ESC"
+        },
+        {
+          "nombre": "Tamaño del autoarranque",
+          "valor": "Fuentes grandes en Windows pueden duplicar el tamaño de la ventana y ocultar botones; se recomienda usar fuentes pequeñas.",
+          "fuente": "readme",
+          "seccion": "Si la pantalla del Autoarranque es demasiado grande"
+        },
+        {
+          "nombre": "Idioma del instalador y autoarranque",
+          "valor": "Si aparecen en inglés, abrir desde la unidad de CD mediante Mi PC; para accesos directos, hacer coincidir la unidad en «Iniciar en» y «Destino».",
+          "fuente": "readme",
+          "seccion": "Si el Instalador o el Autoarranque aparecen en Inglés"
+        },
+        {
+          "nombre": "Control de juego",
+          "valor": "Teclado, joystick y gamepad; el juego no admite ratón. Ctrl+J activa o desactiva joystick/gamepad.",
+          "fuente": "readme",
+          "seccion": "Soporte de ratón; Comandos de Teclado; Comandos del GamePad/Joystick"
+        },
+        {
+          "nombre": "Modos de movimiento",
+          "valor": "Movimiento relativo al personaje (predeterminado) o relativo a la cámara. Ctrl+M conmuta los modos; posibilidad de diagonales en modo cámara.",
+          "fuente": "readme",
+          "seccion": "Modos de Movimiento; Comandos de Teclado"
+        },
+        {
+          "nombre": "Texto y voces",
+          "valor": "Opciones de volumen, texto/voces y velocidad del texto; Ctrl+T alterna el modo de texto y voces. Permite consultar la transcripción del diálogo.",
+          "fuente": "readme",
+          "seccion": "Menú Principal; Comandos de Teclado"
+        },
+        {
+          "nombre": "Partidas guardadas",
+          "valor": "El README indica que cada partida guardada ocupa algo menos de 1 MB; el autoarranque permite continuar la última partida cargada o guardada.",
+          "fuente": "readme",
+          "seccion": "Guardando y Cargando una partida"
+        },
+        {
+          "nombre": "Guía de solución de problemas",
+          "valor": "GRIM.DOC se referencia en la raíz del CD-ROM y en el directorio de instalación. El lanzador necesita WordPad para abrirla; el Bloc de Notas no puede cargarla según GRIM.TXT. La guía no se ha aportado ni analizado.",
+          "fuente": "grim",
+          "seccion": "Nota sobre el lanzador y WordPad"
+        },
+        {
+          "nombre": "Licencia original",
+          "valor": "Comercial, propietaria; uso en un único ordenador conforme al documento original; contempla una copia de seguridad. Dato estrictamente documental.",
+          "fuente": "license",
+          "seccion": "Licencia de software y garantía limitada — primeros párrafos"
+        },
+        {
+          "nombre": "Titular y distribuidor indicados",
+          "valor": "LucasArts Entertainment Company LLC y sus licenciadores; Electronic Arts Software como distribuidor en España.",
+          "fuente": "license",
+          "seccion": "Licencia de software y garantía limitada — titular y distribuidor"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "readme",
+          "tipo": "documentacion_digital_original",
+          "nombre": "README.TXT",
+          "idioma": "Español",
+          "version_juego": "1.0",
+          "referencia": "LucasArts Entertainment Company LLC; copyright 1998. Sin fecha explícita de documento; disco de procedencia concreto no identificado."
+        },
+        {
+          "id": "grim",
+          "tipo": "documentacion_digital_original",
+          "nombre": "GRIM.TXT",
+          "idioma": "Español",
+          "fecha_documento": "1998-07-27",
+          "referencia": "Texto auxiliar del lanzador para abrir la guía GRIM.DOC mediante WordPad. Disco de procedencia concreto no identificado."
+        },
+        {
+          "id": "license",
+          "tipo": "documentacion_digital_original",
+          "nombre": "LICENSE.TXT",
+          "idioma": "Español",
+          "referencia": "Licencia y garantía limitada original de LucasArts, con Electronic Arts Software identificado como distribuidor en España. Disco de procedencia concreto no identificado."
+        }
+      ]
+    }
   },
   {
     "num": "000017",
@@ -18272,7 +20365,161 @@
       "resumen": "Preservación digital realizada y verificada mediante dos adquisiciones independientes coincidentes con MPF 3.10.0 y Redumper build b749. El CD consta de una pista MODE1/2352 y el escaneo realizado no detectó protección de copia. La compatibilidad se verificó desde una copia de trabajo derivada del máster, montando BIN/CUE con WinCDEmu 4.1: en Windows 10 Pro 22H2 x64 el instalador Win16 requiere otvdm 0.9.0 y la ejecución 3D funciona correctamente con DDrawCompat 0.7.2 configurado con FpsLimiter = flipend(30). DirectX 5 no es necesario y no se instaló. Estado: Correcto con limitaciones."
     },
     "video_intro_fecha": "2026-10-18",
-    "video_intro_duracion": "PT2M27S"
+    "video_intro_duracion": "PT2M27S",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "no_especificado",
+          "modo": "Condición de ejecución",
+          "unidad_optica": "CD-ROM con el disco del juego insertado durante toda la sesión",
+          "otros": "El fabricante advierte de posibles bloqueos al retirar el disco. El documento no especifica el mecanismo de protección ni requisitos de CPU, RAM o espacio en disco.",
+          "fuente": "readme",
+          "seccion": "Section 1: Copy Protection"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Configuración de periféricos (opcional)",
+          "nombre": "CH Products SpeedKeys",
+          "detalle": "Utilidad para cargar perfiles de asignación de teclado en combinaciones CH Combat Stick y Pro Throttle, con o sin pedales. No es requisito general del juego ni se especifica versión.",
+          "fuente": "readme",
+          "seccion": "Section 5: Configuring CH Products for Panzer Commander"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "Hercules Thriller 3D",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "El fabricante advierte de una posible tasa de fotogramas baja durante el juego.",
+          "fuente": "readme",
+          "seccion": "Section 2: 3D Video Cards"
+        },
+        {
+          "tipo": "Joystick",
+          "modelo": "CH Products F-16 Combat Stick",
+          "estado": "compatible",
+          "detalle": "Configuración directa en las opciones del juego, sin necesidad de SpeedKeys; requiere complementar numerosos controles con el teclado. El joystick debe funcionar correctamente en el panel de control de Windows.",
+          "fuente": "readme",
+          "seccion": "Section 5: Configuring CH Products for Panzer Commander · 1"
+        },
+        {
+          "tipo": "Joystick y pedales",
+          "modelo": "CH Products F-16 Combat Stick + Foot Pedals",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Puede ser necesario activar el modo avión de los pedales. Eje 3 para el acelerador del joystick; eje 4 para los pedales. Desactivar la opción de pedales en Windows antes de desconectarlos.",
+          "fuente": "readme",
+          "seccion": "Section 5: Configuring CH Products for Panzer Commander · 2"
+        },
+        {
+          "tipo": "Joystick y acelerador",
+          "modelo": "CH Products F-16 Combat Stick + Pro Throttle",
+          "estado": "software_recomendado",
+          "detalle": "Perfil joyprot.ptw de la carpeta CH Joystick, cargado mediante SpeedKeys. Con el perfil suministrado se utilizan las asignaciones de teclado predeterminadas; restaurar una plantilla por defecto antes de desconectar el acelerador.",
+          "fuente": "readme",
+          "seccion": "Section 5: Configuring CH Products for Panzer Commander · 3"
+        },
+        {
+          "tipo": "Joystick, acelerador y pedales",
+          "modelo": "CH Products F-16 Combat Stick + Pro Throttle + Foot Pedals",
+          "estado": "software_recomendado",
+          "detalle": "Perfil pzcomm.ptw cargado mediante SpeedKeys. Los mapeos de teclado prevalecen sobre controller.ini. Se documenta combinar ejes definidos en controller.ini con botones configurados por SpeedKeys.",
+          "fuente": "readme",
+          "seccion": "Section 5: Configuring CH Products for Panzer Commander · 4"
+        },
+        {
+          "tipo": "Joystick",
+          "modelo": "Thrustmaster F-16 FLCS",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "En Windows 95 se configura como joystick de 2 ejes y 2 botones. Perfiles en Thrustmaster\\joystck; se utiliza conjuntamente con el teclado.",
+          "fuente": "readme",
+          "seccion": "Section 6: Configuring Thrustmaster Products for Panzer Commander"
+        },
+        {
+          "tipo": "Joystick y acelerador",
+          "modelo": "Thrustmaster F-16 FLCS + Weapons Control System Mark II (WCS Mark II)",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "En Windows 95 se calibra como joystick de 3 ejes y 2 botones. Perfiles en Thrustmaster\\tmwcsII; puede ser necesario utilizar el teclado.",
+          "fuente": "readme",
+          "seccion": "Section 6: Configuring Thrustmaster Products for Panzer Commander"
+        },
+        {
+          "tipo": "Sistema de control completo",
+          "modelo": "Thrustmaster Flight Control System",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "En Windows 95 se calibra como joystick de 3 ejes y 2 botones con pedales o timón. Algunas asignaciones de teclado pueden seguir siendo necesarias.",
+          "fuente": "readme",
+          "seccion": "Section 6: Configuring Thrustmaster Products for Panzer Commander"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Controladores de vídeo",
+          "valor": "El fabricante aconseja obtener los controladores del fabricante de la tarjeta y no del fabricante del chipset. La lista de fabricantes y direcciones de 1998 no constituye una certificación de compatibilidad ni identifica una API gráfica.",
+          "fuente": "readme",
+          "seccion": "Section 3: 3D Video Card Driver Locations"
+        },
+        {
+          "nombre": "Modos multijugador",
+          "valor": "Melee (hasta 6 jugadores), Team (número de jugadores según escenario), Platoon (2 jugadores) y Capture the Flag (tamaño de equipos según escenario). Se trata de capacidades declaradas en las notas originales, sin especificación del protocolo de red.",
+          "fuente": "readme",
+          "seccion": "Section 4: Manual Errata · 4 Types of Multiplayer Games"
+        },
+        {
+          "nombre": "Creación de sesiones y chat multijugador",
+          "valor": "Selección de escenario y equipo en las modalidades correspondientes; chat de texto visible desde cualquier vista, con envío desde la vista F4 mediante Enter. El documento advierte de posibles retardos en la introducción de mensajes según la conexión y la actividad de la sesión.",
+          "fuente": "readme",
+          "seccion": "Section 4: Manual Errata · Hosting a Multiplayer Game; Chat Messages in Multiplayer Games"
+        },
+        {
+          "nombre": "Editor de escenarios",
+          "valor": "Accesible desde el menú de inicio del CD o el menú de programas de Windows. La versión final sustituye el icono del manual por el botón Clear Lines para eliminar las líneas de marcadores de ríos y carreteras.",
+          "fuente": "readme",
+          "seccion": "Section 4: Manual Errata · Editor"
+        },
+        {
+          "nombre": "Límites del editor",
+          "valor": "Máximo de 64 edificios y 64 secciones de bosque por escenario; el límite se aplica a cada tipo y no a la suma de ambos.",
+          "fuente": "readme",
+          "seccion": "Section 4: Manual Errata · 64-Object Limit"
+        },
+        {
+          "nombre": "Parámetro de relieve del escenario",
+          "valor": "El archivo .PZS admite editar Amplitude, con valor predeterminado 100 metros y rango recomendado por el fabricante de 60 a 140.",
+          "fuente": "readme",
+          "seccion": "Section 4: Manual Errata · Changing Vertical Terrain"
+        },
+        {
+          "nombre": "Estructura de archivos de escenarios",
+          "valor": "Cuatro archivos por escenario con briefing: .BRF (texto de briefing), .PZS (datos de escenario) y dos mapas -S.RAW y -T.RAW ubicados en la subcarpeta Maps.",
+          "fuente": "readme",
+          "seccion": "Section 4: Manual Errata · Creating a Mission Briefing"
+        },
+        {
+          "nombre": "Configuración manual de controladores",
+          "valor": "El archivo controller.ini incluye asignación de ejes: R para timón o pedales y Z para acelerador. Los perfiles SpeedKeys pueden combinarse con él; las asignaciones de teclado tienen prioridad.",
+          "fuente": "readme",
+          "seccion": "Section 5: Configuring CH Products for Panzer Commander"
+        },
+        {
+          "nombre": "Perfiles de control Thrustmaster",
+          "valor": "Se incluyen perfiles *.b50 en la carpeta Thrustmaster, junto con archivos controller.ini para copiar al directorio del juego. La documentación advierte de posibles conflictos de asignación con teclado numérico, teclas de navegación y funciones, según la BIOS del teclado. Los perfiles no fueron creados mediante tm.bat.",
+          "fuente": "readme",
+          "seccion": "Section 6: Configuring Thrustmaster Products for Panzer Commander"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "readme",
+          "tipo": "documentacion_digital_original",
+          "nombre": "Readme.txt",
+          "idioma": "Inglés",
+          "fecha_documento": "1998-04-26",
+          "version_juego": "1.0",
+          "referencia": "Panzer Commander v. 1.0 — Mindscape y Strategic Simulations, Inc.; desarrollado por Ultimation, Inc. Firma JK/RM, 4/26/98. Fichero aportado Readme(20261217-183430).txt, en formato RTF pese a la extensión TXT."
+        }
+      ]
+    }
   },
   {
     "num": "000215",
@@ -18362,7 +20609,358 @@
       "resumen": "Preservación digital realizada y verificada el 05/10/2026 mediante dos adquisiciones independientes coincidentes con MPF 3.10.0 y Redumper build b749. El CD consta de una pista MODE1/2352; el escaneo realizado no detectó protección de copia. La compatibilidad se verificó desde una copia de trabajo derivada del máster: la edición se instala y funciona de forma nativa en Windows 10 Pro 22H2 build 19045, montando BIN/CUE con WinCDEmu 4.1, sin parches ni modos de compatibilidad."
     },
     "video_intro_fecha": "2026-10-18",
-    "video_intro_duracion": "PT1M13S"
+    "video_intro_duracion": "PT1M13S",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "minimo",
+          "cpu": {
+            "modelo": "Pentium",
+            "frecuencia_mhz": 133
+          },
+          "ram_mb": 32,
+          "almacenamiento_mb": 140,
+          "graficos": "SVGA, 256 colores",
+          "color_bits": 8,
+          "unidad_optica": "CD-ROM 2×",
+          "perifericos": [
+            "Ratón"
+          ],
+          "otros": "60 MB de datos + al menos 80 MB libres para memoria virtual de Windows en su unidad.",
+          "fuente": "leeme",
+          "seccion": "I. Requisitos del sistema · Mínimos"
+        },
+        {
+          "nivel": "recomendado",
+          "cpu": {
+            "modelo": "Pentium",
+            "frecuencia_mhz": 233
+          },
+          "ram_mb": 48,
+          "almacenamiento_mb": 300,
+          "graficos": "SVGA, 256 colores",
+          "color_bits": 8,
+          "unidad_optica": "CD-ROM 8×",
+          "sonido": "Tarjeta compatible con Windows",
+          "perifericos": [
+            "Ratón",
+            "Joystick"
+          ],
+          "otros": "La nota general exige mantener al menos 80 MB libres en la unidad de Windows; los 300 MB son el espacio recomendado, no el tamaño de la instalación grande.",
+          "fuente": "leeme",
+          "seccion": "I. Requisitos del sistema · Recomendados"
+        },
+        {
+          "nivel": "no_especificado",
+          "modo": "Aceleración 3D opcional",
+          "graficos": "Aceleradora 3Dfx compatible con Glide; admite Voodoo II y memoria adicional de texturas.",
+          "fuente": "leeme",
+          "seccion": "I. Requisitos del sistema · Aceleración gráfica 3D"
+        },
+        {
+          "nivel": "no_especificado",
+          "modo": "Multijugador",
+          "otros": "Internet mediante módem de 28.800 bps o superior; protocolos de red IPX y TCP/IP admitidos.",
+          "fuente": "leeme",
+          "seccion": "I. Requisitos del sistema · Opciones multijugador"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "API multimedia",
+          "nombre": "Microsoft DirectX",
+          "version": "5",
+          "detalle": "Dependencia de ejecución indicada por el fabricante; instalador incluido en DirectX\\drivers\\DXSETUP.EXE del CD.",
+          "fuente": "leeme",
+          "seccion": "V. Consideraciones generales referentes al juego · Instalación de utilidades"
+        },
+        {
+          "categoria": "API gráfica 2D",
+          "nombre": "DirectDraw",
+          "version": "5",
+          "detalle": "Modo de renderización por software a pantalla completa; alternancia con ventana mediante Alt+Intro.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Direct Draw 5"
+        },
+        {
+          "categoria": "API de aceleración gráfica 3D",
+          "nombre": "3Dfx Glide",
+          "version": "2.43 (Voodoo I); 2.51 (Voodoo II)",
+          "detalle": "Versiones de controladores exigidas para aceleración 3D; ciertas Voodoo II pueden necesitar controladores personalizados.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Controladores GLIDE"
+        },
+        {
+          "categoria": "Códec de vídeo",
+          "nombre": "Intel Indeo",
+          "detalle": "Necesario para las películas AVI. Instalador del CD: Indeo\\ivi_95nt.exe. No se especifica versión.",
+          "fuente": "leeme",
+          "seccion": "V. Consideraciones generales referentes al juego · Instalación de utilidades"
+        },
+        {
+          "categoria": "Protocolos de red",
+          "nombre": "IPX y TCP/IP",
+          "detalle": "Protocolos admitidos según los requisitos originales.",
+          "fuente": "leeme",
+          "seccion": "I. Requisitos del sistema · Opciones multijugador"
+        },
+        {
+          "categoria": "Servicios en línea históricos",
+          "nombre": "WON.NET y Utilidades Sierra",
+          "detalle": "Se documentan como mecanismos originales de actualización automática. No se ha comprobado su disponibilidad actual.",
+          "fuente": "leeme",
+          "seccion": "V. Consideraciones generales referentes al juego · Obtención de parches o actualizaciones"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "3Dfx Voodoo I",
+          "estado": "compatible",
+          "detalle": "Controlador Glide 2.43 requerido para aceleración 3D.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Controladores GLIDE"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "3Dfx Voodoo II",
+          "estado": "compatible",
+          "detalle": "Controlador Glide 2.51 requerido; algunos modelos precisan controladores personalizados.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Controladores GLIDE"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "Aceleradoras Glide con 4 MB de memoria total (2 MB de texturas)",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Resolución máxima de 800 × 600, frente a los 1024 × 768 admitidos por Glide con memoria suficiente.",
+          "fuente": "fm",
+          "seccion": "I. Información sobre el modo Glide · Resolución"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "Screamin’ 3D (Rendition)",
+          "estado": "actualizacion_recomendada",
+          "detalle": "Posibles problemas con controladores anteriores a 2.20.07. En DirectDraw a 512 × 384 el cursor puede quedar limitado a una región de pantalla; se recomienda 640 × 480.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Modos de pantalla"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "Silicon Integrated Systems SiS (2 MB; «559715598» en el original)",
+          "estado": "actualizacion_recomendada",
+          "detalle": "Puede requerir el controlador 4.10.01.0905 o posterior. El identificador de chipset aparece unido o erróneo en la fuente y no se corrige sin evidencia.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Modos de pantalla"
+        },
+        {
+          "tipo": "Joystick",
+          "modelo": "Thrustmaster FCS y WCS",
+          "estado": "compatible",
+          "detalle": "Periféricos explícitamente admitidos.",
+          "fuente": "leeme",
+          "seccion": "I. Requisitos del sistema · Se aceptan"
+        },
+        {
+          "tipo": "Joystick",
+          "modelo": "Microsoft SideWinder 3D Pro",
+          "estado": "compatible",
+          "detalle": "Periférico explícitamente admitido.",
+          "fuente": "leeme",
+          "seccion": "I. Requisitos del sistema · Se aceptan"
+        },
+        {
+          "tipo": "Joystick",
+          "modelo": "Microsoft SideWinder Force Feedback Pro",
+          "estado": "compatible",
+          "detalle": "Retroalimentación expresamente admitida; activar desde el juego individual en ventana o desde cualquier modo gráfico en multijugador.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Joysticks · Retroalimentación"
+        },
+        {
+          "tipo": "Joystick",
+          "modelo": "Otros joysticks con Force Feedback",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Si falla la retroalimentación, el fabricante sugiere una configuración personalizada; en algunos casos funcionó sin los controladores suministrados por el fabricante del joystick. No garantiza compatibilidad universal.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Joysticks · Retroalimentación"
+        },
+        {
+          "tipo": "Pedales y mando de gases",
+          "modelo": "Pedales de timón con acelerador ausente o emulado por teclado (ej. Thrustmaster TQS)",
+          "estado": "incidencias_documentadas",
+          "detalle": "Puede no reconocerse el timón. El ajuste RudderIsThirdAxis=1 en la sección [Controls] de rb2sim.ini intercambia los ejes tercero y cuarto; en mandos combinados también invierte las funciones de acelerador y timón.",
+          "fuente": "leeme",
+          "seccion": "IV. Desarrollo del juego · Controles de timón de dirección"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Instalación en Windows 95",
+          "valor": "Instalación mediante reproducción automática o SETUP.EXE del CD. Puede requerir reinicio. Windows 95 se menciona expresamente en las instrucciones de instalación; no figura una lista de sistemas operativos en el apartado de requisitos.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Instalación"
+        },
+        {
+          "nombre": "Tamaños de instalación",
+          "valor": "Pequeña: 60 MB de datos + 80 MB libres (140 MB en total); mediana: 135 + 80 (215 MB); grande: 190 + 80 (270 MB). El requisito recomendado de 300 MB se conserva por separado.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Instalación · Tamaño de la instalación"
+        },
+        {
+          "nombre": "Memoria virtual",
+          "valor": "Mantener al menos 80 MB libres en la unidad de Windows. Si se configura manualmente el archivo de intercambio, se indica un mínimo de 80 MB; Sierra recomienda gestión automática. El espacio insuficiente puede causar bajo rendimiento o bloqueos.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Instalación"
+        },
+        {
+          "nombre": "Instalación y desinstalación",
+          "valor": "Se recomienda una sola instalación simultánea. Las Utilidades Sierra conservan preferencias y partidas guardadas al desinstalar; el desinstalador del directorio del juego elimina todos sus componentes según el documento.",
+          "fuente": "leeme",
+          "seccion": "Instalaciones múltiples; III. Consideraciones técnicas generales · Desinstalación"
+        },
+        {
+          "nombre": "Renderización por software",
+          "valor": "DirectDraw y ventana admiten hasta 1024 × 768 en 256 colores. Algunas tarjetas sólo permiten esa resolución en ventana; reducir la resolución puede mejorar el rendimiento.",
+          "resoluciones": [
+            {
+              "ancho": 1024,
+              "alto": 768
+            }
+          ],
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Modos de pantalla"
+        },
+        {
+          "nombre": "Renderización acelerada Glide",
+          "valor": "Hasta 1024 × 768 con memoria suficiente; 800 × 600 como límite en tarjetas con 4 MB totales y 2 MB de texturas. La aceleración puede rendir peor que el software en procesadores lentos.",
+          "resoluciones": [
+            {
+              "ancho": 800,
+              "alto": 600
+            },
+            {
+              "ancho": 1024,
+              "alto": 768
+            }
+          ],
+          "fuente": "fm",
+          "seccion": "I. Información sobre el modo Glide · Resolución"
+        },
+        {
+          "nombre": "Cambio de modo gráfico",
+          "valor": "Alt+Intro permite alternar DirectDraw a pantalla completa y ventana en el modo software. En modo acelerado 3D puede cambiarse la resolución durante la partida, pero no el modo de pantalla.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Direct Draw 5; Modos de pantalla"
+        },
+        {
+          "nombre": "Sincronización vertical (VSync)",
+          "valor": "Activarla vincula la tasa de fotogramas a la frecuencia de refresco. Desactivarla puede mejorar la fluidez pero causar discontinuidades de imagen, especialmente en las hélices; reducir el detalle de su animación puede paliarlo. El documento advierte de respetar las frecuencias admitidas por el monitor.",
+          "fuente": "fm",
+          "seccion": "I. Información sobre el modo Glide · Mejora del rendimiento"
+        },
+        {
+          "nombre": "Efectos atmosféricos y rendimiento",
+          "valor": "Nubes discretas y capas de nubarrones; estas últimas sólo están disponibles con renderización por hardware y afectan a las comprobaciones de visibilidad de la IA. La activación de nubes puede reducir la tasa de fotogramas.",
+          "fuente": "fm",
+          "seccion": "II. Nubes y velocidad de constitución de la imagen"
+        },
+        {
+          "nombre": "Calibración y Force Feedback",
+          "valor": "En partidas individuales la calibración y activación de Force Feedback dentro del juego requieren modo ventana; en DirectDraw y Glide se desactiva la calibración. Puede usarse el panel de control de Windows. En multijugador se admite activar Force Feedback en cualquier modo gráfico.",
+          "fuente": "leeme",
+          "seccion": "II. Cuestiones referentes al joystick; III. Consideraciones técnicas generales · Joysticks"
+        },
+        {
+          "nombre": "Configuración de campaña",
+          "valor": "CAMPAIGN.INI en el directorio de BARON.EXE permite ajustar el parámetro missions de la sección [campaign]; el valor predeterminado para una carrera completa es 250 misiones.",
+          "fuente": "leeme",
+          "seccion": "IV. Desarrollo del juego · Duración de la campaña"
+        },
+        {
+          "nombre": "Gestión de aplicaciones emergentes",
+          "valor": "El juego desactiva temporalmente el salvapantallas durante su ejecución y lo restaura al salir. La ayuda F1 está disponible en los menús, no durante la partida, para evitar problemas de cambio de modo gráfico.",
+          "fuente": "leeme",
+          "seccion": "III. Consideraciones técnicas generales · Protectores de pantalla; V. Consideraciones generales referentes al juego"
+        },
+        {
+          "nombre": "Modelos de vuelo",
+          "valor": "Tres niveles de simulación documentados: Fácil, Intermedio y Auténtico; el último modifica de forma más exigente el comportamiento de los aparatos.",
+          "fuente": "fm",
+          "seccion": "IV. Notas sobre el modo de vuelo Auténtico"
+        },
+        {
+          "nombre": "Personalización de la interfaz gráfica",
+          "valor": "El archivo de texto rb2sight.inf, dentro de RedBaron3D\\Data, define una superposición gráfica opcional en la vista fija delantera mediante segmentos en coordenadas de píxeles. Es posible desactivarla eliminando o renombrando el archivo.",
+          "fuente": "sight",
+          "seccion": "Visores de armas optativos"
+        },
+        {
+          "nombre": "Esquemas de pintura personalizados",
+          "valor": "Mapa de bits BMP y archivo CFG generados mediante el Taller de Pintura, agrupados en subcarpetas de Paint de hasta 8 caracteres; el archivo paintcfg.ini relaciona identificador de avión, identificador de escuadrón, ámbito local/remoto, configuración y subcarpeta.",
+          "fuente": "paint",
+          "seccion": "1ª parte · Pasos 1–5"
+        },
+        {
+          "nombre": "Transferencia de recursos multijugador",
+          "valor": "No existe transferencia automática de los esquemas: los demás jugadores deben disponer de los BMP, CFG y su correspondiente entrada en paintcfg.ini. Los nombres de BMP deben ser únicos para evitar colisiones. El ámbito local/remoto sólo determina lo que se representa en el equipo local.",
+          "fuente": "paint",
+          "seccion": "1ª parte · Nota; variable local/remoto"
+        },
+        {
+          "nombre": "Prioridad de esquemas de pintura",
+          "valor": "paintcfg.ini tiene prioridad sobre los colores históricos predefinidos del escuadrón. El juego admite elegir estos últimos por su identificador cuando no existe una configuración personalizada que los sobrescriba.",
+          "fuente": "paint",
+          "seccion": "2ª parte · Esquemas predefinidos"
+        },
+        {
+          "nombre": "Identificadores de escuadrón",
+          "valor": "squadid.txt contiene la correspondencia numérica entre escuadrones históricos y sus identificadores internos, utilizada por los esquemas de pintura multijugador.",
+          "fuente": "squad",
+          "seccion": "Listado Nº / Nombre de Escuadrón"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "leeme",
+          "tipo": "documentacion_digital_original",
+          "nombre": "Léeme.txt",
+          "idioma": "Español",
+          "referencia": "Red Baron 3D, versión 1.0. Requisitos del sistema, instalación, gráficos, joystick y utilidades originales.",
+          "fecha_documento": "1998-10-11",
+          "version_juego": "1.0"
+        },
+        {
+          "id": "fm",
+          "tipo": "documentacion_digital_original",
+          "nombre": "readmeFM.txt",
+          "idioma": "Español",
+          "referencia": "Modo de vuelo e información sobre Glide, encabezado versión 1.0; documento fechado posteriormente al Léeme principal.",
+          "fecha_documento": "1999-06-15"
+        },
+        {
+          "id": "sight",
+          "tipo": "documentacion_digital_original",
+          "nombre": "RB2sight.txt",
+          "idioma": "Español",
+          "referencia": "Visores de armas optativos de Red Baron 3D; documentación de la superposición gráfica configurable."
+        },
+        {
+          "id": "paint",
+          "tipo": "documentacion_digital_original",
+          "nombre": "mpPaint.txt",
+          "idioma": "Español",
+          "referencia": "Esquemas de pintura personalizados y predefinidos en multijugador."
+        },
+        {
+          "id": "squad",
+          "tipo": "documentacion_digital_original",
+          "nombre": "squadid.txt",
+          "idioma": "Español",
+          "referencia": "Listado de identificadores internos de escuadrones para los esquemas de pintura."
+        }
+      ]
+    }
   },
   {
     "num": "000216",
@@ -23303,7 +25901,147 @@
     },
     "video_intro": true,
     "video_intro_fecha": "2026-11-28",
-    "video_intro_duracion": "PT4M21S"
+    "video_intro_duracion": "PT4M21S",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "recomendado",
+          "sistemas_operativos": [
+            "Windows 3.1",
+            "Windows 95"
+          ],
+          "cpu": {
+            "modelo": "486SX o superior",
+            "frecuencia_mhz": 25
+          },
+          "ram_mb": 8,
+          "graficos": "Tarjeta de vídeo acelerada",
+          "otros": "8 MB de RAM o más. En Windows 3.1: caché de CD-ROM (p. ej., SmartDrive) y al menos 5 MB de memoria virtual permanente.",
+          "fuente": "it1dread",
+          "seccion": "Configuración recomendada"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Reproducción de vídeo digital",
+          "nombre": "QuickTime para Windows",
+          "version": "2.03 o superior",
+          "detalle": "Dependencia obligatoria; instalador Qtinstal incluido en la carpeta Qtwsetup del disco 1. Puede actualizarse durante la instalación del juego. Reiniciar antes de instalar una nueva versión si se ha ejecutado otro producto QuickTime.",
+          "fuente": "it1dread",
+          "seccion": "Tips for increasing game performance · 7"
+        },
+        {
+          "categoria": "Caché de CD-ROM",
+          "nombre": "SmartDrive",
+          "detalle": "Recomendado en Windows 3.1 (DOS 6.0 o posterior); la caché integrada de Windows 95 se considera adecuada para la mayoría de los sistemas.",
+          "fuente": "it1dread",
+          "seccion": "Tips for increasing game performance · 6"
+        },
+        {
+          "categoria": "Audio",
+          "nombre": "MIDI y audio digital",
+          "detalle": "Control independiente de la música de fondo MIDI y de las voces digitales mediante el mezclador de la tarjeta de sonido.",
+          "fuente": "it1dread",
+          "seccion": "Tips for increasing game performance · 9"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Procesador",
+          "modelo": "486SX 25 MHz y algunos 486 de 33 MHz",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "QuickTime puede omitir fotogramas y producir vídeo entrecortado; el rendimiento también depende de la tarjeta gráfica y sus controladores.",
+          "fuente": "it1dread",
+          "seccion": "Introducción"
+        },
+        {
+          "tipo": "Tarjeta gráfica",
+          "modelo": "Tarjetas de vídeo para Windows sin aceleración o con controladores antiguos",
+          "estado": "incidencias_documentadas",
+          "detalle": "La reproducción de vídeo puede ser deficiente; se aconsejan tarjetas aceleradas y controladores actualizados. La documentación advierte especialmente sobre tarjetas anteriores a 1993, sin identificar modelos concretos.",
+          "fuente": "it1dread",
+          "seccion": "Tips for increasing game performance · 1"
+        },
+        {
+          "tipo": "Unidad óptica",
+          "modelo": "CD-ROM de doble velocidad (2×)",
+          "estado": "incidencias_documentadas",
+          "detalle": "Windows 95 puede detectar incorrectamente la velocidad de la unidad y reducir el rendimiento. Ajustar la configuración a la velocidad real y maximizar la caché suplementaria. No se declara una velocidad mínima de lector.",
+          "fuente": "it1dread",
+          "seccion": "Tips for increasing game performance · 4"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Resoluciones de pantalla",
+          "valor": "640 × 480 recomendada; 800 × 600 generalmente admitida. El fabricante aconseja reiniciar Windows después de cambiar de resolución.",
+          "resoluciones": [
+            {
+              "ancho": 640,
+              "alto": 480
+            },
+            {
+              "ancho": 800,
+              "alto": 600
+            }
+          ],
+          "fuente": "it1dread",
+          "seccion": "Introducción"
+        },
+        {
+          "nombre": "Profundidad de color",
+          "valor": "15 o 16 bits recomendados para la calidad del vídeo; 256 colores (8 bits) como alternativa si el rendimiento es insuficiente. No se recomienda 24 bits o superior por pérdida de rendimiento o incompatibilidades observadas.",
+          "fuente": "it1dread",
+          "seccion": "Tips for increasing game performance · 8"
+        },
+        {
+          "nombre": "Memoria virtual y RAM en Windows 3.1",
+          "valor": "Se recomiendan 5 MB o más de memoria virtual permanente; para equipos con 4 MB de RAM, el documento aconseja menos de 4 MB de memoria virtual. Los 8 MB de RAM mejoran el vídeo y reducen los tiempos de carga. La mención de 4 MB no constituye un requisito mínimo declarado.",
+          "fuente": "it1dread",
+          "seccion": "Tips for increasing game performance · 2 y 3"
+        },
+        {
+          "nombre": "Optimización de lectura de CD-ROM",
+          "valor": "Se aconseja usar caché de disco en Windows 3.1; en Windows 95, revisar la velocidad configurada de la unidad y elevar al máximo la caché suplementaria.",
+          "fuente": "it1dread",
+          "seccion": "Tips for increasing game performance · 4 y 6"
+        },
+        {
+          "nombre": "Mensajes de error de disco",
+          "valor": "En Windows 3.1 y 95, el documento atribuye habitualmente estos avisos al controlador CD-ROM de Windows y no al juego. Sugiere cancelar el aviso y, si procede, limpiar el disco con un paño suave.",
+          "fuente": "it1dread",
+          "seccion": "Introducción"
+        },
+        {
+          "nombre": "Gestión de recursos de Windows",
+          "valor": "Desactivar el salvapantallas, cerrar otras aplicaciones y, si el vídeo pierde fluidez tras una sesión prolongada, reiniciar el equipo y volver a cargar la partida. Se recomienda iniciar Windows sin controladores de red si no son necesarios.",
+          "fuente": "it1dread",
+          "seccion": "Tips for increasing game performance · 5 y 10; introducción"
+        },
+        {
+          "nombre": "Arranque dual Windows 3.1 / Windows 95",
+          "valor": "El fabricante advierte de posible corrupción del archivo de intercambio de Windows 3.1 en configuraciones de arranque dual. El texto recomienda al menos 5 MB de memoria virtual temporal, pero después indica seleccionar memoria permanente: ambas indicaciones figuran en la fuente sin aclarar la discrepancia. Para Windows 95 aconseja conservar la gestión automática.",
+          "fuente": "it1dread",
+          "seccion": "Windows 95 and Windows 3.1 Dual Boot Users · 1"
+        },
+        {
+          "nombre": "Instalación independiente por sistema operativo",
+          "valor": "Una instalación realizada en Windows 95 no permite ejecutar el juego directamente desde Windows 3.1, ni viceversa; es necesario instalarlo en el sistema Windows desde el que se vaya a jugar.",
+          "fuente": "it1dread",
+          "seccion": "Windows 95 and Windows 3.1 Dual Boot Users · 2"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "it1dread",
+          "tipo": "documentacion_digital_original",
+          "nombre": "IT1DREAD.TXT",
+          "idioma": "Inglés",
+          "fecha_documento": "1995-07-27",
+          "referencia": "Technical Information for In The 1st Degree Windows — Brøderbund Software, Inc. (1995). No consta versión del juego ni disco de procedencia del fichero."
+        }
+      ]
+    }
   },
   {
     "num": "000261",
