@@ -236,7 +236,7 @@
     ],
     "tipo_edicion": [],
     "preservacion": {
-      "resumen": "Adquisición propia de tres CD-ROM en BIN/CUE RAW y 19 archivos verificados mediante SHA-256 en servidor. Limitaciones de subcanales y pregap documentadas; ejecución pendiente."
+      "resumen": "Adquisición propia de tres CD-ROM en BIN/CUE RAW y 19 archivos verificados mediante SHA-256 en servidor, con limitaciones de subcanales y pregap. Ejecución, guardado y carga con Windows 98 SE y 86Box comprobados en un único anfitrión: visualización y fluidez satisfactorias; calidad sonora mejorable."
     },
     "video_intro": true,
     "video_intro_fecha": "2026-12-15",

@@ -1,5 +1,28 @@
 [
   {
+    "id": "guia-gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox-86box-portable",
+    "titulo": "Gabriel Knight 3: instalación y ejecución portable con Windows 98 SE y 86Box",
+    "categoria": "guias",
+    "fecha": "2026-12-16",
+    "descripcion": "Instalación y juego representativo con 86Box y Voodoo2, integridad de los tres CD-ROM, portabilidad en el mismo anfitrión, visualización y fluidez satisfactorias con limitaciones de audio y dependencia del hardware.",
+    "url": "documentacion/guias/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox-86box-portable/",
+    "juegos": [
+      "juegos/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/guia-gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox-86box-portable.md",
+    "actualizado": "2026-12-16",
+    "referencias_documentales": [
+      "tecnica-windows-98-se-86box-portable"
+    ],
+    "facetas": {
+      "tecnologias": [
+        "86Box",
+        "Windows 98",
+        "3dfx"
+      ]
+    }
+  },
+  {
     "id": "tecnica-windows-98-se-86box-portable",
     "titulo": "Windows 98 SE con 86Box: configuración y aceleración 3dfx",
     "categoria": "tecnica",

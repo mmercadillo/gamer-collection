@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-16",
+    "titulo": "Gabriel Knight 3: guía de ejecución con 86Box",
+    "descripcion": "Gabriel Knight 3 funciona con Windows 98 SE y 86Box, con visualización y fluidez satisfactorias, aunque el audio no es perfecto. Documentamos instalación, guardado/carga, perfil Voodoo2, carencias y dependencia del anfitrión.",
+    "url": "documentacion/guias/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox-86box-portable/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-12-15",
     "titulo": "Gabriel Knight 3: introducción original",
     "descripcion": "Recuperamos la introducción original de Gabriel Knight 3 (1999), capturada desde la edición Big Box conservada en PC Game Archive y ejecutada en Windows 98 SE mediante 86Box, con aceleración 3dfx Voodoo2.",

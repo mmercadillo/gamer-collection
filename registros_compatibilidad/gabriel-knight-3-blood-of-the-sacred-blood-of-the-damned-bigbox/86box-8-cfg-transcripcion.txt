@@ -1,0 +1,62 @@
+[Machine]
+cpu_family = pentium2_deschutes
+cpu_multi = 3.5
+cpu_speed = 233333333
+cpu_use_dynarec = 1
+fpu_type = internal
+machine = bx6
+mem_size = 131072
+pit_mode = 1
+
+[Video]
+gfxcard = virge_gx2_agp
+voodoo = 1
+
+[S3 ViRGE/GX2 AGP]
+bios = stealth3d_4000_agp
+memory = 4
+
+[Input devices]
+keyboard_type = keyboard_ps2
+mouse_type = ps2
+
+[Sound]
+fm_driver = ymfm
+sndcard = sb16
+
+[Sound Blaster 16 #1]
+base = 0220
+irq = 7
+dma = 1
+dma16 = 5
+
+[Floppy and CD-ROM drives]
+cdrom_01_ide_channel = 1:0
+cdrom_01_image_history_01 = ../../medios/DISCO_03/GABRIEL_KNIGHT_3_DISCO_03.cue
+cdrom_01_image_history_02 = ../../medios/DISCO_02/GABRIEL_KNIGHT_3_DISCO_02.cue
+cdrom_01_image_path = ../../medios/DISCO_01/GABRIEL_KNIGHT_3_DISCO_01.cue
+cdrom_01_parameters = 1, atapi
+fdd_01_type = 35_2hd
+fdd_02_type = none
+
+[Hard disks]
+hdd_01_fn = ../../sistema/discos/WIN98SE.img
+hdd_01_ide_channel = 0:0
+hdd_01_parameters = 63, 16, 16000, 0, ide
+hdd_01_speed = 1997_5400rpm
+
+[General]
+dpi_scale = 0
+emu_build_num = 9001
+force_43 = 1
+host_cpu = AMD Ryzen 5 PRO 4650U with Radeon Graphics
+sound_gain = 10
+uuid = 7b3ff1aa-deab-53e9-9aea-53cceb44611f
+vid_renderer = qt_software
+vid_resize = 1
+
+[3Dfx Voodoo Graphics]
+type = 2
+framebuffer_memory = 4
+texture_memory = 4
+render_threads = 4
