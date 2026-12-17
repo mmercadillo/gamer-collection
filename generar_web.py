@@ -1787,6 +1787,141 @@ def flatten_search_values(value: Any) -> list[str]:
     return [raw] if raw else []
 
 
+TECHNICAL_GROUPS = ("requisitos", "tecnologias", "compatibilidad_hardware", "caracteristicas")
+HARDWARE_STATUS = {
+    "compatible": "Compatible",
+    "compatible_con_limitaciones": "Compatible con limitaciones",
+    "solo_software": "Solo software",
+    "software_recomendado": "Software recomendado",
+    "sin_aceleracion_3d": "Sin aceleración 3D",
+    "incompatible": "Incompatible",
+    "incidencias_documentadas": "Incidencias documentadas",
+    "actualizacion_recomendada": "Actualizar controladores",
+}
+SOURCE_TYPES = {
+    "documentacion_digital_original": "Documentación digital original",
+    "documentacion_fisica": "Documentación física",
+    "prueba_laboratorio": "Prueba del laboratorio",
+    "fuente_externa": "Fuente externa",
+}
+
+
+def technical_requirement_pairs(profile: dict[str, Any]) -> list[tuple[str, str]]:
+    """Presentación de valores normalizados con unidades; no rellena datos ausentes."""
+    pairs = []
+    cpu = profile.get("cpu", {})
+    if cpu.get("modelo"):
+        pairs.append(("Procesador", str(cpu["modelo"]) + (f" {cpu['frecuencia_mhz']} MHz" if cpu.get("frecuencia_mhz") else "")))
+    for key, label, unit in (
+        ("sistemas_operativos", "Sistema operativo", ""), ("ram_mb", "RAM", " MB"),
+        ("almacenamiento_mb", "Almacenamiento", " MB"), ("graficos", "Gráficos", ""),
+        ("memoria_grafica_mb", "Memoria gráfica", " MB"), ("color_bits", "Color", " bits"),
+        ("unidad_optica", "Unidad óptica", ""), ("sonido", "Sonido", ""),
+        ("perifericos", "Periféricos", ""), ("otros", "Otros", ""),
+    ):
+        if profile.get(key) is not None:
+            value = text(profile[key], "")
+            if value:
+                pairs.append((label, value + unit))
+    return pairs
+
+
+def technical_characteristic_value(item: dict[str, Any]) -> str:
+    resolutions = ", ".join(f"{r['ancho']} × {r['alto']}" for r in item.get("resoluciones", []))
+    return " · ".join(v for v in (text(item.get("valor"), ""), resolutions) if v)
+
+
+def technical_search_values(game: dict[str, Any]) -> list[str]:
+    tech = game.get("informacion_tecnica") or {}
+    values = flatten_search_values(tech)
+    for profile in tech.get("requisitos", []):
+        values.extend(value for _, value in technical_requirement_pairs(profile))
+    for item in tech.get("compatibilidad_hardware", []):
+        values.append(HARDWARE_STATUS.get(item.get("estado"), item.get("estado", "")))
+    for item in tech.get("caracteristicas", []):
+        values.append(technical_characteristic_value(item))
+        values.extend(f"{r['ancho']}x{r['alto']}" for r in item.get("resoluciones", []))
+    return values
+
+
+def validate_technical_sources(game: dict[str, Any]) -> list[str]:
+    """Comprueba referencias internas que JSON Schema no puede expresar."""
+    if "informacion_tecnica" not in game:
+        return []
+    tech = game["informacion_tecnica"]
+    if not isinstance(tech, dict):
+        return ["informacion_tecnica debe ser un objeto"]
+    sources = tech.get("fuentes", [])
+    if not isinstance(sources, list):
+        return ["fuentes debe ser una lista"]
+    ids = [f.get("id") for f in sources if isinstance(f, dict) and isinstance(f.get("id"), str)]
+    errors = []
+    if len(ids) != len(sources):
+        errors.append("fuente sin identificador válido")
+    if len(ids) != len(set(ids)):
+        errors.append("identificadores de fuente duplicados")
+    for group in TECHNICAL_GROUPS:
+        records = tech.get(group, [])
+        if not isinstance(records, list):
+            errors.append(f"{group}: debe ser una lista")
+            continue
+        for record in records:
+            if not isinstance(record, dict) or record.get("fuente") not in ids:
+                errors.append(f"{group}: fuente no definida")
+    return errors
+
+
+def technical_information_html(game: dict[str, Any]) -> str:
+    tech = game.get("informacion_tecnica") or {}
+    if not any(tech.get(k) for k in (*TECHNICAL_GROUPS, "fuentes")):
+        return ""
+    sources = {f["id"]: f for f in tech.get("fuentes", [])}
+    def source_note(item):
+        ref = item.get("fuente", "")
+        source = sources.get(ref, {})
+        label = " · ".join(str(v) for v in (source.get("nombre"), source.get("soporte"), item.get("seccion")) if v)
+        return f'<small class="tech-source"><a href="#fuente-tecnica-{h(ref)}">{h(label or ref)}</a></small>' if ref else ""
+    def wrap(title, inner, collapsed=False):
+        if not inner:
+            return ""
+        if collapsed:
+            return f'<details class="tech-group"><summary>{h(title)}</summary>{inner}</details>'
+        return f'<section class="tech-group"><h3>{h(title)}</h3>{inner}</section>'
+    groups = []
+    profiles = []
+    for item in tech.get("requisitos", []):
+        nivel = {"minimo":"Mínimos", "recomendado":"Recomendados", "no_especificado":"No especificado"}.get(item.get("nivel"), "")
+        heading = " · ".join(v for v in (nivel, item.get("modo")) if v)
+        pairs = "".join(f'<dt>{h(label)}</dt><dd>{h(value)}</dd>' for label, value in technical_requirement_pairs(item))
+        profiles.append(f'<section class="tech-profile"><h4>{h(heading)}</h4><dl>{pairs}</dl>{source_note(item)}</section>')
+    groups.append(wrap("Requisitos documentados", '<div class="tech-profiles">' + "".join(profiles) + '</div>' if profiles else ""))
+    rows = []
+    for item in tech.get("tecnologias", []):
+        name = " ".join(v for v in (item.get("nombre"), item.get("version")) if v)
+        detail = f'<p>{h(item["detalle"])}</p>' if item.get("detalle") else ""
+        rows.append(f'<li><strong>{h(name)}</strong> <span class="tech-muted">· {h(item.get("categoria", ""))}</span>{detail}{source_note(item)}</li>')
+    groups.append(wrap("Tecnologías", '<ul class="tech-items">' + "".join(rows) + '</ul>' if rows else ""))
+    rows = []
+    for item in tech.get("compatibilidad_hardware", []):
+        status = HARDWARE_STATUS.get(item.get("estado"), item.get("estado", ""))
+        rows.append(f'<tr><td><strong>{h(item["modelo"])}</strong><small>{h(item["tipo"])}</small></td><td>{h(status)}</td><td>{h(item.get("detalle", ""))}{source_note(item)}</td></tr>')
+    groups.append(wrap(f'Compatibilidad de hardware ({len(rows)})', '<div class="tech-table-wrap"><table class="tech-table"><thead><tr><th scope="col">Hardware</th><th scope="col">Estado documentado</th><th scope="col">Observaciones y fuente</th></tr></thead><tbody>' + "".join(rows) + '</tbody></table></div>' if rows else "", True))
+    rows = []
+    for item in tech.get("caracteristicas", []):
+        rows.append(f'<li><strong>{h(item["nombre"])}</strong><p>{h(technical_characteristic_value(item))}</p>{source_note(item)}</li>')
+    groups.append(wrap("Características técnicas", '<ul class="tech-items">' + "".join(rows) + '</ul>' if rows else "", True))
+    rows = []
+    for ref, source in sources.items():
+        fields = [SOURCE_TYPES.get(source.get("tipo"), source.get("tipo")), source.get("soporte"),
+                  source.get("idioma"), ("Fecha del documento: " + source["fecha_documento"]) if source.get("fecha_documento") else None,
+                  ("Versión documentada del juego: " + source["version_juego"]) if source.get("version_juego") else None, source.get("referencia")]
+        rows.append(f'<li id="fuente-tecnica-{h(ref)}"><strong>{h(source["nombre"])}</strong><p>{h(" · ".join(str(v) for v in fields if v))}</p></li>')
+    groups.append(wrap("Fuentes documentales", '<ul class="tech-items">' + "".join(rows) + '</ul>' if rows else ""))
+    return ('<section class="content-card technical-information" id="informacion-tecnica"><h2>Información técnica documentada</h2>'
+            '<p class="tech-intro">Datos de las fuentes indicadas de esta edición. La compatibilidad declarada en la documentación original no equivale a una prueba de PC Game Archive.</p>'
+            + "".join(groups) + '</section>')
+
+
 def build_search_index(games: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Genera el índice de búsqueda global en cliente."""
     index: list[dict[str, Any]] = []
@@ -1801,6 +1936,7 @@ def build_search_index(games: list[dict[str, Any]]) -> list[dict[str, Any]]:
         search_values: list[str] = []
         for field in searchable_fields:
             search_values.extend(flatten_search_values(g.get(field)))
+        search_values.extend(technical_search_values(g))
         item = {
             "titulo": g.get("titulo", ""),
             "url": site_path(str(g.get("url", ""))),
@@ -3803,7 +3939,7 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
                 print(f"AVISO SEO vídeo {game_slug}: falta fecha real de publicación; VideoObject omitido.")
         requisitos_sistema = text(game.get("requisitos_sistema"), "")
         requisitos_html = (
-            f'<h2>Requisitos del sistema</h2><p>{h(requisitos_sistema)}</p>'
+            f'<h2>Requisitos del sistema</h2><p>{h(requisitos_sistema)}</p>' + ('<p class="tech-muted">Transcripción de la etiqueta física. <a href="#informacion-tecnica">Consultar datos técnicos documentados</a>.</p>' if game.get("informacion_tecnica") else "")
             if requisitos_sistema else ""
         )
         body = f'''<main class="wrap game-detail">
@@ -3840,6 +3976,7 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
       {f'<h2>Preservación</h2><p>{h(preservacion_resumen)}</p>' if preservacion_resumen else ''}
     </section>
   </article>
+  {technical_information_html(game)}
   {documentation_html}
   <section class="content-card"><h2>Galería documental</h2><div class="gallery">{gallery_html}</div></section>
   {related_html}
@@ -4123,6 +4260,10 @@ def main() -> int:
     documentation_path = (project_root / args.documentacion).resolve()
     out = (project_root / args.out).resolve()
     games = load_json(catalog_path)
+    for game in games:
+        errors = validate_technical_sources(game)
+        if errors:
+            raise ValueError(f"{game.get('titulo')}: " + "; ".join(errors))
     properties = load_properties(properties_path)
     news = load_news(news_path)
     documents = load_documentation(documentation_path)
@@ -4591,6 +4732,13 @@ CSS += r'''
   .intro-list-heading h2{overflow-wrap:anywhere}
 }
 '''
+
+
+CSS += r"""
+/* Información técnica documentada por edición */
+.technical-information{padding:22px;min-width:0}.tech-intro,.tech-muted,.tech-source{color:#555}.tech-muted{font-size:.9em}.tech-group{margin-top:20px;border-top:1px solid var(--bd);padding-top:16px}.tech-group h3,.tech-group h4{margin:0 0 12px}.tech-group summary{font-size:1.15rem;font-weight:800;cursor:pointer;padding:3px 0}.tech-profiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.tech-profile{border:1px solid var(--bd);border-radius:14px;padding:16px;min-width:0}.tech-profile dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:7px 12px;margin:0 0 12px}.tech-profile dt{font-weight:700;color:#555}.tech-profile dd{margin:0;overflow-wrap:anywhere}.tech-items{margin:10px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}.tech-items li{border:1px solid var(--bd);border-radius:12px;padding:12px;min-width:0;overflow-wrap:anywhere}.tech-items p{margin:6px 0}.tech-source{display:block;font-size:.78rem;margin-top:8px;overflow-wrap:anywhere}.tech-source a{text-decoration:underline}.tech-table-wrap{overflow-x:auto;margin-top:12px}.tech-table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92em}.tech-table th,.tech-table td{padding:10px;vertical-align:top;text-align:left;border-bottom:1px solid var(--bd)}.tech-table th{background:var(--soft)}.tech-table td:first-child small{display:block;color:#555}.technical-information [id]{scroll-margin-top:100px}
+@media(max-width:600px){.technical-information{padding:16px}.tech-profile{padding:12px}.tech-table{min-width:500px}}
+"""
 
 if __name__ == "__main__":
     raise SystemExit(main())

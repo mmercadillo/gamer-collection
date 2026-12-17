@@ -839,10 +839,10 @@
     "titulo": "Estándar de preservación digital de PC Game Archive",
     "categoria": "preservacion",
     "fecha": "2026-10-04",
-    "descripcion": "Metodología versionada de PC Game Archive para identificar, caracterizar, adquirir, verificar y conservar digitalmente una pieza física sin confundir preservación con compatibilidad.",
+    "descripcion": "Metodología versionada para identificar, caracterizar, adquirir, verificar y conservar una pieza física y recuperar la información de su documentación digital original tras asegurar el máster.",
     "url": "documentacion/preservacion/estandar-preservacion-digital/",
     "contenido": "documentacion/fuentes/estandar-preservacion-digital.md",
-    "actualizado": "2026-12-01",
+    "actualizado": "2026-12-17",
     "facetas": {
       "temas": [
         "Metodología",

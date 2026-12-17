@@ -241,7 +241,326 @@
     "video_intro": true,
     "video_intro_fecha": "2026-12-15",
     "video_intro_duracion": "PT3M30S",
-    "requisitos_sistema": "Windows® 95/98, Pentium® 166 (Pentium 233 without 3D acceleration), 32MB RAM, 4X CD-ROM Drive, 16-bit colour, 4MB PCI Video Card, Windows-compatible Sound Card."
+    "requisitos_sistema": "Windows® 95/98, Pentium® 166 (Pentium 233 without 3D acceleration), 32MB RAM, 4X CD-ROM Drive, 16-bit colour, 4MB PCI Video Card, Windows-compatible Sound Card.",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "minimo",
+          "sistemas_operativos": [
+            "Windows 95",
+            "Windows 98"
+          ],
+          "ram_mb": 32,
+          "graficos": "SVGA",
+          "color_bits": 16,
+          "unidad_optica": "CD-ROM 4x",
+          "sonido": "Tarjeta compatible con Windows",
+          "perifericos": [
+            "Ratón",
+            "Teclado"
+          ],
+          "modo": "Con aceleración 3D",
+          "cpu": {
+            "modelo": "Pentium",
+            "frecuencia_mhz": 166
+          },
+          "memoria_grafica_mb": 4,
+          "fuente": "readme-cd1",
+          "seccion": "I. Minimum requirements"
+        },
+        {
+          "nivel": "minimo",
+          "sistemas_operativos": [
+            "Windows 95",
+            "Windows 98"
+          ],
+          "ram_mb": 32,
+          "graficos": "SVGA",
+          "color_bits": 16,
+          "unidad_optica": "CD-ROM 4x",
+          "sonido": "Tarjeta compatible con Windows",
+          "perifericos": [
+            "Ratón",
+            "Teclado"
+          ],
+          "modo": "Sin aceleración 3D",
+          "cpu": {
+            "modelo": "Pentium",
+            "frecuencia_mhz": 233
+          },
+          "fuente": "readme-cd1",
+          "seccion": "I. Minimum requirements"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "API gráfica",
+          "nombre": "Direct3D",
+          "version": "6.1",
+          "detalle": "Tarjetas con controladores Direct3D 6.1, 4 MB o más y renderizado de triángulos texturizados.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "categoria": "Dependencia incluida",
+          "nombre": "DirectX",
+          "version": "6.1",
+          "detalle": "Incluido en el CD 1; instalación prevista con el juego.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "categoria": "Tecnología de sonido",
+          "nombre": "Aureal A3D",
+          "detalle": "Mencionada en relación con fallos de controladores; no certifica compatibilidad.",
+          "fuente": "readme-cd1",
+          "seccion": "V. Sound hardware issues"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo Rush",
+          "estado": "solo_software",
+          "detalle": "Solo renderizado por software con los controladores de la época.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo 1",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Gamma ajustable desde Windows, no desde el juego.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo 2",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Bloqueo al cambiar propiedades de pantalla tras Alt+Tab; gamma desde Windows y posible pérdida del cursor. Controladores actualizados para una introducción fluida.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Voodoo 3",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Alt+Tab puede recortar el escritorio si difieren las resoluciones; usar la misma resolución.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3dfx Banshee",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Posibles distorsiones de sombras; reducir nivel de iluminación.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "3DLABS Permedia 2",
+          "estado": "incidencias_documentadas",
+          "detalle": "Parpadeos y barra de tareas sobre el juego; actualizar BIOS/controladores y desactivar renderizado incremental si procede.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "AccelGraphics AccelStar2 (3DLABS Permedia 2)",
+          "estado": "incidencias_documentadas",
+          "detalle": "Vídeo entrecortado en modo software.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "ATI All-in-Wonder Rage Pro",
+          "estado": "actualizacion_recomendada",
+          "detalle": "Controladores 4.11.2560 (21/05/1999).",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "ATI Rage Series",
+          "estado": "incidencias_documentadas",
+          "detalle": "Objetos lejanos con niebla; desactivar mipmapping.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "ATI 3D Rage II",
+          "estado": "sin_aceleracion_3d",
+          "detalle": "Sin aceleración Direct3D por hardware en las versiones DirectX citadas; no funciona en modo hardware.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Diamond Fire GL 1000",
+          "estado": "solo_software",
+          "detalle": "Sin controladores DirectX 6 según el README.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Hercules Terminator Beast (S3 Savage 3D)",
+          "estado": "incidencias_documentadas",
+          "detalle": "Bloqueos con placa Intel LX; en otros casos se menciona el controlador beta 6.13.28.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Matrox Millennium II",
+          "estado": "software_recomendado",
+          "detalle": "Modo software recomendado; opción -secondary para una tarjeta secundaria.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "NVIDIA TNT",
+          "estado": "incidencias_documentadas",
+          "detalle": "Parpadeo de la mitad inferior; actualizar controlador y BIOS.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "S3 ViRGE",
+          "estado": "solo_software",
+          "detalle": "Solo renderizado por software.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "S3 Trio V2",
+          "estado": "solo_software",
+          "detalle": "Solo renderizado por software.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "S3 Trio 64V2-DX/GX",
+          "estado": "incompatible",
+          "detalle": "El README indica que el juego no funciona.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Gráficos",
+          "modelo": "Trident 9660",
+          "estado": "incompatible",
+          "detalle": "El README indica que el juego no funciona.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "tipo": "Sonido",
+          "modelo": "Aureal A3D",
+          "estado": "incidencias_documentadas",
+          "detalle": "Posibles pantallazos azules tras sesiones prolongadas por controladores y degradación a sonido 2D.",
+          "fuente": "readme-cd1",
+          "seccion": "V. Sound hardware issues"
+        },
+        {
+          "tipo": "Sonido",
+          "modelo": "Crystal Audio PNP (OEM)",
+          "estado": "incidencias_documentadas",
+          "detalle": "Interferencias sonoras intermitentes observadas en IBM Aptiva.",
+          "fuente": "readme-cd1",
+          "seccion": "V. Sound hardware issues"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Renderizado",
+          "valor": "Software y aceleración 3D",
+          "fuente": "readme-cd1",
+          "seccion": "I. Minimum requirements; IV. 3D hardware issues"
+        },
+        {
+          "nombre": "Resoluciones admitidas",
+          "resoluciones": [
+            {
+              "ancho": 640,
+              "alto": 480
+            },
+            {
+              "ancho": 800,
+              "alto": 600
+            },
+            {
+              "ancho": 1024,
+              "alto": 768
+            }
+          ],
+          "fuente": "readme-cd1",
+          "seccion": "III. General game issues"
+        },
+        {
+          "nombre": "Ajustes gráficos",
+          "valor": "Gamma, mipmapping, iluminación, calidad de texturas y renderizado incremental",
+          "fuente": "readme-cd1",
+          "seccion": "II–VI. Notas técnicas"
+        },
+        {
+          "nombre": "Acceso a recursos",
+          "valor": "Lectura de recursos desde CD-ROM durante el juego; archivos .brn copiables al disco duro para reducir pausas.",
+          "fuente": "readme-cd1",
+          "seccion": "II. General technical issues"
+        },
+        {
+          "nombre": "Parámetro de ejecución",
+          "valor": "-secondary: permite seleccionar una tarjeta gráfica secundaria en el caso descrito.",
+          "fuente": "readme-cd1",
+          "seccion": "IV. 3D hardware issues"
+        },
+        {
+          "nombre": "Controles adicionales",
+          "valor": "Botón central equivalente a Escape; Ctrl + clic izquierdo para inspección; combinaciones de botones para desplazamiento lateral y vuelo de cámara.",
+          "fuente": "readme-cd1",
+          "seccion": "III. General game issues"
+        },
+        {
+          "nombre": "Licencia original",
+          "valor": "Comercial, propietaria; uso personal según el acuerdo de la época.",
+          "fuente": "eula-cd1",
+          "seccion": "1. Limited Use License; 2. Ownership"
+        },
+        {
+          "nombre": "Titular indicado",
+          "valor": "Sierra On-Line, Inc. y sus licenciantes.",
+          "fuente": "eula-cd1",
+          "seccion": "2. Ownership"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "readme-cd1",
+          "tipo": "documentacion_digital_original",
+          "nombre": "Readme.txt",
+          "soporte": "CD 1",
+          "idioma": "Inglés",
+          "fecha_documento": "1999-10-13",
+          "version_juego": "1.0"
+        },
+        {
+          "id": "eula-cd1",
+          "tipo": "documentacion_digital_original",
+          "nombre": "EULA.txt",
+          "soporte": "CD 1",
+          "idioma": "Inglés"
+        }
+      ]
+    }
   },
   {
     "num": "000004",

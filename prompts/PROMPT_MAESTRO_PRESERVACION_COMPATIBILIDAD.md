@@ -1,6 +1,6 @@
 # PC Game Archive — Prompt maestro de preservación integral de videojuegos
 
-**Actualizado:** 07/12/2026 — revisión de distribución portable, estándar de ejecución 2.2.
+**Actualizado:** 17/12/2026 — revisión documental original, estándar de preservación 3.2; estándar de ejecución 2.2 sin cambios.
 
 **Uso:** este documento debe aplicarse cada vez que se aborde una nueva edición física, desde su preservación digital hasta su entorno de ejecución portable, salvo alcance parcial expresamente indicado.
 
@@ -12,7 +12,7 @@
 
 ## Contrato de sesión (aplicar desde el primer turno)
 
-- La entrada habitual es la URL de la ficha. Abrir la última base ZIP validada, consultar catálogo, estándares (preservación 3.0 y ejecución 2.2 en esta revisión), plantillas, perfiles del laboratorio, catálogo de entornos y registros de esa edición. Si falta un archivo, declarar el límite; no asumir su contenido.
+- La entrada habitual es la URL de la ficha. Abrir la última base ZIP validada, consultar catálogo, estándares (preservación 3.2 y ejecución 2.2 en esta revisión), plantillas, perfiles del laboratorio, catálogo de entornos y registros de esa edición. Si falta un archivo, declarar el límite; no asumir su contenido.
 - Identificar el punto de partida y recuperar evidencia previa. No repetir preguntas, lecturas, instalaciones ni pruebas ya acreditadas, salvo anomalía o cambio que las invalide. No exigir fotos, logs o inventarios que no aporten a la siguiente decisión.
 - Responder con estado breve, una única acción concreta (herramienta, versión, pantalla o comando y resultado esperado) y esperar la evidencia del operador. No ejecutar mentalmente pasos futuros ni pedir una batería de pruebas a la vez. Si el usuario está realizando una acción física, detenerse al concluir la instrucción.
 - Mantener la evidencia acumulada en los dos registros existentes. No pedir al usuario que redacte plantillas, ni crear un expediente adicional de portabilidad. Separar hechos confirmados, inferencias y pendientes; si se reanuda otra sesión, revisar los registros antes de continuar.
@@ -23,10 +23,11 @@
 ## Preservación integral: flujo ordinario
 
 1. Identificar y caracterizar cada soporte de la edición.
-2. Adquirir, revisar logs y estructura, calcular SHA-256, fijar el máster y revisar su documentación antes de probar.
-3. Verificar la copia de trabajo, seleccionar y clonar un entorno base validado cuando proceda; instalar y ajustar solo lo necesario.
-4. Validar funcionalidad y traslado; congelar el portable de referencia, verificar su integridad, restauración y custodia.
-5. Completar el expediente y la guía pública, enlazar con la ficha y publicar los resultados comprobados.
+2. Adquirir, revisar logs y estructura, calcular SHA-256, fijar el máster y verificar su almacenamiento definitivo.
+3. Desde una copia de trabajo verificada, seleccionar y analizar documentos digitales relevantes para enriquecer la ficha; revisar la documentación de preservación antes de probar.
+4. Seleccionar y clonar un entorno base validado cuando proceda; instalar y ajustar solo lo necesario.
+5. Validar funcionalidad y traslado; congelar el portable de referencia, verificar su integridad, restauración y custodia.
+6. Completar el expediente y la guía pública, enlazar con la ficha y publicar los resultados comprobados.
 
 Cada etapa admite pausa y reanudación. Una adquisición válida no pierde su estado por una limitación de ejecución. La portabilidad es el objetivo ordinario, no una obligación de emular ni motivo para inventar resultados. Una única lectura sin errores registrados y con estructura coherente es suficiente según el método definido; repetir solo ante evidencia de anomalía. Registrar una sola vez cada dato y referenciar logs, manifiestos, documentación transversal y matriz funcional en vez de copiarlos.
 
@@ -106,7 +107,11 @@ ADQUISICIÓN
       ↓
 VERIFICACIÓN
       ↓
-MÁSTER DE PRESERVACIÓN INMUTABLE
+MÁSTER DE PRESERVACIÓN INMUTABLE + CUSTODIA VERIFICADA
+      ↓
+COPIA LOCAL + SELECCIÓN DE DOCUMENTOS RELEVANTES
+      ↓
+EXTRACCIÓN Y CATALOGACIÓN DE DATOS ORIGINALES
       ↓
 DOCUMENTACIÓN DE PRESERVACIÓN PARA REVISIÓN
       ↓
@@ -308,11 +313,19 @@ Solo después de verificar:
 
 - declarar qué ficheros forman el máster;
 - generar manifiesto `SHA256SUMS.txt` cuando proceda;
-- almacenar el máster como inmutable;
+- almacenar el máster como inmutable en PCGA-MASTER-01, bajo `MASTERS/` por slug, y verificar el conjunto en destino frente al manifiesto SHA-256;
 - registrar su ubicación lógica;
 - mantener los logs y metadatos asociados;
 - registrar copias de seguridad cuando se hayan realizado;
-- preparar el registro interno y el documento público de preservación con el procedimiento ejecutado, la evidencia, el estado y sus límites. Revisar ambos antes de iniciar compatibilidad.
+- preparar el registro interno y el documento público de preservación con el procedimiento ejecutado, la evidencia, el estado y sus límites. Completar los pasos 10 y 11 y revisar ambos antes de iniciar compatibilidad.
+
+## Paso 10 — Selección de documentos relevantes
+
+Tras confirmar que el máster está almacenado y verificado, consultar la copia de trabajo disponible. Localizar README, LEEME, EULA, notas técnicas u otros documentos útiles y pedir solo los que aporten información relevante. No solicitar hashes individuales, inventarios exhaustivos, copias adicionales ni repetir verificaciones o lecturas ya realizadas.
+
+## Paso 11 — Extracción de información y actualización del catálogo
+
+Aplicar las secciones 9 bis y 9 ter del estándar 3.2. Extraer exclusivamente información histórica o técnica relevante y contrastarla con la ficha existente. Utilizar el bloque opcional `informacion_tecnica` (requisitos, tecnologías, compatibilidad de hardware, características y fuentes); conservar literalmente `requisitos_sistema`. Identificar documento y soporte; añadir sección, fecha y versión cuando consten. No confundir compatibilidad declarada con resultados del laboratorio ni inferir datos faltantes. No crear un registro adicional ni duplicar los datos del catálogo en el expediente de preservación. Si no existen datos relevantes, continuar. Los documentos solo accesibles tras instalar podrán revisarse entonces.
 
 ---
 
@@ -639,6 +652,8 @@ Una pieza no está terminada hasta que, según el alcance acordado, se cumpla:
 - [ ] Registro interno y documento público de preservación preparados y revisados antes de probar la ejecución.
 - [ ] Máster constituido e inmutable.
 - [ ] En multi‑CD, todos los discos requeridos tienen estado coherente.
+- [ ] Almacenamiento del máster verificado en destino.
+- [ ] Documentación digital relevante consultada tras asegurar el máster, y ficha enriquecida con sus fuentes si aporta nuevos datos; no exigir inventarios ni hashes adicionales.
 
 ## Copia de trabajo
 

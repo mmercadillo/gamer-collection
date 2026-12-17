@@ -1,5 +1,5 @@
-**Versión vigente:** 3.0  
-**Fecha de entrada en vigor:** 01/12/2026
+**Versión vigente:** 3.2  
+**Fecha de entrada en vigor:** 17/12/2026
 
 ## Propósito
 
@@ -14,15 +14,17 @@ Este estándar define cómo debe abordar PC Game Archive la preservación digita
 - **El máster de preservación no se modifica.** Parches, wrappers, conversiones o pruebas se realizan sobre derivados.
 - **No se presupone que una ISO sea suficiente.** El resultado de la adquisición puede necesitar varios ficheros, descriptores, subcanales, datos de posición, logs u otra información auxiliar.
 - **Las protecciones y características especiales forman parte de la caracterización técnica.** Deben documentarse porque pueden condicionar la lectura, la verificación y la futura reproducción.
+- **La documentación digital original es una fuente primaria.** Se revisa tras asegurar el máster y se distingue de la documentación física, las pruebas propias y las fuentes externas.
 - **Toda decisión debe ser justificable.** Debe quedar registrado por qué se eligieron un método, una herramienta y un formato concretos.
 
 ## Preservación integral: flujo ordinario
 
 1. Identificar y caracterizar cada soporte de la edición.
-2. Adquirir, revisar logs y estructura, calcular SHA-256, fijar el máster y revisar su documentación antes de probar.
-3. Verificar la copia de trabajo, seleccionar y clonar un entorno base validado cuando proceda; instalar y ajustar solo lo necesario.
-4. Validar funcionalidad y traslado; congelar el portable de referencia, verificar su integridad, restauración y custodia.
-5. Completar el expediente y la guía pública, enlazar con la ficha y publicar los resultados comprobados.
+2. Adquirir, revisar logs y estructura, calcular SHA-256, fijar el máster y comprobar su custodia e integridad en el almacenamiento definitivo.
+3. Desde una copia de trabajo verificada, seleccionar y analizar documentación digital original; registrar los datos y sus fuentes. Revisar la documentación de preservación antes de probar.
+4. Seleccionar y clonar un entorno base validado cuando proceda; instalar y ajustar solo lo necesario.
+5. Validar funcionalidad y traslado; congelar el portable de referencia, verificar su integridad, restauración y custodia.
+6. Completar el expediente y la guía pública, enlazar con la ficha y publicar los resultados comprobados.
 
 Cada etapa admite pausa y reanudación. Una adquisición válida no pierde su estado por una limitación de ejecución. La portabilidad es el objetivo ordinario, no una obligación de emular ni motivo para inventar resultados. Una única lectura sin errores registrados y con estructura coherente es suficiente según el método definido; repetir solo ante evidencia de anomalía. Registrar una sola vez cada dato y referenciar logs, manifiestos, documentación transversal y matriz funcional en vez de copiarlos.
 
@@ -43,9 +45,15 @@ VERIFICACIÓN
     ↓
 MÁSTER DE PRESERVACIÓN
     ↓
-ALMACENAMIENTO + COPIAS DE SEGURIDAD
+ALMACENAMIENTO DEL MÁSTER + VERIFICACIÓN EN DESTINO + COPIAS DE SEGURIDAD
     ↓
-DERIVADO / COPIA DE TRABAJO
+DERIVADO / COPIA DE TRABAJO VERIFICADA
+    ↓
+SELECCIÓN DE DOCUMENTOS RELEVANTES
+    ↓
+EXTRACCIÓN Y CATALOGACIÓN DOCUMENTAL
+    ↓
+REVISIÓN DEL REGISTRO DE PRESERVACIÓN
     ↓
 INSTALACIÓN, PRUEBAS Y COMPATIBILIDAD
     ↓
@@ -195,6 +203,20 @@ El estándar de PC Game Archive exige separar conceptualmente:
 
 La existencia de una única copia digital no constituye preservación suficiente. Los detalles de infraestructura, número de réplicas, ubicaciones y periodicidad de controles se documentarán como política operativa independiente para poder evolucionarlos sin cambiar este procedimiento.
 
+## 9 bis. Selección de documentación digital original
+
+Una vez constituido, almacenado y verificado el máster, consultar los soportes desde la copia de trabajo existente, sin modificarlo. Localizar documentos útiles para enriquecer la ficha (README, LEEME, notas técnicas, manuales, acuerdos de licencia u otros) y seleccionar solo los que puedan aportar información relevante.
+
+No se exige inventario exhaustivo, cálculo de hashes individuales, comprobaciones adicionales de integridad, copia de los documentos ni un expediente separado: los archivos originales ya están contenidos en el máster. No repetir lecturas físicas ni la verificación de una adquisición ya acreditada para realizar esta tarea.
+
+## 9 ter. Análisis y enriquecimiento del catálogo
+
+Extraer únicamente datos de interés documental: requisitos mínimos y recomendados, tecnologías y dependencias, compatibilidad de hardware declarada, características técnicas, versiones y otra información histórica significativa. Incorporarlos al bloque opcional `informacion_tecnica` de la ficha con una referencia sencilla a cada fuente (nombre del documento y soporte; sección, fecha o versión cuando aporten valor).
+
+Conservar sin cambios la transcripción física existente. Distinguir las afirmaciones de la documentación original de las pruebas propias del laboratorio; tratar discrepancias sin sobrescribir fuentes. No inventar datos ausentes ni confundir una mención con compatibilidad probada. Las instrucciones detalladas de resolución de problemas solo se incorporarán a las guías cuando aporten valor.
+
+Si no hay información relevante, no es necesario crear campos ni registros vacíos. Los documentos que solo aparecen tras instalar pueden analizarse entonces. No publicar los documentos completos automáticamente; publicar hechos y síntesis pertinentes. Esta tarea de enriquecimiento no altera el estado técnico de preservación ni constituye una nueva adquisición.
+
 ## 10. Metadatos mínimos del registro de preservación
 
 Cada pieza preservada deberá disponer, como mínimo, de evidencia sobre:
@@ -213,7 +235,8 @@ Cada pieza preservada deberá disponer, como mínimo, de evidencia sobre:
 - hashes SHA-256;
 - método de verificación;
 - fecha y resultado de la verificación;
-- existencia de copia de trabajo, si procede.
+- existencia de copia de trabajo, si procede;
+- si procede, referencia a la ficha enriquecida con datos de documentación original (secciones 9 bis y 9 ter); sin duplicar información ni exigir registros adicionales.
 
 ## 11. Estados de preservación
 
@@ -252,6 +275,8 @@ La calificación de adquisición de la sección 11 se conserva sin cambios. Regi
 
 El cierre integral requiere adquisición documentada, funcionalidad evaluada con pruebas representativas, portable validado o excepción justificada, referencia final verificable y restaurable, custodia acreditada y documentación vinculada. Si faltan pruebas esenciales o copias independientes, registrar pendiente o cierre de alcance parcial, sin declarar cierre integral. Una excepción no equivale a portabilidad validada. Los expedientes históricos mantienen su versión original y no se recalifican automáticamente.
 
+El enriquecimiento documental de las secciones 9 bis y 9 ter es independiente del estado técnico de adquisición; la ausencia de información relevante no bloquea el cierre de preservación.
+
 Los criterios de construcción y prueba del portable se definen en el [Estándar de guías de ejecución y compatibilidad](../../guias/estandar-guias-ejecucion-compatibilidad/). No duplicar allí los hashes de adquisición: referenciar el registro y su manifiesto.
 
 ## 13. Qué no publica necesariamente PC Game Archive
@@ -273,6 +298,16 @@ Criterio de versionado:
 Los registros ya cerrados **no se reescriben para simular que aplicaron la versión nueva**. Solo se revisarán si se realiza una nueva adquisición o una reverificación formal, que deberá quedar documentada como una nueva intervención.
 
 ## Historial de versiones
+
+### 3.2 — 17/12/2026
+
+- Simplifica la revisión documental: seleccionar fuentes útiles y extraer datos para el catálogo, sin inventarios exhaustivos ni hashes individuales.
+- Introduce el bloque opcional de información técnica documentada tras el piloto de Gabriel Knight 3. No modifica la verificación del máster ni los estados de adquisición.
+
+### 3.1 — 17/12/2026
+
+- Añade revisión e inventario de documentación digital original y extracción de datos como últimas tareas de preservación, tras almacenar y verificar el máster.
+- Fija trazabilidad, separación de fuentes y tratamiento de discrepancias y pendientes, sin modificar los criterios técnicos de adquisición ni recalificar expedientes anteriores.
 
 ### 3.0 — 01/12/2026
 

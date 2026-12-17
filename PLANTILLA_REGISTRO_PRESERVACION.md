@@ -26,6 +26,10 @@ Un expediente por edición. Cumplimentar progresivamente; usar enlaces o rutas r
 - Documento público de preservación y revisión confirmada (fecha):
 - Copia de trabajo: origen, hashes contrastados, transformaciones y diferencias:
 
+## 3 bis. Enriquecimiento documental (estándar 3.2)
+
+- Si se han obtenido datos relevantes de documentos originales, referenciar la ficha actualizada. No duplicar datos ni exigir inventario, hashes individuales o registro separado.
+
 ## 4. Ejecución y portable
 
 - Registro de ejecución relacionado (PLANTILLA_GUIA_EJECUCION.md):
@@ -36,6 +40,7 @@ Un expediente por edición. Cumplimentar progresivamente; usar enlaces o rutas r
 
 - [ ] Identificación, caracterización y adquisición de cada soporte acreditadas.
 - [ ] Logs, estructura, hashes, fidelidad y límites registrados; máster separado e inmutable.
+- [ ] Almacenamiento del máster comprobado en destino; datos documentales relevantes incorporados a la ficha cuando proceda.
 - [ ] Documentación de preservación revisada antes de compatibilidad.
 - [ ] Copia de trabajo verificada; ejecución y portable evaluados según alcance.
 - [ ] Referencias finales, restauración y copias independientes acreditadas o pendientes explícitos.

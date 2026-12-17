@@ -472,3 +472,16 @@ La Fase 16.3 extiende la infraestructura de sostenibilidad de `/apoyar/` a todas
 Los metadatos opcionales `facetas` en `documentacion.json` contienen listas de valores documentados (por ejemplo, `tecnologias`, `herramientas`, `formatos_imagen`, `estado`, `temas`). Plataforma, soporte y año se obtienen de las fichas vinculadas cuando están informados. No se inventan datos ausentes. Los índices JavaScript y CSS se generan desde `biblioteca/`; no editar sus copias en `assets/` manualmente. No requiere backend. Los filtros necesitan JavaScript, pero los índices de categorías siguen disponibles sin él.
 
 Validación: `python TEST_DOCUMENTACION_TECNICA.py`, `python TEST_BIBLIOTECA.py` y, con Node.js, `node TEST_BIBLIOTECA_JS.cjs`. Esta última prueba ejecuta la lógica con un DOM simulado; no sustituye la comprobación visual y de navegación en navegador real.
+
+
+## Información técnica documentada (opcional)
+
+`requisitos_sistema` conserva la transcripción física. `informacion_tecnica` admite cinco bloques opcionales:
+
+- `requisitos`: configuraciones mínimas/recomendadas por modo, CPU (modelo, MHz), RAM, almacenamiento y memoria gráfica en MB, sistemas operativos, gráficos, color, unidad, sonido y periféricos. Omitir valores no declarados.
+- `tecnologias`: categoría, nombre, versión y observación.
+- `compatibilidad_hardware`: tipo de dispositivo, modelo, estado documentado y observación; distingue incompatibilidad, solo software y limitaciones.
+- `caracteristicas`: nombre y valor y/o resoluciones estructuradas (ancho/alto).
+- `fuentes`: identificador local, tipo, nombre, soporte, idioma, fecha del documento, versión del juego y referencia cuando se conozcan.
+
+Cada registro de los cuatro primeros bloques debe señalar `fuente` (ID existente en `fuentes`) y puede incluir `seccion`. La fecha del documento y la versión documentada no son la fecha de lanzamiento ni la revisión física de la edición. No inventar valores. Las fichas sin datos técnicos no necesitan el bloque. El generador presenta la información en HTML y la añade al índice de búsqueda general, sin introducir filtros ni afirmar compatibilidad probada. El piloto es Gabriel Knight 3 (Big Box), a partir de Readme.txt y EULA.txt del CD 1.

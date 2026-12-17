@@ -435,6 +435,10 @@ def main() -> int:
     check_ean(games, issues)
     check_taxonomy(games, issues)
     check_preservacion(games, issues)
+    from generar_web import validate_technical_sources
+    for idx, game in enumerate(games):
+        for error in validate_technical_sources(game):
+            add(issues, "ERROR", idx, game, "informacion_tecnica", error)
 
     if not args.no_images:
         check_images(games, base_dir, issues)

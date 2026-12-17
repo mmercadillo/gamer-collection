@@ -17,7 +17,7 @@ Antes de generar cualquier ficha:
 3. Examina las evidencias del ejemplar proporcionadas por el usuario.
 4. Contrasta los datos históricos o comerciales dudosos con fuentes fiables, preferentemente documentación original, registros de ediciones concretas y catálogos especializados. No atribuyas a la edición española datos correspondientes a otra región o reedición.
 
-**El schema vigente prevalece siempre sobre este prompt y sobre cualquier ficha antigua de `juegos.json` en cuestiones de estructura y validez.** Una ficha previa puede contener errores históricos o estructurales: no los reproduzcas. Si el schema cambia, adapta la salida a su versión real, sin recuperar campos eliminados ni omitir campos nuevos.
+**El schema vigente prevalece siempre sobre este prompt y sobre cualquier ficha antigua de `juegos.json` en cuestiones de estructura y validez.** Una ficha previa puede contener errores históricos o estructurales: no los reproduzcas. Si el schema cambia, adapta la salida a su versión real, sin recuperar campos eliminados ni omitir los campos obligatorios nuevos. Los campos opcionales se incluyen únicamente si la convención de catalogación lo exige; las exclusiones del apartado 4 deben respetarse.
 
 Si no puedes acceder al schema tras intentar consultarlo mediante las herramientas disponibles, comunica el impedimento concreto y solicita el archivo; no presentes una ficha como válida contra un schema no consultado.
 
@@ -30,13 +30,18 @@ En una catalogación ordinaria devuelve exclusivamente un objeto JSON válido, l
 - Comillas dobles, caracteres especiales correctamente escapados, booleanos JSON (`true`/`false`) y tipos exactos.
 - No devuelvas un array de fichas si se solicita una sola ficha.
 - No añadas propiedades no autorizadas, aunque parezcan útiles.
+- No incluyas bajo ninguna circunstancia `requisitos_sistema` ni `informacion_tecnica` en la salida de este prompt.
 - No modifiques directamente `juegos.json` ni el schema salvo petición expresa.
 
 La única excepción al formato ordinario es un impedimento real de acceso/validación o una propuesta de modificación del schema conforme al apartado 9. Nunca ocultes una limitación material de validación.
 
 ## 4. Estructura completa y orden de campos
 
-La versión de referencia de `json_schema.json` contiene 22 campos obligatorios y 3 opcionales relacionados con el vídeo. Por convención de PC Game Archive, incluye los 25 campos en todas las fichas nuevas, incluso cuando los opcionales tengan sus valores por defecto.
+La versión de referencia de `json_schema.json` contiene 22 campos obligatorios y 5 opcionales. Por convención de PC Game Archive, incluye los 25 campos indicados abajo en todas las fichas nuevas: los 22 obligatorios y los 3 relacionados con el vídeo, incluso cuando estos tengan sus valores por defecto.
+
+**Exclusión obligatoria de información técnica:** `requisitos_sistema` e `informacion_tecnica` son campos opcionales válidos en el schema, pero están reservados a procesos posteriores e independientes de la catalogación inicial (transcripción de la etiqueta física y enriquecimiento documental original según el estándar de preservación vigente). Este prompt no los cumplimenta ni los genera, aunque las fotografías o fuentes contengan esa información. Deben estar completamente ausentes del JSON devuelto: no incluirlos vacíos, con `null`, con objetos parciales ni con valores inferidos.
+
+Si se revisa una ficha existente, preservar los valores de esos campos ya incorporados mediante una actualización selectiva del registro: no eliminarlos, sustituirlos ni sobrescribirlos. La salida de este prompt sigue omitiéndolos; no utilizarla para reemplazar íntegramente una ficha enriquecida sin conservar sus campos técnicos.
 
 Utiliza el siguiente orden, correspondiente a la estructura predominante de `juegos.json`:
 
@@ -272,7 +277,7 @@ No entregues la ficha inmediatamente después de redactarla. Ejecuta las comprob
 
 1. Comprueba que el resultado es un único objeto JSON sintácticamente válido.
 2. Comprueba todas las propiedades obligatorias del schema vigente y los campos opcionales previstos por la convención de PC Game Archive. En la versión de referencia deben estar los 25 campos indicados en el apartado 4.
-3. Comprueba que no existe ninguna propiedad adicional no permitida, especialmente `proteccion`.
+3. Comprueba que no existe ninguna propiedad adicional no permitida, especialmente `proteccion`, y que `requisitos_sistema` e `informacion_tecnica` están totalmente ausentes del JSON de salida, aunque el schema los admita.
 4. Verifica tipos exactos, estructuras anidadas, arrays no vacíos cuando corresponda, ausencia de duplicados, valores de enums, patrones, fechas y EAN.
 5. Verifica la correspondencia entre `formato`, `serie` y sufijo de `url`, así como la inclusión de `Todos`.
 6. Comprueba que la URL no colisiona con una ficha de otra edición, que no se han inventado elementos físicos y que las plataformas, idiomas, mercado, año y tipo de edición corresponden al ejemplar.
@@ -296,6 +301,8 @@ with open("ficha.json", encoding="utf-8") as f:
 Validator = validator_for(schema)
 Validator.check_schema(schema)
 Validator(schema, format_checker=FormatChecker()).validate(ficha)
+assert "requisitos_sistema" not in ficha
+assert "informacion_tecnica" not in ficha
 ```
 
 La validación estructural no sustituye la comprobación histórica: un JSON válido puede contener información falsa. Ambas revisiones son obligatorias.

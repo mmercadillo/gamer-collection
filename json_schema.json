@@ -475,6 +475,325 @@
       "default": "",
       "description": "Duración verificada del vídeo en ISO 8601 (ej. PT2M27S). Vacío si no consta.",
       "pattern": "^$|^PT(?:\\d+H)?(?:\\d+M)?(?:\\d+S)?$"
+    },
+    "informacion_tecnica": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "requisitos": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "nivel": {
+                "type": "string",
+                "enum": [
+                  "minimo",
+                  "recomendado",
+                  "no_especificado"
+                ]
+              },
+              "modo": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sistemas_operativos": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "cpu": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "modelo": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "frecuencia_mhz": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                },
+                "required": [
+                  "modelo"
+                ]
+              },
+              "ram_mb": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "almacenamiento_mb": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "graficos": {
+                "type": "string",
+                "minLength": 1
+              },
+              "memoria_grafica_mb": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "color_bits": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "unidad_optica": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sonido": {
+                "type": "string",
+                "minLength": 1
+              },
+              "perifericos": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "otros": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fuente": {
+                "type": "string",
+                "minLength": 1
+              },
+              "seccion": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "nivel",
+              "fuente"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "tecnologias": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "categoria": {
+                "type": "string",
+                "minLength": 1
+              },
+              "nombre": {
+                "type": "string",
+                "minLength": 1
+              },
+              "version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "detalle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fuente": {
+                "type": "string",
+                "minLength": 1
+              },
+              "seccion": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "categoria",
+              "nombre",
+              "fuente"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "compatibilidad_hardware": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "tipo": {
+                "type": "string",
+                "minLength": 1
+              },
+              "modelo": {
+                "type": "string",
+                "minLength": 1
+              },
+              "estado": {
+                "type": "string",
+                "enum": [
+                  "compatible",
+                  "compatible_con_limitaciones",
+                  "solo_software",
+                  "software_recomendado",
+                  "sin_aceleracion_3d",
+                  "incompatible",
+                  "incidencias_documentadas",
+                  "actualizacion_recomendada"
+                ]
+              },
+              "detalle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fuente": {
+                "type": "string",
+                "minLength": 1
+              },
+              "seccion": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "tipo",
+              "modelo",
+              "estado",
+              "fuente"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "caracteristicas": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "nombre": {
+                "type": "string",
+                "minLength": 1
+              },
+              "valor": {
+                "type": "string",
+                "minLength": 1
+              },
+              "resoluciones": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "ancho": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "alto": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "required": [
+                    "ancho",
+                    "alto"
+                  ]
+                },
+                "uniqueItems": true
+              },
+              "fuente": {
+                "type": "string",
+                "minLength": 1
+              },
+              "seccion": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "nombre",
+              "fuente"
+            ],
+            "anyOf": [
+              {
+                "required": [
+                  "valor"
+                ]
+              },
+              {
+                "required": [
+                  "resoluciones"
+                ]
+              }
+            ]
+          },
+          "uniqueItems": true
+        },
+        "fuentes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9_-]*$"
+              },
+              "tipo": {
+                "type": "string",
+                "enum": [
+                  "documentacion_digital_original",
+                  "documentacion_fisica",
+                  "prueba_laboratorio",
+                  "fuente_externa"
+                ]
+              },
+              "nombre": {
+                "type": "string",
+                "minLength": 1
+              },
+              "soporte": {
+                "type": "string",
+                "minLength": 1
+              },
+              "idioma": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fecha_documento": {
+                "type": "string",
+                "format": "date"
+              },
+              "version_juego": {
+                "type": "string",
+                "minLength": 1
+              },
+              "referencia": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "tipo",
+              "nombre"
+            ]
+          },
+          "uniqueItems": true
+        }
+      },
+      "description": "Información técnica opcional documentada por edición. Cada dato referencia una fuente; no sustituye requisitos_sistema ni resultados del laboratorio.",
+      "minProperties": 1
     }
   },
   "allOf": [
