@@ -69,7 +69,7 @@ CONTACT_SOCIAL = {
     "threads": "https://www.threads.com/@pc_game_archive",
 }
 SERVICES_ROUTE = "servicios/"
-SERVICES_IMAGE = "contenido/novedades/donacion-jose-antonio-20261029/img/03.jpg"
+SERVICES_IMAGE = "anuncio_servicios_pcga.webp"
 SITE_MISSION = "Preservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos."
 DEFAULT_BASE_URL = "https://www.pcgamearchive.org"
 GA_ID = "G-SQN0WTMVP3"
@@ -3806,8 +3806,7 @@ def generate_services_page(out: Path, base_url: str) -> None:
       <div class="actions services-hero-actions"><a class="button" href="#contactar">Cuéntanos tu caso</a><a href="../documentacion/" class="button button-secondary">Consultar documentación</a></div>
     </div>
     <figure class="services-hero-photo">
-      <img src="../{h(SERVICES_IMAGE)}" alt="Cajas y videojuegos de PC en CD-ROM de una colección incorporada al archivo" loading="eager" fetchpriority="high">
-      <figcaption>Ediciones físicas incorporadas a PC Game Archive.</figcaption>
+      <img src="../{h(SERVICES_IMAGE)}" alt="Cartel de los servicios de preservación y compatibilidad de PC Game Archive con un ordenador clásico, disquetes y CD-ROM" width="941" height="1672" loading="eager" fetchpriority="high">
     </figure>
   </div>
 </section>
@@ -3867,7 +3866,7 @@ def generate_services_page(out: Path, base_url: str) -> None:
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(layout(title, desc, abs_url(base_url, route), route, body, prefix=prefix,
         subtitle="Preservación y documentación de videojuegos físicos de PC", image=abs_url(base_url,SERVICES_IMAGE), jsonld=jsonld,
-        image_alt="Videojuegos físicos de PC conservados en el archivo"), encoding="utf-8")
+        image_alt="Cartel de los servicios de preservación y compatibilidad de PC Game Archive"), encoding="utf-8")
 
 
 def generate_contact(out: Path, base_url: str) -> None:
@@ -4199,7 +4198,7 @@ def generate_sitemap(games: list[dict[str, Any]], documents: list[dict[str, Any]
     ]
     for u in urls:
         loc = abs_url(base_url, u)
-        images = gallery_index.get(u, []) if isinstance(u, str) and u.startswith("juegos/") else []
+        images = [SERVICES_IMAGE] if u == SERVICES_ROUTE else (gallery_index.get(u, []) if isinstance(u, str) and u.startswith("juegos/") else [])
         if images:
             lines.append("  <url>")
             lines.append(f"    <loc>{h(loc)}</loc>")
@@ -4320,7 +4319,7 @@ def copy_support_files(project_root: Path, out: Path) -> None:
     if out.resolve() == project_root.resolve():
         return
 
-    for name in ["CNAME", "juegos.json", "json_schema.json", "propiedades.json", "novedades.json", "documentacion.json", "logo.png", "no_disponible.png", "anuncio_with_bgc.png", "favicon.ico", "favicon.svg", "apple-touch-icon.png", "site.webmanifest"]:
+    for name in ["CNAME", "juegos.json", "json_schema.json", "propiedades.json", "novedades.json", "documentacion.json", "logo.png", "no_disponible.png", "anuncio_with_bgc.png", SERVICES_IMAGE, "favicon.ico", "favicon.svg", "apple-touch-icon.png", "site.webmanifest"]:
         src = project_root / name
         dst = out / name
         if src.exists() and src.is_file():
@@ -4909,9 +4908,9 @@ CSS += r"""
 .pcga-search-mode .home-announcements{display:none}
 @media(max-width:800px){.home-announcements{grid-template-columns:minmax(0,1fr);margin-top:18px;margin-bottom:18px;gap:12px}.home-announcements>.home-acquisition,.home-announcements>.home-services{padding:18px}.home-announcements .button{width:100%}}
 
-.services-hero{background:linear-gradient(180deg,#fff,var(--soft));border-bottom:1px solid var(--bd)}.services-hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);align-items:center;gap:48px;padding-top:22px;padding-bottom:38px}.services-hero-copy{min-width:0}.services-hero h1{max-width:760px;line-height:1.04}.services-hero .breadcrumbs{padding-top:0}.services-hero .lead{max-width:670px}.services-hero-actions{margin-top:23px}.services-hero-photo{margin:0;min-width:0}.services-hero-photo img{width:100%;height:auto;max-height:430px;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:18px;border:1px solid var(--bd);display:block}.services-hero-photo figcaption{font-size:13px;color:#555;margin-top:8px}.services-context{padding:10px 13px;border-left:3px solid #111;background:#fff;border-radius:0 9px 9px 0}.services-context[hidden]{display:none}
+.services-hero{background:linear-gradient(180deg,#fff,var(--soft));border-bottom:1px solid var(--bd)}.services-hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);align-items:center;gap:48px;padding-top:22px;padding-bottom:38px}.services-hero-copy{min-width:0}.services-hero h1{max-width:760px;line-height:1.04}.services-hero .breadcrumbs{padding-top:0}.services-hero .lead{max-width:670px}.services-hero-actions{margin-top:23px}.services-hero-photo{margin:0;min-width:0;width:100%;max-width:380px;justify-self:center}.services-hero-photo img{width:100%;height:auto;display:block;border-radius:18px;border:1px solid var(--bd);object-fit:contain}.services-context{padding:10px 13px;border-left:3px solid #111;background:#fff;border-radius:0 9px 9px 0}.services-context[hidden]{display:none}
 .services-section{padding-top:34px;padding-bottom:34px}.services-section h2{margin-bottom:17px}.services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.services-offer{border:1px solid var(--bd);border-radius:16px;background:#fff;padding:22px}.services-offer h3{margin:0 0 10px;font-size:20px}.services-offer p{margin:0;color:#444}.services-soft{background:var(--soft);border-block:1px solid var(--bd)}.services-process{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}.services-process p{margin-top:0}.services-boundary{border:1px solid var(--bd);border-radius:16px;background:#fff;padding:20px}.services-boundary h3{margin:0 0 10px}.services-boundary p:last-child{margin-bottom:0}.services-contact{border:1px solid var(--bd);border-radius:20px;background:#fff;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.services-contact p{color:#444}.services-channels{display:grid;gap:14px;min-width:0}.services-channels>div+div{border-top:1px solid var(--bd);padding-top:12px}.services-channels h3{margin:0 0 10px;font-size:17px}.services-note{font-size:13px;overflow-wrap:anywhere;margin:7px 0 0}.services-page #contactar{scroll-margin-top:145px}.piece-services-card{border:1px solid var(--bd);background:#fff;border-radius:18px;padding:18px}.piece-services-card h2{font-size:20px;margin:0 0 8px}.piece-services-card p{color:#444;margin:0 0 15px}.piece-services-card .button{width:100%;text-align:center;justify-content:center;white-space:normal}
-@media(max-width:850px){.services-hero-grid{grid-template-columns:1fr;gap:22px}.services-hero-photo img{max-height:300px;aspect-ratio:16/9}.services-process,.services-contact{grid-template-columns:1fr;gap:18px}.services-hero-grid{padding-bottom:26px}}
+@media(max-width:850px){.services-hero-grid{grid-template-columns:1fr;gap:22px}.services-hero-photo{max-width:360px}.services-process,.services-contact{grid-template-columns:1fr;gap:18px}.services-hero-grid{padding-bottom:26px}}
 @media(max-width:600px){.services-strip{align-items:flex-start;flex-direction:column;gap:13px;padding:16px}.services-strip .button{width:100%}.services-grid{grid-template-columns:1fr}.services-section{padding-top:25px;padding-bottom:25px}.services-offer,.services-contact{padding:17px}.services-hero-actions .button{width:100%;text-align:center;justify-content:center}.services-channels .button{max-width:100%;white-space:normal}}
 """
 

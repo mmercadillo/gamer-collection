@@ -25,6 +25,10 @@ class ServicesTests(unittest.TestCase):
             self.assertIn('no necesitas enviar soportes ni archivos', html.lower())
             self.assertNotIn("ko-fi.com", html)
             self.assertTrue((ROOT / w.SERVICES_IMAGE).is_file())
+            self.assertIn(f'src="../{w.SERVICES_IMAGE}"', html)
+            self.assertIn('width="941" height="1672"', html)
+            self.assertIn(f'https://www.pcgamearchive.org/{w.SERVICES_IMAGE}', html)
+            self.assertNotIn("Ediciones físicas incorporadas a PC Game Archive.", html)
     def test_generated_context_and_seo(self):
         with tempfile.TemporaryDirectory() as d:
             out=Path(d)
@@ -37,6 +41,9 @@ class ServicesTests(unittest.TestCase):
             w.generate_sitemap([GK3],[],[],out,w.DEFAULT_BASE_URL)
             urls=[e.text for e in ET.parse(out/"sitemap.xml").getroot().findall("{*}url/{*}loc")]
             self.assertEqual(urls.count("https://www.pcgamearchive.org/servicios/"),1)
+            tree=ET.parse(out/"sitemap.xml").getroot()
+            service=next(node for node in tree.findall("{*}url") if node.find("{*}loc").text.endswith("/servicios/"))
+            self.assertEqual(service.find("{*}image/{*}loc").text, f"https://www.pcgamearchive.org/{w.SERVICES_IMAGE}")
     def test_home_announcements(self):
         with tempfile.TemporaryDirectory() as d:
             out = Path(d)
@@ -59,10 +66,18 @@ class ServicesTests(unittest.TestCase):
             self.assertIn(".home-announcements>.home-services{border:1px solid var(--bd)}", css)
             self.assertIn(".home-announcements .eyebrow{margin:0 0 10px}", css)
             self.assertIn("width:min(100%,220px)", css)
+            self.assertIn(".services-hero-photo img{width:100%;height:auto;display:block", css)
+            self.assertNotIn(".services-hero-photo img{max-height:300px", css)
+            self.assertIn('data-news-url="servicios/"',html)
 
     def test_news_and_catalog_unchanged(self):
         self.assertEqual(len(GAMES),1645)
         self.assertIn("informacion_tecnica",GK3)
+        news=json.loads((ROOT/"novedades.json").read_text())
+        entry=next(n for n in news if n.get("url")=="servicios/")
+        self.assertTrue(entry["destacado"])
+        self.assertLessEqual(len(entry["descripcion"]),250)
+        self.assertTrue((ROOT/"prompts/PROMPT_MAESTRO_RRSS_SERVICIOS_PCGA.md").is_file())
 
 if __name__=="__main__":
     unittest.main()

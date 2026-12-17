@@ -10,3 +10,5 @@
 - Ajuste de portada: los anuncios de venta/donación y servicios comparten una cuadrícula de dos columnas antes de la presentación del archivo; una columna en móvil, con botones alineados y ambos ocultos en modo búsqueda.
 
 - Simetría visual de los anuncios de portada: borde fino uniforme sin bisel, antetítulos con idéntico espaciado, título de servicios más breve y botones de igual anchura.
+
+- Cierre de la campaña: cartel institucional generado para PCGA optimizado en WebP, proporción vertical intacta en escritorio y móvil; alt y metadatos sociales específicos, imagen en sitemap. Se incorpora el anuncio destacado acordado (223 caracteres) y el prompt maestro de RRSS.
