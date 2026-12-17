@@ -63,6 +63,13 @@ from typing import Any
 from urllib.parse import quote
 
 SITE_NAME = "PC Game Archive"
+CONTACT_EMAIL = "contacto@pcgamearchive.org"
+CONTACT_SOCIAL = {
+    "instagram": "https://www.instagram.com/pc_game_archive/",
+    "threads": "https://www.threads.com/@pc_game_archive",
+}
+SERVICES_ROUTE = "servicios/"
+SERVICES_IMAGE = "contenido/novedades/donacion-jose-antonio-20261029/img/03.jpg"
 SITE_MISSION = "Preservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos."
 DEFAULT_BASE_URL = "https://www.pcgamearchive.org"
 GA_ID = "G-SQN0WTMVP3"
@@ -1171,6 +1178,7 @@ def nav(active: str, prefix: str = "") -> str:
         ("proyecto/", "El proyecto"),
         ("vender-videojuegos-pc-antiguos/", "Ofrecer juegos"),
         ("apoyar/", "Apoyar"),
+        (SERVICES_ROUTE, "Servicios"),
         ("contacto.html", "Contacto"),
     ]
     collection_items = []
@@ -1336,7 +1344,7 @@ def layout(title: str, description: str, canonical: str, active: str, body: str,
   <div class="wrap footrow">
     <div class="footer-identity">
       <p class="footer-mission">{h(SITE_MISSION)}</p>
-      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+      <p>PC Game Archive · <a href="mailto:{h(CONTACT_EMAIL)}">{h(CONTACT_EMAIL)}</a> · <a href="{h(CONTACT_SOCIAL['instagram'])}" target="_blank" rel="noopener">Instagram</a> · <a href="{h(CONTACT_SOCIAL['threads'])}" target="_blank" rel="noopener">Threads</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
     </div>
     <button class="to-top" type="button" data-scroll-top>Subir</button>
   </div>
@@ -1385,6 +1393,44 @@ document.addEventListener('click',function(e){{
   }}
 
   var href=link.getAttribute('href')||'';
+  var serviceGame=link.getAttribute('data-services-game');
+  if(serviceGame){{
+    if(window.PCGA_ANALYTICS_ENABLED){{
+      gtag('event','servicios_game_click',{{
+        game_slug:link.getAttribute('data-game-slug')||'',
+        game_title:link.getAttribute('data-game-title')||'',
+        source_page:location.pathname
+      }});
+    }}
+    return;
+  }}
+  var serviceChannel=link.getAttribute('data-services-channel');
+  if(serviceChannel){{
+    if(!window.PCGA_ANALYTICS_ENABLED) return;
+    var serviceContext=document.querySelector('[data-services-context]');
+    var serviceEvent={{
+      channel:serviceChannel,
+      source_page:location.pathname,
+      game_slug:serviceContext && !serviceContext.hidden ? (serviceContext.getAttribute('data-game-slug')||'') : ''
+    }};
+    if(serviceChannel==='email'){{
+      e.preventDefault();
+      var serviceFollowed=false;
+      var serviceFollow=function(){{
+        if(serviceFollowed) return;
+        serviceFollowed=true;
+        location.href=href;
+      }};
+      serviceEvent.event_callback=serviceFollow;
+      serviceEvent.event_timeout=700;
+      gtag('event','servicios_email_click',serviceEvent);
+      window.setTimeout(serviceFollow,800);
+    }}else{{
+      gtag('event','servicios_social_click',serviceEvent);
+    }}
+    return;
+  }}
+
   var acquisition=link.getAttribute('data-acquisition-intent');
   if(acquisition){{
     var offerEvent={{
@@ -2797,7 +2843,8 @@ def generate_index(games: list[dict[str, Any]], properties: dict[str, Any], news
   }}
 }})();
 </script>
-<section class="wrap acquisition-strip home-acquisition" aria-labelledby="acquisition-home-title">
+<div class="wrap home-announcements">
+<section class="acquisition-strip home-acquisition" aria-labelledby="acquisition-home-title">
   <div>
     <p class="eyebrow">Ayuda a ampliar el archivo</p>
     <h2 id="acquisition-home-title">¿Tienes videojuegos físicos de PC?</h2>
@@ -2805,6 +2852,15 @@ def generate_index(games: list[dict[str, Any]], properties: dict[str, Any], news
   </div>
   <a class="button" href="vender-videojuegos-pc-antiguos/">Vender o donar juegos</a>
 </section>
+<section class="services-strip home-services" aria-labelledby="services-home-title">
+  <div>
+    <p class="eyebrow">Preservación y compatibilidad</p>
+    <h2 id="services-home-title">¿Quieres volver a jugar a tus clásicos?</h2>
+    <p>Te orientamos para conservar tus soportes originales y volver a disfrutar de tus videojuegos clásicos en equipos actuales.</p>
+  </div>
+  <a class="button" href="{SERVICES_ROUTE}">Consultar servicios</a>
+</section>
+</div>
 <section class="hero-section home-overview">
   <div class="wrap hero-grid">
     <div>
@@ -2925,7 +2981,7 @@ def generate_incorporations(games: list[dict[str, Any]], out: Path, base_url: st
 
 
 def organization_jsonld(base_url: str) -> dict[str, Any]:
-    return {"@context":"https://schema.org","@type":"Organization","name":SITE_NAME,"url":base_url.rstrip("/") + "/","logo":abs_url(base_url,"logo.png"),"sameAs":["https://www.instagram.com/pc_game_archive/","https://www.youtube.com/@PC_Game_Archive"]}
+    return {"@context":"https://schema.org","@type":"Organization","name":SITE_NAME,"url":base_url.rstrip("/") + "/","logo":abs_url(base_url,"logo.png"),"sameAs":[*CONTACT_SOCIAL.values(),"https://www.youtube.com/@PC_Game_Archive"]}
 
 
 def collection_jsonld(base_url: str, path: str, name: str, description: str, games: list[dict[str, Any]]) -> dict[str, Any]:
@@ -3357,9 +3413,9 @@ def generate_acquisition_landing(out: Path, base_url: str) -> None:
     title = "Vender o donar videojuegos antiguos de PC · PC Game Archive"
     desc = "Compra y donación de videojuegos antiguos de PC: Big Box, CD-ROM, DVD, Jewel Case, disquetes, manuales y colecciones. Contacta con PC Game Archive."
     prefix = "../"
-    sell_mail = "mailto:contacto@pcgamearchive.org?subject=Quiero%20vender%20videojuegos%20de%20PC"
-    donate_mail = "mailto:contacto@pcgamearchive.org?subject=Quiero%20donar%20videojuegos%20de%20PC"
-    general_mail = "mailto:contacto@pcgamearchive.org?subject=Consulta%20sobre%20videojuegos%20para%20PC%20Game%20Archive"
+    sell_mail = f"mailto:{CONTACT_EMAIL}?subject=Quiero%20vender%20videojuegos%20de%20PC"
+    donate_mail = f"mailto:{CONTACT_EMAIL}?subject=Quiero%20donar%20videojuegos%20de%20PC"
+    general_mail = f"mailto:{CONTACT_EMAIL}?subject=Consulta%20sobre%20videojuegos%20para%20PC%20Game%20Archive"
     body = f'''<main>
 <section class="acquisition-hero">
   <div class="wrap acquisition-hero-grid">
@@ -3425,7 +3481,7 @@ def generate_acquisition_landing(out: Path, base_url: str) -> None:
     </div>
     <div class="actions acquisition-actions">
       <a class="button" href="{general_mail}" data-acquisition-intent="general" data-acquisition-channel="email">contacto@pcgamearchive.org</a>
-      <a class="button button-secondary" href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener" data-acquisition-intent="general" data-acquisition-channel="instagram">@pc_game_archive</a>
+      <a class="button button-secondary" href="{h(CONTACT_SOCIAL['instagram'])}" target="_blank" rel="noopener" data-acquisition-intent="general" data-acquisition-channel="instagram">@pc_game_archive</a>
     </div>
   </div>
 </section>
@@ -3727,17 +3783,105 @@ def generate_support_page(out: Path, base_url: str) -> None:
     )
 
 
+def generate_services_page(out: Path, base_url: str) -> None:
+    route = SERVICES_ROUTE
+    title = "Servicios de preservación y compatibilidad de videojuegos de PC · PC Game Archive"
+    desc = "Asesoramiento para conservar tus videojuegos originales de PC, crear tus propias copias de seguridad y volver a jugar en equipos actuales. Cuéntanos tu caso."
+    prefix = "../"
+    subject = "Consulta sobre preservación y compatibilidad"
+    mailto = "mailto:" + CONTACT_EMAIL + "?subject=" + quote(subject)
+    social_links = "".join(
+        f'<a class="button button-secondary" href="{h(url)}" target="_blank" rel="noopener noreferrer" data-services-channel="{h(channel)}">{h(channel.capitalize())}</a>'
+        for channel, url in CONTACT_SOCIAL.items()
+    )
+    body = f'''<main class="services-page">
+<section class="services-hero">
+  <div class="wrap services-hero-grid">
+    <div class="services-hero-copy">
+      <nav class="breadcrumbs" aria-label="Migas de pan"><a href="../">Inicio</a> / <span>Servicios</span></nav>
+      <h1>Tus juegos originales merecen seguir funcionando.</h1>
+      <p class="lead">¿Conservas videojuegos clásicos de PC que ya no puedes utilizar en tu ordenador actual?</p>
+      <p>Desde PC Game Archive compartimos nuestra experiencia en conservación de soportes, preservación digital y compatibilidad para ayudarte a recuperar el acceso a tu colección.</p>
+      <p class="services-context" data-services-context hidden>Consultas sobre <strong data-services-game-title></strong>.</p>
+      <div class="actions services-hero-actions"><a class="button" href="#contactar">Cuéntanos tu caso</a><a href="../documentacion/" class="button button-secondary">Consultar documentación</a></div>
+    </div>
+    <figure class="services-hero-photo">
+      <img src="../{h(SERVICES_IMAGE)}" alt="Cajas y videojuegos de PC en CD-ROM de una colección incorporada al archivo" loading="eager" fetchpriority="high">
+      <figcaption>Ediciones físicas incorporadas a PC Game Archive.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="wrap services-section" aria-labelledby="services-overview-title">
+  <h2 id="services-overview-title">¿En qué podemos ayudarte?</h2>
+  <div class="services-grid">
+    <article class="services-offer"><h3>Copias de seguridad</h3><p>Te orientamos sobre herramientas y procedimientos para crear tus propias copias de seguridad a partir de tus soportes originales, cuando resulte legalmente procedente.</p></article>
+    <article class="services-offer"><h3>Recuperación de soportes</h3><p>Asesoramiento ante problemas de lectura en disquetes, CD-ROM y DVD antiguos. Valoramos cada caso según el tipo de soporte y su estado.</p></article>
+    <article class="services-offer"><h3>Compatibilidad y ejecución</h3><p>Te ayudamos a identificar los entornos y ajustes que pueden permitirte volver a jugar a tus videojuegos originales de MS-DOS y Windows clásicos.</p></article>
+    <article class="services-offer"><h3>Entornos portables personalizados</h3><p>Orientación y configuración de soluciones de ejecución adaptadas a tus videojuegos y a tu equipo, utilizando componentes autorizados y tus propios archivos legítimos.</p></article>
+  </div>
+</section>
+<section class="services-soft">
+  <div class="wrap services-section services-process">
+    <div><h2>Empezamos por conocer tu caso</h2><p>Indícanos el título y edición del juego, los soportes que conservas, el sistema operativo de tu equipo y el problema que encuentras. Evaluaremos qué ayuda técnica podemos ofrecerte.</p><p>No necesitas enviar soportes ni archivos para hacer una primera consulta.</p></div>
+    <div class="services-boundary"><h3>Nuestro compromiso</h3><p>La asistencia está dirigida a usuarios legítimos de videojuegos. No ofrecemos descargas de juegos, imágenes maestras del archivo ni componentes sujetos a licencias que no permitan su redistribución. Cada caso se evalúa respetando los derechos de propiedad intelectual.</p></div>
+  </div>
+</section>
+<section class="wrap services-section" id="contactar" aria-labelledby="services-contact-title">
+  <div class="services-contact">
+    <div><h2 id="services-contact-title">¿Cómo podemos ayudarte?</h2><p>Cuéntanos qué videojuego conservas y qué necesitas. Estudiaremos tu caso.</p>
+      <p>Las consultas no implican un compromiso de contratación ni una garantía de recuperación o compatibilidad.</p></div>
+    <div class="services-channels">
+      <div><h3>Correo electrónico</h3><a class="button" href="{h(mailto)}" data-services-channel="email" data-services-email>Escribir por correo</a><p class="services-note">{h(CONTACT_EMAIL)}</p></div>
+      <div><h3>Redes sociales</h3><div class="actions">{social_links}</div></div>
+    </div>
+  </div>
+</section>
+<script src="../assets/js/search-index.js"></script>
+<script>
+(function(){{
+  var slug=(new URLSearchParams(location.search).get('juego')||'').trim();
+  if(!/^[a-z0-9-]+$/.test(slug)) return;
+  var games=Array.isArray(window.PCGA_SEARCH_INDEX)?window.PCGA_SEARCH_INDEX:[];
+  var game=games.find(function(item){{return item && item.url==='/juegos/'+slug+'/';}});
+  if(!game || !game.titulo) return;
+  var context=document.querySelector('[data-services-context]');
+  var gameTitle=document.querySelector('[data-services-game-title]');
+  var mail=document.querySelector('[data-services-email]');
+  if(!context || !gameTitle || !mail) return;
+  gameTitle.textContent=game.titulo;
+  context.setAttribute('data-game-slug',slug);
+  context.hidden=false;
+  mail.href='mailto:{h(CONTACT_EMAIL)}?subject='+encodeURIComponent('Consulta sobre '+game.titulo);
+}})();
+</script>
+</main>'''
+    jsonld = [
+        organization_jsonld(base_url),
+        {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+            {"@type":"ListItem","position":1,"name":"Inicio","item":abs_url(base_url,"")},
+            {"@type":"ListItem","position":2,"name":"Servicios","item":abs_url(base_url,route)}]},
+        {"@context":"https://schema.org","@type":"WebPage","name":"Servicios de preservación y compatibilidad",
+         "url":abs_url(base_url,route),"description":desc,"inLanguage":"es","isPartOf":{"@type":"WebSite","name":SITE_NAME,"url":abs_url(base_url,"")}},
+    ]
+    target = out / route / "index.html"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(layout(title, desc, abs_url(base_url, route), route, body, prefix=prefix,
+        subtitle="Preservación y documentación de videojuegos físicos de PC", image=abs_url(base_url,SERVICES_IMAGE), jsonld=jsonld,
+        image_alt="Videojuegos físicos de PC conservados en el archivo"), encoding="utf-8")
+
+
 def generate_contact(out: Path, base_url: str) -> None:
     title = "Contacto · PC Game Archive"
     desc = "Contacto de PC Game Archive para correcciones, aportaciones documentales y propuestas sobre videojuegos físicos de PC."
-    body = '''<main class="wrap">
+    body = f'''<main class="wrap">
   <article class="content-card">
     <h1>Contacto</h1>
     <p><strong>PC Game Archive</strong> es un proyecto dedicado a la preservación y documentación de videojuegos de PC en formato físico, con especial atención a ediciones clásicas de MS-DOS y Windows, Big Box, manuales, discos, disquetes y distribución española.</p>
     <p>Si quieres conocer nuestra finalidad, el proceso de conservación y los siguientes hitos, consulta <a href="proyecto/"><strong>El proyecto</strong></a>.</p>
     <p>Para proponer correcciones del catálogo, aportar información adicional sobre una edición concreta o compartir documentación relacionada con algún título, puedes usar estos canales.</p>
     <p>Si quieres <strong>vender o donar videojuegos físicos de PC</strong>, consulta primero nuestra página de <a href="vender-videojuegos-pc-antiguos/">ofrecimiento de juegos y colecciones</a>.</p>
-    <dl class="kv"><dt>Email</dt><dd><a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a></dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">@pc_game_archive</a></dd><dt>YouTube</dt><dd><a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">@PC_Game_Archive</a></dd></dl>
+    <p>Si necesitas ayuda para conservar tus soportes originales o volver a ejecutar tus videojuegos, consulta <a href="{SERVICES_ROUTE}">Servicios de preservación y compatibilidad</a>.</p>
+    <dl class="kv"><dt>Email</dt><dd><a href="mailto:{h(CONTACT_EMAIL)}">{h(CONTACT_EMAIL)}</a></dd><dt>Instagram</dt><dd><a href="{h(CONTACT_SOCIAL['instagram'])}" target="_blank" rel="noopener">@pc_game_archive</a></dd><dt>Threads</dt><dd><a href="{h(CONTACT_SOCIAL['threads'])}" target="_blank" rel="noopener">@pc_game_archive</a></dd><dt>YouTube</dt><dd><a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">@PC_Game_Archive</a></dd></dl>
   </article>
 </main>'''
     (out / "contacto.html").write_text(layout(title, desc, abs_url(base_url, "contacto.html"), "contacto.html", body), encoding="utf-8")
@@ -3889,6 +4033,12 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
         related_html = related_groups_html(game, related_index, prefix)
         documentation_html = documentation_block_for_game(url, documents_by_game, prefix)
         game_slug = url.strip('/').split('/')[-1]
+        services_href = f"{prefix}{SERVICES_ROUTE}?juego={quote(game_slug)}"
+        services_block = f'''<section class="piece-services-card" aria-labelledby="piece-services-title">
+  <h2 id="piece-services-title">¿Tienes el original y necesitas ayuda?</h2>
+  <p>Consúltanos sobre la conservación de tus soportes y la ejecución de este juego en tu equipo.</p>
+  <a class="button button-secondary" href="{h(services_href)}" data-services-game="1" data-game-slug="{h(game_slug)}" data-game-title="{h(title)}">Consultar servicios</a>
+</section>'''
         support_href = f"{prefix}apoyar/?juego={quote(game_slug)}"
         support_block = f'''<section class="piece-support-card" aria-labelledby="piece-support-title">
   <div>
@@ -3956,6 +4106,7 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
         <div class="actions"><a class="button" href="{home_href(prefix)}">Volver al catálogo</a>{ig_btn}</div>
       </section>
       {support_block}
+      {services_block}
     </div>
     <section class="content-card">
       <p class="eyebrow">Ficha #{h(game.get('num') or '000000')}</p>
@@ -3993,7 +4144,7 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
 
 
 def generate_sitemap(games: list[dict[str, Any]], documents: list[dict[str, Any]], news: list[dict[str, Any]], out: Path, base_url: str, gallery_index: dict[str, list[str]] | None = None) -> None:
-    urls = ["", "series.html", "contacto.html", "proyecto/", "vender-videojuegos-pc-antiguos/", "apoyar/", "novedades/", "documentacion/", "videos/"] + [p["filename"] for p in SEO_LANDING_PAGES]
+    urls = ["", "series.html", "contacto.html", "proyecto/", "vender-videojuegos-pc-antiguos/", "apoyar/", SERVICES_ROUTE, "novedades/", "documentacion/", "videos/"] + [p["filename"] for p in SEO_LANDING_PAGES]
     urls.extend(documentation_area_routes(documents))
     if any(d.get("juegos") for d in documents):
         urls.append(DOCUMENTATION_GAMES_ROUTE)
@@ -4310,6 +4461,7 @@ def main() -> int:
     generate_acquisition_landing(out, args.base_url)
     generate_project_page(out, args.base_url)
     generate_support_page(out, args.base_url)
+    generate_services_page(out, args.base_url)
     generate_contact(out, args.base_url)
     generate_game_pages(games, documents, out, project_root, args.base_url, gallery_index)
     generate_static_redirect(out, args.base_url, "bigbox.html", "juegos-pc-big-box.html", "Big Box · PC Game Archive")
@@ -4738,6 +4890,29 @@ CSS += r"""
 /* Información técnica documentada por edición */
 .technical-information{padding:22px;min-width:0}.tech-intro,.tech-muted,.tech-source{color:#555}.tech-muted{font-size:.9em}.tech-group{margin-top:20px;border-top:1px solid var(--bd);padding-top:16px}.tech-group h3,.tech-group h4{margin:0 0 12px}.tech-group summary{font-size:1.15rem;font-weight:800;cursor:pointer;padding:3px 0}.tech-profiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.tech-profile{border:1px solid var(--bd);border-radius:14px;padding:16px;min-width:0}.tech-profile dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:7px 12px;margin:0 0 12px}.tech-profile dt{font-weight:700;color:#555}.tech-profile dd{margin:0;overflow-wrap:anywhere}.tech-items{margin:10px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}.tech-items li{border:1px solid var(--bd);border-radius:12px;padding:12px;min-width:0;overflow-wrap:anywhere}.tech-items p{margin:6px 0}.tech-source{display:block;font-size:.78rem;margin-top:8px;overflow-wrap:anywhere}.tech-source a{text-decoration:underline}.tech-table-wrap{overflow-x:auto;margin-top:12px}.tech-table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92em}.tech-table th,.tech-table td{padding:10px;vertical-align:top;text-align:left;border-bottom:1px solid var(--bd)}.tech-table th{background:var(--soft)}.tech-table td:first-child small{display:block;color:#555}.technical-information [id]{scroll-margin-top:100px}
 @media(max-width:600px){.technical-information{padding:16px}.tech-profile{padding:12px}.tech-table{min-width:500px}}
+"""
+
+
+CSS += r"""
+/* Servicios de preservación y compatibilidad */
+@media(min-width:901px){.nav{flex-wrap:wrap}}
+.home-services{margin-top:22px;margin-bottom:22px}.services-strip{display:flex;align-items:center;justify-content:space-between;gap:22px;border:1px solid var(--bd);border-left:4px solid #111;border-radius:16px;background:#fff;padding:19px 22px}.services-strip h2{font-size:clamp(20px,2.4vw,25px);margin:0 0 7px}.services-strip p{margin:0;color:#444}.services-strip .button{flex-shrink:0}.pcga-search-mode .home-services{display:none!important}
+/* Portada: dos anuncios con igual anchura y botones alineados. */
+.home-announcements{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px;margin-bottom:24px;align-items:stretch}
+.home-announcements>.home-acquisition,.home-announcements>.home-services{margin:0;min-width:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;padding:24px;border-radius:24px}
+.home-announcements>.home-acquisition{border:1px solid #111}
+.home-announcements>.home-services{border:1px solid var(--bd)}
+.home-announcements .eyebrow{margin:0 0 10px}
+.home-announcements .home-services .eyebrow{color:var(--g)}
+.home-announcements h2{font-size:clamp(20px,2.1vw,25px);line-height:1.15;margin:0 0 8px;overflow-wrap:anywhere}
+.home-announcements .button{margin-top:auto;width:min(100%,220px);max-width:100%;white-space:normal;text-align:center}
+.pcga-search-mode .home-announcements{display:none}
+@media(max-width:800px){.home-announcements{grid-template-columns:minmax(0,1fr);margin-top:18px;margin-bottom:18px;gap:12px}.home-announcements>.home-acquisition,.home-announcements>.home-services{padding:18px}.home-announcements .button{width:100%}}
+
+.services-hero{background:linear-gradient(180deg,#fff,var(--soft));border-bottom:1px solid var(--bd)}.services-hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);align-items:center;gap:48px;padding-top:22px;padding-bottom:38px}.services-hero-copy{min-width:0}.services-hero h1{max-width:760px;line-height:1.04}.services-hero .breadcrumbs{padding-top:0}.services-hero .lead{max-width:670px}.services-hero-actions{margin-top:23px}.services-hero-photo{margin:0;min-width:0}.services-hero-photo img{width:100%;height:auto;max-height:430px;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:18px;border:1px solid var(--bd);display:block}.services-hero-photo figcaption{font-size:13px;color:#555;margin-top:8px}.services-context{padding:10px 13px;border-left:3px solid #111;background:#fff;border-radius:0 9px 9px 0}.services-context[hidden]{display:none}
+.services-section{padding-top:34px;padding-bottom:34px}.services-section h2{margin-bottom:17px}.services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.services-offer{border:1px solid var(--bd);border-radius:16px;background:#fff;padding:22px}.services-offer h3{margin:0 0 10px;font-size:20px}.services-offer p{margin:0;color:#444}.services-soft{background:var(--soft);border-block:1px solid var(--bd)}.services-process{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}.services-process p{margin-top:0}.services-boundary{border:1px solid var(--bd);border-radius:16px;background:#fff;padding:20px}.services-boundary h3{margin:0 0 10px}.services-boundary p:last-child{margin-bottom:0}.services-contact{border:1px solid var(--bd);border-radius:20px;background:#fff;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.services-contact p{color:#444}.services-channels{display:grid;gap:14px;min-width:0}.services-channels>div+div{border-top:1px solid var(--bd);padding-top:12px}.services-channels h3{margin:0 0 10px;font-size:17px}.services-note{font-size:13px;overflow-wrap:anywhere;margin:7px 0 0}.services-page #contactar{scroll-margin-top:145px}.piece-services-card{border:1px solid var(--bd);background:#fff;border-radius:18px;padding:18px}.piece-services-card h2{font-size:20px;margin:0 0 8px}.piece-services-card p{color:#444;margin:0 0 15px}.piece-services-card .button{width:100%;text-align:center;justify-content:center;white-space:normal}
+@media(max-width:850px){.services-hero-grid{grid-template-columns:1fr;gap:22px}.services-hero-photo img{max-height:300px;aspect-ratio:16/9}.services-process,.services-contact{grid-template-columns:1fr;gap:18px}.services-hero-grid{padding-bottom:26px}}
+@media(max-width:600px){.services-strip{align-items:flex-start;flex-direction:column;gap:13px;padding:16px}.services-strip .button{width:100%}.services-grid{grid-template-columns:1fr}.services-section{padding-top:25px;padding-bottom:25px}.services-offer,.services-contact{padding:17px}.services-hero-actions .button{width:100%;text-align:center;justify-content:center}.services-channels .button{max-width:100%;white-space:normal}}
 """
 
 if __name__ == "__main__":

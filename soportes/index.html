@@ -73,7 +73,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
   gtag('config','G-SQN0WTMVP3',{page_location:window.PCGA_TRACKING_LOCATION});
 }
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/","logo":"https://www.pcgamearchive.org/logo.png","sameAs":["https://www.instagram.com/pc_game_archive/","https://www.youtube.com/@PC_Game_Archive"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/","logo":"https://www.pcgamearchive.org/logo.png","sameAs":["https://www.instagram.com/pc_game_archive/","https://www.threads.com/@pc_game_archive","https://www.youtube.com/@PC_Game_Archive"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Soportes · PC Game Archive","url":"https://www.pcgamearchive.org/soportes/","inLanguage":"es","isPartOf":{"@type":"WebSite","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"},"mainEntity":{"@type":"ItemList","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"name":"CD-ROM","url":"https://www.pcgamearchive.org/soportes/cd-rom/"},{"@type":"ListItem","position":2,"name":"Disquete 3,5\"","url":"https://www.pcgamearchive.org/soportes/disquete-3-5/"},{"@type":"ListItem","position":3,"name":"Disquete 5,25\"","url":"https://www.pcgamearchive.org/soportes/disquete-5-25/"},{"@type":"ListItem","position":4,"name":"DVD-ROM","url":"https://www.pcgamearchive.org/soportes/dvd-rom/"},{"@type":"ListItem","position":5,"name":"CD de audio","url":"https://www.pcgamearchive.org/soportes/cd-de-audio/"}]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.pcgamearchive.org/"},{"@type":"ListItem","position":2,"name":"Soportes","item":"https://www.pcgamearchive.org/soportes/"}]}</script>
 </head>
@@ -130,6 +130,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
 <a href="../proyecto/">El proyecto</a>
 <a href="../vender-videojuegos-pc-antiguos/">Ofrecer juegos</a>
 <a href="../apoyar/">Apoyar</a>
+<a href="../servicios/">Servicios</a>
 <a href="../contacto.html">Contacto</a>
       </nav>
     </div>
@@ -153,7 +154,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
   <div class="wrap footrow">
     <div class="footer-identity">
       <p class="footer-mission">Preservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos.</p>
-      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.threads.com/@pc_game_archive" target="_blank" rel="noopener">Threads</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
     </div>
     <button class="to-top" type="button" data-scroll-top>Subir</button>
   </div>
@@ -202,6 +203,44 @@ document.addEventListener('click',function(e){
   }
 
   var href=link.getAttribute('href')||'';
+  var serviceGame=link.getAttribute('data-services-game');
+  if(serviceGame){
+    if(window.PCGA_ANALYTICS_ENABLED){
+      gtag('event','servicios_game_click',{
+        game_slug:link.getAttribute('data-game-slug')||'',
+        game_title:link.getAttribute('data-game-title')||'',
+        source_page:location.pathname
+      });
+    }
+    return;
+  }
+  var serviceChannel=link.getAttribute('data-services-channel');
+  if(serviceChannel){
+    if(!window.PCGA_ANALYTICS_ENABLED) return;
+    var serviceContext=document.querySelector('[data-services-context]');
+    var serviceEvent={
+      channel:serviceChannel,
+      source_page:location.pathname,
+      game_slug:serviceContext && !serviceContext.hidden ? (serviceContext.getAttribute('data-game-slug')||'') : ''
+    };
+    if(serviceChannel==='email'){
+      e.preventDefault();
+      var serviceFollowed=false;
+      var serviceFollow=function(){
+        if(serviceFollowed) return;
+        serviceFollowed=true;
+        location.href=href;
+      };
+      serviceEvent.event_callback=serviceFollow;
+      serviceEvent.event_timeout=700;
+      gtag('event','servicios_email_click',serviceEvent);
+      window.setTimeout(serviceFollow,800);
+    }else{
+      gtag('event','servicios_social_click',serviceEvent);
+    }
+    return;
+  }
+
   var acquisition=link.getAttribute('data-acquisition-intent');
   if(acquisition){
     var offerEvent={

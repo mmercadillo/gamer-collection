@@ -485,3 +485,14 @@ Validación: `python TEST_DOCUMENTACION_TECNICA.py`, `python TEST_BIBLIOTECA.py`
 - `fuentes`: identificador local, tipo, nombre, soporte, idioma, fecha del documento, versión del juego y referencia cuando se conozcan.
 
 Cada registro de los cuatro primeros bloques debe señalar `fuente` (ID existente en `fuentes`) y puede incluir `seccion`. La fecha del documento y la versión documentada no son la fecha de lanzamiento ni la revisión física de la edición. No inventar valores. Las fichas sin datos técnicos no necesitan el bloque. El generador presenta la información en HTML y la añade al índice de búsqueda general, sin introducir filtros ni afirmar compatibilidad probada. El piloto es Gabriel Knight 3 (Big Box), a partir de Readme.txt y EULA.txt del CD 1.
+
+
+## Servicios de preservación y compatibilidad
+
+La página `/servicios/` recibe consultas y ofrece orientación sobre copias de seguridad propias, soportes antiguos, compatibilidad y entornos personalizados. No ofrece pagos, precios, descargas de juegos ni copias del máster. La evaluación de cada consulta precede a cualquier compromiso.
+
+Accesos desde navegación, portada, contacto y fichas individuales (`/servicios/?juego=<slug>`). El contexto solo se muestra si el slug corresponde a una ficha existente, y el asunto del correo se genera a partir del título del catálogo. Los canales oficiales se configuran mediante `CONTACT_EMAIL` y `CONTACT_SOCIAL` del generador: correo, Instagram y Threads. No se publica X hasta disponer del enlace oficial.
+
+Eventos GA4: `servicios_game_click` al acceder desde una ficha, `servicios_email_click` al pulsar el correo y `servicios_social_click` al pulsar Instagram/Threads. Se incluyen canal (cuando procede), página de origen y slug de juego si se conoce. No se registran mensajes ni datos del remitente. Las métricas son clics, no solicitudes efectivamente enviadas. En localhost no se envían estos eventos.
+
+Pruebas: `python TEST_SERVICIOS.py`, `node TEST_SERVICIOS_JS.cjs` (después de ejecutar `python generar_web.py`). La fotografía de portada procede de una incorporación real ya publicada en el archivo.

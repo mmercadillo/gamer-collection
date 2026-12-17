@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-17",
+    "titulo": "Nuevos servicios de preservación y compatibilidad",
+    "descripcion": "PC Game Archive amplía su actividad con una nueva sección de asistencia técnica para ayudarte a conservar tus videojuegos originales, crear copias de seguridad y volver a disfrutar de tus clásicos de PC en equipos actuales.",
+    "url": "servicios/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-12-16",
     "titulo": "Gabriel Knight 3: guía de ejecución con 86Box",
     "descripcion": "Gabriel Knight 3 funciona con Windows 98 SE y 86Box, con visualización y fluidez satisfactorias, aunque el audio no es perfecto. Documentamos instalación, guardado/carga, perfil Voodoo2, carencias y dependencia del anfitrión.",

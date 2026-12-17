@@ -132,6 +132,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
 <a href="../../proyecto/">El proyecto</a>
 <a href="../../vender-videojuegos-pc-antiguos/">Ofrecer juegos</a>
 <a href="../../apoyar/">Apoyar</a>
+<a href="../../servicios/">Servicios</a>
 <a href="../../contacto.html">Contacto</a>
       </nav>
     </div>
@@ -158,6 +159,11 @@ if(window.PCGA_ANALYTICS_ENABLED){
     <p class="piece-support-note">Las aportaciones contribuyen al mantenimiento general de PC Game Archive y no quedan asignadas exclusivamente a una pieza concreta.</p>
   </div>
   <a class="button" href="../../apoyar/?juego=nyr-new-york-race-chj-cddvd" data-game-support="1" data-game-title="NYR: New York Race" data-game-slug="nyr-new-york-race-chj-cddvd" data-game-num="000000" data-game-format="DVD Case">Apoyar la conservación de esta pieza</a>
+</section>
+      <section class="piece-services-card" aria-labelledby="piece-services-title">
+  <h2 id="piece-services-title">¿Tienes el original y necesitas ayuda?</h2>
+  <p>Consúltanos sobre la conservación de tus soportes y la ejecución de este juego en tu equipo.</p>
+  <a class="button button-secondary" href="../../servicios/?juego=nyr-new-york-race-chj-cddvd" data-services-game="1" data-game-slug="nyr-new-york-race-chj-cddvd" data-game-title="NYR: New York Race">Consultar servicios</a>
 </section>
     </div>
     <section class="content-card">
@@ -259,7 +265,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
   <div class="wrap footrow">
     <div class="footer-identity">
       <p class="footer-mission">Preservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos.</p>
-      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.threads.com/@pc_game_archive" target="_blank" rel="noopener">Threads</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
     </div>
     <button class="to-top" type="button" data-scroll-top>Subir</button>
   </div>
@@ -308,6 +314,44 @@ document.addEventListener('click',function(e){
   }
 
   var href=link.getAttribute('href')||'';
+  var serviceGame=link.getAttribute('data-services-game');
+  if(serviceGame){
+    if(window.PCGA_ANALYTICS_ENABLED){
+      gtag('event','servicios_game_click',{
+        game_slug:link.getAttribute('data-game-slug')||'',
+        game_title:link.getAttribute('data-game-title')||'',
+        source_page:location.pathname
+      });
+    }
+    return;
+  }
+  var serviceChannel=link.getAttribute('data-services-channel');
+  if(serviceChannel){
+    if(!window.PCGA_ANALYTICS_ENABLED) return;
+    var serviceContext=document.querySelector('[data-services-context]');
+    var serviceEvent={
+      channel:serviceChannel,
+      source_page:location.pathname,
+      game_slug:serviceContext && !serviceContext.hidden ? (serviceContext.getAttribute('data-game-slug')||'') : ''
+    };
+    if(serviceChannel==='email'){
+      e.preventDefault();
+      var serviceFollowed=false;
+      var serviceFollow=function(){
+        if(serviceFollowed) return;
+        serviceFollowed=true;
+        location.href=href;
+      };
+      serviceEvent.event_callback=serviceFollow;
+      serviceEvent.event_timeout=700;
+      gtag('event','servicios_email_click',serviceEvent);
+      window.setTimeout(serviceFollow,800);
+    }else{
+      gtag('event','servicios_social_click',serviceEvent);
+    }
+    return;
+  }
+
   var acquisition=link.getAttribute('data-acquisition-intent');
   if(acquisition){
     var offerEvent={

@@ -73,7 +73,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
   gtag('config','G-SQN0WTMVP3',{page_location:window.PCGA_TRACKING_LOCATION});
 }
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/","logo":"https://www.pcgamearchive.org/logo.png","sameAs":["https://www.instagram.com/pc_game_archive/","https://www.youtube.com/@PC_Game_Archive"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/","logo":"https://www.pcgamearchive.org/logo.png","sameAs":["https://www.instagram.com/pc_game_archive/","https://www.threads.com/@pc_game_archive","https://www.youtube.com/@PC_Game_Archive"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Survival horror: juegos de PC","url":"https://www.pcgamearchive.org/generos/survival-horror/","description":"15 ediciones físicas de videojuegos de PC relacionadas con Survival horror, documentadas en PC Game Archive.","inLanguage":"es","isPartOf":{"@type":"WebSite","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"},"mainEntity":{"@type":"ItemList","numberOfItems":15,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://www.pcgamearchive.org/juegos/alone-in-the-dark-bigbox/","name":"Alone in the Dark"},{"@type":"ListItem","position":2,"url":"https://www.pcgamearchive.org/juegos/dino-crisis-bigbox/","name":"Dino Crisis"},{"@type":"ListItem","position":3,"url":"https://www.pcgamearchive.org/juegos/resident-evil-2-bigbox/","name":"Resident Evil 2"},{"@type":"ListItem","position":4,"url":"https://www.pcgamearchive.org/juegos/martian-gothic-unification-bigbox/","name":"Martian Gothic: Unification"},{"@type":"ListItem","position":5,"url":"https://www.pcgamearchive.org/juegos/alone-in-the-dark-2-bigbox/","name":"Alone in the Dark 2"},{"@type":"ListItem","position":6,"url":"https://www.pcgamearchive.org/juegos/alone-in-the-dark-3-bigbox/","name":"Alone in the Dark 3"},{"@type":"ListItem","position":7,"url":"https://www.pcgamearchive.org/juegos/nocturne-bigbox/","name":"Nocturne"},{"@type":"ListItem","position":8,"url":"https://www.pcgamearchive.org/juegos/gorky-17-bigbox/","name":"Gorky 17"},{"@type":"ListItem","position":9,"url":"https://www.pcgamearchive.org/juegos/the-thing-bestsellers-cddvd/","name":"The Thing"},{"@type":"ListItem","position":10,"url":"https://www.pcgamearchive.org/juegos/alone-in-the-dark-cddvd/","name":"Alone in the Dark: The new nightmare"},{"@type":"ListItem","position":11,"url":"https://www.pcgamearchive.org/juegos/obscure-cddvd/","name":"Obscure"},{"@type":"ListItem","position":12,"url":"https://www.pcgamearchive.org/juegos/manhunt-cddvd/","name":"Manhunt"},{"@type":"ListItem","position":13,"url":"https://www.pcgamearchive.org/juegos/dead-space-cddvd/","name":"Dead Space"},{"@type":"ListItem","position":14,"url":"https://www.pcgamearchive.org/juegos/the-thing-la-cosa-cddvd/","name":"The Thing (La Cosa)"},{"@type":"ListItem","position":15,"url":"https://www.pcgamearchive.org/juegos/resident-evil-2-jewelcase/","name":"Resident Evil 2"}]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.pcgamearchive.org/"},{"@type":"ListItem","position":2,"name":"Géneros","item":"https://www.pcgamearchive.org/generos/"},{"@type":"ListItem","position":3,"name":"Survival horror","item":"https://www.pcgamearchive.org/generos/survival-horror/"}]}</script>
 </head>
@@ -130,6 +130,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
 <a href="../../proyecto/">El proyecto</a>
 <a href="../../vender-videojuegos-pc-antiguos/">Ofrecer juegos</a>
 <a href="../../apoyar/">Apoyar</a>
+<a href="../../servicios/">Servicios</a>
 <a href="../../contacto.html">Contacto</a>
       </nav>
     </div>
@@ -302,7 +303,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
   <div class="wrap footrow">
     <div class="footer-identity">
       <p class="footer-mission">Preservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos.</p>
-      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.threads.com/@pc_game_archive" target="_blank" rel="noopener">Threads</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
     </div>
     <button class="to-top" type="button" data-scroll-top>Subir</button>
   </div>
@@ -351,6 +352,44 @@ document.addEventListener('click',function(e){
   }
 
   var href=link.getAttribute('href')||'';
+  var serviceGame=link.getAttribute('data-services-game');
+  if(serviceGame){
+    if(window.PCGA_ANALYTICS_ENABLED){
+      gtag('event','servicios_game_click',{
+        game_slug:link.getAttribute('data-game-slug')||'',
+        game_title:link.getAttribute('data-game-title')||'',
+        source_page:location.pathname
+      });
+    }
+    return;
+  }
+  var serviceChannel=link.getAttribute('data-services-channel');
+  if(serviceChannel){
+    if(!window.PCGA_ANALYTICS_ENABLED) return;
+    var serviceContext=document.querySelector('[data-services-context]');
+    var serviceEvent={
+      channel:serviceChannel,
+      source_page:location.pathname,
+      game_slug:serviceContext && !serviceContext.hidden ? (serviceContext.getAttribute('data-game-slug')||'') : ''
+    };
+    if(serviceChannel==='email'){
+      e.preventDefault();
+      var serviceFollowed=false;
+      var serviceFollow=function(){
+        if(serviceFollowed) return;
+        serviceFollowed=true;
+        location.href=href;
+      };
+      serviceEvent.event_callback=serviceFollow;
+      serviceEvent.event_timeout=700;
+      gtag('event','servicios_email_click',serviceEvent);
+      window.setTimeout(serviceFollow,800);
+    }else{
+      gtag('event','servicios_social_click',serviceEvent);
+    }
+    return;
+  }
+
   var acquisition=link.getAttribute('data-acquisition-intent');
   if(acquisition){
     var offerEvent={
