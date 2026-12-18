@@ -4,6 +4,7 @@
   const grid = document.querySelector('[data-catalog-list], .grid.cards');
   const forms = document.querySelectorAll('form.catalog-search, form.search-hero, form.toolbar');
   const sentinel = document.querySelector('[data-load-sentinel]');
+  const compactCards = !!grid && grid.hasAttribute('data-compact-cards');
   const games = Array.isArray(window.PCGA_SEARCH_INDEX) ? window.PCGA_SEARCH_INDEX : [];
   const FILTER_FIELDS = ['formato','serie','genero','plataforma','desarrollador','distribuidor','mercado','idioma','soporte','tipo_edicion','anio'];
   const FACET_FIELDS = [
@@ -315,5 +316,6 @@
     const gameId=esc(rawUrl.replace(/^\/+|\/+$/g,'').split('/').pop()||'game_unknown');
     const platforms=(g.plataforma||[]).filter(Boolean).slice(0,3).join(', ');let imageAlt='Portada de '+(g.titulo||'videojuego');if(g.formato)imageAlt+=', formato '+g.formato;if(platforms)imageAlt+=', para '+platforms;
     const onerror=`var q=(this.dataset.pcgaImageFallbacks||'').split('|').filter(Boolean);var i=Number(this.dataset.pcgaImageFallbackIndex||0);if(i<q.length){this.dataset.pcgaImageFallbackIndex=String(i+1);this.src=q[i];}else{this.onerror=null;this.src='/no_disponible.png';this.alt='Imagen no disponible';this.classList.add('missing');}`;
-    return `<a class="game-card" href="${url}" data-game-link data-game-id="${gameId}"><img src="${img}" alt="${esc(imageAlt)}" loading="lazy" decoding="async" width="420" height="315" data-pcga-image-fallbacks="${fallbackData}" data-pcga-image-fallback-index="0" onerror="${onerror}"><span class="game-card-body"><strong>${esc(g.titulo)}</strong><small>${esc((g.genero||[]).join(', '))}</small><span class="tagrow">${tags}</span></span></a>`;
+    const details=`<small>${esc((g.genero||[]).join(', '))}</small>`+(compactCards?'':`<span class="tagrow">${tags}</span>`);
+    return `<a class="game-card${compactCards?' game-card-compact':''}" href="${url}" data-game-link data-game-id="${gameId}"><img src="${img}" alt="${esc(imageAlt)}" loading="lazy" decoding="async" width="420" height="315" data-pcga-image-fallbacks="${fallbackData}" data-pcga-image-fallback-index="0" onerror="${onerror}"><span class="game-card-body"><strong>${esc(g.titulo)}</strong>${details}</span></a>`;
   }})();

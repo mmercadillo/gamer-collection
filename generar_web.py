@@ -76,6 +76,7 @@ GA_ID = "G-SQN0WTMVP3"
 OG_IMAGE = "/no_disponible.png"
 PENDING_NUM = "000000"
 CATALOG_PAGE_SIZE = 24
+VIDEO_PAGE_SIZE = 48
 RECENT_INCORPORATIONS_LIMIT = 6
 LATEST_INCORPORATIONS_LIMIT = 24
 IMAGE_EXTENSIONS = ("jpg", "jpeg", "png", "webp", "JPG", "JPEG", "PNG", "WEBP")
@@ -1536,7 +1537,7 @@ if(typeof gtag==='function' && (location.pathname==='/apoyar/' || location.pathn
 '''
 
 
-def card(game: dict[str, Any], prefix: str = "", meta: str = "") -> str:
+def card(game: dict[str, Any], prefix: str = "", meta: str = "", *, compact: bool = False) -> str:
     url = game_href(game, prefix)
     img = resolved_primary_image(game)
     title = text(game.get("titulo"))
@@ -1546,13 +1547,16 @@ def card(game: dict[str, Any], prefix: str = "", meta: str = "") -> str:
     meta_html = f'<small class="game-card-meta">{h(meta)}</small>' if meta else ""
     image_alt = edition_image_label(game, kind="cover")
     fallback_attrs = image_fallback_attributes(game, img)
-    return f'''<a class="game-card" href="{h(url)}" data-game-link data-game-id="{h(game_id)}">
+    card_class = "game-card game-card-compact" if compact else "game-card"
+    details = f'''<small>{h(text(game.get('genero')))}</small>
+    {meta_html}'''
+    if not compact:
+        details += f'\n    <span class="tagrow">{tag_html}</span>'
+    return f'''<a class="{card_class}" href="{h(url)}" data-game-link data-game-id="{h(game_id)}">
   <img src="{h(img)}" alt="{h(image_alt)}" loading="lazy" decoding="async" width="420" height="315" {fallback_attrs} />
   <span class="game-card-body">
     <strong>{h(title)}</strong>
-    <small>{h(text(game.get('genero')))}</small>
-    {meta_html}
-    <span class="tagrow">{tag_html}</span>
+    {details}
   </span>
 </a>'''
 
@@ -2091,6 +2095,7 @@ def write_assets(out: Path, games: list[dict[str, Any]]) -> None:
     search_index_js = "window.PCGA_SEARCH_INDEX=" + json.dumps(build_search_index(games), ensure_ascii=False, separators=(",", ":")) + ";\n"
     (out / "assets/js/search-index.js").write_text(search_index_js, encoding="utf-8")
     (out / "assets/js/catalogo.js").write_text(JS, encoding="utf-8")
+    (out / "assets/js/galeria-ficha.js").write_text(PIECE_GALLERY_JS, encoding="utf-8")
 
 
 
@@ -2115,23 +2120,23 @@ def pagination_numbers(current: int, total: int) -> list[int | None]:
     return result
 
 
-def pagination_html(current: int, total: int) -> str:
+def pagination_html(current: int, total: int, route_for_page=catalog_page_route, label: str = "Paginación del catálogo") -> str:
     # Navegación mediante enlaces HTML reales, independiente de JavaScript.
     if total <= 1:
         return ""
     parts: list[str] = []
     if current > 1:
-        parts.append(f'<a class="pagination-prev" href="{h(site_path(catalog_page_route(current - 1)))}" rel="prev">← Anterior</a>')
+        parts.append(f'<a class="pagination-prev" href="{h(site_path(route_for_page(current - 1)))}" rel="prev">← Anterior</a>')
     for number in pagination_numbers(current, total):
         if number is None:
             parts.append('<span class="pagination-gap" aria-hidden="true">…</span>')
         elif number == current:
             parts.append(f'<span class="pagination-current" aria-current="page">{number}</span>')
         else:
-            parts.append(f'<a href="{h(site_path(catalog_page_route(number)))}" aria-label="Página {number}">{number}</a>')
+            parts.append(f'<a href="{h(site_path(route_for_page(number)))}" aria-label="Página {number}">{number}</a>')
     if current < total:
-        parts.append(f'<a class="pagination-next" href="{h(site_path(catalog_page_route(current + 1)))}" rel="next">Siguiente →</a>')
-    return '<nav class="pagination" aria-label="Paginación del catálogo">' + "".join(parts) + '</nav>'
+        parts.append(f'<a class="pagination-next" href="{h(site_path(route_for_page(current + 1)))}" rel="next">Siguiente →</a>')
+    return f'<nav class="pagination" aria-label="{h(label)}">' + "".join(parts) + '</nav>'
 
 
 def catalog_breadcrumb_jsonld(base_url: str, page_number: int) -> dict[str, Any]:
@@ -2685,26 +2690,102 @@ def video_tracking_attrs(game: dict[str, Any], location: str) -> str:
             f'data-video-location="{h(location)}"')
 
 
-def generate_videos(games: list[dict[str, Any]], out: Path, base_url: str, gallery_index: dict[str, list[str]] | None = None) -> None:
+def video_sort_key(game: dict[str, Any]) -> tuple:
+    """Primero fichas numeradas; después las pendientes por título, de forma estable."""
+    raw = str(game.get("num") or PENDING_NUM).strip()
+    number = int(raw) if re.fullmatch(r"[0-9]+", raw) else 0
+    title_key = entity_key(text(game.get("titulo")))
+    url = str(game.get("url") or "").rstrip("/")
+    return (0, number, title_key, url) if number > 0 else (1, 0, title_key, url)
+
+
+def published_video_games(games: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Una introducción por ruta válida, sin depender de que el MP4 esté en el ZIP."""
+    candidates = {}
+    for game in games:
+        url = str(game.get("url") or "")
+        if game.get("video_intro") is True and re.fullmatch(r"juegos/[a-z0-9\-]+/", url):
+            candidates.setdefault(url, game)
+    return sorted(candidates.values(), key=video_sort_key)
+
+
+def prepare_video_posters(games: list[dict[str, Any]], project_root: Path, out: Path) -> dict[str, str]:
+    """Publica miniaturas por slug exacto; conserva intactos los originales de YouTube."""
+    source_dir = project_root / "miniaturas-youtube"
+    if not source_dir.is_dir():
+        return {}
+    try:
+        from PIL import Image, features
+        webp = features.check("webp")
+    except ImportError:
+        webp = False
+    result = {}
+    for game in published_video_games(games):
+        url = game["url"]
+        slug = url.strip("/").split("/")[-1]
+        source = next((source_dir / (slug + ext) for ext in (".png", ".jpg", ".jpeg", ".webp", ".PNG", ".JPG", ".JPEG", ".WEBP") if (source_dir / (slug + ext)).is_file()), None)
+        if source is None:
+            continue
+        relpath = f"assets/video-posters/{slug}" + (".webp" if webp else source.suffix.lower())
+        dest = out / relpath
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            if not dest.is_file() or dest.stat().st_mtime_ns != source.stat().st_mtime_ns:
+                if webp:
+                    with Image.open(source) as image:
+                        image = image.convert("RGB")
+                        image.thumbnail((1280, 720), Image.Resampling.LANCZOS)
+                        image.save(dest, format="WEBP", quality=85, method=4)
+                    os.utime(dest, ns=(source.stat().st_atime_ns, source.stat().st_mtime_ns))
+                else:
+                    shutil.copy2(source, dest)
+            result[url] = site_path(relpath)
+        except (OSError, ValueError) as exc:
+            print(f"AVISO miniatura de vídeo {slug}: {exc}; se mantiene la fotografía documental.")
+    return result
+
+
+def video_poster(game: dict[str, Any], gallery: list[str], video_posters: dict[str, str] | None = None) -> str:
+    """Misma portada en reproductores, datos estructurados y sitemap audiovisual."""
+    return (video_posters or {}).get(str(game.get("url") or "")) or (gallery[0] if gallery else resolved_primary_image(game))
+
+
+def videos_page_route(page_number: int) -> str:
+    return "videos/" if page_number <= 1 else f"videos/pagina/{page_number}/"
+
+
+def generate_videos(games: list[dict[str, Any]], out: Path, base_url: str, gallery_index: dict[str, list[str]] | None = None, video_posters: dict[str, str] | None = None) -> None:
     # Los ficheros audiovisuales se publican independientemente del ZIP de código.
-    route = "videos/"
-    prefix = rel_prefix_for(route + "index.html")
     gallery_index = gallery_index or {}
-    selected = sorted(
-        (g for g in games if g.get("video_intro") is True and str(g.get("url") or "").startswith("juegos/")),
-        key=lambda g: (int(str(g.get("num") or "0")) if str(g.get("num") or "0").isdigit() else float("inf"), str(g.get("url") or "")),
-    )
-    entries = []
-    for game in selected:
-        game_url = str(game["url"]).strip()
-        slug = game_url.rstrip("/").split("/")[-1]
-        title = text(game.get("titulo"))
-        number = str(game.get("num") or "000000")
-        gallery = gallery_index.get(game_url, [])
-        primary_image_path = gallery[0] if gallery else None
-        poster = primary_image_path or resolved_primary_image(game)
-        tracking = video_tracking_attrs(game, "videos")
-        entries.append(f'''<article class="intro-list-card">
+    selected = published_video_games(games)
+    total_pages = max(1, math.ceil(len(selected) / VIDEO_PAGE_SIZE))
+    # Retirar únicamente índices paginados obsoletos; nunca MP4 ni páginas de reproducción.
+    paginated = out / "videos" / "pagina"
+    if paginated.is_dir():
+        for directory in paginated.iterdir():
+            if directory.is_dir() and directory.name.isascii() and directory.name.isdigit() and int(directory.name) > total_pages:
+                index = directory / "index.html"
+                if index.is_file() and 'class="wrap intro-list-grid"' in index.read_text(encoding="utf-8"):
+                    index.unlink()
+                    if not any(directory.iterdir()):
+                        directory.rmdir()
+
+    description = "Introducciones originales de los videojuegos de PC conservados y documentados en PC Game Archive."
+    for page_number in range(1, total_pages + 1):
+        route = videos_page_route(page_number)
+        prefix = rel_prefix_for(route + "index.html")
+        start = (page_number - 1) * VIDEO_PAGE_SIZE
+        end = min(start + VIDEO_PAGE_SIZE, len(selected))
+        entries = []
+        for game in selected[start:end]:
+            game_url = str(game["url"]).strip()
+            slug = game_url.rstrip("/").split("/")[-1]
+            title = text(game.get("titulo"))
+            number = str(game.get("num") or PENDING_NUM)
+            gallery = gallery_index.get(game_url, [])
+            poster = video_poster(game, gallery, video_posters)
+            tracking = video_tracking_attrs(game, "videos")
+            entries.append(f'''<article class="intro-list-card">
   <div class="intro-list-heading">
     <p class="eyebrow">Ficha #{h(number)}</p>
     <h2><a href="{prefix}{h(game_url)}" data-video-game-link="1" data-game-num="{h(number)}" data-game-slug="{h(slug)}" data-video-location="videos">{h(title)}</a></h2>
@@ -2713,25 +2794,44 @@ def generate_videos(games: list[dict[str, Any]], out: Path, base_url: str, galle
     <source src="{prefix}videos/{h(slug)}.mp4" type="video/mp4">
     Tu navegador no permite reproducir este vídeo.
   </video>
-  <p class="intro-watch-link"><a href="{prefix}videos/{h(slug)}/">Abrir página de esta introducción</a></p>
+  <p class="intro-watch-link"><a href="{prefix}videos/{h(slug)}/" aria-label="{h("Abrir introducción de " + title)}">Abrir introducción</a></p>
 </article>''')
-    description = "Introducciones originales de los videojuegos de PC conservados y documentados en PC Game Archive."
-    listing = ''.join(entries) if entries else '<p>Actualmente no hay introducciones publicadas.</p>'
-    body = f'''<main>
+        listing = ''.join(entries) if entries else '<p>Actualmente no hay introducciones publicadas.</p>'
+        page_suffix = "" if page_number == 1 else f" · Página {page_number}"
+        page_description = description if page_number == 1 else f"{description} Página {page_number}."
+        page_heading = f"Introducciones originales{page_suffix}"
+        crumb = "Vídeos" if page_number == 1 else f'<a href="{prefix}videos/">Vídeos</a> / Página {page_number}'
+        pagination = pagination_html(page_number, total_pages, videos_page_route, "Paginación de vídeos")
+        page_info = (
+            f'<p class="count">Mostrando {start + 1}–{end} de {len(selected)}</p>' if total_pages > 1 else ""
+        )
+        counter_label = "introducción disponible" if len(selected) == 1 else "introducciones disponibles"
+        bottom_pagination = f'<div class="wrap video-list-pagination">{pagination}</div>' if pagination else ""
+        body = f'''<main class="video-catalog-page">
   <section class="wrap page-head">
-    <nav class="breadcrumbs" aria-label="Migas de pan"><a href="{home_href(prefix)}">Inicio</a> / Vídeos</nav>
-    <p class="eyebrow">Archivo audiovisual</p>
-    <h1>Introducciones originales</h1>
-    <p class="lead">Revive las introducciones de los juegos conservados en PC Game Archive. Cada vídeo está vinculado a su edición física documentada.</p>
-    <p>{len(selected)} introducciones disponibles · Ordenadas por número de ficha</p>
-    <p>También puedes seguir nuestras publicaciones audiovisuales en <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer"><strong>el canal de YouTube de PC Game Archive</strong></a>. Las introducciones siguen disponibles en el propio archivo y vinculadas a sus fichas documentales.</p>
+    <nav class="breadcrumbs" aria-label="Migas de pan"><a href="{home_href(prefix)}">Inicio</a> / {crumb}</nav>
+    <div class="video-catalog-overview">
+      <div class="video-catalog-copy">
+        <p class="eyebrow">Archivo audiovisual</p>
+        <h1>{h(page_heading)}</h1>
+        <p class="lead">Revive las introducciones de los juegos conservados en PC Game Archive. Cada vídeo está vinculado a su edición física documentada.</p>
+        <p>También puedes seguir nuestras publicaciones audiovisuales en <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer"><strong>el canal de YouTube de PC Game Archive</strong></a>.</p>
+      </div>
+      <aside class="stats-card video-stats-card" aria-label="Introducciones del archivo">
+        <strong>{len(selected)}</strong> <span>{counter_label}</span>
+      </aside>
+    </div>
+    {page_info}
+    {pagination}
   </section>
   <section class="wrap intro-list-grid" aria-label="Catálogo de introducciones">{listing}</section>
+  {bottom_pagination}
 </main>'''
-    structured = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Introducciones originales · PC Game Archive", "description": description, "url": abs_url(base_url, route)}]
-    target = out / route / "index.html"
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(layout("Vídeos · PC Game Archive", description, abs_url(base_url, route), route, body, prefix=prefix, subtitle="Introducciones originales de videojuegos de PC", jsonld=structured), encoding="utf-8")
+        structured = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{page_heading} · PC Game Archive", "description": page_description, "url": abs_url(base_url, route)}]
+        target = out / route / "index.html"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(layout(f"Vídeos{page_suffix} · PC Game Archive", page_description, abs_url(base_url, route), "videos/", body,
+                                 prefix=prefix, subtitle="Introducciones originales de videojuegos de PC", jsonld=structured), encoding="utf-8")
     # Página de reproducción individual: el vídeo es el contenido principal.
     for game in selected:
         game_url = str(game["url"]).strip()
@@ -2741,7 +2841,7 @@ def generate_videos(games: list[dict[str, Any]], out: Path, base_url: str, galle
         watch_route = f"videos/{slug}/"
         watch_prefix = rel_prefix_for(watch_route + "index.html")
         gallery = gallery_index.get(game_url, [])
-        poster = gallery[0] if gallery else resolved_primary_image(game)
+        poster = video_poster(game, gallery, video_posters)
         tracking = video_tracking_attrs(game, "video_page")
         game_link = (f'<a class="button button-secondary" href="{watch_prefix}{h(game_url)}" '
                      f'data-video-game-link="1" data-game-num="{h(number)}" data-game-slug="{h(slug)}" '
@@ -2785,7 +2885,7 @@ def generate_index(games: list[dict[str, Any]], properties: dict[str, Any], news
     dvd_case = sum(1 for g in games if g.get("formato") == "DVD Case")
     jewel_case = sum(1 for g in games if g.get("formato") == "Jewel Case")
     initial_games = games[:24]
-    cards = "\n".join(card(g) for g in initial_games)
+    cards = "\n".join(card(g, compact=True) for g in initial_games)
     chosen = featured_news(news)
     # Excluir de tarjetas solo mientras el destacado esté activo: JS restaura su
     # aparición normal al vencer, sin necesitar un despliegue adicional.
@@ -2819,13 +2919,13 @@ def generate_index(games: list[dict[str, Any]], properties: dict[str, Any], news
     recent = dated_incorporations(games)[:RECENT_INCORPORATIONS_LIMIT]
     recent_section = ""
     if recent:
-        recent_cards = "\n".join(incorporation_card(game, value) for value, _, game in recent)
+        recent_cards = "\n".join(card(game, meta=f"Incorporado · {incorporation_date_label(value)}", compact=True) for value, _, game in recent)
         recent_section = f'''<section class="home-recent" aria-labelledby="recent-home-title">
   <div class="wrap">
     <p class="eyebrow">El archivo sigue creciendo</p>
     <div class="section-head recent-section-head"><h2 id="recent-home-title">Últimas incorporaciones al archivo</h2><a href="incorporaciones/">Ver últimas incorporaciones</a></div>
     <p class="recent-help">Ediciones físicas incorporadas recientemente y documentadas con fecha de entrada en PC Game Archive.</p>
-    <div class="recent-grid">{recent_cards}</div>
+    <div class="recent-grid" data-compact-cards>{recent_cards}</div>
   </div>
 </section>'''
     series_values = sorted({str(s) for g in games for s in (g.get("serie") or []) if str(s).strip()}, key=str.lower)
@@ -2907,7 +3007,7 @@ def generate_index(games: list[dict[str, Any]], properties: dict[str, Any], news
         <strong>Resultados</strong>
         <span class="count">{len(games)} juegos encontrados.</span>
       </div>
-      <div class="grid cards" data-catalog-list>{cards}</div>
+      <div class="grid cards" data-catalog-list data-compact-cards>{cards}</div>
       <div class="load-sentinel" data-load-sentinel aria-hidden="true"></div>
     </div>
   </div>
@@ -3943,7 +4043,7 @@ def breadcrumb_jsonld(game: dict[str, Any], base_url: str, taxonomy_lookup: dict
     ]}
 
 
-def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, Any]], out: Path, project_root: Path, base_url: str, gallery_index: dict[str, list[str]] | None = None) -> None:
+def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, Any]], out: Path, project_root: Path, base_url: str, gallery_index: dict[str, list[str]] | None = None, video_posters: dict[str, str] | None = None) -> None:
     url_counts = Counter(g.get("url") for g in games)
     taxonomy_lookup = build_taxonomy_lookup(games)
     related_index = build_related_indexes(games)
@@ -3970,25 +4070,26 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
         hero_alt = edition_image_label(game)
         hero_caption = edition_image_caption(game) if primary_image_path else f"{title} · imagen documental"
         hero_fallback_attrs = image_fallback_attributes(game, hero_path)
-        chip_parts: list[str] = []
-        if game.get("formato"):
-            chip_parts.append(entity_tag("formatos", str(game.get("formato")), taxonomy_lookup, prefix, "chip"))
-        chip_parts.extend(entity_tag("plataformas", p, taxonomy_lookup, prefix, "chip") for p in list_values(game.get("plataforma")))
-        chip_parts.extend(f'<a class="chip" href="{h(taxonomy_link("serie", s, prefix))}">{h(s)}</a>' for s in list_values(game.get("serie"))[:3])
-        chip_html = "".join(chip_parts)
+        # Formato, plataforma y series ya figuran en Datos de la edición.
         gallery_items: list[str] = []
         total_gallery = len(gallery)
         for image_number, src in enumerate(gallery, start=1):
             alt = edition_image_label(game, kind="gallery", position=image_number)
             caption = f"Imagen documental {image_number} de {total_gallery}"
+            current = ' aria-current="true"' if image_number == 1 else ''
             gallery_items.append(
-                f'<figure class="gallery-item"><a class="gallery-link" href="{h(src)}" target="_blank" rel="noopener" aria-label="Abrir imagen documental {image_number} de {h(title)} a tamaño completo">'
-                f'<img src="{h(src)}" alt="{h(alt)}" loading="lazy" decoding="async" width="480" height="360" onerror="this.closest(\'figure\').remove()"></a>'
-                f'<figcaption>{h(caption)}</figcaption></figure>'
+                f'<figure class="gallery-item"><a class="gallery-link" href="{h(src)}" target="_blank" rel="noopener" data-gallery-thumb="{image_number}"{current} aria-label="{h(caption)}: {h(title)}">'
+                f'<img src="{h(src)}" alt="{h(alt)}" loading="lazy" decoding="async" width="160" height="120"></a>'
+                f'<figcaption>{image_number} / {total_gallery}</figcaption></figure>'
             )
         gallery_html = "\n".join(gallery_items)
-        if not gallery_html:
-            gallery_html = f'<figure class="gallery-item gallery-missing"><img src="/no_disponible.png" alt="{h("Imágenes no disponibles de " + title)}" loading="lazy" decoding="async" width="480" height="360"><figcaption>Galería pendiente de documentación</figcaption></figure>'
+        hero_image = f'<img class="hero-img" src="{h(hero)}" alt="{h(hero_alt)}" width="760" height="570" loading="eager" fetchpriority="high" {hero_fallback_attrs}>'
+        if gallery_html:
+            hero_media = f'<a class="piece-image-open" href="{h(hero)}" target="_blank" rel="noopener" data-gallery-open aria-label="Ampliar fotografía de {h(title)}">{hero_image}<span class="piece-expand">Ampliar fotografía</span></a>'
+            gallery_controls = f'<div class="piece-gallery-thumbs" aria-label="Fotografías de la edición">{gallery_html}</div>'
+        else:
+            hero_media = hero_image
+            gallery_controls = '<p class="piece-gallery-pending">Galería pendiente de documentación.</p>'
         format_link = entity_tag("formatos", text(game.get("formato"), ""), taxonomy_lookup, prefix) if text(game.get("formato"), "") else "—"
         platform_links = " ".join(entity_tag("plataformas", p, taxonomy_lookup, prefix) for p in list_values(game.get("plataforma")))
         genre_links = " ".join(entity_tag("generos", g, taxonomy_lookup, prefix) for g in list_values(game.get("genero")))
@@ -4055,15 +4156,18 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
         video_jsonld = None
         if game.get("video_intro") is True:
             video_relpath = f"videos/{game_slug}.mp4"
-            poster_relpath = hero
+            poster_relpath = video_poster(game, gallery, video_posters)
             video_src = f"{prefix}{video_relpath}"
             video_date = str(game.get("video_intro_fecha") or "").strip()
             video_duration = str(game.get("video_intro_duracion") or "").strip()
             tracking = video_tracking_attrs(game, "game_page")
-            video_block = f'''<section class="game-intro-card" aria-label="Introducción original">
-  <h2>Introducción original</h2>
-  <p>Vídeo capturado a partir de la copia original del juego conservada en la colección de PC Game Archive.</p>
-  <video controls preload="none" playsinline poster="{h(hero)}" {tracking} aria-label="Introducción original de {h(title)}">
+            video_block = f'''<section class="game-intro-card" id="introduccion-original" aria-labelledby="piece-intro-title">
+  <div class="piece-intro-info">
+    <h2 id="piece-intro-title">Introducción original</h2>
+    <p>Vídeo capturado a partir de la copia original del juego conservada en la colección de PC Game Archive.</p>
+    <a class="piece-video-link" href="{prefix}videos/{h(game_slug)}/">Abrir página de reproducción</a>
+  </div>
+  <video controls preload="none" playsinline poster="{h(poster_relpath)}" {tracking} aria-label="Introducción original de {h(title)}">
     <source src="{h(video_src)}" type="video/mp4">
     Tu navegador no permite reproducir este vídeo.
   </video>
@@ -4091,26 +4195,45 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
             f'<h2>Requisitos del sistema</h2><p>{h(requisitos_sistema)}</p>' + ('<p class="tech-muted">Transcripción de la etiqueta física. <a href="#informacion-tecnica">Consultar datos técnicos documentados</a>.</p>' if game.get("informacion_tecnica") else "")
             if requisitos_sistema else ""
         )
-        body = f'''<main class="wrap game-detail">
+        technical_html = technical_information_html(game)
+        section_links = [("galeria-documental", "Galería")]
+        if video_block:
+            section_links.append(("introduccion-original", "Introducción"))
+        section_links.extend([
+            ("descripcion", "Descripción"),
+            ("edicion-fisica", "Edición física"),
+        ])
+        if requisitos_html:
+            section_links.append(("requisitos-sistema", "Requisitos"))
+        if technical_html:
+            section_links.append(("informacion-tecnica", "Información técnica"))
+        if documentation_html or preservacion_resumen:
+            section_links.append(("preservacion-compatibilidad", "Preservación y compatibilidad"))
+        nav_html = "".join(f'<a href="#{anchor}">{label}</a>' for anchor, label in section_links)
+        preservation_html = (
+            f'<section class="content-card" id="preservacion-compatibilidad"><h2>Preservación</h2><p>{h(preservacion_resumen)}</p></section>'
+            if preservacion_resumen else ""
+        )
+        if documentation_html and not preservation_html:
+            documentation_html = documentation_html.replace('<section class="content-card">', '<section class="content-card" id="preservacion-compatibilidad">', 1)
+        body = f'''<main class="wrap game-detail piece-detail">
   <nav class="breadcrumbs"><a href="{home_href(prefix)}">Inicio</a> / <a href="{h(format_href)}">{h(format_value)}</a> / <span>{h(title)}</span></nav>
-  <article class="detail-grid">
-    <div class="detail-media-column">
-      <section class="media-card">
-        <figure class="hero-figure">
-          <img class="hero-img" src="{h(hero)}" alt="{h(hero_alt)}" width="760" height="570" loading="eager" fetchpriority="high" {hero_fallback_attrs}>
-          <figcaption>{h(hero_caption)}</figcaption>
-        </figure>
-        {video_block}
-        <div class="chips">{chip_html}</div>
-        <div class="actions"><a class="button" href="{home_href(prefix)}">Volver al catálogo</a>{ig_btn}</div>
-      </section>
-      {support_block}
-      {services_block}
-    </div>
-    <section class="content-card">
-      <p class="eyebrow">Ficha #{h(game.get('num') or '000000')}</p>
-      <h1>{h(title)}</h1>
-      <p class="lead">{h(text(game.get('descripcion')))}</p>
+  <header class="piece-heading">
+    <p class="eyebrow">Ficha #{h(game.get('num') or '000000')}</p>
+    <h1>{h(title)}</h1>
+  </header>
+  <nav class="piece-section-nav" aria-label="Secciones de la ficha">{nav_html}</nav>
+  <article class="piece-overview">
+    <section class="media-card piece-gallery" id="galeria-documental" aria-labelledby="gallery-title">
+      <div class="piece-gallery-heading"><h2 id="gallery-title">Galería documental</h2>{f'<span class="count">{total_gallery} fotografías</span>' if total_gallery else ''}</div>
+      <figure class="hero-figure">
+        {hero_media}
+        <figcaption data-gallery-caption aria-live="polite">{h(hero_caption)}</figcaption>
+      </figure>
+      {gallery_controls}
+    </section>
+    <section class="content-card piece-facts" aria-labelledby="facts-title">
+      <h2 id="facts-title">Datos de la edición</h2>
       <dl class="kv">
         <dt>Formato</dt><dd class="tagrow">{format_link}</dd>
         <dt>Plataforma</dt><dd class="tagrow">{platform_links}</dd>
@@ -4120,17 +4243,29 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
         <dt>Distribuidor</dt><dd class="tagrow">{distributor_links}</dd>
         <dt>EAN</dt><dd>{h(text(game.get('ean')))}</dd>{extra_metadata_html}
       </dl>
-      {requisitos_html}
-      <h2>Contenido de la edición</h2>
-      <ul>{''.join(f'<li>{h(x)}</li>' for x in (game.get('incluye') or [])) or '<li>Pendiente de documentación.</li>'}</ul>
-      {f'<h2>Preservación</h2><p>{h(preservacion_resumen)}</p>' if preservacion_resumen else ''}
     </section>
   </article>
-  {technical_information_html(game)}
+  {video_block}
+  <section class="content-card piece-description" id="descripcion">
+    <h2>Sobre el videojuego</h2>
+    <p class="lead">{h(text(game.get('descripcion')))}</p>
+  </section>
+  <section class="content-card" id="edicion-fisica">
+    <h2>Contenido de la edición</h2>
+    <ul>{''.join(f'<li>{h(x)}</li>' for x in (game.get('incluye') or [])) or '<li>Pendiente de documentación.</li>'}</ul>
+  </section>
+  {f'<section class="content-card" id="requisitos-sistema">{requisitos_html}</section>' if requisitos_html else ''}
+  {technical_html}
+  {preservation_html}
   {documentation_html}
-  <section class="content-card"><h2>Galería documental</h2><div class="gallery">{gallery_html}</div></section>
+  <div class="piece-secondary-actions">
+    {support_block}
+    {services_block}
+  </div>
+  <div class="actions piece-footer-actions"><a class="button button-secondary" href="{home_href(prefix)}">Volver al catálogo</a>{ig_btn}</div>
   {related_html}
-</main>'''
+</main>
+<script src="{prefix}assets/js/galeria-ficha.js" defer></script>'''
         page = layout(
             page_title, desc, abs_url(base_url, url), "", body, prefix=prefix, subtitle="Ficha documental",
             image=abs_url(base_url, hero_path),
@@ -4142,7 +4277,7 @@ def generate_game_pages(games: list[dict[str, Any]], documents: list[dict[str, A
         target.write_text(page, encoding="utf-8")
 
 
-def generate_sitemap(games: list[dict[str, Any]], documents: list[dict[str, Any]], news: list[dict[str, Any]], out: Path, base_url: str, gallery_index: dict[str, list[str]] | None = None) -> None:
+def generate_sitemap(games: list[dict[str, Any]], documents: list[dict[str, Any]], news: list[dict[str, Any]], out: Path, base_url: str, gallery_index: dict[str, list[str]] | None = None, video_posters: dict[str, str] | None = None) -> None:
     urls = ["", "series.html", "contacto.html", "proyecto/", "vender-videojuegos-pc-antiguos/", "apoyar/", SERVICES_ROUTE, "novedades/", "documentacion/", "videos/"] + [p["filename"] for p in SEO_LANDING_PAGES]
     urls.extend(documentation_area_routes(documents))
     if any(d.get("juegos") for d in documents):
@@ -4184,9 +4319,18 @@ def generate_sitemap(games: list[dict[str, Any]], documents: list[dict[str, Any]
         if isinstance(url, str) and re.match(r"^juegos/[a-z0-9\-]+/$", url) and url not in seen:
             urls.append(url)
             seen.add(url)
+    video_games = published_video_games(games)
+    total_video_pages = max(1, math.ceil(len(video_games) / VIDEO_PAGE_SIZE))
+    for page_number in range(2, total_video_pages + 1):
+        route = videos_page_route(page_number)
+        if route not in seen:
+            urls.append(route)
+            seen.add(route)
+    # Conservar el orden preexistente de las URLs audiovisuales dentro del sitemap.
+    published_urls = {g["url"] for g in video_games}
     for g in games:
         u = str(g.get("url") or "")
-        if g.get("video_intro") is True and re.match(r"^juegos/[a-z0-9\-]+/$", u):
+        if g.get("video_intro") is True and u in published_urls:
             route = "videos/" + u.strip("/").split("/")[-1] + "/"
             if route not in seen:
                 urls.append(route)
@@ -4214,13 +4358,15 @@ def generate_sitemap(games: list[dict[str, Any]], documents: list[dict[str, Any]
     # Sitemap audiovisual adicional con páginas de reproducción y miniatura consistente.
     video_lines = ['<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">']
+    seen_videos = set()
     for game in games:
         url = str(game.get("url") or "")
-        if game.get("video_intro") is not True or not re.match(r"^juegos/[a-z0-9\-]+/$", url):
+        if game.get("video_intro") is not True or url not in published_urls or url in seen_videos:
             continue
+        seen_videos.add(url)
         slug = url.strip("/").split("/")[-1]
         gallery = gallery_index.get(url, [])
-        poster = gallery[0] if gallery else resolved_primary_image(game)
+        poster = video_poster(game, gallery, video_posters)
         title = text(game.get("titulo"))
         video_lines.extend([
             '  <url>', f'    <loc>{h(abs_url(base_url, f"videos/{slug}/"))}</loc>',
@@ -4450,7 +4596,8 @@ def main() -> int:
     generate_documentation_library(documents, games, out, args.base_url)
     generate_documentation_games(documents, games, out, args.base_url)
     generate_documentation_transversal(documents, out, args.base_url)
-    generate_videos(games, out, args.base_url, gallery_index)
+    video_posters = prepare_video_posters(games, project_root, out)
+    generate_videos(games, out, args.base_url, gallery_index, video_posters)
     generate_documentation_pages(documents, games, out, project_root, args.base_url)
     generate_incorporations(games, out, args.base_url)
     generate_catalog_pages(games, out, args.base_url)
@@ -4462,10 +4609,10 @@ def main() -> int:
     generate_support_page(out, args.base_url)
     generate_services_page(out, args.base_url)
     generate_contact(out, args.base_url)
-    generate_game_pages(games, documents, out, project_root, args.base_url, gallery_index)
+    generate_game_pages(games, documents, out, project_root, args.base_url, gallery_index, video_posters)
     generate_static_redirect(out, args.base_url, "bigbox.html", "juegos-pc-big-box.html", "Big Box · PC Game Archive")
     generate_legacy_detail(out, args.base_url)
-    generate_sitemap(games, documents, news, out, args.base_url, gallery_index)
+    generate_sitemap(games, documents, news, out, args.base_url, gallery_index, video_posters)
     generate_robots(out, args.base_url)
     build_report(games, out, gallery_index)
     print("Versión generador: biblioteca-documental-2026-11-28")
@@ -4523,6 +4670,7 @@ JS = r'''(function(){
   const grid = document.querySelector('[data-catalog-list], .grid.cards');
   const forms = document.querySelectorAll('form.catalog-search, form.search-hero, form.toolbar');
   const sentinel = document.querySelector('[data-load-sentinel]');
+  const compactCards = !!grid && grid.hasAttribute('data-compact-cards');
   const games = Array.isArray(window.PCGA_SEARCH_INDEX) ? window.PCGA_SEARCH_INDEX : [];
   const FILTER_FIELDS = ['formato','serie','genero','plataforma','desarrollador','distribuidor','mercado','idioma','soporte','tipo_edicion','anio'];
   const FACET_FIELDS = [
@@ -4834,11 +4982,17 @@ JS = r'''(function(){
     const gameId=esc(rawUrl.replace(/^\/+|\/+$/g,'').split('/').pop()||'game_unknown');
     const platforms=(g.plataforma||[]).filter(Boolean).slice(0,3).join(', ');let imageAlt='Portada de '+(g.titulo||'videojuego');if(g.formato)imageAlt+=', formato '+g.formato;if(platforms)imageAlt+=', para '+platforms;
     const onerror=`var q=(this.dataset.pcgaImageFallbacks||'').split('|').filter(Boolean);var i=Number(this.dataset.pcgaImageFallbackIndex||0);if(i<q.length){this.dataset.pcgaImageFallbackIndex=String(i+1);this.src=q[i];}else{this.onerror=null;this.src='/no_disponible.png';this.alt='Imagen no disponible';this.classList.add('missing');}`;
-    return `<a class="game-card" href="${url}" data-game-link data-game-id="${gameId}"><img src="${img}" alt="${esc(imageAlt)}" loading="lazy" decoding="async" width="420" height="315" data-pcga-image-fallbacks="${fallbackData}" data-pcga-image-fallback-index="0" onerror="${onerror}"><span class="game-card-body"><strong>${esc(g.titulo)}</strong><small>${esc((g.genero||[]).join(', '))}</small><span class="tagrow">${tags}</span></span></a>`;
+    const details=`<small>${esc((g.genero||[]).join(', '))}</small>`+(compactCards?'':`<span class="tagrow">${tags}</span>`);
+    return `<a class="game-card${compactCards?' game-card-compact':''}" href="${url}" data-game-link data-game-id="${gameId}"><img src="${img}" alt="${esc(imageAlt)}" loading="lazy" decoding="async" width="420" height="315" data-pcga-image-fallbacks="${fallbackData}" data-pcga-image-fallback-index="0" onerror="${onerror}"><span class="game-card-body"><strong>${esc(g.titulo)}</strong>${details}</span></a>`;
   }})();
 '''
 
 CSS += r'''
+/* Tarjetas visuales de la portada: títulos completos y alturas uniformes. */
+[data-compact-cards]{grid-auto-rows:1fr}
+[data-compact-cards] .game-card.game-card-compact{min-height:0;min-width:0}
+.game-card-compact .game-card-body{flex:1;min-width:0;min-height:58px;padding:10px 12px;justify-content:flex-start}
+.game-card-compact .game-card-body strong,.game-card-compact .game-card-body small{overflow-wrap:anywhere}
 /* Fase 14: últimas incorporaciones */
 .home-recent{padding:34px 0 38px;background:#fff;border-bottom:1px solid var(--bd)}.recent-section-head{margin:0 0 6px;align-items:center}.recent-section-head h2{margin:0}.recent-help{margin:0 0 18px;color:#555;max-width:850px}.recent-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.recent-grid .game-card{min-height:245px}.game-card-meta{font-weight:750;color:#444!important}.pcga-search-mode .home-recent{display:none}
 @media(max-width:1100px){.recent-grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:700px){.recent-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.recent-grid{grid-template-columns:1fr}}
@@ -4862,25 +5016,43 @@ CSS += r'''
 '''
 
 CSS += r'''
-.intro-list-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-bottom:60px}.intro-list-card{min-width:0;background:#fff;border:1px solid var(--bd);border-radius:20px;padding:20px}.intro-list-heading{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:16px}.intro-list-heading .eyebrow{margin:0;white-space:nowrap;flex:none}.intro-list-heading h2{font-size:18px;line-height:1.3;margin:0;text-align:right;min-width:0}.intro-list-heading h2 a{color:inherit}.intro-list-card video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#111;border-radius:12px}@media(max-width:800px){.intro-list-grid{grid-template-columns:1fr}}
+.video-catalog-page .page-head{padding:20px 18px 12px}
+.video-catalog-page .page-head h1{margin-bottom:10px}
+.video-catalog-page .page-head p{margin-block:8px}
+.video-catalog-overview{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:24px;align-items:stretch}
+.video-catalog-copy{min-width:0}
+.video-catalog-page .video-stats-card{width:fit-content;max-width:100%;margin:0;grid-template-columns:1fr;gap:8px;align-content:center;align-items:center;text-align:center;min-width:min(280px,100%)}
+.video-stats-card strong{font-size:clamp(38px,4vw,48px)}
+.video-stats-card span{min-width:0}
+@media(max-width:800px){.video-catalog-overview{grid-template-columns:minmax(0,1fr);gap:12px}}
+.intro-list-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-bottom:24px}
+.intro-list-card{min-width:0;background:#fff;border:1px solid var(--bd);border-radius:16px;padding:12px;display:flex;flex-direction:column}
+.intro-list-heading{min-width:0;display:grid;gap:4px;align-content:start;margin-bottom:12px;flex:1}
+.intro-list-heading .eyebrow{margin:0;white-space:nowrap;font-size:12px}
+.intro-list-heading h2{font-size:16px;line-height:1.3;margin:0;text-align:left;min-width:0;overflow-wrap:anywhere}
+.intro-list-heading h2 a{color:inherit;text-underline-offset:2px}
+.intro-list-card video{display:block;width:100%;height:auto;max-width:100%;min-width:0;aspect-ratio:16/9;background:#111;border-radius:10px;object-fit:contain}
+.intro-watch-link{font-size:13px;font-weight:600;text-align:left;margin:10px 0 0}
+.video-list-pagination{padding-bottom:32px}
+@media(max-width:1100px){.intro-list-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){.intro-list-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.intro-list-grid{grid-template-columns:minmax(0,1fr);gap:12px}}
 '''
 
 
 CSS += r'''
-.video-watch{max-width:1000px;margin-bottom:48px}.video-watch video{display:block;width:100%;max-height:75vh;aspect-ratio:16/9;object-fit:contain;background:#111;border-radius:16px}.video-watch .actions{margin-top:18px}.intro-list-heading h2{min-width:0;text-align:right}.intro-watch-link{font-size:13px;text-align:right;margin:10px 0 0}
+.video-watch{max-width:1000px;margin-bottom:48px}.video-watch video{display:block;width:100%;max-height:75vh;aspect-ratio:16/9;object-fit:contain;background:#111;border-radius:16px}.video-watch .actions{margin-top:18px}
 /* Mantener el margen lateral del catálogo audiovisual también en móviles.
    La anchura explícita evita que el grid desborde por el tamaño intrínseco del vídeo. */
 @media(max-width:800px){
-  .intro-list-grid{width:calc(100% - 36px);max-width:calc(var(--max) - 36px);padding-left:0;padding-right:0;margin-left:auto;margin-right:auto;grid-template-columns:minmax(0,1fr)}
+  .intro-list-grid{width:calc(100% - 36px);max-width:calc(var(--max) - 36px);padding-left:0;padding-right:0;margin-left:auto;margin-right:auto}
   .intro-list-card{min-width:0;max-width:100%}
   .intro-list-card video{max-width:100%}
   .video-watch{width:calc(100% - 36px);max-width:calc(1000px - 36px);padding-left:0;padding-right:0;margin-left:auto;margin-right:auto}
   .video-watch video{max-width:100%}
 }
 @media(max-width:480px){
-  .intro-list-card{padding:16px}
-  .intro-list-heading{gap:10px}
-  .intro-list-heading h2{overflow-wrap:anywhere}
+  .intro-list-card{padding:12px}
 }
 '''
 
@@ -4924,6 +5096,180 @@ CSS += r"""
 .services-section{padding-top:34px;padding-bottom:34px}.services-section h2{margin-bottom:17px}.services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.services-offer{border:1px solid var(--bd);border-radius:16px;background:#fff;padding:22px}.services-offer h3{margin:0 0 10px;font-size:20px}.services-offer p{margin:0;color:#444}.services-soft{background:var(--soft);border-block:1px solid var(--bd)}.services-process{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}.services-process p{margin-top:0}.services-boundary{border:1px solid var(--bd);border-radius:16px;background:#fff;padding:20px}.services-boundary h3{margin:0 0 10px}.services-boundary p:last-child{margin-bottom:0}.services-contact{border:1px solid var(--bd);border-radius:20px;background:#fff;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.services-contact p{color:#444}.services-channels{display:grid;gap:14px;min-width:0}.services-channels>div+div{border-top:1px solid var(--bd);padding-top:12px}.services-channels h3{margin:0 0 10px;font-size:17px}.services-note{font-size:13px;overflow-wrap:anywhere;margin:7px 0 0}.services-page #contactar{scroll-margin-top:145px}.piece-services-card{border:1px solid var(--bd);background:#fff;border-radius:18px;padding:18px}.piece-services-card h2{font-size:20px;margin:0 0 8px}.piece-services-card p{color:#444;margin:0 0 15px}.piece-services-card .button{width:100%;text-align:center;justify-content:center;white-space:normal}
 @media(max-width:850px){.services-hero-grid{grid-template-columns:1fr;gap:22px}.services-hero-photo{max-width:360px}.services-process,.services-contact{grid-template-columns:1fr;gap:18px}.services-hero-grid{padding-bottom:26px}}
 @media(max-width:600px){.services-strip{align-items:flex-start;flex-direction:column;gap:13px;padding:16px}.services-strip .button{width:100%}.services-grid{grid-template-columns:1fr}.services-section{padding-top:25px;padding-bottom:25px}.services-offer,.services-contact{padding:17px}.services-hero-actions .button{width:100%;text-align:center;justify-content:center}.services-channels .button{max-width:100%;white-space:normal}}
+"""
+
+CSS += r"""
+/* Fichas documentales: estilos exclusivos de .piece-detail. */
+.piece-detail .piece-heading{position:static;padding:0 0 16px;min-width:0}
+.piece-heading h1{font-size:clamp(28px,4vw,48px);line-height:1.09;margin:0;overflow-wrap:anywhere}
+.piece-heading .eyebrow{margin-bottom:6px}
+.piece-detail .piece-section-nav{display:flex;gap:4px 16px;align-items:center;flex-wrap:wrap;padding:10px 0;margin:0 0 18px;border-block:1px solid var(--bd);font-size:14px}
+.piece-section-nav a{text-decoration:none;font-weight:700;color:#444;padding:3px 0}
+.piece-section-nav a:hover,.piece-section-nav a:focus-visible{text-decoration:underline;color:#111}
+.piece-detail [id]{scroll-margin-top:155px}
+.piece-detail .piece-overview{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:stretch;gap:20px}
+.piece-detail .piece-overview>.content-card,.piece-detail .piece-overview>.media-card{margin:0;min-width:0}
+.piece-detail .piece-gallery{padding:16px}
+.piece-gallery-heading{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:12px}
+.piece-gallery-heading h2{margin:0;font-size:21px}
+.piece-gallery-heading .count{white-space:nowrap}
+.piece-detail .hero-img{width:100%;height:auto;aspect-ratio:4/3;max-height:520px;object-fit:contain;background:#f3f3f1;border-radius:12px}
+.piece-image-open{display:block;position:relative;text-decoration:none;touch-action:pan-y pinch-zoom}
+.piece-expand{position:absolute;bottom:10px;right:10px;font-size:12px;font-weight:700;background:rgba(255,255,255,.96);color:#111;border:1px solid var(--bd);border-radius:8px;padding:7px 10px}
+.piece-gallery-thumbs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(85px,calc((100% - 24px)/3));gap:12px;overflow-x:auto;padding:12px 3px 8px;scroll-snap-type:x proximity}
+.piece-gallery-thumbs .gallery-item{scroll-snap-align:start}
+.piece-gallery-thumbs .gallery-link{border:2px solid transparent;border-radius:12px;padding:2px}
+.piece-gallery-thumbs .gallery-link[aria-current="true"]{border-color:#111}
+.piece-gallery-thumbs .gallery-link:focus-visible,.piece-image-open:focus-visible{outline:2px solid #111;outline-offset:3px}
+.piece-gallery-thumbs .gallery-item figcaption{text-align:center;font-variant-numeric:tabular-nums;margin:3px 0 0}
+.piece-gallery-thumbs .gallery-item img{border-radius:8px;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.piece-gallery-pending{color:var(--g);font-size:13px;margin:12px 0 0}
+@media(min-width:901px){
+ /* Las dos tarjetas comparten altura natural; las miniaturas van debajo de la imagen. */
+ .piece-detail .piece-gallery,.piece-detail .piece-facts{padding:20px}
+ .piece-detail .piece-gallery .hero-img{max-height:410px}
+ .piece-detail .piece-gallery-thumbs{grid-auto-columns:clamp(92px,10vw,130px);justify-content:safe center;gap:12px}
+}
+.piece-detail .piece-facts{padding:20px}
+.piece-facts h2{font-size:21px;margin:0}
+.piece-facts .kv{grid-template-columns:minmax(95px,.7fr) minmax(0,1.5fr);margin:14px 0 0;padding-top:8px;gap:0;align-items:baseline;font-size:14px}
+.piece-facts .kv dt,.piece-facts .kv dd{padding:7px 0;min-width:0;overflow-wrap:anywhere;border-bottom:1px solid #eee}
+.piece-facts .kv dt{padding-right:10px}
+.piece-facts .kv .tag{font-size:12px;max-width:100%;overflow-wrap:anywhere}
+.piece-detail .piece-description .lead{max-width:none;margin-bottom:0;font-size:17px}
+.piece-detail .content-card>ul:last-child{margin-bottom:0}
+.piece-detail>.game-intro-card{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:24px;align-items:center}
+.piece-intro-info{min-width:0}
+.piece-intro-info p{max-width:500px;margin-bottom:12px}
+.piece-video-link{font-size:14px;font-weight:700;color:inherit;text-underline-offset:3px}
+.piece-detail>.game-intro-card video{max-width:400px;margin:0;min-width:0}
+@media(max-width:700px){
+ .piece-detail>.game-intro-card{grid-template-columns:minmax(0,1fr);gap:12px;padding:16px}
+ .piece-detail>.game-intro-card video{max-width:100%;margin:0}
+}
+.piece-secondary-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px;align-items:stretch}
+.piece-secondary-actions>section{margin:0;min-width:0;display:flex;flex-direction:column;justify-content:space-between}
+.piece-footer-actions{margin-top:18px}
+.piece-lightbox{width:min(96vw,1100px);max-width:96vw;max-height:94dvh;padding:14px;border:0;border-radius:16px;background:#111;color:#fff;overflow:auto}
+.piece-lightbox::backdrop{background:rgba(0,0,0,.82)}
+.piece-lightbox-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.piece-lightbox-bar button,.piece-lightbox-nav button{background:#fff;color:#111;border:0;border-radius:8px;font:inherit;font-weight:700;padding:8px 14px;cursor:pointer}
+.piece-lightbox img{display:block;width:100%;height:auto;max-height:72dvh;object-fit:contain;background:#202020;touch-action:pan-y pinch-zoom}
+.piece-lightbox-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;flex-wrap:wrap}
+.piece-lightbox-nav a{color:#fff;font-size:13px}
+.piece-lightbox button:disabled{opacity:.45;cursor:default}
+@media(max-width:900px){
+ .piece-detail .piece-overview,.piece-secondary-actions{grid-template-columns:minmax(0,1fr)}
+ .piece-detail .piece-section-nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;gap:16px;margin-bottom:14px;padding-block:8px}
+ .piece-detail .piece-section-nav a{flex:none}
+ .piece-detail .piece-heading{padding-bottom:10px}
+ .piece-detail [id]{scroll-margin-top:145px}
+ .piece-detail .piece-gallery{padding:12px}
+ .piece-detail .piece-facts{padding:16px}
+}
+@media(min-width:481px) and (max-width:900px){
+ .piece-detail .piece-gallery-thumbs{grid-auto-columns:130px;justify-content:safe center}
+}
+@media(max-width:480px){
+ .piece-detail .breadcrumbs{padding-block:12px}
+ .piece-detail .piece-gallery-heading h2{font-size:18px}
+ .piece-detail .piece-facts .kv{grid-template-columns:minmax(116px,.7fr) minmax(0,1.5fr)}
+ .piece-detail .piece-gallery-thumbs{grid-auto-columns:calc((100% - 20px)/3);gap:10px}
+ .piece-lightbox{padding:10px}
+ .piece-lightbox-nav button{padding:8px 10px}
+}
+"""
+
+PIECE_GALLERY_JS = r"""
+/* Mejora progresiva: sin JS todos los enlaces conservan su fotografía original. */
+(function(){
+  'use strict';
+  const gallery=document.querySelector('.piece-detail .piece-gallery');
+  if(!gallery)return;
+  const hero=gallery.querySelector('.hero-img');
+  const open=gallery.querySelector('[data-gallery-open]');
+  const caption=gallery.querySelector('[data-gallery-caption]');
+  const thumbs=Array.from(gallery.querySelectorAll('[data-gallery-thumb]'));
+  if(!open||!thumbs.length)return;
+  const originalCaption=caption.textContent;
+  const originalAlt=hero.alt;
+  let index=0;
+  let trigger=null;
+  const dialog=document.createElement('dialog');
+  if(typeof dialog.showModal!=='function')return;
+  dialog.className='piece-lightbox';
+  dialog.setAttribute('aria-label','Fotografía documental ampliada');
+  dialog.innerHTML='<div class="piece-lightbox-bar"><strong aria-live="polite" data-count></strong><button type="button" data-close autofocus>Cerrar ×</button></div><img alt=""><div class="piece-lightbox-nav"><button type="button" data-prev>‹ Anterior</button><a target="_blank" rel="noopener">Abrir original ↗</a><button type="button" data-next>Siguiente ›</button></div>';
+  document.body.appendChild(dialog);
+  const expanded=dialog.querySelector('img');
+  const original=dialog.querySelector('a');
+  const prev=dialog.querySelector('[data-prev]');
+  const next=dialog.querySelector('[data-next]');
+  const count=dialog.querySelector('[data-count]');
+  const close=dialog.querySelector('[data-close]');
+  function select(i,scroll){
+    if(i<0||i>=thumbs.length)return;
+    const thumb=thumbs[i];
+    index=i;
+    const img=thumb.querySelector('img');
+    // La ruta de cada foto ya está inventariada por el generador.
+    hero.onerror=null;
+    hero.classList.remove('missing');
+    hero.src=thumb.href;
+    hero.alt=i===0?originalAlt:img.alt;
+    open.href=thumb.href;
+    caption.textContent=i===0?originalCaption:thumb.getAttribute('aria-label');
+    thumbs.forEach((a,n)=>{if(n===i)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
+    if(scroll){
+      const strip=thumb.parentElement.parentElement;
+      const item=thumb.parentElement.getBoundingClientRect(), viewport=strip.getBoundingClientRect();
+      if(item.left<viewport.left)strip.scrollLeft+=item.left-viewport.left;
+      else if(item.right>viewport.right)strip.scrollLeft+=item.right-viewport.right;
+      if(item.top<viewport.top)strip.scrollTop+=item.top-viewport.top;
+      else if(item.bottom>viewport.bottom)strip.scrollTop+=item.bottom-viewport.bottom;
+    }
+    if(dialog.open)render();
+  }
+  function render(){
+    expanded.src=thumbs[index].href;
+    expanded.alt=thumbs[index].querySelector('img').alt;
+    original.href=thumbs[index].href;
+    count.textContent='Fotografía '+(index+1)+' de '+thumbs.length;
+    prev.disabled=index===0;
+    next.disabled=index===thumbs.length-1;
+  }
+  function plainClick(e){return e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey;}
+  thumbs.forEach((a,i)=>a.addEventListener('click',e=>{
+    if(!plainClick(e))return;
+    if(a.querySelector('img').complete&&!a.querySelector('img').naturalWidth)return;
+    e.preventDefault();select(i,false);
+  }));
+  open.addEventListener('click',e=>{
+    if(!plainClick(e)||hero.classList.contains('missing'))return;
+    e.preventDefault();trigger=open;dialog.showModal();render();close.focus();
+  });
+  close.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
+  dialog.addEventListener('close',()=>{if(trigger)trigger.focus();});
+  prev.addEventListener('click',()=>select(index-1,true));
+  next.addEventListener('click',()=>select(index+1,true));
+  dialog.addEventListener('keydown',e=>{
+    if(e.key==='ArrowLeft'){e.preventDefault();select(index-1,true);}
+    if(e.key==='ArrowRight'){e.preventDefault();select(index+1,true);}
+  });
+  let touch=null;
+  function swipe(el){
+    el.addEventListener('touchstart',e=>{const t=e.changedTouches[0];touch={x:t.clientX,y:t.clientY};},{passive:true});
+    el.addEventListener('touchend',e=>{
+      if(!touch)return;
+      const t=e.changedTouches[0], dx=t.clientX-touch.x,dy=t.clientY-touch.y;
+      touch=null;
+      if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5)select(index+(dx<0?1:-1),true);
+    },{passive:true});
+  }
+  swipe(expanded);
+  swipe(hero);
+})();
 """
 
 if __name__ == "__main__":
