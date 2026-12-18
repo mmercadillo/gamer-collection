@@ -30182,6 +30182,95 @@
     "video_intro_duracion": ""
   },
   {
+    "num": "000301",
+    "ig": "",
+    "video_intro": false,
+    "fecha_incorporacion": "2026-12-18",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Litil Divil",
+    "url": "juegos/litil-divil-bigbox/",
+    "plataforma": [
+      "MsDos"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Aventura de acción",
+      "Puzzle"
+    ],
+    "desarrollador": [
+      "Gremlin Ireland"
+    ],
+    "distribuidor": [
+      "Gremlin Graphics Software Limited",
+      "Erbe Software"
+    ],
+    "ean": [
+      "8420224013549"
+    ],
+    "descripcion": "Litil Divil es una aventura de acción y puzles desarrollada por Gremlin Ireland y publicada por Gremlin Graphics Software Limited en 1993 para MS-DOS. Su protagonista, Mutt, es un desafortunado demonio al que le toca adentrarse en el Laberinto del Caos para recuperar la Pizza Mística de la Abundancia. La jugabilidad combina la exploración de túneles, la búsqueda de objetos, la superación de trampas y la resolución de desafíos en habitaciones independientes, cuyos controles y objetivos varían según la situación. El automapeado facilita la orientación durante el recorrido. La publicidad original anuncia cinco niveles con más de cincuenta habitaciones. Sus gráficos VGA, la animación de estilo dibujo animado y los efectos sonoros digitalizados contribuyen a una estética humorística que contrasta con la ambientación infernal. Esta edición española en caja grande, distribuida por Erbe Software y documentada como primera edición de 1993, incorpora seis disquetes de 3,5 pulgadas de alta densidad, documentación impresa y una rueda de protección anticopia. La caja y la nota aclaratoria están en español; el idioma del software no se ha verificado mediante ejecución. La rueda constituye un elemento de especial interés documental para conservar el procedimiento de acceso original al juego.",
+    "incluye": [
+      "Caja Big Box",
+      "6 disquetes de 3,5 pulgadas HD",
+      "Manual impreso",
+      "Hoja de nota aclaratoria en español",
+      "Rueda de protección anticopia"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Litil Divil",
+      "Gremlin Ireland",
+      "Gremlin Graphics",
+      "Erbe Software",
+      "MS-DOS",
+      "Mutt",
+      "Laberinto del Caos",
+      "Pizza Mística de la Abundancia",
+      "Aventura de acción",
+      "Puzles",
+      "Humor",
+      "Fantasía",
+      "Exploración de laberintos",
+      "Automapeado",
+      "Dibujos animados",
+      "VGA",
+      "Sonido digitalizado",
+      "Disquetes de 3,5 pulgadas",
+      "Rueda de protección anticopia",
+      "Edición española",
+      "Big Box",
+      "1993"
+    ],
+    "anio": "1993",
+    "mercado": [
+      "España"
+    ],
+    "idioma": [
+      "Español"
+    ],
+    "soporte": [
+      "Disquete 3,5\""
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
     "num": "000000",
     "ig": "",
     "titulo": "Indiana Jones and the Fate of Atlantis",

@@ -472,10 +472,10 @@
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-militar/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/survival-horror/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/4x/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/aventura-de-accion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/baloncesto/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/fmv/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/multijugador/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/aventura-de-accion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/educativo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/accion-tactica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/ajedrez/</loc></url>
@@ -623,9 +623,9 @@
   <url><loc>https://www.pcgamearchive.org/anos/1992/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/2001/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/2006/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/anos/1993/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/1994/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/1991/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/anos/1993/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/2002/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/2008/</loc></url>
   <url><loc>https://www.pcgamearchive.org/mercados/</loc></url>
@@ -4339,6 +4339,21 @@
     </image:image>
     <image:image>
       <image:loc>https://www.pcgamearchive.org/juegos/trophy-hunter-rocky-mountain-adventures-bigbox/img/004.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pcgamearchive.org/juegos/litil-divil-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/litil-divil-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/litil-divil-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/litil-divil-bigbox/img/003.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/litil-divil-bigbox/img/004.jpg</image:loc>
     </image:image>
   </url>
   <url>
