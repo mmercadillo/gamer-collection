@@ -1,6 +1,6 @@
 # Informe de generación SEO
 
-- Fecha: 2026-12-18T19:23:46
+- Fecha: 2026-12-19T09:45:15
 - Juegos en catálogo: 1646
 - Incorporaciones con fecha documentada: 96
 - URLs duplicadas detectadas: 3
