@@ -1,0 +1,167 @@
+=== 2026-10-20 10:39:12 ========================================================
+redumper (build: b749)
+
+arguments: disc --skeleton --drive=I:\ --speed=16 --retries=20 --image-path=ISO\BLADE_1 --image-name=BLADE_1
+warning: drive not found in the database
+warning: using generic drive
+
+drive information
+  path: I:\
+  inquiry: HL-DT-ST - DVDRAM GTB0N (revision level: FU03, vendor specific: 14/07/31 7U01 ....)
+  configuration: GENERIC (read offset: +102, C2 shift: 0, pre-gap start: +0, read method: BE, sector order: DATA_C2_SUB)
+  profile: CD-ROM
+  read speed: 2822 KB
+
+image path: ISO\BLADE_1
+image name: BLADE_1
+
+*** DUMP (time check: 0s)
+
+disc TOC:
+  track 1 {  data }
+    index 01 { LBA:      0, MSF: 00:02:00 }
+  track A {  data }
+    index 01 { LBA: 305912, MSF: 68:00:62 }
+
+warning: unscrambled sector read
+error: SYSTEM (The semaphore timeout period has expired.)         
+
+=== 2026-10-20 10:41:02 ========================================================
+redumper (build: b749)
+
+arguments: disc --skeleton --drive=I:\ --speed=1 --retries=20 --image-path=ISO\BLADE_1 --image-name=BLADE_1
+warning: drive not found in the database
+warning: using generic drive
+
+drive information
+  path: I:\
+  inquiry: HL-DT-ST - DVDRAM GTB0N (revision level: FU03, vendor specific: 14/07/31 7U01 ....)
+  configuration: GENERIC (read offset: +102, C2 shift: 0, pre-gap start: +0, read method: BE, sector order: DATA_C2_SUB)
+  profile: CD-ROM
+  read speed: 176 KB
+
+image path: ISO\BLADE_1
+image name: BLADE_1
+
+*** DUMP (time check: 0s)
+
+error: dump already exists (image name: BLADE_1)
+dreamdump (build: 0.6.0-rc2)
+
+arguments: disc --drive=I:\ --speed=1 --image-name=BLADE_1 --image-path=ISO\BLADE_1 --retries=20
+Drive: HL-DT-ST - DVDRAM GTB0N     (revision level: FU03, vendor specific: 14/07/31 7)  Read Offset: 0  Sector Order: DATA_SUB_C2  Read at once: 20
+
+
+Set Read Speed to:176 kbs
+
+
+=== 2026-10-20 10:50:30 ========================================================
+redumper (build: b749)
+
+arguments: disc --skeleton --drive=D:\ --speed=2 --retries=20 --image-path=ISO\BLADE_1 --image-name=BLADE_1
+warning: drive not found in the database
+warning: using generic drive
+
+drive information
+  path: D:\
+  inquiry: HL-DT-ST - DVDRAM GTB0N (revision level: FU03, vendor specific: 14/07/31 7U01 ....)
+  configuration: GENERIC (read offset: +102, C2 shift: 0, pre-gap start: +0, read method: BE, sector order: DATA_C2_SUB)
+  profile: CD-ROM
+  read speed: 352 KB
+
+image path: ISO\BLADE_1
+image name: BLADE_1
+
+*** DUMP (time check: 0s)
+
+disc TOC:
+  track 1 {  data }
+    index 01 { LBA:      0, MSF: 00:02:00 }
+  track A {  data }
+    index 01 { LBA: 305912, MSF: 68:00:62 }
+
+warning: unscrambled sector read
+media errors: 
+  SCSI: 0 samples
+  C2: 0 samples
+  Q: 305912
+
+*** DUMP::EXTRA (time check: 4985s)
+
+
+*** PROTECTION (time check: 0s)
+
+protection: none
+
+*** REFINE (time check: 0s)
+
+
+*** DVDKEY (time check: 0s)
+
+
+*** SPLIT (time check: 0s)
+
+correcting P... done
+correcting Q... done
+
+warning: subchannel data is not available, generating TOC index 0 entries
+final TOC:
+  track 1 {  data }
+    index 00 { LBA: [  -150 ..     -1], length:    150, MSF: 00:00:00-00:01:74 }
+    index 01 { LBA: [     0 .. 305761], length: 305762, MSF: 00:02:00-67:58:61 }
+  track A {  data }
+    index 00 { LBA: [305762 .. 305911], length:    150, MSF: 67:58:62-68:00:61 }
+    index 01 { LBA: 305912, MSF: 68:00:62 }
+
+analyzing... done (time: 30s)
+
+data disc detected, offset configuration: 
+  LBA:      0 ->      0, MSF: 00:02:00, count: 305912, offset: -102
+
+non-zero  TOC sample range: [   -88200 .. +179788056]
+non-zero data sample range: [    +9306 .. +179699166]
+Universal Hash (SHA-1): d6255ee34dde57a6759f02acb4c1c05b5c2ae121
+
+disc write offset: -102
+
+warning: incomplete pre-gap (session: 1, unavailable: 150/150)
+warning: lead-in starts with unavailable sector (session: 1)
+checking tracks
+done
+
+writing tracks
+done
+
+CUE [BLADE_1.cue]:
+FILE "BLADE_1.bin" BINARY
+  TRACK 01 MODE1/2352
+    INDEX 01 00:00:00
+
+
+*** HASH (time check: 52s)
+
+dat:
+<rom name="BLADE_1.bin" size="719152224" crc="22141d77" md5="593f4887b65aae373cdb917a935f2247" sha1="62c8f38660823107416b3d629ffba97eb580b4c4" />
+
+*** INFO (time check: 0s)
+
+CD-ROM [BLADE_1.bin]:
+  sectors count: 305762
+  mode1 sectors: 305762
+
+  REDUMP.INFO errors: 0
+
+ISO9660 [BLADE_1.bin]:
+  volume identifier: BLADE_1
+  PVD:
+0320 : 20 20 20 20 20 20 20 20  20 20 20 20 20 30 30 30                000
+0330 : 30 30 30 30 30 30 30 30  30 30 30 30 30 00 30 30   0000000000000.00
+0340 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 00 30   00000000000000.0
+0350 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 00   000000000000000.
+0360 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 30   0000000000000000
+0370 : 00 01 00 00 00 00 00 00  00 00 00 00 00 00 00 00   ................
+
+*** SKELETON (time check: 4s)
+
+
+*** END (time check: 33s)

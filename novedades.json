@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-19",
+    "titulo": "Blade Runner (Big Box): preservación digital de los cuatro CD-ROM",
+    "descripcion": "Digitalizamos los cuatro CD-ROM de Blade Runner en BIN/CUE, sin errores de datos registrados, y verificamos las imágenes mediante hashes. El documento recoge el proceso y los límites de captura de bajo nivel.",
+    "url": "documentacion/preservacion/blade-runner-bigbox/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-12-17",
     "titulo": "Nuevos servicios de preservación y compatibilidad",
     "descripcion": "PC Game Archive amplía su actividad con una nueva sección de asistencia técnica para ayudarte a conservar tus videojuegos originales, crear copias de seguridad y volver a disfrutar de tus clásicos de PC en equipos actuales.",

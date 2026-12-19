@@ -71,7 +71,7 @@ class ServicesTests(unittest.TestCase):
             self.assertIn('data-news-url="servicios/"',html)
 
     def test_news_and_catalog_unchanged(self):
-        self.assertEqual(len(GAMES),1645)
+        self.assertEqual(len(GAMES),1646)  # Catálogo base del 18/12/2026.
         self.assertIn("informacion_tecnica",GK3)
         news=json.loads((ROOT/"novedades.json").read_text())
         entry=next(n for n in news if n.get("url")=="servicios/")

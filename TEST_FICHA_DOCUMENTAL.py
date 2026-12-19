@@ -14,10 +14,10 @@ BLADE = next(g for g in GAMES if g["url"] == "juegos/blade-runner-bigbox/")
 GK3 = next(g for g in GAMES if g["url"] == "juegos/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox/")
 
 class PieceDetailTests(unittest.TestCase):
-    def generate(self, root, game, images):
+    def generate(self, root, game, images, docs=DOCS):
         out = root / "out"
         gallery = {game["url"]: images}
-        w.generate_game_pages([game], DOCS, out, root, w.DEFAULT_BASE_URL, gallery)
+        w.generate_game_pages([game], docs, out, root, w.DEFAULT_BASE_URL, gallery)
         return (out / game["url"] / "index.html").read_text(encoding="utf-8")
 
     def test_gallery_priority_and_static_fallback(self):
@@ -68,7 +68,8 @@ class PieceDetailTests(unittest.TestCase):
     def test_no_empty_navigation(self):
         with tempfile.TemporaryDirectory() as d:
             game = dict(BLADE, video_intro=False, informacion_tecnica={}, requisitos_sistema="", preservacion={})
-            page = self.generate(Path(d), game, [])
+            docs = [doc for doc in DOCS if BLADE["url"] not in doc.get("juegos", [])]
+            page = self.generate(Path(d), game, [], docs)
             for anchor in ('introduccion-original','requisitos-sistema','informacion-tecnica','preservacion-compatibilidad'):
                 self.assertNotIn(f'href="#{anchor}"', page)
             self.assertNotIn('data-gallery-open', page)

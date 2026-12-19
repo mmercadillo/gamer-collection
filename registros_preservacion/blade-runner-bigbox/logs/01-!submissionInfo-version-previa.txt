@@ -1,0 +1,79 @@
+﻿Users who wish to submit this information to Redump must ensure that all of the fields below are accurate for the exact media they have.
+Please double-check to ensure that there are no fields that need verification, such as the version or copy protection.
+If there are no fields in need of verification or all fields are accurate, this preamble can be removed before submission.
+
+Disc Identity:
+	System: IBM PC compatible
+	Media Type: CD-ROM
+	Category: Games
+	Title: (REQUIRED)
+	Foreign Title: (OPTIONAL)
+	Disc Number: (OPTIONAL)
+	Disc Title: (OPTIONAL)
+
+Regions and Languages:
+	Regions: SPACE! (CHANGE THIS)
+	Languages: ADD LANGUAGES HERE (ONLY IF YOU TESTED)
+
+Disc Identifiers:
+	Disc Serials: (REQUIRED, IF EXISTS)
+	Editions: (VERIFY THIS) Original
+	Barcodes: (OPTIONAL)
+	Version: (REQUIRED, IF EXISTS)
+	Error Count: 0
+
+Ring Codes:
+	Layer 0 Mastering Code: (REQUIRED, IF EXISTS)
+	Layer 0 Mastering SID: (REQUIRED, IF EXISTS)
+	Layer 0 Toolstamps: (REQUIRED, IF EXISTS)
+	Layer 0 Mould SIDs: (REQUIRED, IF EXISTS)
+	Layer 0 Additional Moulds: (REQUIRED, IF EXISTS)
+	Label Side Mastering Code: (REQUIRED, IF EXISTS)
+	Label Side Mastering SID: (REQUIRED, IF EXISTS)
+	Label Side Toolstamps: (REQUIRED, IF EXISTS)
+	Label Side Mould SIDs: (REQUIRED, IF EXISTS)
+	Label Side Additional Moulds: (REQUIRED, IF EXISTS)
+	Write Offset: -102
+
+Dump Metadata:
+	Comments:
+
+[T:VOL] BLADE_1
+(OPTIONAL)
+
+	Contents: (OPTIONAL)
+	Protection: No protections found [OMIT LINE FROM SUBMISSION]
+	SBI: 
+	Primary Volume Descriptor (PVD):
+
+0320 : 20 20 20 20 20 20 20 20  20 20 20 20 20 30 30 30                000
+0330 : 30 30 30 30 30 30 30 30  30 30 30 30 30 00 30 30   0000000000000.00
+0340 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 00 30   00000000000000.0
+0350 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 00   000000000000000.
+0360 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 30   0000000000000000
+0370 : 00 01 00 00 00 00 00 00  00 00 00 00 00 00 00 00   ................
+
+	Cuesheet:
+
+FILE "BLADE_1.bin" BINARY
+  TRACK 01 MODE1/2352
+    INDEX 01 00:00:00
+
+	Dat:
+
+<rom name="BLADE_1.bin" size="719152224" crc="22141d77" md5="593f4887b65aae373cdb917a935f2247" sha1="62c8f38660823107416b3d629ffba97eb580b4c4" />
+
+Submission Controls:
+	Logs Archive URL: (REQUIRED)
+	Submission Comment: (OPTIONAL)
+
+Dumping Info:
+	Frontend Version: 3.10.0-1449d5f3f6071eb7c3ebce4980533e781d6b3133
+	Dumping Program: Redumper (build: b749)
+	Date: 2026-10-20 10:15:07
+	Parameters: disc --skeleton --drive=I:\ --speed=16 --retries=20 --image-path=ISO\BLADE_1 --image-name=BLADE_1
+	Manufacturer: HL-DT-ST
+	Model: DVDRAM GTB0N
+	Firmware: FU03 (14/07/31 7U01 ....)
+	Reported Disc Type: CD-ROM
+	C2 Error Count: 0

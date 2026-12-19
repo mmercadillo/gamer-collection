@@ -1,0 +1,4 @@
+﻿D:\PLANETWW\INSTALL.EXE: Wise Installation Wizard Module
+D:\PLANETWW\SETUP.EXE: Wise Installation Wizard Module
+D:\SETUP\INSTALL.EXE: Wise Installation Wizard Module
+D:\SETUP\SETUP.EXE: Wise Installation Wizard Module

@@ -1,0 +1,130 @@
+=== 2026-12-19 17:30:18 ========================================================
+redumper (build: b749)
+
+arguments: disc --skeleton --drive=D:\ --speed=24 --retries=20 --image-path=ISO\BLADE_4 --image-name=BLADE_4
+warning: drive not found in the database
+warning: using generic drive
+
+drive information
+  path: D:\
+  inquiry: HL-DT-ST - DVDRAM GTB0N (revision level: FU03, vendor specific: 14/07/31 7U01 ....)
+  configuration: GENERIC (read offset: +102, C2 shift: 0, pre-gap start: +0, read method: BE, sector order: DATA_C2_SUB)
+  profile: CD-ROM
+  read speed: 4233 KB
+
+image path: ISO\BLADE_4
+image name: BLADE_4
+
+*** DUMP (time check: 0s)
+
+
+=== 2026-12-19 17:30:18 ========================================================
+redumper (build: b749)
+
+arguments: disc --skeleton --drive=D:\ --speed=2 --retries=20 --image-path=ISO\BLADE_4 --image-name=BLADE_4
+warning: drive not found in the database
+warning: using generic drive
+
+drive information
+  path: D:\
+  inquiry: HL-DT-ST - DVDRAM GTB0N (revision level: FU03, vendor specific: 14/07/31 7U01 ....)
+  configuration: GENERIC (read offset: +102, C2 shift: 0, pre-gap start: +0, read method: BE, sector order: DATA_C2_SUB)
+  profile: CD-ROM
+  read speed: 352 KB
+
+image path: ISO\BLADE_4
+image name: BLADE_4
+
+*** DUMP (time check: 0s)
+
+disc TOC:
+  track 1 {  data }
+    index 01 { LBA:      0, MSF: 00:02:00 }
+  track A {  data }
+    index 01 { LBA: 286820, MSF: 63:46:20 }
+
+warning: unscrambled sector read
+media errors: 
+  SCSI: 0 samples
+  C2: 0 samples
+  Q: 286820
+
+*** DUMP::EXTRA (time check: 4634s)
+
+
+*** PROTECTION (time check: 0s)
+
+protection: none
+
+*** REFINE (time check: 0s)
+
+
+*** DVDKEY (time check: 0s)
+
+
+*** SPLIT (time check: 0s)
+
+correcting P... done
+correcting Q... done
+
+warning: subchannel data is not available, generating TOC index 0 entries
+final TOC:
+  track 1 {  data }
+    index 00 { LBA: [  -150 ..     -1], length:    150, MSF: 00:00:00-00:01:74 }
+    index 01 { LBA: [     0 .. 286669], length: 286670, MSF: 00:02:00-63:44:19 }
+  track A {  data }
+    index 00 { LBA: [286670 .. 286819], length:    150, MSF: 63:44:20-63:46:19 }
+    index 01 { LBA: 286820, MSF: 63:46:20 }
+
+analyzing... done (time: 29s)
+
+data disc detected, offset configuration: 
+  LBA:      0 ->      0, MSF: 00:02:00, count: 286820, offset: -102
+
+non-zero  TOC sample range: [   -88200 .. +168561960]
+non-zero data sample range: [    +9306 .. +168473070]
+Universal Hash (SHA-1): d3fe9afc43055e670ec9fea5f0cc13d4726b4bd4
+
+disc write offset: -102
+
+warning: incomplete pre-gap (session: 1, unavailable: 150/150)
+warning: lead-in starts with unavailable sector (session: 1)
+checking tracks
+done
+
+writing tracks
+done
+
+CUE [BLADE_4.cue]:
+FILE "BLADE_4.bin" BINARY
+  TRACK 01 MODE1/2352
+    INDEX 01 00:00:00
+
+
+*** HASH (time check: 49s)
+
+dat:
+<rom name="BLADE_4.bin" size="674247840" crc="85bde861" md5="4453b24045fc39e9fa3d60ba4a2ba24b" sha1="ac3136df8c8a4eed85933361b14be0a6e596cf08" />
+
+*** INFO (time check: 0s)
+
+CD-ROM [BLADE_4.bin]:
+  sectors count: 286670
+  mode1 sectors: 286670
+
+  REDUMP.INFO errors: 0
+
+ISO9660 [BLADE_4.bin]:
+  volume identifier: BLADE_4
+  PVD:
+0320 : 20 20 20 20 20 20 20 20  20 20 20 20 20 30 30 30                000
+0330 : 30 30 30 30 30 30 30 30  30 30 30 30 30 00 30 30   0000000000000.00
+0340 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 00 30   00000000000000.0
+0350 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 00   000000000000000.
+0360 : 30 30 30 30 30 30 30 30  30 30 30 30 30 30 30 30   0000000000000000
+0370 : 00 01 00 00 00 00 00 00  00 00 00 00 00 00 00 00   ................
+
+*** SKELETON (time check: 4s)
+
+
+*** END (time check: 30s)

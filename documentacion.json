@@ -1,5 +1,30 @@
 [
   {
+    "id": "preservacion-blade-runner-bigbox",
+    "titulo": "Preservación digital de Blade Runner — edición Big Box (4 CD-ROM)",
+    "categoria": "preservacion",
+    "fecha": "2026-12-19",
+    "descripcion": "Adquisición RAW de cuatro CD-ROM en BIN/CUE, verificación de los cuatro BIN mediante hashes y documentación de las limitaciones de captura de bajo nivel.",
+    "url": "documentacion/preservacion/blade-runner-bigbox/",
+    "juegos": [
+      "juegos/blade-runner-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/preservacion-blade-runner-bigbox.md",
+    "actualizado": "2026-12-19",
+    "facetas": {
+      "formatos_imagen": [
+        "BIN/CUE"
+      ],
+      "herramientas": [
+        "Media Preservation Frontend",
+        "Redumper"
+      ],
+      "estado": [
+        "Adquisición con limitaciones"
+      ]
+    }
+  },
+  {
     "id": "guia-gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox-86box-portable",
     "titulo": "Gabriel Knight 3: instalación y ejecución portable con Windows 98 SE y 86Box",
     "categoria": "guias",

@@ -565,7 +565,6 @@
   {
     "num": "000004",
     "ig": "https://www.instagram.com/p/DVlA9tYiEZ8",
-    "video_intro": false,
     "fecha_incorporacion": "",
     "procedencia": {
       "tipo": "",
@@ -643,25 +642,51 @@
     ],
     "tipo_edicion": [],
     "preservacion": {
-      "resumen": ""
+      "resumen": "Adquisición propia de cuatro CD-ROM en BIN/CUE RAW: 1.197.829 sectores de datos sin errores registrados e integridad local de los cuatro BIN verificada mediante hashes. Limitaciones de captura de subcanales, pregap y lead-in."
     },
+    "video_intro": false,
     "video_intro_fecha": "",
     "video_intro_duracion": "",
+    "requisitos_sistema": "REQUISITOS MÍNIMOS PARA WINDOWS® 95: Windows® 95; Pentium a 90 MHz; 16 MB de RAM; tarjeta gráfica de 2 MB compatible con DirectX™ 5.0; tarjeta de sonido compatible con DirectX™ 5.0; unidad de CD-ROM 4x; ratón y controlador de ratón compatibles con DirectX™; 150 MB de espacio libre en el disco duro. El programa principal de DirectX™ 5.0 está incluido en el CD. Usuarios de Windows NT®: DirectX™ 5.0 es exclusivo de Windows® 95. Windows NT® 4.0 incluye sus propios controladores DirectX™. Si experimenta problemas, póngase en contacto con Microsoft® para obtener un paquete de servicio (Service Pack) que actualice sus controladores. RECOMENDADO: Pentium a 133 MHz.",
     "informacion_tecnica": {
       "requisitos": [
         {
-          "nivel": "no_especificado",
-          "modo": "Rendimiento documentado",
+          "nivel": "minimo",
+          "modo": "Windows 95",
+          "sistemas_operativos": [
+            "Windows 95"
+          ],
+          "cpu": {
+            "modelo": "Pentium",
+            "frecuencia_mhz": 90
+          },
           "ram_mb": 16,
-          "otros": "El fabricante advierte de posible lentitud con 16 MB de RAM; no lo declara requisito mínimo.",
-          "fuente": "readme",
-          "seccion": "3.5. El juego se ejecuta con lentitud en un sistema de 16MB"
+          "almacenamiento_mb": 150,
+          "graficos": "Tarjeta compatible con DirectX 5.0",
+          "memoria_grafica_mb": 2,
+          "unidad_optica": "CD-ROM 4x",
+          "sonido": "Tarjeta compatible con DirectX 5.0",
+          "perifericos": [
+            "Ratón y controlador compatibles con DirectX"
+          ],
+          "otros": "150 MB de espacio libre en disco duro; requisitos declarados en la caja, no medidos en laboratorio.",
+          "fuente": "caja-bigbox",
+          "seccion": "Minimum Windows 95 requirement"
+        },
+        {
+          "nivel": "recomendado",
+          "cpu": {
+            "modelo": "Pentium",
+            "frecuencia_mhz": 133
+          },
+          "fuente": "caja-bigbox",
+          "seccion": "Recommended"
         },
         {
           "nivel": "recomendado",
           "ram_mb": 32,
-          "otros": "Recomendación de memoria RAM para mejorar notablemente el rendimiento; no se especifica un perfil recomendado completo.",
-          "fuente": "readme",
+          "otros": "El README recomienda 32 MB para mejorar notablemente el rendimiento; advierte de lentitud con 16 MB.",
+          "fuente": "readme-bigbox",
           "seccion": "3.5. El juego se ejecuta con lentitud en un sistema de 16MB"
         }
       ],
@@ -671,21 +696,21 @@
           "nombre": "Microsoft DirectX",
           "version": "5.0",
           "detalle": "Aplicación DirectX; versión 5.0 incluida en el CD, instalable después del juego bajo Windows 95. Controladores gráficos y sonoros compatibles con esta versión.",
-          "fuente": "readme",
+          "fuente": "readme-bigbox",
           "seccion": "1.1. Microsoft DirectX; 3.3. Controladores de sonido y vídeo con DirectX"
         },
         {
           "categoria": "Dependencia del sistema",
           "nombre": "Microsoft DirectX",
-          "detalle": "El DirectX incluido en el Service Pack 3 de Windows NT funciona con el juego. No instalar el del CD, pues el README advierte de problemas con los controladores.",
-          "fuente": "readme",
+          "detalle": "El README declara funcionamiento con el DirectX incluido en Service Pack 3 de Windows NT y advierte que instalar el del CD causará problemas con los controladores.",
+          "fuente": "readme-bigbox",
           "seccion": "2.1 DirectX y Windows NT"
         },
         {
           "categoria": "Dependencia del sistema",
           "nombre": "Microsoft DirectX",
-          "detalle": "El DirectX incluido en Windows 98 funciona con el juego. No instalar el del CD, pues el README advierte de problemas con los controladores.",
-          "fuente": "readme",
+          "detalle": "El README declara funcionamiento con el DirectX incluido en Windows 98 y advierte que instalar el del CD causará problemas con los controladores.",
+          "fuente": "readme-bigbox",
           "seccion": "2.2 DirectX y Windows 98"
         }
       ],
@@ -694,94 +719,101 @@
           "tipo": "Unidades ópticas",
           "modelo": "Múltiples unidades CD-ROM y conmutadores de CD",
           "estado": "compatible_con_limitaciones",
-          "detalle": "El fabricante indica que deberían funcionar; si aparecen problemas, insertar el CD en la unidad óptica con la primera letra asignada.",
-          "fuente": "readme",
+          "detalle": "El README indica que deberían funcionar varias unidades o conmutadores de CD; si aparecen problemas, usar la unidad de CD con la primera letra asignada. No verificado en laboratorio.",
+          "fuente": "readme-bigbox",
           "seccion": "3.1. Conmutadores-CD y multi-controladores"
         }
       ],
       "caracteristicas": [
         {
-          "nombre": "Windows 95",
-          "valor": "DirectX 5.0 incluido en el CD; instalador de controladores Dxsetup.exe en el directorio Dxsetup de la raíz del CD.",
-          "fuente": "readme",
+          "nombre": "Instalador DirectX incluido",
+          "valor": "Directorio Dxsetup en la raíz del CD e instalador Dxsetup.exe; el README no indica qué disco concreto.",
+          "fuente": "readme-bigbox",
           "seccion": "1.1. Microsoft DirectX"
         },
         {
-          "nombre": "Compatibilidad histórica con Windows NT",
-          "valor": "El README indica funcionamiento con el DirectX incluido en Service Pack 3; instalar el DirectX del CD provoca problemas de controladores. No precisa la versión concreta de Windows NT.",
-          "fuente": "readme",
-          "seccion": "2.1 DirectX y Windows NT"
+          "nombre": "Windows NT 4.0 en el embalaje",
+          "valor": "La caja menciona Windows NT 4.0 y sus propios controladores DirectX; el DirectX 5.0 incluido se destina a Windows 95. No constituye una prueba de ejecución.",
+          "fuente": "caja-bigbox",
+          "seccion": "Windows NT Users"
         },
         {
-          "nombre": "Compatibilidad histórica con Windows 98",
-          "valor": "El README indica funcionamiento con DirectX incluido en el sistema; no instalar el DirectX del CD.",
-          "fuente": "readme",
+          "nombre": "Compatibilidad declarada con Windows 98",
+          "valor": "El README menciona Windows 98 y el DirectX incluido en ese sistema; no se han realizado pruebas de ejecución.",
+          "fuente": "readme-bigbox",
           "seccion": "2.2 DirectX y Windows 98"
         },
         {
           "nombre": "Memoria virtual",
           "valor": "El fabricante recomienda que Windows 95 administre automáticamente la memoria virtual, sin ajuste manual.",
-          "fuente": "readme",
+          "fuente": "readme-bigbox",
           "seccion": "1.3. Configuración de la Memoria Virtual"
         },
         {
           "nombre": "Espacio libre para DirectX",
-          "valor": "15 MB libres en el disco duro o unidad que contiene Windows 95, necesarios para los controladores DirectX; no equivalen al tamaño de instalación del juego.",
-          "fuente": "readme",
+          "valor": "15 MB libres en la unidad que contiene Windows 95 para instalar los controladores DirectX; no confundir con los 150 MB libres del requisito de la caja.",
+          "fuente": "readme-bigbox",
           "seccion": "3.2. DirectX requisitos de espacio en el disco duro"
         },
         {
           "nombre": "Espacio libre durante la ejecución",
           "valor": "El fabricante advierte de posibles problemas con menos de 15 MB disponibles en disco. No especifica el tamaño instalado del juego.",
-          "fuente": "readme",
+          "fuente": "readme-bigbox",
           "seccion": "3.6. En caso de poco espacio de disco"
         },
         {
           "nombre": "Rendimiento en multitarea",
           "valor": "La ejecución simultánea de otros programas puede ralentizar el juego; el README recomienda cerrarlos antes de ejecutarlo.",
-          "fuente": "readme",
+          "fuente": "readme-bigbox",
           "seccion": "3.4. Multitarea"
         },
         {
           "nombre": "Desinstalación",
           "valor": "Si el grupo Blade Runner permanece en el menú Inicio tras desinstalar, el fabricante indica reiniciar Windows.",
-          "fuente": "readme",
+          "fuente": "readme-bigbox",
           "seccion": "1.2. Desinstalar Blade Runner"
         },
         {
           "nombre": "Licencia original",
           "valor": "Comercial, propietaria; uso personal, limitado y no comercial conforme al documento original.",
-          "fuente": "license",
+          "fuente": "license-bigbox",
           "seccion": "1. Otorgamiento de la licencia; 2. Copyright y limitaciones"
         },
         {
           "nombre": "Copia de seguridad contemplada en la licencia original",
-          "valor": "El texto original contempla, para software personal, una copia de seguridad o archivo, o la transferencia a un único disco duro conservando el original como respaldo. Dato estrictamente documental; no es una interpretación jurídica vigente.",
-          "fuente": "license",
+          "valor": "La cláusula 2 contempla, si el producto contiene software personal, una copia de seguridad o archivo, o transferirlo a un único disco duro conservando el original como respaldo. Descripción histórica del texto, no interpretación jurídica actual.",
+          "fuente": "license-bigbox",
           "seccion": "2. Copyright y limitaciones"
         },
         {
           "nombre": "Titular y distribuidor indicados",
           "valor": "Westwood Studios, Inc. y/o sus proveedores; distribución exclusiva por Virgin Interactive Entertainment, Inc.",
-          "fuente": "license",
+          "fuente": "license-bigbox",
           "seccion": "2. Copyright y limitaciones; 3. Derechos limitados del Gobierno de los Estados Unidos de América"
         }
       ],
       "fuentes": [
         {
-          "id": "readme",
+          "id": "caja-bigbox",
+          "tipo": "documentacion_fisica",
+          "nombre": "Etiqueta de requisitos de la caja Big Box",
+          "idioma": "Inglés",
+          "referencia": "Fotografía de la edición física conservada; IMG20261219164727.webp. Apartados Minimum Windows 95 requirement, Windows NT Users y Recommended. El fragmento superior de la foto está cortado."
+        },
+        {
+          "id": "readme-bigbox",
           "tipo": "documentacion_digital_original",
           "nombre": "README.TXT",
           "idioma": "Español",
           "fecha_documento": "1997-10-31",
-          "referencia": "Documento original de Westwood Studios, codificación OEM compatible con CP437/CP850; no consta versión del ejecutable ni disco de procedencia concreto."
+          "referencia": "Documento original aportado el 19/12/2026 para esta edición Big Box (README(20261219-170243).TXT); disco concreto y versión del ejecutable no acreditados."
         },
         {
-          "id": "license",
+          "id": "license-bigbox",
           "tipo": "documentacion_digital_original",
           "nombre": "LICENSE.TXT",
           "idioma": "Español",
-          "referencia": "Licencia original de Westwood/Virgin, codificación OEM compatible con CP437/CP850. Contiene una referencia a la versión norteamericana en la cláusula 6; la mención no permite identificar por sí sola el mercado de la edición catalogada. No consta disco de procedencia concreto."
+          "referencia": "Documento original aportado el 19/12/2026 para esta edición Big Box (LICENSE(4).TXT); disco concreto no acreditado. La cláusula 6 menciona una versión norteamericana; no determina el mercado de la edición conservada."
         }
       ]
     }
@@ -28914,7 +28946,7 @@
   },
   {
     "num": "000287",
-    "ig": "https://www.instagram.com/p/DhH7NDwCCYX",
+    "ig": "",
     "video_intro": false,
     "fecha_incorporacion": "2026-12-13",
     "procedencia": {
@@ -30185,7 +30217,7 @@
     "num": "000301",
     "ig": "",
     "video_intro": false,
-    "fecha_incorporacion": "2026-12-18",
+    "fecha_incorporacion": "2026-12-18p",
     "procedencia": {
       "tipo": "",
       "nombre_publico": "",
@@ -104016,7 +104048,146 @@
     },
     "video_intro": true,
     "video_intro_fecha": "2026-11-09",
-    "video_intro_duracion": "PT7M00S"
+    "video_intro_duracion": "PT7M00S",
+    "requisitos_sistema": "REQUISITOS MÍNIMOS PARA WINDOWS® 95: Windows® 95; Pentium a 90 MHz; 16 MB de RAM; tarjeta gráfica de 2 MB compatible con DirectX™ 5.0; tarjeta de sonido compatible con DirectX™ 5.0; unidad de CD-ROM 4x; ratón y controlador de ratón compatibles con DirectX™; 150 MB de espacio libre en el disco duro. El programa principal de DirectX™ 5.0 está incluido en el CD. Usuarios de Windows NT®: DirectX™ 5.0 es exclusivo de Windows® 95. Windows NT® 4.0 incluye sus propios controladores DirectX™. Si experimenta problemas, póngase en contacto con Microsoft® para obtener un paquete de servicio (Service Pack) que actualice sus controladores. RECOMENDADO: Pentium a 133 MHz.",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "no_especificado",
+          "modo": "Rendimiento documentado",
+          "ram_mb": 16,
+          "otros": "El fabricante advierte de posible lentitud con 16 MB de RAM; no lo declara requisito mínimo.",
+          "fuente": "readme",
+          "seccion": "3.5. El juego se ejecuta con lentitud en un sistema de 16MB"
+        },
+        {
+          "nivel": "recomendado",
+          "ram_mb": 32,
+          "otros": "Recomendación de memoria RAM para mejorar notablemente el rendimiento; no se especifica un perfil recomendado completo.",
+          "fuente": "readme",
+          "seccion": "3.5. El juego se ejecuta con lentitud en un sistema de 16MB"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Dependencia incluida",
+          "nombre": "Microsoft DirectX",
+          "version": "5.0",
+          "detalle": "Aplicación DirectX; versión 5.0 incluida en el CD, instalable después del juego bajo Windows 95. Controladores gráficos y sonoros compatibles con esta versión.",
+          "fuente": "readme",
+          "seccion": "1.1. Microsoft DirectX; 3.3. Controladores de sonido y vídeo con DirectX"
+        },
+        {
+          "categoria": "Dependencia del sistema",
+          "nombre": "Microsoft DirectX",
+          "detalle": "El DirectX incluido en el Service Pack 3 de Windows NT funciona con el juego. No instalar el del CD, pues el README advierte de problemas con los controladores.",
+          "fuente": "readme",
+          "seccion": "2.1 DirectX y Windows NT"
+        },
+        {
+          "categoria": "Dependencia del sistema",
+          "nombre": "Microsoft DirectX",
+          "detalle": "El DirectX incluido en Windows 98 funciona con el juego. No instalar el del CD, pues el README advierte de problemas con los controladores.",
+          "fuente": "readme",
+          "seccion": "2.2 DirectX y Windows 98"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Unidades ópticas",
+          "modelo": "Múltiples unidades CD-ROM y conmutadores de CD",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "El fabricante indica que deberían funcionar; si aparecen problemas, insertar el CD en la unidad óptica con la primera letra asignada.",
+          "fuente": "readme",
+          "seccion": "3.1. Conmutadores-CD y multi-controladores"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Windows 95",
+          "valor": "DirectX 5.0 incluido en el CD; instalador de controladores Dxsetup.exe en el directorio Dxsetup de la raíz del CD.",
+          "fuente": "readme",
+          "seccion": "1.1. Microsoft DirectX"
+        },
+        {
+          "nombre": "Compatibilidad histórica con Windows NT",
+          "valor": "El README indica funcionamiento con el DirectX incluido en Service Pack 3; instalar el DirectX del CD provoca problemas de controladores. No precisa la versión concreta de Windows NT.",
+          "fuente": "readme",
+          "seccion": "2.1 DirectX y Windows NT"
+        },
+        {
+          "nombre": "Compatibilidad histórica con Windows 98",
+          "valor": "El README indica funcionamiento con DirectX incluido en el sistema; no instalar el DirectX del CD.",
+          "fuente": "readme",
+          "seccion": "2.2 DirectX y Windows 98"
+        },
+        {
+          "nombre": "Memoria virtual",
+          "valor": "El fabricante recomienda que Windows 95 administre automáticamente la memoria virtual, sin ajuste manual.",
+          "fuente": "readme",
+          "seccion": "1.3. Configuración de la Memoria Virtual"
+        },
+        {
+          "nombre": "Espacio libre para DirectX",
+          "valor": "15 MB libres en el disco duro o unidad que contiene Windows 95, necesarios para los controladores DirectX; no equivalen al tamaño de instalación del juego.",
+          "fuente": "readme",
+          "seccion": "3.2. DirectX requisitos de espacio en el disco duro"
+        },
+        {
+          "nombre": "Espacio libre durante la ejecución",
+          "valor": "El fabricante advierte de posibles problemas con menos de 15 MB disponibles en disco. No especifica el tamaño instalado del juego.",
+          "fuente": "readme",
+          "seccion": "3.6. En caso de poco espacio de disco"
+        },
+        {
+          "nombre": "Rendimiento en multitarea",
+          "valor": "La ejecución simultánea de otros programas puede ralentizar el juego; el README recomienda cerrarlos antes de ejecutarlo.",
+          "fuente": "readme",
+          "seccion": "3.4. Multitarea"
+        },
+        {
+          "nombre": "Desinstalación",
+          "valor": "Si el grupo Blade Runner permanece en el menú Inicio tras desinstalar, el fabricante indica reiniciar Windows.",
+          "fuente": "readme",
+          "seccion": "1.2. Desinstalar Blade Runner"
+        },
+        {
+          "nombre": "Licencia original",
+          "valor": "Comercial, propietaria; uso personal, limitado y no comercial conforme al documento original.",
+          "fuente": "license",
+          "seccion": "1. Otorgamiento de la licencia; 2. Copyright y limitaciones"
+        },
+        {
+          "nombre": "Copia de seguridad contemplada en la licencia original",
+          "valor": "El texto original contempla, para software personal, una copia de seguridad o archivo, o la transferencia a un único disco duro conservando el original como respaldo. Dato estrictamente documental; no es una interpretación jurídica vigente.",
+          "fuente": "license",
+          "seccion": "2. Copyright y limitaciones"
+        },
+        {
+          "nombre": "Titular y distribuidor indicados",
+          "valor": "Westwood Studios, Inc. y/o sus proveedores; distribución exclusiva por Virgin Interactive Entertainment, Inc.",
+          "fuente": "license",
+          "seccion": "2. Copyright y limitaciones; 3. Derechos limitados del Gobierno de los Estados Unidos de América"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "readme",
+          "tipo": "documentacion_digital_original",
+          "nombre": "README.TXT",
+          "idioma": "Español",
+          "fecha_documento": "1997-10-31",
+          "referencia": "Documento original de Westwood Studios, codificación OEM compatible con CP437/CP850; no consta versión del ejecutable ni disco de procedencia concreto."
+        },
+        {
+          "id": "license",
+          "tipo": "documentacion_digital_original",
+          "nombre": "LICENSE.TXT",
+          "idioma": "Español",
+          "referencia": "Licencia original de Westwood/Virgin, codificación OEM compatible con CP437/CP850. Contiene una referencia a la versión norteamericana en la cláusula 6; la mención no permite identificar por sí sola el mercado de la edición catalogada. No consta disco de procedencia concreto."
+        }
+      ]
+    }
   },
   {
     "num": "000000",
