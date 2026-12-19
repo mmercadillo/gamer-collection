@@ -4,7 +4,7 @@
 
 **Alcance:** ediciones físicas de PC en disquetes de 3,5 pulgadas legibles mediante el laboratorio Windows. Otros formatos, geometrías especiales o soportes con errores requieren evaluación específica. Documento transversal, sin resultados de juegos concretos.
 
-**Referencias normativas internas:** `prompts/PROMPT_MAESTRO_PRESERVACION_COMPATIBILIDAD.md` (F19.6), `documentacion/fuentes/estandar-preservacion-digital.md` (3.0), estándar de guías de ejecución (2.2), `PLANTILLA_REGISTRO_PRESERVACION.md`, `PLANTILLA_GUIA_EJECUCION.md` y diseño F19. Este procedimiento complementa, no sustituye, dichos documentos.
+**Referencias normativas internas:** `prompts/PROMPT_MAESTRO_PRESERVACION_COMPATIBILIDAD.md` (F19.6), `documentacion/fuentes/estandar-preservacion-digital.md` (versión vigente), estándar de guías de ejecución (versión vigente), `PLANTILLA_REGISTRO_PRESERVACION.md`, `PLANTILLA_GUIA_EJECUCION.md` y diseño F19. Este procedimiento complementa, no sustituye, dichos documentos.
 
 ## Reglas de ejecución
 

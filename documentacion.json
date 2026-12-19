@@ -4,7 +4,7 @@
     "titulo": "Preservación digital de Blade Runner — edición Big Box (4 CD-ROM)",
     "categoria": "preservacion",
     "fecha": "2026-12-19",
-    "descripcion": "Adquisición RAW de cuatro CD-ROM en BIN/CUE, verificación de los cuatro BIN mediante hashes y documentación de las limitaciones de captura de bajo nivel.",
+    "descripcion": "Adquisición RAW de cuatro CD-ROM en BIN/CUE, custodia verificada de los 25 archivos mediante SHA-256 y limitaciones de captura de bajo nivel documentadas.",
     "url": "documentacion/preservacion/blade-runner-bigbox/",
     "juegos": [
       "juegos/blade-runner-bigbox/"
@@ -733,7 +733,7 @@
     "descripcion": "Hardware, unidad óptica, software y reglas operativas del entorno de referencia con el que PC Game Archive crea y verifica sus másteres de preservación.",
     "url": "documentacion/laboratorio/pcga-master-01/",
     "contenido": "documentacion/fuentes/pcga-master-01.md",
-    "actualizado": "2026-12-01",
+    "actualizado": "2026-12-19",
     "facetas": {
       "temas": [
         "Preservación",
@@ -749,7 +749,7 @@
     "descripcion": "Hardware, software y criterios de prueba del entorno de referencia utilizado para instalar, ejecutar y validar juegos conservados por PC Game Archive.",
     "url": "documentacion/laboratorio/pcga-lab-01/",
     "contenido": "documentacion/fuentes/pcga-lab-01.md",
-    "actualizado": "2026-12-01",
+    "actualizado": "2026-12-19",
     "facetas": {
       "temas": [
         "Compatibilidad",
@@ -848,10 +848,10 @@
     "titulo": "Estándar de guías de ejecución y compatibilidad",
     "categoria": "guias",
     "fecha": "2026-10-04",
-    "descripcion": "Criterios de PC Game Archive para documentar de forma reproducible cómo instalar, ajustar, probar y ejecutar una edición física concreta en sistemas actuales.",
+    "descripcion": "Criterios reproducibles de instalación y ejecución de una edición física en entornos portables propios, únicamente tras cerrar la fase de preservación.",
     "url": "documentacion/guias/estandar-guias-ejecucion-compatibilidad/",
     "contenido": "documentacion/fuentes/estandar-guias-ejecucion-compatibilidad.md",
-    "actualizado": "2026-12-07",
+    "actualizado": "2026-12-19",
     "facetas": {
       "temas": [
         "Metodología",
@@ -864,10 +864,10 @@
     "titulo": "Estándar de preservación digital de PC Game Archive",
     "categoria": "preservacion",
     "fecha": "2026-10-04",
-    "descripcion": "Metodología versionada para identificar, caracterizar, adquirir, verificar y conservar una pieza física y recuperar la información de su documentación digital original tras asegurar el máster.",
+    "descripcion": "Metodología versionada para caracterizar, adquirir y verificar una pieza física, con flujo óptico eficiente, MPF, revisión documental y custodia verificada como cierre obligatorio.",
     "url": "documentacion/preservacion/estandar-preservacion-digital/",
     "contenido": "documentacion/fuentes/estandar-preservacion-digital.md",
-    "actualizado": "2026-12-17",
+    "actualizado": "2026-12-19",
     "facetas": {
       "temas": [
         "Metodología",
@@ -880,7 +880,7 @@
     "titulo": "Caracterización previa de soportes ópticos",
     "categoria": "preservacion",
     "fecha": "2026-10-04",
-    "descripcion": "Procedimiento previo para determinar estructura, pistas, sesiones, protecciones y otras características antes de elegir cómo preservar un CD-ROM o DVD-ROM.",
+    "descripcion": "Procedimiento para elegir cómo preservar CD-ROM y DVD-ROM a partir de su estructura, pistas, sesiones y particularidades, aprovechando los informes automáticos del volcado.",
     "url": "documentacion/preservacion/caracterizacion-soportes-opticos/",
     "contenido": "documentacion/fuentes/caracterizacion-soportes-opticos.md",
     "facetas": {
@@ -888,6 +888,7 @@
         "Caracterización",
         "Soportes ópticos"
       ]
-    }
+    },
+    "actualizado": "2026-12-19"
   }
 ]

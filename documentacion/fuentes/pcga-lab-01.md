@@ -78,9 +78,9 @@ Su presencia no implica que todas las piezas deban utilizarlo. Cada guía docume
 
 ## Capas y herramientas de compatibilidad
 
-PCGA-LAB-01 sigue el principio de **mínima intervención**:
+PCGA-LAB-01 solo inicia nuevas pruebas tras el cierre de preservación, acreditado por el depósito del máster y verificación en destino. Sigue el principio de **mínima intervención**:
 
-1. probar ejecución nativa cuando la plataforma lo admita o clonar la base validada adecuada;
+1. seleccionar y clonar la base portable propia adecuada o un motor portable compatible; realizar instalación, compatibilidad y jugabilidad solo dentro de ese entorno, sin instalar el juego o sus dependencias en el anfitrión;
 2. registrar el resultado;
 3. introducir un único cambio cada vez;
 4. documentar qué problema resuelve;
@@ -104,7 +104,7 @@ Si una pieza necesita alguna de estas técnicas, la herramienta y versión utili
 ```text
 PCGA-MASTER-01
       ↓
-MÁSTER DE PRESERVACIÓN
+PRESERVACIÓN CERRADA: MÁSTER CUSTODIADO Y VERIFICADO
       ↓
 COPIA DE TRABAJO
       ↓
@@ -116,7 +116,7 @@ MONTAJE
       ↓
 INSTALACIÓN
       ↓
-EJECUCIÓN NATIVA O BASE VALIDADA
+ENTORNO PORTABLE PROPIO
       ↓
 AJUSTES SOLO SI SON NECESARIOS
       ↓

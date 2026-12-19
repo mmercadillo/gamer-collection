@@ -73,7 +73,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
   gtag('config','G-SQN0WTMVP3',{page_location:window.PCGA_TRACKING_LOCATION});
 }
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"PCGA-MASTER-01 — estación de preservación de referencia","description":"Hardware, unidad óptica, software y reglas operativas del entorno de referencia con el que PC Game Archive crea y verifica sus másteres de preservación.","datePublished":"2026-10-18","dateModified":"2026-12-01","url":"https://www.pcgamearchive.org/documentacion/laboratorio/pcga-master-01/","publisher":{"@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"PCGA-MASTER-01 — estación de preservación de referencia","description":"Hardware, unidad óptica, software y reglas operativas del entorno de referencia con el que PC Game Archive crea y verifica sus másteres de preservación.","datePublished":"2026-10-18","dateModified":"2026-12-19","url":"https://www.pcgamearchive.org/documentacion/laboratorio/pcga-master-01/","publisher":{"@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.pcgamearchive.org/"},{"@type":"ListItem","position":2,"name":"Documentación","item":"https://www.pcgamearchive.org/documentacion/"},{"@type":"ListItem","position":3,"name":"Entornos de referencia","item":"https://www.pcgamearchive.org/documentacion/entornos/"},{"@type":"ListItem","position":4,"name":"PCGA-MASTER-01 — estación de preservación de referencia","item":"https://www.pcgamearchive.org/documentacion/laboratorio/pcga-master-01/"}]}</script>
 </head>
 <body>
@@ -141,7 +141,7 @@ if(window.PCGA_ANALYTICS_ENABLED){
     <p class="eyebrow">Entornos de referencia</p>
     <h1>PCGA-MASTER-01 — estación de preservación de referencia</h1>
     <p class="lead">Hardware, unidad óptica, software y reglas operativas del entorno de referencia con el que PC Game Archive crea y verifica sus másteres de preservación.</p>
-    <p class="count">Publicado: 18 de octubre de 2026 · Última revisión: 1 de diciembre de 2026</p>
+    <p class="count">Publicado: 18 de octubre de 2026 · Última revisión: 19 de diciembre de 2026</p>
   </section>
   <section class="wrap">
     <article class="content-card landing-editorial documentation-article"><p># PCGA-MASTER-01 — Estación de preservación</p>
@@ -193,9 +193,9 @@ if(window.PCGA_ANALYTICS_ENABLED){
 </ul>
 <p>Hasta entonces no se declarará PCGA-MASTER-01 como entorno operativo para preservación de disquetes.</p>
 <h2>Software de preservación</h2>
-<p>Software de referencia actual:</p>
+<p>Software de referencia del procedimiento (19/12/2026):</p>
 <ul>
-<li><strong>Media Preservation Frontend (MPF):</strong> <code>MPF.UI_3.10.0_net10.0-windows_win-x64_release</code>.</li>
+<li><strong>Media Preservation Frontend (MPF.UI):</strong> 3.12.0 para Windows x64. La caracterización histórica del equipo de 18/10/2026 registró 3.10.0; la herramienta y versión efectivamente utilizadas se confirman a partir de cada adquisición.</li>
 </ul>
 <p>MPF integra distintas herramientas de adquisición. El backend realmente utilizado, su versión/build y sus parámetros se registran siempre en el expediente de cada pieza.</p>
 <h2>Flujo operativo</h2>
@@ -211,7 +211,11 @@ VERIFICACIÓN
       ↓
 SHA-256 / MANIFIESTO
       ↓
-MÁSTER DE PRESERVACIÓN
+MÁSTER DE PRESERVACIÓN LOCAL INMUTABLE
+      ↓
+REVISIÓN DOCUMENTAL SOBRE COPIA VERIFICADA
+      ↓
+DEPÓSITO DEFINITIVO + SHA-256 EN DESTINO + CIERRE
       ↓
 COPIA DE TRABAJO VERIFICADA
       ↓
@@ -219,12 +223,12 @@ PCGA-LAB-01</code></pre>
 <h2>Reglas de operación</h2>
 <ol>
 <li>Cada soporte se caracteriza antes de seleccionar el método de adquisición.</li>
-<li>Una adquisición sin errores registrados y con estructura coherente permite continuar; repetir solo ante anomalía justificada según el estándar vigente.</li>
+<li>Aprovechar los informes automáticos, incluido el análisis de protección posterior al volcado cuando esté disponible; evitar análisis manuales y cálculos redundantes. Una adquisición sin errores registrados y con estructura coherente permite continuar; repetir solo ante anomalía justificada según el estándar vigente.</li>
 <li>Si se repite la adquisición y las lecturas no coinciden, el máster no se declara válido hasta resolver la discrepancia.</li>
 <li>El mínimo propio de integridad de PC Game Archive es SHA-256.</li>
 <li>El máster constituido se mantiene inmutable.</li>
 <li>Nunca se instala, monta, parchea o prueba directamente desde el máster.</li>
-<li>Toda copia enviada a PCGA-LAB-01 se verifica contra el máster de origen.</li>
+<li>La custodia y verificación del máster en destino constituyen el último hito de preservación. No iniciar pruebas en PCGA-LAB-01 hasta confirmar el cierre. Toda copia de trabajo se verifica contra el máster de origen.</li>
 <li>Cualquier cambio de lector, firmware o software de adquisición que pueda afectar a la reproducibilidad debe quedar documentado.</li>
 </ol>
 <h2>Información no publicada</h2>

@@ -4,10 +4,10 @@ Completar solo datos específicos; referenciar expediente de preservación, perf
 
 ## 1. Punto de partida
 
-- Ficha / edición / fecha / responsable / registro de preservación revisado:
+- Ficha / edición / fecha / responsable / registro de preservación revisado y fase cerrada (referencia a custodia e integridad en destino):
 - Copia de trabajo verificada (referencia a comprobación SHA-256):
 - Anfitrión: perfil, SO/build, arquitectura, hardware, vídeo/audio/periféricos relevantes y diferencias:
-- Base identificada y versión/manifiesto (o alternativa justificada), runtime y versión:
+- Entorno portable propio, base identificada y versión/manifiesto (o motor portable justificado), runtime y versión; no instalar el juego ni sus dependencias en el anfitrión:
 - Herramientas, componentes adicionales, procedencia, versión y finalidad:
 
 ## 2. Procedimiento reproducible

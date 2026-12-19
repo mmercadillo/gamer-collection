@@ -10,25 +10,35 @@ Un expediente por edición. Cumplimentar progresivamente; usar enlaces o rutas r
 
 ## 2. Adquisición (repetir este bloque por soporte)
 
+Referenciar los datos comunes del lector, software y parámetros una sola vez; aprovechar logs, informes automáticos de MPF y manifiesto conjunto. Pedir fotografías, análisis o comprobaciones adicionales solo si faltan datos relevantes o hay anomalías.
+
 - Soporte N de total; identificación física/matriz, estado y limpieza:
 - Caracterización: tipo, capacidad, estructura, sesiones/pistas/modos/audio, sistema de ficheros, anomalías y protección (confirmado/probable/no detectado/no evaluado):
 - Lector, firmware, conexión, equipo y SO (referenciar perfil y diferencias):
 - Método y justificación; herramienta/backend, versión, parámetros, velocidad y reintentos:
 - Fecha, finalidad, archivos y tamaños, logs, errores y sectores omitidos/sustituidos/reconstruidos (rango, cantidad, método y procedencia):
-- Verificación: revisión de log y estructura, SHA-256 (manifiesto), referencias externas si existen; lectura única o comparación justificada y resultado:
+- Verificación: revisión de log, estructura y resultado de protección automático (si existe), SHA-256 (manifiesto agrupado), referencias externas si existen; lectura única o comparación justificada y resultado:
 - Tipo de referencia y límites de fidelidad física:
 - Estado técnico: no_realizada / realizada / verificada / parcial / no_legible:
 
-## 3. Máster y revisión previa a la ejecución
+## 3. Máster local y revisión documental
 
-- Referencia inmutable, fecha, inventario/manifiesto SHA-256, ubicación lógica, copias independientes verificadas y restauración si realizada:
+- Referencia local inmutable, fecha e inventario/manifiesto SHA-256:
 - Resumen por soporte y estado global (sin extrapolar):
 - Documento público de preservación y revisión confirmada (fecha):
 - Copia de trabajo: origen, hashes contrastados, transformaciones y diferencias:
 
-## 3 bis. Enriquecimiento documental (estándar 3.2)
+## 3 bis. Enriquecimiento documental (estándar vigente)
 
 - Si se han obtenido datos relevantes de documentos originales, referenciar la ficha actualizada. No duplicar datos ni exigir inventario, hashes individuales o registro separado.
+
+## 3 ter. Custodia definitiva y cierre de preservación (último hito obligatorio)
+
+- Depósito del máster completo, ubicación lógica, fecha y cotejo SHA-256 en destino frente al manifiesto de origen:
+- Copias de seguridad según política, evidencia y alcance aceptado por el operador (sin recalificar fidelidad):
+- Cierre confirmado (sí/no, fecha, evidencia):
+
+No pasar a la fase 4 mientras el cierre no esté acreditado.
 
 ## 4. Ejecución y portable
 
@@ -40,8 +50,8 @@ Un expediente por edición. Cumplimentar progresivamente; usar enlaces o rutas r
 
 - [ ] Identificación, caracterización y adquisición de cada soporte acreditadas.
 - [ ] Logs, estructura, hashes, fidelidad y límites registrados; máster separado e inmutable.
-- [ ] Almacenamiento del máster comprobado en destino; datos documentales relevantes incorporados a la ficha cuando proceda.
-- [ ] Documentación de preservación revisada antes de compatibilidad.
+- [ ] Datos documentales relevantes incorporados a la ficha cuando proceda; documentación de preservación revisada.
+- [ ] Hito final: depósito del máster e integridad comprobados en destino, cierre confirmado antes de compatibilidad.
 - [ ] Copia de trabajo verificada; ejecución y portable evaluados según alcance.
 - [ ] Referencias finales, restauración y copias independientes acreditadas o pendientes explícitos.
 - [ ] Documentación vinculada y publicación comprobada cuando proceda.

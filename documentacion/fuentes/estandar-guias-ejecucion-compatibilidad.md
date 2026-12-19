@@ -1,5 +1,5 @@
-**Versión:** 2.2  
-**Fecha:** 07/12/2026
+**Versión:** 2.4  
+**Fecha:** 19/12/2026
 
 ## Propósito
 
@@ -9,7 +9,7 @@ No son tutoriales genéricos sobre un título. Siempre que sea posible parten de
 
 > Preservar y ejecutar forman parte del mismo proceso integral, con activos y resultados independientes. El máster de preservación no se modifica para conseguir compatibilidad.
 
-El registro interno y el documento público de preservación se preparan y revisan antes de iniciar las pruebas de compatibilidad. La instalación y la jugabilidad se comprueban sobre una copia de trabajo verificada.
+El registro interno y el documento público de preservación se preparan y revisan y la fase se cierra con la custodia verificada del máster en destino antes de iniciar las pruebas de compatibilidad. Si falta el cierre, no se comienza la instalación, ejecución ni jugabilidad. La instalación y la jugabilidad se comprueban sobre una copia de trabajo verificada.
 
 ## Principios obligatorios
 
@@ -23,7 +23,7 @@ Cuando una guía pueda aplicarse a más de una edición, esa equivalencia debe h
 
 Las pruebas de instalación, parches, wrappers, conversiones, configuraciones y demás cambios se realizarán sobre una copia o derivado de trabajo.
 
-El máster de preservación debe permanecer inmutable y verificable.
+El máster de preservación debe permanecer inmutable y verificable. Las nuevas instalaciones, pruebas de compatibilidad y jugabilidad se realizan exclusivamente en entornos portables propios, sobre una copia de base o motor portable. El anfitrión solo soporta el entorno: no instalar directamente el juego ni sus dependencias en él. Los registros históricos conservan su alcance original.
 
 ### 3. Documentar el entorno completo
 
@@ -78,7 +78,7 @@ Una guía que funcionó en una versión anterior del sistema operativo no debe p
 PIEZA FÍSICA
      │
      ▼
-MÁSTER DE PRESERVACIÓN VERIFICADO
+PRESERVACIÓN CERRADA: MÁSTER CUSTODIADO Y VERIFICADO EN DESTINO
      │
      ▼
 COPIA / DERIVADO DE TRABAJO
@@ -118,7 +118,7 @@ Antes de iniciar las pruebas se debe registrar:
 - origen de la copia de trabajo;
 - referencia al registro de preservación cuando exista.
 
-Si todavía no existe un máster de preservación, la guía debe declarar expresamente cuál ha sido el punto de partida y no debe presentar esa fuente como un máster verificado.
+Las guías históricas que partieron de otra fuente mantienen su alcance original. En nuevas sesiones, si falta el cierre de preservación, no se inicia una guía de ejecución como trabajo validado; completar la fase previa.
 
 ## Fase 2 — Entorno anfitrión
 
@@ -138,7 +138,7 @@ Las máquinas virtuales, emuladores o capas de compatibilidad forman parte del e
 
 ## Fase 3 — Instalación base
 
-Primero se intentará documentar qué ocurre con la edición sin modificaciones adicionales, siempre que hacerlo sea razonable y seguro para el entorno de pruebas.
+Primero se intentará documentar qué ocurre con la edición sin modificaciones adicionales dentro del portable seleccionado, siempre que hacerlo sea razonable y seguro para el entorno de pruebas.
 
 Debe registrarse:
 
@@ -226,7 +226,7 @@ Si la repetición obliga a realizar un paso no documentado, la guía todavía no
 
 ## Entorno portable: requisitos y validación
 
-Seleccionar la vía más simple compatible con la plataforma observada: ejecución nativa, motor compatible o emulación. Cuando exista una base validada, utilizar una copia de su versión exacta. No reconstruir sistemas ni repetir pruebas de la base sin motivo; registrar diferencias y dependencias particulares. No atribuir versiones a bases aún no inventariadas.
+Seleccionar el entorno portable propio más simple compatible con la plataforma observada: base clonada, motor portable o emulación portable. Si no existe una vía adecuada, registrar la limitación y dejar la prueba pendiente; no recurrir a una instalación en el anfitrión. Cuando exista una base validada, utilizar una copia de su versión exacta. No reconstruir sistemas ni repetir pruebas de la base sin motivo; registrar diferencias y dependencias particulares. No atribuir versiones a bases aún no inventariadas.
 
 El portable de referencia debe incluir o identificar:
 
@@ -315,7 +315,7 @@ Una guía de PC Game Archive solo se considera **verificada** cuando:
 
 - la edición concreta está identificada;
 - el punto de partida está documentado;
-- el entorno está descrito con precisión suficiente;
+- el entorno portable propio está descrito con precisión suficiente, incluida su base y la versión;
 - todas las herramientas y versiones relevantes están registradas;
 - los pasos pueden repetirse sin conocimiento implícito;
 - existe una matriz funcional cumplimentada;

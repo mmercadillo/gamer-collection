@@ -24,8 +24,8 @@ PCGA-MASTER-01 custodia las referencias y evidencias; PCGA-LAB-01 realiza prueba
 
 1. Identificar edición, ID de ficha, soportes y estado físico; abrir expediente con versión de estándar.
 2. Caracterizar individualmente los soportes, elegir método, adquirir y conservar logs, tamaños y SHA-256. Una lectura suficiente según estándar 2.0; repetir ante anomalía justificada.
-3. Constituir referencia inmutable, distinguir integridad, fidelidad y funcionalidad, preparar registro interno y documento público de preservación; revisar antes de continuar.
-4. Verificar copia de trabajo; identificar plataforma según archivos y evidencia. Seleccionar entorno base y versión o justificar una vía nativa/alternativa.
+3. Constituir referencia local inmutable, distinguir integridad, fidelidad y funcionalidad, revisar documentación original sobre copia verificada y preparar ambos documentos de preservación. Depositar el máster completo y verificar integridad en destino como último hito, acreditar el cierre antes de iniciar compatibilidad.
+4. Confirmar copia de trabajo verificada; identificar plataforma según archivos y evidencia. Seleccionar entorno portable propio y versión o motor portable justificado; no instalar directamente en el anfitrión.
 5. Clonar entorno base; instalar y configurar desde las copias verificadas. Introducir cambios de uno en uno. Registrar procedencia y versión de componentes, medios necesarios y diferencias respecto a la base.
 6. Validar instalación, arranque, juego representativo, vídeo, sonido/música, controles, guardado/carga y cambios de soporte cuando proceda. Aplicar matriz vigente sin atribuir pruebas no realizadas.
 7. Preparar punto de entrada único, rutas relativas, instrucciones, inventario de archivos y dependencias. Comprobar ejecución sin acceder a rutas de origen ni al máster.

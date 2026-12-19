@@ -62,9 +62,9 @@ Hasta entonces no se declarará PCGA-MASTER-01 como entorno operativo para prese
 
 ## Software de preservación
 
-Software de referencia actual:
+Software de referencia del procedimiento (19/12/2026):
 
-- **Media Preservation Frontend (MPF):** `MPF.UI_3.10.0_net10.0-windows_win-x64_release`.
+- **Media Preservation Frontend (MPF.UI):** 3.12.0 para Windows x64. La caracterización histórica del equipo de 18/10/2026 registró 3.10.0; la herramienta y versión efectivamente utilizadas se confirman a partir de cada adquisición.
 
 MPF integra distintas herramientas de adquisición. El backend realmente utilizado, su versión/build y sus parámetros se registran siempre en el expediente de cada pieza.
 
@@ -83,7 +83,11 @@ VERIFICACIÓN
       ↓
 SHA-256 / MANIFIESTO
       ↓
-MÁSTER DE PRESERVACIÓN
+MÁSTER DE PRESERVACIÓN LOCAL INMUTABLE
+      ↓
+REVISIÓN DOCUMENTAL SOBRE COPIA VERIFICADA
+      ↓
+DEPÓSITO DEFINITIVO + SHA-256 EN DESTINO + CIERRE
       ↓
 COPIA DE TRABAJO VERIFICADA
       ↓
@@ -93,12 +97,12 @@ PCGA-LAB-01
 ## Reglas de operación
 
 1. Cada soporte se caracteriza antes de seleccionar el método de adquisición.
-2. Una adquisición sin errores registrados y con estructura coherente permite continuar; repetir solo ante anomalía justificada según el estándar vigente.
+2. Aprovechar los informes automáticos, incluido el análisis de protección posterior al volcado cuando esté disponible; evitar análisis manuales y cálculos redundantes. Una adquisición sin errores registrados y con estructura coherente permite continuar; repetir solo ante anomalía justificada según el estándar vigente.
 3. Si se repite la adquisición y las lecturas no coinciden, el máster no se declara válido hasta resolver la discrepancia.
 4. El mínimo propio de integridad de PC Game Archive es SHA-256.
 5. El máster constituido se mantiene inmutable.
 6. Nunca se instala, monta, parchea o prueba directamente desde el máster.
-7. Toda copia enviada a PCGA-LAB-01 se verifica contra el máster de origen.
+7. La custodia y verificación del máster en destino constituyen el último hito de preservación. No iniciar pruebas en PCGA-LAB-01 hasta confirmar el cierre. Toda copia de trabajo se verifica contra el máster de origen.
 8. Cualquier cambio de lector, firmware o software de adquisición que pueda afectar a la reproducibilidad debe quedar documentado.
 
 ## Información no publicada

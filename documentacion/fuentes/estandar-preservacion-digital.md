@@ -1,5 +1,5 @@
-**Versión vigente:** 3.2  
-**Fecha de entrada en vigor:** 17/12/2026
+**Versión vigente:** 3.4  
+**Fecha de entrada en vigor:** 19/12/2026
 
 ## Propósito
 
@@ -15,14 +15,15 @@ Este estándar define cómo debe abordar PC Game Archive la preservación digita
 - **No se presupone que una ISO sea suficiente.** El resultado de la adquisición puede necesitar varios ficheros, descriptores, subcanales, datos de posición, logs u otra información auxiliar.
 - **Las protecciones y características especiales forman parte de la caracterización técnica.** Deben documentarse porque pueden condicionar la lectura, la verificación y la futura reproducción.
 - **La documentación digital original es una fuente primaria.** Se revisa tras asegurar el máster y se distingue de la documentación física, las pruebas propias y las fuentes externas.
+- **Evidencia suficiente, sin duplicaciones.** Reutilizar los resultados y archivos automáticos ya obtenidos. Solicitar una comprobación adicional solo si cubre un dato ausente, resuelve una anomalía o acredita una transferencia distinta.
 - **Toda decisión debe ser justificable.** Debe quedar registrado por qué se eligieron un método, una herramienta y un formato concretos.
 
 ## Preservación integral: flujo ordinario
 
 1. Identificar y caracterizar cada soporte de la edición.
-2. Adquirir, revisar logs y estructura, calcular SHA-256, fijar el máster y comprobar su custodia e integridad en el almacenamiento definitivo.
-3. Desde una copia de trabajo verificada, seleccionar y analizar documentación digital original; registrar los datos y sus fuentes. Revisar la documentación de preservación antes de probar.
-4. Seleccionar y clonar un entorno base validado cuando proceda; instalar y ajustar solo lo necesario.
+2. Adquirir, revisar logs y estructura, calcular SHA-256 y fijar el máster local inmutable.
+3. Desde una copia de trabajo verificada, seleccionar documentación original relevante, enriquecer la ficha y revisar el registro interno y el documento público de preservación. **Cerrar la preservación como último hito:** depositar el máster completo en el almacenamiento definitivo, verificarlo en destino y registrar la custodia y la aceptación del alcance. Solo después de confirmar el cierre puede comenzar la fase de compatibilidad.
+4. Seleccionar y clonar un entorno portable propio adecuado; instalar y probar exclusivamente en esa copia, sin instalar el juego ni dependencias en el anfitrión.
 5. Validar funcionalidad y traslado; congelar el portable de referencia, verificar su integridad, restauración y custodia.
 6. Completar el expediente y la guía pública, enlazar con la ficha y publicar los resultados comprobados.
 
@@ -45,26 +46,26 @@ VERIFICACIÓN
     ↓
 MÁSTER DE PRESERVACIÓN
     ↓
-ALMACENAMIENTO DEL MÁSTER + VERIFICACIÓN EN DESTINO + COPIAS DE SEGURIDAD
-    ↓
 DERIVADO / COPIA DE TRABAJO VERIFICADA
     ↓
 SELECCIÓN DE DOCUMENTOS RELEVANTES
     ↓
 EXTRACCIÓN Y CATALOGACIÓN DOCUMENTAL
     ↓
-REVISIÓN DEL REGISTRO DE PRESERVACIÓN
+REVISIÓN DEL REGISTRO Y DOCUMENTO DE PRESERVACIÓN
+    ↓
+CUSTODIA DEL MÁSTER + VERIFICACIÓN EN DESTINO + CIERRE CONFIRMADO
     ↓
 INSTALACIÓN, PRUEBAS Y COMPATIBILIDAD
     ↓
 PORTABLE DE REFERENCIA / EXCEPCIÓN DOCUMENTADA
     ↓
-CUSTODIA Y DOCUMENTACIÓN FINAL
+CUSTODIA DEL PORTABLE Y DOCUMENTACIÓN FINAL
 ```
 
 ## 1. Identificación de la pieza
 
-Antes de leer el soporte debe identificarse la edición concreta conservada. Se registrará, cuando esté disponible:
+Antes de leer el soporte debe identificarse la edición concreta conservada. Reutilizar la ficha, los datos previamente confirmados y el perfil del lector; solicitar solo datos ausentes o discrepantes. Se registrará, cuando esté disponible:
 
 - título;
 - edición y variante;
@@ -90,7 +91,7 @@ Antes de cualquier adquisición se documentará el estado del soporte:
 - etiquetas o anotaciones;
 - intervenciones previas conocidas.
 
-Cualquier limpieza o intervención que pueda influir en la lectura debe registrarse.
+Cualquier limpieza o intervención que pueda influir en la lectura debe registrarse. Una confirmación del operador es suficiente para el estado general; pedir fotografías nuevas únicamente cuando documenten una particularidad, daño o identificación no acreditada.
 
 ## 3. Caracterización técnica
 
@@ -105,6 +106,8 @@ La caracterización determina qué información debe preservarse y qué método 
 - sectores problemáticos o anómalos;
 - protección anticopia u otras características especiales;
 - información auxiliar necesaria para representar fielmente el soporte.
+
+La caracterización inicial debe aportar lo necesario para elegir el método; el resto se completa con los informes de adquisición. Cuando el perfil de lectura admite el análisis automático posterior de protección, no se realiza un análisis manual previo de rutina. Si una característica conocida o sospechada condiciona el método, resolverla antes de adquirir.
 
 En soportes ópticos debe seguirse además el procedimiento [Caracterización previa de soportes ópticos](../caracterizacion-soportes-opticos/) publicado por PC Game Archive.
 
@@ -139,6 +142,18 @@ La adquisición debe realizarse con herramientas y hardware identificados y repr
 
 Si la primera lectura finaliza sin errores registrados y la revisión de estructura permite utilizar la imagen, se documenta una adquisición única y se continúa con los controles de verificación. Se reconsidera una segunda lectura si el log o la estructura aportan indicios de una adquisición defectuosa o si una prueba de instalación, arranque o jugabilidad señala un posible problema de la imagen. Conservar el primer volcado y registrar cualquier nueva lectura como una operación independiente.
 
+### Flujo optimizado para soportes ópticos (MPF)
+
+La versión de referencia operativa es **Media Preservation Frontend (MPF.UI) 3.12.0 para Windows x64**. Se registra siempre la versión efectivamente utilizada y, por separado, el backend, su build y sus parámetros. No se presupone que versiones anteriores o todos los backends produzcan los mismos informes.
+
+1. Confirmar identificación y estado de los discos; reutilizar datos comunes y perfiles del laboratorio. Obtener únicamente la caracterización inicial necesaria para elegir lector, backend y formato.
+2. Realizar una adquisición por soporte, conservando el log del backend, el informe `!submissionInfo.txt`, el informe de protección si se genera, el DAT o los hashes registrados y todos los ficheros necesarios del máster. Aprovechar el análisis automático de protección posterior al volcado: no repetirlo manualmente si el resultado ya consta.
+3. Revisar una sola vez esos informes: estructura, sectores, errores SCSI/C2 (cuando estén disponibles), protección, hashes automáticos, advertencias, regiones omitidas o reconstruidas. Consultar el listado del directorio o una herramienta independiente solo si falta información o existe una discrepancia.
+4. Calcular SHA-256 del conjunto de preservación en una sola operación por lote; conservar tamaños y manifiesto. No recalcular de rutina CRC32, MD5 y SHA-1 si ya están registrados; si hace falta contrastar los archivos con el DAT, usar una sola huella disponible (preferentemente SHA-1) y no todas.
+5. Si los errores, la estructura y el alcance de captura permiten continuar, aceptar la adquisición única con sus límites explícitos; no repetir la lectura física de rutina. Si aparecen indicios de defecto de la imagen durante la compatibilidad, reconsiderar solo el soporte afectado.
+
+Una lectura sin errores de datos no implica captura completa de subcanales, pregap, lead-in u otras regiones. Una limitación conocida se registra con su alcance; no se declara fidelidad física completa ni se oculta una anomalía. Un informe automático no demuestra una segunda lectura independiente.
+
 ## 6. Verificación
 
 Una adquisición no se considera preservada únicamente porque el software haya terminado sin error.
@@ -151,6 +166,8 @@ La verificación debe incluir, según proceda:
 - comprobación de la estructura esperada;
 - hashes de los ficheros resultantes;
 - contraste con referencias externas fiables cuando existan, sin sustituir la evidencia de la pieza propia.
+
+La comprobación del origen, el cotejo en destino y el cotejo de una copia de trabajo nueva son controles distintos de integridad; no se suprimen. Una comprobación ya acreditada de los mismos archivos en la misma ubicación no se repite sin cambios o indicios de alteración.
 
 Registrar el método realmente utilizado. Los hashes identifican los archivos obtenidos y permiten comprobar su integridad y la de sus copias. La reproducibilidad de la adquisición se comprueba comparando lecturas independientes.
 
@@ -182,7 +199,7 @@ El máster:
 
 ## 8. Copia o derivado de trabajo
 
-Preparar y revisar el registro interno y el documento público de preservación antes de iniciar las pruebas de compatibilidad. Para instalar, montar, convertir, parchear o modificar contenidos, crear una copia de trabajo derivada del máster y verificar sus hashes respecto al origen antes de utilizarla.
+Preparar y revisar el registro interno y el documento público; confirmar el cierre de la preservación en la sección 9 antes de iniciar cualquier prueba de compatibilidad. Para instalar, montar, convertir, parchear o modificar contenidos, crear una copia de trabajo derivada del máster y verificar sus hashes respecto al origen antes de utilizarla.
 
 Debe mantenerse la trazabilidad:
 
@@ -192,7 +209,7 @@ PIEZA → MÁSTER → DERIVADO DE TRABAJO → ENTORNO VALIDADO → GUÍA DE EJEC
 
 Una guía de compatibilidad debe indicar de qué máster o registro de preservación procede su copia de trabajo.
 
-## 9. Almacenamiento y copias de seguridad
+## 9. Almacenamiento y copias de seguridad — último hito de preservación
 
 El estándar de PC Game Archive exige separar conceptualmente:
 
@@ -201,11 +218,15 @@ El estándar de PC Game Archive exige separar conceptualmente:
 - las copias de seguridad del máster;
 - las copias de trabajo.
 
+Una vez completadas las adquisiciones, verificaciones y revisión documental de las secciones 9 bis y 9 ter, depositar el máster completo e inmutable, su manifiesto SHA-256 y evidencia asociada en PCGA-MASTER-01, bajo `MASTERS/` por slug. Verificar los archivos en destino contra el manifiesto y registrar fecha, ubicación lógica, resultado y copias de seguridad conforme a la política operativa. Mantener el máster local protegido durante la preparación; no aplazar su custodia definitiva hasta compatibilidad.
+
+**Puerta de cierre obligatoria:** el registro debe acreditar el depósito, la integridad en destino y la aceptación explícita del alcance de preservación. Si falta alguno, la preservación permanece abierta y no se inicia instalación, ejecución ni jugabilidad. Un alcance parcial técnicamente documentado solo puede cerrarse si se acepta expresamente y se custodian y verifican todos los activos obtenidos; mantiene su estado de fidelidad parcial y nunca se presenta como captura física completa. No repetir verificaciones de custodia ya acreditadas.
+
 La existencia de una única copia digital no constituye preservación suficiente. Los detalles de infraestructura, número de réplicas, ubicaciones y periodicidad de controles se documentarán como política operativa independiente para poder evolucionarlos sin cambiar este procedimiento.
 
 ## 9 bis. Selección de documentación digital original
 
-Una vez constituido, almacenado y verificado el máster, consultar los soportes desde la copia de trabajo existente, sin modificarlo. Localizar documentos útiles para enriquecer la ficha (README, LEEME, notas técnicas, manuales, acuerdos de licencia u otros) y seleccionar solo los que puedan aportar información relevante.
+Una vez constituido y verificado el máster local inmutable, antes del hito de custodia definitiva, consultar los soportes desde la copia de trabajo existente, sin modificarlo. Localizar documentos útiles para enriquecer la ficha (README, LEEME, notas técnicas, manuales, acuerdos de licencia u otros) y seleccionar solo los que puedan aportar información relevante.
 
 No se exige inventario exhaustivo, cálculo de hashes individuales, comprobaciones adicionales de integridad, copia de los documentos ni un expediente separado: los archivos originales ya están contenidos en el máster. No repetir lecturas físicas ni la verificación de una adquisición ya acreditada para realizar esta tarea.
 
@@ -265,7 +286,9 @@ Una pieza solo puede declararse **preservada y verificada** cuando se cumplen to
 - [ ] Se han calculado hashes SHA-256 del conjunto de preservación.
 - [ ] Se ha ejecutado el método de verificación definido para ese procedimiento.
 - [ ] El máster está separado de cualquier copia de trabajo.
-- [ ] Existe un registro de preservación asociado a la pieza.
+- [ ] Existe un registro de preservación asociado a la pieza y se ha revisado su documento público.
+- [ ] Se ha completado la revisión documental pertinente.
+- [ ] El hito final de custodia está acreditado: depósito del máster completo, comprobación SHA-256 en destino y cierre confirmado.
 
 Si cualquiera de estos puntos no puede cumplirse, el registro debe reflejarlo y no presentará la pieza como `verificada`.
 
@@ -298,6 +321,17 @@ Criterio de versionado:
 Los registros ya cerrados **no se reescriben para simular que aplicaron la versión nueva**. Solo se revisarán si se realiza una nueva adquisición o una reverificación formal, que deberá quedar documentada como una nueva intervención.
 
 ## Historial de versiones
+
+### 3.4 — 19/12/2026
+
+- Sitúa la custodia definitiva verificada como último hito de preservación, tras el análisis documental y revisión del expediente.
+- Impide iniciar compatibilidad, ejecución o jugabilidad sin cierre acreditado de la fase de preservación. Se mantienen los estados de fidelidad y el alcance histórico de las adquisiciones.
+
+### 3.3 — 19/12/2026
+
+- Actualiza la referencia operativa a MPF.UI 3.12.0 y utiliza los resultados automáticos del volcado, incluido el análisis posterior de protección, evitando análisis manuales redundantes.
+- Agrupa SHA-256 y elimina solicitudes y comprobaciones duplicadas; mantiene la caracterización individual, la revisión de anomalías, la lectura condicionada y los controles de integridad en destino.
+- Establece el uso exclusivo de entornos portables propios para nuevas pruebas de compatibilidad; no recalifica los expedientes históricos.
 
 ### 3.2 — 17/12/2026
 

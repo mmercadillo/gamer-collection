@@ -2,7 +2,7 @@
 
 ## 1. Identificación y alcance
 
-Ficha #000004; [edición](https://www.pcgamearchive.org/juegos/blade-runner-bigbox/). Operador PC Game Archive, 19/12/2026 según informes actuales, estándar 3.2. Cuatro CD-ROM. Identificación comercial según catálogo; revisión, matrices, seriales, estado físico y limpieza no acreditados. Último paso confirmado: verificación de los cuatro BIN locales.
+Ficha #000004; [edición](https://www.pcgamearchive.org/juegos/blade-runner-bigbox/). Operador PC Game Archive, 19/12/2026 según informes actuales, estándar 3.2. Cuatro CD-ROM. Identificación comercial según catálogo; revisión, matrices, seriales, estado físico y limpieza no acreditados. Último paso confirmado: custodia definitiva y cierre de preservación el 19/12/2026, conforme al hito de cierre 3.4; adquisición original bajo estándar 3.2.
 
 ## 2. Adquisición
 
@@ -12,7 +12,7 @@ Estado técnico por CD: parcial en fidelidad física, integridad de BIN local ve
 
 ## 3. Máster y revisión previa a la ejecución
 
-[Manifiesto SHA-256 de BIN](blade-runner-bigbox/SHA256SUMS-BIN.txt) transcrito de PowerShell (nombres de archivo, no rutas de custodia). La comprobación de destino debe realizarse con las rutas reales de cada disco. Inventario de BIN: 2.817.293.808 bytes en cuatro archivos. CUE descritos en logs, no hashes propios ni inventario de otros auxiliares acreditados. Ubicación lógica definitiva, copia al servidor, comprobación de hashes en destino, réplicas independientes y restauración: pendientes de confirmación. No se afirma que la copia local sea la única existente. Revisión del documento por el operador y copia de trabajo verificada: pendientes.
+[Manifiesto SHA-256 de BIN](blade-runner-bigbox/SHA256SUMS-BIN.txt) y [manifiesto completo SHA-256](blade-runner-bigbox/SHA256SUMS.txt), transcritos de las salidas PowerShell del operador. El conjunto en custodia comprende 25 archivos: cuatro BIN (2.817.293.808 bytes), cuatro CUE, cuatro SCRAM, cuatro ZIP de logs y nueve informes/logs individuales. Comparación de los cuatro BIN con las huellas de adquisición; de nueve logs e informes con las copias previamente registradas; de los doce restantes (CUE, SCRAM y ZIP) con el conjunto local. Los 25 cotejos coinciden. El operador confirmó el depósito en ubicación lógica `MASTERS/blade-runner-bigbox/` y que guardó el manifiesto completo. Fecha: 19/12/2026. Existencia de conjunto local de origen y copia en custodia acreditada por las salidas; réplicas adicionales y restauración independiente no evaluadas. No se repiten lecturas físicas ni comprobaciones de los mismos archivos sin indicios de cambio.
 
 ## 3 bis. Enriquecimiento documental
 
@@ -20,8 +20,8 @@ La [ficha](https://www.pcgamearchive.org/juegos/blade-runner-bigbox/) ya contien
 
 ## 4. Ejecución y portable
 
-No probados para esta edición en esta sesión. Selección de entorno, instalación, arranque, validación funcional, portabilidad, custodia y restauración pendientes. No se trasladan resultados de la edición Jewel Case a la Big Box.
+Base seleccionada por el operador: PCGA-WIN98SE MASTER v1.1.0; copia de base, instalación, arranque, validación funcional, portabilidad, custodia del portable y restauración pendientes. No se ha comenzado la ejecución. No se trasladan resultados de la edición Jewel Case a la Big Box.
 
 ## 5. Cierre
 
-Adquisición de datos de las cuatro pistas e integridad local acreditadas por las evidencias del operador. Limitaciones de fidelidad física expresas. No declarar cierre integral ni custodia definitiva. Próxima acción: verificar inventario y depósito de máster, revisar documento y contrastar copia de trabajo antes de las pruebas de compatibilidad. Publicación pendiente de despliegue.
+Adquisición de datos de las cuatro pistas e integridad de los 25 archivos depositados acreditadas por las evidencias del operador. El operador confirmó el manifiesto en destino y solicitó retomar compatibilidad. Cierre de preservación de alcance documentado el 19/12/2026; se mantiene el estado técnico parcial respecto a fidelidad física. No declarar cierre integral: ejecución, portabilidad y custodia del portable pendientes. Próxima acción: identificar el anfitrión real y preparar la copia del entorno base conforme al prompt maestro, reutilizando la evidencia de integridad local de los medios si no han cambiado. Publicación pendiente de despliegue.

@@ -1,6 +1,6 @@
 ## Objetivo
 
-Este procedimiento desarrolla el [Estándar de preservación digital de PC Game Archive](../estandar-preservacion-digital/) y define qué debe comprobarse **antes de adquirir digitalmente un CD-ROM o DVD-ROM**. Su función no es decidir de antemano el formato de salida, sino reunir la evidencia necesaria para elegir después el procedimiento de adquisición adecuado.
+Este procedimiento desarrolla el [Estándar de preservación digital de PC Game Archive](../estandar-preservacion-digital/) y define qué debe comprobarse **antes de adquirir digitalmente un CD-ROM o DVD-ROM**. Su función no es decidir de antemano el formato de salida, sino reunir la evidencia necesaria para elegir el procedimiento de adquisición adecuado. Los datos no decisivos para esa elección se completan con los informes de la adquisición, sin repetir comprobaciones.
 
 > Un soporte óptico no se clasifica únicamente por lo que pone en la caja. La estructura real del disco es la que determina cómo debe preservarse.
 
@@ -15,7 +15,7 @@ Registrar:
 - matriz o ring code cuando pueda leerse sin manipulación destructiva;
 - estado físico general.
 
-Cada disco de una edición multidisco debe caracterizarse por separado.
+Cada disco de una edición multidisco debe caracterizarse por separado. Reutilizar los datos comunes ya acreditados y solicitar únicamente diferencias o carencias.
 
 ## 2. Inspección física previa
 
@@ -30,11 +30,11 @@ Comprobar y documentar:
 - anotaciones;
 - signos de una intervención previa.
 
-Si se realiza una limpieza, debe anotarse qué se hizo y antes de qué lectura.
+Si se realiza una limpieza, debe anotarse qué se hizo y antes de qué lectura. La descripción confirmada del operador es suficiente para el estado general; no exigir fotografías rutinarias.
 
 ## 3. Estructura del disco
 
-Antes de elegir el método de adquisición se debe determinar, cuando sea técnicamente posible:
+Determinar, cuando sea técnicamente posible, los elementos que siguen. Antes de elegir el método, comprobar los que condicionen esa decisión; completar los demás mediante el log y el informe de adquisición, sin repetir el inventario:
 
 - número de sesiones;
 - número de pistas;
@@ -75,6 +75,8 @@ Los tres casos pueden necesitar procedimientos de adquisición diferentes aunque
 
 Debe evaluarse si existen indicios de mecanismos que puedan afectar a la adquisición o a la futura representación funcional del soporte.
 
+Con MPF.UI 3.12.0, si el perfil elegido proporciona análisis automático posterior al volcado, utilizar ese resultado y conservar su informe. No ejecutar un análisis manual adicional por defecto. Si existen indicios previos de una protección que pueda exigir otro método o el informe automático es insuficiente ante una anomalía, realizar únicamente la comprobación específica necesaria.
+
 El registro debe distinguir entre:
 
 - **confirmado**, cuando existe evidencia técnica suficiente;
@@ -88,7 +90,7 @@ La protección observada en otra edición, reedición o mercado no se atribuirá
 
 ## 5. Evidencias que deben conservarse
 
-La caracterización debería conservar, según las herramientas empleadas:
+La caracterización debería conservar, según las herramientas empleadas, la evidencia ya producida por MPF/backend (log, `!submissionInfo.txt`, DAT e informe de protección si existen), reutilizando los datos en vez de pedir capturas o transcripciones duplicadas:
 
 - informe de estructura de pistas y sesiones;
 - identificación del sistema de ficheros;
@@ -148,7 +150,7 @@ El proceso termina con una ficha técnica interna suficiente para responder a cu
 3. **¿Qué procedimiento de adquisición corresponde?**
 4. **¿Qué evidencias necesitaremos después para demostrar que la adquisición es válida?**
 
-Si no pueden responderse con suficiente confianza, no debe declararse definido el método de preservación de la pieza.
+Si no pueden responderse las cuestiones que condicionan la elección del método con suficiente confianza, no debe declararse definido. Los detalles no decisivos se confirman con los informes posteriores. Revisar el resultado y sus límites antes de aceptar el máster.
 
 ## 9. Relación con la copia de trabajo
 
@@ -161,11 +163,13 @@ caracterizar
    ↓
 preservar con fidelidad suficiente
    ↓
-verificar el máster
+verificar el máster local
    ↓
-crear derivado de trabajo
+revisar documentación desde copia verificada
    ↓
-resolver compatibilidad
+custodia definitiva y verificación en destino: cierre de preservación
+   ↓
+resolver compatibilidad sobre copia verificada
 ```
 
 Esto evita descartar información del soporte original solo porque no sea necesaria para una solución de compatibilidad actual.
