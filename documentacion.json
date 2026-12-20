@@ -1,5 +1,39 @@
 [
   {
+    "id": "tecnica-virtualbox-windows-95-98-xp",
+    "titulo": "Windows 95, 98 SE y XP en VirtualBox: guía completa de instalación y configuración",
+    "categoria": "tecnica",
+    "fecha": "2026-12-20",
+    "descripcion": "Crea cuatro máquinas virtuales para juegos clásicos: Windows 95 OSR2, Windows 98 SE 2D y 3D y XP SP3. Configura AMD-V, Patcher9x, VMDisp9x, SoftGPU y exporta OVA verificables.",
+    "url": "documentacion/tecnica/windows-95-98-xp-virtualbox/",
+    "contenido": "documentacion/fuentes/tecnica-virtualbox-windows-95-98-xp.md",
+    "actualizado": "2026-12-20",
+    "facetas": {
+      "temas": [
+        "Virtualización",
+        "Compatibilidad",
+        "Preservación",
+        "Aceleración gráfica"
+      ],
+      "tecnologias": [
+        "Windows 95",
+        "Windows 98",
+        "Windows XP",
+        "VirtualBox",
+        "DirectDraw",
+        "Direct3D",
+        "OpenGL"
+      ],
+      "herramientas": [
+        "VirtualBox",
+        "Patcher9x",
+        "VMDisp9x",
+        "SoftGPU",
+        "Guest Additions"
+      ]
+    }
+  },
+  {
     "id": "preservacion-blade-runner-bigbox",
     "titulo": "Preservación digital de Blade Runner — edición Big Box (4 CD-ROM)",
     "categoria": "preservacion",

@@ -1,6 +1,6 @@
 {
   "version_esquema": 1,
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-20",
   "entornos": [
     {
       "id": "PCGA-DOS",
@@ -210,6 +210,103 @@
         "Otro anfitrión y juegos concretos",
         "Capturas originales no recuperadas"
       ]
+    },
+    {
+      "id": "PCGA-VBOX-WIN95-OSR2",
+      "version": "1.0.0",
+      "estado": "ova_exportada_documentalmente",
+      "runtime": "VirtualBox 7.x (rama 7.2; build del hipervisor pendiente)",
+      "plataforma": "Windows 95 OSR2",
+      "evidencias": [
+        "entornos_base/PCGA-VBOX-PERFILES-1.0.0.md",
+        "documentacion/fuentes/tecnica-virtualbox-windows-95-98-xp.md"
+      ],
+      "perfil": "VMDisp9x 2D; disquete leído tras incidencia.",
+      "pendientes": [
+        "Importación, arranque restaurado y segundo anfitrión",
+        "Cotejo SHA-256 en servidor y copia independiente",
+        "Pruebas con juegos concretos"
+      ],
+      "master": {
+        "id": "PCGA-VBOX-WIN95-OSR2-MASTER",
+        "archivo": "PCGA_VBOX_WIN95_OSR2_MASTER_v1.0.0.ova",
+        "fecha": "2026-12-20",
+        "bytes_paquete": 312844800,
+        "custodia": "exportación y almacenamiento comunicados por operador; cotejo independiente no acreditado",
+        "restauracion": "pendiente",
+        "sha256": "0EC66B9C7900F420D854FF889708062C950A64977ABA13C6F1FCC96D50DBA1D0"
+      }
+    },
+    {
+      "id": "PCGA-VBOX-WIN98SE",
+      "version": "1.0.0",
+      "estado": "ova_exportada_documentalmente",
+      "runtime": "VirtualBox 7.x (rama 7.2; build del hipervisor pendiente)",
+      "plataforma": "Windows 98 SE básico",
+      "evidencias": [
+        "entornos_base/PCGA-VBOX-PERFILES-1.0.0.md",
+        "documentacion/fuentes/tecnica-virtualbox-windows-95-98-xp.md"
+      ],
+      "perfil": "VBoxVGA, 128 MB RAM, Patcher9x TLB, VMDisp9x 2D.",
+      "pendientes": [
+        "Importación, arranque restaurado y segundo anfitrión",
+        "Cotejo SHA-256 en servidor y copia independiente",
+        "Pruebas con juegos concretos"
+      ],
+      "master": {
+        "id": "PCGA-VBOX-WIN98SE-MASTER",
+        "archivo": "PCGA_VBOX_WIN98SE_MASTER_v1.0.0.ova",
+        "fecha": "2026-12-20",
+        "bytes_paquete": 395477504,
+        "custodia": "exportación y almacenamiento comunicados por operador; cotejo independiente no acreditado",
+        "restauracion": "pendiente",
+        "sha256": "A2B8F85B4563F6D535583086026ED55CF4647DBC42E6A4E620E3A0DE0F243A19"
+      }
+    },
+    {
+      "id": "PCGA-VBOX-WIN98SE-3D",
+      "version": "1.0.0",
+      "estado": "ova_exportada_documentalmente",
+      "runtime": "VirtualBox 7.x (rama 7.2; build del hipervisor pendiente)",
+      "plataforma": "Windows 98 SE 3D",
+      "evidencias": [
+        "entornos_base/PCGA-VBOX-PERFILES-1.0.0.md",
+        "documentacion/fuentes/tecnica-virtualbox-windows-95-98-xp.md"
+      ],
+      "perfil": "VMSVGA, 512 MB RAM, SoftGPU 0.8.2025.53-preview, DirectDraw y Direct3D, OpenGL 4.1 SVGA3D.",
+      "pendientes": [
+        "Importación, arranque restaurado y segundo anfitrión",
+        "Cotejo SHA-256 en servidor y copia independiente",
+        "Pruebas con juegos concretos",
+        "SHA-256 completo pendiente de cotejo"
+      ],
+      "master": {
+        "id": "PCGA-VBOX-WIN98SE-3D-MASTER",
+        "archivo": "PCGA_VBOX_WIN98SE_3D_MASTER_v1.0.0.ova",
+        "fecha": "2026-12-20",
+        "bytes_paquete": 384697856,
+        "custodia": "exportación y almacenamiento comunicados por operador; cotejo independiente no acreditado",
+        "restauracion": "pendiente"
+      }
+    },
+    {
+      "id": "PCGA-VBOX-WINXP-SP3",
+      "version": "1.0.0",
+      "estado": "base_validada_exportacion_pendiente_de_acreditar",
+      "runtime": "VirtualBox 7.x (rama 7.2; build del hipervisor pendiente)",
+      "plataforma": "Windows XP Professional SP3 ES x86",
+      "evidencias": [
+        "entornos_base/PCGA-VBOX-PERFILES-1.0.0.md",
+        "documentacion/fuentes/tecnica-virtualbox-windows-95-98-xp.md"
+      ],
+      "perfil": "VBoxVGA, 2048 MB RAM, 128 MB VRAM, Guest Additions, DirectDraw y DirectSound; sin Direct3D.",
+      "pendientes": [
+        "Importación, arranque restaurado y segundo anfitrión",
+        "Cotejo SHA-256 en servidor y copia independiente",
+        "Pruebas con juegos concretos",
+        "Tamaño, SHA-256 y custodia de exportación"
+      ],
+      "archivo_previsto": "PCGA_VBOX_WINXP_SP3_MASTER_v1.0.0.ova"
     }
   ]
 }

@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-20",
+    "titulo": "Guía completa: Windows 95, 98 SE y XP en VirtualBox",
+    "descripcion": "Publicamos una guía para construir Windows 95, 98 SE (2D y 3D) y XP SP3 en VirtualBox: instalación, AMD-V, controladores gráficos, pruebas, resolución de incidencias y exportación OVA.",
+    "url": "documentacion/tecnica/windows-95-98-xp-virtualbox/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-12-19",
     "titulo": "Blade Runner (Big Box): preservación digital de los cuatro CD-ROM",
     "descripcion": "Digitalizamos los cuatro CD-ROM de Blade Runner en BIN/CUE, sin errores de datos registrados, y verificamos las imágenes mediante hashes. El documento recoge el proceso y los límites de captura de bajo nivel.",

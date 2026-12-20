@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Windows 95, 98 SE y XP en VirtualBox: guía completa de instalación y configuración · PC Game Archive</title>
+<meta name="description" content="Crea cuatro máquinas virtuales para juegos clásicos: Windows 95 OSR2, Windows 98 SE 2D y 3D y XP SP3. Configura AMD-V, Patcher9x, VMDisp9x, SoftGPU y exporta OVA verificables." />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="theme-color" content="#111111" />
+<link rel="canonical" href="https://www.pcgamearchive.org/documentacion/tecnica/windows-95-98-xp-virtualbox/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PC Game Archive" />
+<meta property="og:title" content="Windows 95, 98 SE y XP en VirtualBox: guía completa de instalación y configuración · PC Game Archive" />
+<meta property="og:description" content="Crea cuatro máquinas virtuales para juegos clásicos: Windows 95 OSR2, Windows 98 SE 2D y 3D y XP SP3. Configura AMD-V, Patcher9x, VMDisp9x, SoftGPU y exporta OVA verificables." />
+<meta property="og:url" content="https://www.pcgamearchive.org/documentacion/tecnica/windows-95-98-xp-virtualbox/" />
+<meta property="og:image" content="https://www.pcgamearchive.org/no_disponible.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Windows 95, 98 SE y XP en VirtualBox: guía completa de instalación y configuración · PC Game Archive" />
+<meta name="twitter:description" content="Crea cuatro máquinas virtuales para juegos clásicos: Windows 95 OSR2, Windows 98 SE 2D y 3D y XP SP3. Configura AMD-V, Patcher9x, VMDisp9x, SoftGPU y exporta OVA verificables." />
+<meta name="twitter:image" content="https://www.pcgamearchive.org/no_disponible.png" />
+<link rel="icon" href="../../../favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="48x48" href="../../../favicon-48x48.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="../../../favicon-96x96.png" />
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png" />
+<link rel="manifest" href="../../../site.webmanifest" />
+<link rel="stylesheet" href="../../../assets/css/styles.css" />
+<script>
+(function(){
+  if(!/^https?:$/.test(location.protocol)) return;
+  if(location.pathname.endsWith('/index.html')){
+    var cleanPath=location.pathname.slice(0,-'index.html'.length);
+    location.replace(cleanPath+location.search+location.hash);
+  }
+})();
+</script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+window.PCGA_ANALYTICS_ENABLED=!['localhost','127.0.0.1','[::1]','::1'].includes(String(location.hostname||'').toLowerCase());
+if(window.PCGA_ANALYTICS_ENABLED){
+  var gaScript=document.createElement('script');
+  gaScript.async=true;
+  gaScript.src='https://www.googletagmanager.com/gtag/js?id=G-SQN0WTMVP3';
+  document.head.appendChild(gaScript);
+}
+(function(){
+  var campaignKeys=['utm_source','utm_medium','utm_campaign','utm_term','utm_content','utm_id','gclid','gbraid','wbraid','dclid'];
+  var current=new URLSearchParams(location.search);
+  var tracking=new URLSearchParams();
+  var attribution={};
+  campaignKeys.forEach(function(key){
+    var value=current.get(key);
+    if(value){
+      tracking.set(key,value);
+      attribution[key]=value;
+    }
+  });
+  try{
+    if(Object.keys(attribution).length){
+      sessionStorage.setItem('pcga_campaign_attribution',JSON.stringify(attribution));
+    }
+    window.pcgaCampaignAttribution=function(){
+      try{return JSON.parse(sessionStorage.getItem('pcga_campaign_attribution')||'{}');}catch(e){return {};}
+    };
+  }catch(e){
+    window.pcgaCampaignAttribution=function(){return attribution;};
+  }
+  var canonical="https://www.pcgamearchive.org/documentacion/tecnica/windows-95-98-xp-virtualbox/";
+  window.PCGA_TRACKING_LOCATION=canonical+(tracking.toString()?'?'+tracking.toString():'');
+})();
+if(window.PCGA_ANALYTICS_ENABLED){
+  gtag('js',new Date());
+  gtag('config','G-SQN0WTMVP3',{page_location:window.PCGA_TRACKING_LOCATION});
+}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Windows 95, 98 SE y XP en VirtualBox: guía completa de instalación y configuración","description":"Crea cuatro máquinas virtuales para juegos clásicos: Windows 95 OSR2, Windows 98 SE 2D y 3D y XP SP3. Configura AMD-V, Patcher9x, VMDisp9x, SoftGPU y exporta OVA verificables.","datePublished":"2026-12-20","dateModified":"2026-12-20","url":"https://www.pcgamearchive.org/documentacion/tecnica/windows-95-98-xp-virtualbox/","publisher":{"@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.pcgamearchive.org/"},{"@type":"ListItem","position":2,"name":"Documentación","item":"https://www.pcgamearchive.org/documentacion/"},{"@type":"ListItem","position":3,"name":"Entornos y procedimientos técnicos","item":"https://www.pcgamearchive.org/documentacion/tecnica/"},{"@type":"ListItem","position":4,"name":"Windows 95, 98 SE y XP en VirtualBox: guía completa de instalación y configuración","item":"https://www.pcgamearchive.org/documentacion/tecnica/windows-95-98-xp-virtualbox/"}]}</script>
+</head>
+<body>
+<header id="top" class="site-header">
+  <div class="site-identity">
+    <div class="wrap brand-row">
+      <a class="brand" href="../../../" aria-label="PC Game Archive">
+        <img class="logo" src="../../../logo.png" alt="PC Game Archive logo">
+        <span><strong>PC Game Archive</strong><small>Entornos y procedimientos técnicos</small></span>
+      </a>
+    </div>
+  </div>
+  <div class="site-navigation">
+    <div class="wrap nav-row">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-nav-toggle>
+        <span class="nav-toggle-icon" aria-hidden="true">☰</span><span>Menú</span>
+      </button>
+      <nav class="nav" id="main-navigation" aria-label="Navegación principal">
+        <a href="../../../">Inicio</a>
+<a href="../../../catalogo/">Catálogo</a>
+<a href="../../../videos/">Vídeos</a>
+<a href="../../../novedades/">Novedades</a>
+<a class="active" href="../../../documentacion/">Documentación</a>
+<details class="nav-explore">
+  <summary>Explorar <span class="nav-caret" aria-hidden="true">▾</span></summary>
+  <div class="nav-dropdown">
+    <div class="nav-dropdown-group">
+      <strong>Colecciones</strong>
+      <a class="nav-dropdown-link" href="../../../incorporaciones/">Últimas incorporaciones</a>
+<a class="nav-dropdown-link" href="../../../videojuegos-clasicos-pc.html">PC clásico</a>
+<a class="nav-dropdown-link" href="../../../juegos-pc-big-box.html">Big Box PC</a>
+<a class="nav-dropdown-link" href="../../../juegos-msdos.html">MS-DOS</a>
+<a class="nav-dropdown-link" href="../../../juegos-windows-95-98.html">Windows 95/98</a>
+<a class="nav-dropdown-link" href="../../../aventuras-graficas-pc.html">Aventuras gráficas</a>
+<a class="nav-dropdown-link" href="../../../ediciones-espanolas-pc.html">Ediciones españolas</a>
+<a class="nav-dropdown-link" href="../../../series.html">Series</a>
+    </div>
+    <div class="nav-dropdown-group">
+      <strong>Datos del archivo</strong>
+      <a class="nav-dropdown-link" href="../../../desarrolladores/">Desarrolladores</a>
+<a class="nav-dropdown-link" href="../../../distribuidores/">Distribuidores</a>
+<a class="nav-dropdown-link" href="../../../generos/">Géneros</a>
+<a class="nav-dropdown-link" href="../../../plataformas/">Plataformas</a>
+<a class="nav-dropdown-link" href="../../../formatos/">Formatos</a>
+<a class="nav-dropdown-link" href="../../../anos/">Años</a>
+<a class="nav-dropdown-link" href="../../../mercados/">Mercados</a>
+<a class="nav-dropdown-link" href="../../../idiomas/">Idiomas</a>
+<a class="nav-dropdown-link" href="../../../soportes/">Soportes</a>
+<a class="nav-dropdown-link" href="../../../tipos-edicion/">Tipos de edición</a>
+    </div>
+  </div>
+</details>
+<a href="../../../proyecto/">El proyecto</a>
+<a href="../../../vender-videojuegos-pc-antiguos/">Ofrecer juegos</a>
+<a href="../../../apoyar/">Apoyar</a>
+<a href="../../../servicios/">Servicios</a>
+<a href="../../../contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main class="documentation-article-page">
+  <section class="wrap page-head">
+    <nav class="breadcrumbs" aria-label="Migas de pan"><a href="../../../">Inicio</a> / <a href="../../../documentacion/">Documentación</a> / <a href="../../../documentacion/tecnica/">Entornos y procedimientos técnicos</a> / <span>Windows 95, 98 SE y XP en VirtualBox: guía completa de instalación y configuración</span></nav>
+    <p class="eyebrow">Entornos y procedimientos técnicos</p>
+    <h1>Windows 95, 98 SE y XP en VirtualBox: guía completa de instalación y configuración</h1>
+    <p class="lead">Crea cuatro máquinas virtuales para juegos clásicos: Windows 95 OSR2, Windows 98 SE 2D y 3D y XP SP3. Configura AMD-V, Patcher9x, VMDisp9x, SoftGPU y exporta OVA verificables.</p>
+    <p class="count">Publicado: 20 de diciembre de 2026 · Última revisión: 20 de diciembre de 2026</p>
+  </section>
+  <section class="wrap">
+    <article class="content-card landing-editorial documentation-article"><p>Esta guía explica cómo construir desde cero cuatro máquinas virtuales independientes para ejecutar software y videojuegos clásicos de PC en un ordenador actual: Windows 95 OSR2, Windows 98 SE básico, Windows 98 SE con aceleración 3D y Windows XP Professional SP3. Se basa en las pruebas realizadas en el laboratorio de PC Game Archive el 20 de diciembre de 2026.</p>
+<p>El objetivo no es instalar todos los componentes históricos en una única máquina, sino conservar bases limpias, recuperables y adaptables a cada juego. VirtualBox debe estar instalado en el anfitrión; los archivos OVA permiten trasladar el invitado, pero no convierten el hipervisor en una aplicación portable sin instalación.</p>
+<h2>1. Elegir el entorno adecuado</h2>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Perfil</th><th scope="col">Uso previsto</th><th scope="col">Resultado de referencia</th></tr></thead><tbody>
+<tr><td>Windows 95 OSR2</td><td>Software y juegos 2D de mediados de los noventa</td><td>Escritorio, vídeo VMDisp9x y lectura de disquete; sin 3D acreditado</td></tr>
+<tr><td>Windows 98 SE básico</td><td>Software Win9x, vídeo 2D, máxima sencillez</td><td>Instalación, arranque y controlador VMDisp9x</td></tr>
+<tr><td>Windows 98 SE 3D</td><td>Juegos DirectDraw, Direct3D y OpenGL de la época</td><td>DirectDraw y Direct3D probados; OpenGL 4.1 con SVGA3D</td></tr>
+<tr><td>Windows XP SP3</td><td>Juegos y programas XP de uso 2D</td><td>Guest Additions, DirectDraw, DirectSound y pantalla completa; Direct3D no disponible</td></tr>
+</tbody></table></div>
+<p>Usa primero el perfil básico apropiado para los requisitos del programa. La variante 3D de Windows 98 incorpora una pila gráfica distinta; no es una actualización obligatoria. Los juegos que exigen aceleración 3D en XP, una Voodoo física emulada, Glide específico, CD de audio con múltiples pistas o una CPU de época pueden necesitar otro entorno. No se presupone que una prueba de diagnóstico positiva garantice la ejecución de todos los juegos.</p>
+<h3>Qué se ha probado y qué no</h3>
+<p>El anfitrión del laboratorio es Windows 10 Pro 22H2 x64, compilación 19045, sobre AMD Ryzen 5 PRO 4650U con Radeon Graphics y 16 GB de RAM. Se investigó VirtualBox 7.x (rama 7.2; número de compilación del hipervisor no conservado en las evidencias disponibles). El preajuste de SoftGPU usado fue VirtualBox 7.1.8 y posteriores. El controlador de Guest Additions de XP sí muestra una versión concreta en DxDiag, indicada más adelante. Los parámetros no recuperados de la sesión aparecen como propuestas de construcción, no como una transcripción de una máquina exportada.</p>
+<h2>2. Material necesario y organización</h2>
+<ul>
+<li>Un anfitrión x86-64 compatible con VT-x (Intel) o AMD-V (AMD), con virtualización habilitada en UEFI/BIOS; espacio suficiente para máquinas, instantáneas y exportaciones. Como referencia práctica, 8 GB de RAM o más y un SSD resultan convenientes.</li>
+<li><a href="https://www.virtualbox.org/wiki/Downloads" rel="noopener noreferrer">Oracle VirtualBox</a>, edición para el anfitrión. Instala el programa base desde su distribuidor oficial, con los controladores firmados que necesita. No hace falta Extension Pack para este procedimiento. Registra la versión exacta desde Ayuda &gt; Acerca de o con VBoxManage.</li>
+<li>Medios de instalación obtenidos legítimamente: Windows 95 OSR2, Windows 98 SE y Windows XP Professional SP3 de 32 bits; claves y licencias que correspondan a esos medios. No se distribuyen en esta guía.</li>
+<li><a href="https://github.com/JHRobotics/patcher9x/releases" rel="noopener noreferrer">Patcher9x 0.9.91</a>, imagen arrancable IMA para los problemas de CPU de Win9x. No es un actualizador de XP.</li>
+<li><a href="https://github.com/JHRobotics/vmdisp9x/releases" rel="noopener noreferrer">VMDisp9x</a>, paquete de controlador 2D para Windows 9x. La descarga mostrada en la sesión es <code>vmdisp9x-1.2025.0.119b-driver-2d.ima</code> (también se ofrece en IMG y ZIP); utiliza la variante 2D, no la compilación 3D para el perfil básico.</li>
+<li><a href="https://github.com/JHRobotics/softgpu/releases/tag/v0.8.2025.53-preview" rel="noopener noreferrer">SoftGPU v0.8.2025.53-preview</a>, paquete de instalación para Windows 98 SE 3D que integra VMDisp9x, componentes DirectX y OpenGL. Es una versión preliminar; conserva el instalador exacto empleado.</li>
+<li>ISO de Guest Additions correspondiente a la versión instalada de VirtualBox para XP; no se utiliza en Windows 95 ni 98.</li>
+</ul>
+<p>Organiza los archivos antes de empezar. Ejemplo en el anfitrión:</p>
+<pre><code>PCGA-VirtualBox/
+  medios/          ISO de instalación originales y disquetes de arranque
+  controladores/   Patcher9x, VMDisp9x, SoftGPU, controladores de audio
+  maquinas/        carpetas de VM con VDI y configuración .vbox
+  exportaciones/   OVA de bases limpias
+  evidencias/      configuraciones, hashes, registros y capturas
+  trabajo/         medios derivados para instalar juegos</code></pre>
+<p>No modifiques las imágenes maestras de los juegos ni los medios de instalación originales. Una imagen de disquete arrancable contiene código de arranque y archivos DOS; una ISO contiene un sistema de archivos óptico. No cambies una extensión arbitrariamente para hacer pasar un ZIP o ejecutable por un disco virtual. Si un paquete de controladores se distribuye en ZIP, extráelo en el anfitrión y prepara una ISO de datos con una herramienta de autoría; si existe una ISO o IMA oficial adecuada, utiliza esa.</p>
+<p>En PowerShell, registra el anfitrión y el ejecutable:</p>
+<pre><code>Get-CimInstance Win32_OperatingSystem |
+  Select-Object Caption, Version, BuildNumber, OSArchitecture
+Get-CimInstance Win32_Processor |
+  Select-Object Name, VirtualizationFirmwareEnabled
+$vb = Join-Path $env:ProgramFiles &#x27;Oracle\VirtualBox\VBoxManage.exe&#x27;
+&amp; $vb --version</code></pre>
+<p>Conserva el resultado junto con la fecha. Ajusta la ruta si VirtualBox se instaló en otro directorio. Un anfitrión ARM no reproduce automáticamente este procedimiento x86.</p>
+<h2>3. Rendimiento del anfitrión: AMD-V frente a Hyper-V/NEM</h2>
+<p>El primer problema observado fue una lentitud muy acusada de VirtualBox sobre Windows 10. El registro de arranque de la VM indicaba que el acceso directo a AMD-V no estaba disponible y que VirtualBox utilizaba el hipervisor de Windows mediante NEM.</p>
+<p>Fragmentos diagnósticos del registro real:</p>
+<pre><code>HM: HMR3Init: Attempting fall back to NEM: AMD-V is not available
+NEM: WHvCapabilityCodeHypervisorPresent is TRUE
+NEMR3Init: Snail execution mode is active!</code></pre>
+<p>Esto no demuestra que AMD-V esté deshabilitado en firmware: Hyper-V puede estar utilizando esas extensiones. En el laboratorio QEMU utiliza WHPX y conviene conservarlo. En lugar de desinstalar Hyper-V, se creó una entrada de arranque adicional de Windows que inicia el mismo sistema anfitrión sin lanzar el hipervisor de Microsoft. El arranque normal conserva Hyper-V para QEMU.</p>
+<h3>3.1. Comprobar antes de intervenir</h3>
+<ol>
+<li>Cierra las máquinas virtuales completamente.</li>
+<li>En Administrador de tareas &gt; Rendimiento &gt; CPU, comprueba el estado de virtualización del firmware.</li>
+<li>Ejecuta <code>msinfo32</code> en el anfitrión y consulta si se detecta un hipervisor.</li>
+<li>Abre el registro VBox.log de la máquina (en el administrador de VirtualBox, selecciona la VM y abre Registros; también está en su carpeta Logs). Busca <code>NEM</code>, <code>Snail execution mode</code>, <code>AMD-V</code>, <code>VT-x</code> y <code>nested paging</code>. Comprueba qué motor se utilizó realmente en ese arranque.</li>
+</ol>
+<p>Si el motor directo funciona y el rendimiento es adecuado, no cambies nada.</p>
+<h3>3.2. Crear el perfil de arranque opcional</h3>
+<p>Modificar el BCD afecta al arranque del anfitrión. Hazlo solo en un ordenador administrado por ti y con autorización. Comprueba previamente que tienes copia de seguridad y acceso a los medios de recuperación, incluida la clave de recuperación de BitLocker si procede. En equipos corporativos o con funciones de seguridad obligatorias no alteres esta configuración sin el administrador. No desactives Secure Boot ni protecciones de forma indiscriminada. El arranque alternativo puede impedir el funcionamiento de WSL2, Windows Sandbox, WHPX y ciertas protecciones basadas en virtualización; usa el perfil normal para el trabajo cotidiano.</p>
+<p>Inicia primero Windows desde su entrada normal. En Símbolo del sistema (CMD) abierto como administrador, no dentro de una VM:</p>
+<pre><code>bcdedit /enum
+bcdedit /export &quot;%USERPROFILE%\Desktop\BCD-PCGA-backup&quot;
+bcdedit /copy {current} /d &quot;Windows 10 - VirtualBox (AMD-V)&quot;</code></pre>
+<p>El último comando devuelve un identificador nuevo entre llaves. Anótalo. En la línea siguiente sustituye {GUID_NUEVO} por ese identificador completo, sin escribir literalmente el marcador. No apliques el cambio a {current} ni a {default}:</p>
+<pre><code>bcdedit /set {GUID_NUEVO} hypervisorlaunchtype Off
+bcdedit /enum</code></pre>
+<p>Comprueba que la entrada de uso normal conserva <code>hypervisorlaunchtype Auto</code> o su comportamiento original, y que solo la copia nueva tiene <code>Off</code>. Si el menú no da tiempo suficiente para elegir, puedes establecer, por ejemplo, 10 segundos mediante <code>bcdedit /timeout 10</code>; esto cambia el tiempo global del menú. Mantén la entrada normal como predeterminada. Reinicia y selecciona expresamente el perfil alternativo.</p>
+<h3>3.3. Verificar el efecto y volver atrás</h3>
+<p>Arranca una VM, abre el registro de esa sesión y comprueba que el modo NEM lento ya no aparece como motor activo. En el laboratorio se confirmó ejecución directa AMD-V con paginación anidada (Nested Paging) y una mejora muy apreciable de la respuesta gráfica y general, sin un benchmark cuantitativo.</p>
+<p>Para volver a QEMU-WHPX, reinicia y elige la entrada normal. No hay que deshacer los cambios en cada VM. Si deseas eliminar la entrada alternativa, arranca primero en el perfil normal, comprueba su identificador con <code>bcdedit /enum</code> y ejecuta <code>bcdedit /delete {GUID_NUEVO}</code> únicamente sobre la copia creada. Conserva el BCD exportado para recuperación, no lo importes rutinariamente sobre un sistema que funciona.</p>
+<p>El BCD pertenece al anfitrión; una OVA no contiene ni modifica esas entradas. En otro PC será necesario comprobar el motor de virtualización de nuevo.</p>
+<p>Referencias: <a href="https://learn.microsoft.com/es-es/windows-hardware/drivers/devtest/adding-boot-entries" rel="noopener noreferrer">BCDEdit: agregar entradas</a>, <a href="https://learn.microsoft.com/es-es/windows-hardware/drivers/devtest/bcdedit--set" rel="noopener noreferrer">opciones de BCDEdit</a> y <a href="https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/KnownIssues.html" rel="noopener noreferrer">limitaciones conocidas de VirtualBox</a>.</p>
+<h2>4. Crear las máquinas virtuales</h2>
+<p>Crea una máquina distinta por perfil, preferiblemente en la carpeta maquinas. En VirtualBox &gt; Nueva, especifica el nombre, sistema Windows y versión de 32 bits indicada; si el asistente ofrece una instalación desatendida, omítela. Se utilizará el instalador original.</p>
+<p>Los siguientes valores son un punto de partida reproducible. En los bloques DOS, el texto anterior a &gt; identifica la unidad o carpeta actual: escribe únicamente el comando que sigue. Los 128 MB del Win98 básico, 512 MB del perfil 3D, 2048 MB y 128 MB de vídeo de XP están acreditados. Los tamaños recomendados de disco y valores no registrados son propuestas para crear una VM nueva.</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Ajuste</th><th scope="col">Win95 OSR2</th><th scope="col">Win98 SE básico</th><th scope="col">Win98 SE 3D</th><th scope="col">WinXP SP3</th></tr></thead><tbody>
+<tr><td>RAM</td><td>64 MB (propuesta)</td><td>128 MB</td><td>512 MB</td><td>2048 MB</td></tr>
+<tr><td>CPU</td><td>1</td><td>1</td><td>1</td><td>1 inicial</td></tr>
+<tr><td>Chipset</td><td>PIIX3</td><td>PIIX3</td><td>PIIX3</td><td>PIIX3</td></tr>
+<tr><td>Firmware</td><td>BIOS (sin EFI)</td><td>BIOS</td><td>BIOS</td><td>BIOS</td></tr>
+<tr><td>Controladora disco</td><td>IDE PIIX4</td><td>IDE PIIX4</td><td>IDE PIIX4</td><td>IDE PIIX4</td></tr>
+<tr><td>Disco VDI dinámico</td><td>2 GB</td><td>8 GB</td><td>20 GB</td><td>20 GB</td></tr>
+<tr><td>Gráficos</td><td>VBoxVGA</td><td>VBoxVGA</td><td>VMSVGA</td><td>VBoxVGA</td></tr>
+<tr><td>VRAM</td><td>16 MB (propuesta)</td><td>16 MB (propuesta)</td><td>128 MB</td><td>128 MB</td></tr>
+<tr><td>Aceleración 3D</td><td>No</td><td>No</td><td>Sí</td><td>No</td></tr>
+<tr><td>Ratón</td><td>PS/2</td><td>PS/2</td><td>PS/2</td><td>PS/2</td></tr>
+<tr><td>Audio inicial</td><td>SB16</td><td>AC97 o SB16</td><td>AC97</td><td>AC97</td></tr>
+<tr><td>Red / USB</td><td>Desactivados</td><td>Desactivados</td><td>Desactivados</td><td>Desactivados</td></tr>
+</tbody></table></div>
+<p>Para XP se manejaron configuraciones de uno y dos procesadores en la sesión; comienza con uno, conserva el número con el que instalaste el sistema y anota el perfil real antes de exportar. No se afirma cuál quedó almacenado.</p>
+<p>Una vez creada la máquina, con ella apagada:</p>
+<ol>
+<li>Sistema &gt; Placa base: BIOS tradicional, chipset PIIX3, ratón PS/2. En Win9x deshabilita I/O APIC; no alteres este ajuste tras instalar XP, pues influye en la HAL que instala Windows.</li>
+<li>Sistema &gt; Procesador: fija la cantidad de CPU y deja el límite de ejecución al 100 %. Mantén la paginación anidada si está disponible. Si los controles aparecen bloqueados por Hyper-V, verifica el paso anterior.</li>
+<li>Almacenamiento: conecta el VDI vacío a IDE primario (dispositivo 0), una unidad de CD/DVD al IDE secundario y, para Win9x, añade una controladora de disquete con una unidad. Monta la imagen ISO en la unidad óptica y la IMA de arranque en la disquetera cuando haga falta.</li>
+<li>Pantalla: selecciona el controlador y los valores de la tabla. VBoxVGA es la controladora heredada para los perfiles 2D. Para VMSVGA 3D sigue la sección 7.</li>
+<li>Audio: elige un controlador y su driver de invitado compatible, habilita salida, deshabilita entrada si no se necesita. SB16 es una opción de época para Win95; AC97 puede requerir controlador adicional en Win98/XP. Si el dispositivo no aparece reconocido, revisa la elección antes de instalar drivers.</li>
+<li>Red: desactiva todos los adaptadores. Desactiva carpetas compartidas, portapapeles bidireccional, arrastrar y soltar, acceso remoto y USB no necesario.</li>
+</ol>
+<p>Estos sistemas están fuera de soporte: no los conectes a Internet. Para transferir instaladores usa una ISO de datos preparada en el anfitrión, con archivos de procedencia conocida y previamente comprobados. No conectes discos físicos del anfitrión al invitado.</p>
+<p><img class="doc-inline-image" src="./img/01-almacenamiento.webp" alt="Ajustes de almacenamiento: controlador de disquete e IDE en Windows 98 SE." loading="lazy"></p>
+<p><strong>Figura 01.</strong> Ajustes de almacenamiento: controlador de disquete e IDE en Windows 98 SE. <a href="./img/01-almacenamiento.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p><img class="doc-inline-image" src="./img/02-placa-base.webp" alt="Placa base: 128 MB, PIIX3 y ratón PS/2 del Win98 SE básico." loading="lazy"></p>
+<p><strong>Figura 02.</strong> Placa base: 128 MB, PIIX3 y ratón PS/2 del Win98 SE básico. <a href="./img/02-placa-base.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<h3>Comprobación del soporte</h3>
+<p>Una IMA de 1,44 MB normalmente mide 1.474.560 bytes. No confundas el tamaño comprimido de una descarga con el tamaño de la imagen extraída. Una ISO no debe montarse como disquete. Si VirtualBox rechaza un archivo IMA, comprueba que es una imagen de disco sin comprimir; vuelve a extraer la distribución original si es necesario. Comprueba el tamaño y hash en el anfitrión con:</p>
+<pre><code>Get-Item &#x27;.\medios\patcher9x-0.9.91-boot.ima&#x27; |
+  Select-Object Name, Length
+Get-FileHash &#x27;.\medios\patcher9x-0.9.91-boot.ima&#x27; -Algorithm SHA256</code></pre>
+<p>Un hash propio documenta la integridad del archivo que usas; no es una prueba de autenticidad si no se coteja con información fiable del editor.</p>
+<h2>5. Windows 98 SE básico, paso a paso</h2>
+<h3>5.1. Instalar el sistema</h3>
+<p>Si el CD original es arrancable, inicia desde él; si no, arranca mediante un disquete de inicio de Windows 98 con soporte CD-ROM. En Configuración &gt; Sistema &gt; Orden de arranque coloca el soporte correspondiente antes del disco duro. Identifica las letras reales de las unidades con <code>DIR</code>; algunos disquetes de arranque crean un RAM drive y desplazan el CD a E:.</p>
+<p>Si utilizas un VDI vacío y el instalador no lo prepara, ejecuta FDISK desde el disquete, habilita discos grandes (FAT32) en Win98, crea la partición primaria DOS y márcala activa. Reinicia desde el mismo soporte. Formatea únicamente C: de la máquina virtual, comprobando que es el VDI de trabajo nuevo. No formatees otros medios.</p>
+<pre><code>A:\&gt;FDISK</code></pre>
+<p>Tras reiniciar:</p>
+<pre><code>A:\&gt;FORMAT C:
+A:\&gt;D:
+D:\&gt;DIR
+D:\&gt;CD WIN98
+D:\WIN98&gt;SETUP</code></pre>
+<p>Si WIN98 está en otra letra o SETUP.EXE en otra ruta, usa la que muestre DIR. Puedes copiar los archivos de instalación a C:\WIN98 antes de ejecutar SETUP si quieres facilitar futuras peticiones de CAB; los originales deben quedar intactos. Concede espacio suficiente.</p>
+<p>Sigue el asistente, elige instalación típica, idioma y zona horaria, introduce tu clave autorizada y reinicia cuando se solicite. Cuando se hayan copiado los archivos, evita iniciar otra instalación desde CD. Si el primer arranque falla con error de protección de Windows o se bloquea, pasa al parche de CPU. No reinstales de inmediato.</p>
+<h3>5.2. Patcher9x: corrección TLB para CPUs modernas</h3>
+<p>En el equipo de referencia se utilizó Patcher9x 0.9.91 para corregir el problema de invalidación TLB en el Windows 98 SE instalado. Apaga la VM y, si el entorno ya contiene datos, toma una instantánea o copia consistente con la máquina apagada.</p>
+<p>Monta <code>patcher9x-0.9.91-boot.ima</code> en el controlador de disquete y arranca desde él. La consola del disquete es FreeDOS. Comprueba que PATCH9X.EXE está presente y que C:\WINDOWS\SYSTEM existe.</p>
+<pre><code>A:\&gt;DIR PATCH*.EXE
+A:\&gt;DIR C:\WINDOWS\SYSTEM
+A:\&gt;PATCH9X -h
+A:\&gt;PATCH9X -select tlb C:\WINDOWS\SYSTEM</code></pre>
+<p>El nombre del ejecutable DOS es PATCH9X (sin «er»). Si se ejecuta con el nombre equivocado aparecerá «Comando o nombre de archivo no válido». No introduzcas el comando desde el anfitrión ni desde una carpeta que no existe.</p>
+<p>En el menú de Patcher9x selecciona la estrategia 2, que modifica directamente los archivos del sistema, incluido VMM32.VXD. Revisa la lista de modificaciones propuestas antes de confirmar con Y. En la prueba de Win98 se identificó un único archivo (VMM32.VXD). No apliques otros parches sin una necesidad comprobada; si el destino no contiene una instalación de Windows, vuelve al instalador antes de parchear. Expulsa la IMA y arranca desde C:. Completa la detección de hardware de Windows.</p>
+<p><img class="doc-inline-image" src="./img/03-patcher-menu.webp" alt="Patcher9x: selección de estrategia de parcheo directo." loading="lazy"></p>
+<p><strong>Figura 03.</strong> Patcher9x: selección de estrategia de parcheo directo. <a href="./img/03-patcher-menu.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p><img class="doc-inline-image" src="./img/04-patcher-tlb.webp" alt="Resultado previo a confirmar: VMM32.VXD identificado para el parche TLB." loading="lazy"></p>
+<p><strong>Figura 04.</strong> Resultado previo a confirmar: VMM32.VXD identificado para el parche TLB. <a href="./img/04-patcher-tlb.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p><img class="doc-inline-image" src="./img/05-windows98-instalacion.webp" alt="Continuación del asistente de Windows 98 tras corregir el problema de arranque." loading="lazy"></p>
+<p><strong>Figura 05.</strong> Continuación del asistente de Windows 98 tras corregir el problema de arranque. <a href="./img/05-windows98-instalacion.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p>Consulta las opciones de la versión concreta en <a href="https://github.com/JHRobotics/patcher9x" rel="noopener noreferrer">Patcher9x</a>. Si una actualización posterior reemplaza archivos del núcleo, vuelve a evaluar el parche. Ante un fallo, restaura la instantánea anterior; el programa también incluye una opción de reversión, pero no sustituye a la copia de seguridad.</p>
+<h3>5.3. Instalar VMDisp9x para escritorio 2D</h3>
+<p>El adaptador VGA estándar de Windows limita resolución y colores. Para la variante básica no hace falta SoftGPU:</p>
+<ol>
+<li>En el anfitrión descarga <code>vmdisp9x-1.2025.0.119b-driver-2d.ima</code> de la publicación de VMDisp9x, o su alternativa ZIP 2D, con soporte VBoxVGA. Conserva la versión y hash de ese archivo. Si se ofrece una IMA de controlador, móntala en la disquetera de la VM; si tienes el ZIP, extrae el contenido y prepara una ISO de datos.</li>
+<li>En Windows, botón derecho en el escritorio &gt; Propiedades &gt; Configuración &gt; Avanzada &gt; Adaptador &gt; Cambiar (o Administrador de dispositivos &gt; Adaptadores de pantalla &gt; Propiedades &gt; Controlador &gt; Actualizar controlador).</li>
+<li>Elige mostrar la lista de controladores o utilizar un disco. Apunta a la carpeta que contiene los archivos INF y selecciona el adaptador VBox VGA PCI de JHRobotics correspondiente al hardware VBoxVGA. No elijas VMware SVGA ni un driver 3D.</li>
+<li>Acepta la instalación del controlador de origen comprobado. Reinicia.</li>
+<li>Ajusta inicialmente a 800 × 600 o 1024 × 768 y 16 bits; prueba 32 bits si hace falta. Verifica que los cambios persisten tras reiniciar. Distingue el cambio de tamaño de la ventana del cambio de resolución del invitado.</li>
+<li>Comprueba el Administrador de dispositivos y reproduce un sonido del sistema. Si AC97 aparece sin controlador, monta el controlador Win98 compatible con la tarjeta emulada, usa el asistente de actualización y reinicia. No uses drivers del audio físico del anfitrión.</li>
+</ol>
+<p>La imagen de controlador utilizada durante el proceso de laboratorio incluía INF y archivos del adaptador. Las capturas de detección de nuevo hardware muestran una fase de instalación; no equivalen a una certificación 3D.</p>
+<p><img class="doc-inline-image" src="./img/06-vmdisp9x-disco.webp" alt="Medio de instalación de VMDisp9x montado en la máquina Win9x." loading="lazy"></p>
+<p><strong>Figura 06.</strong> Medio de instalación de VMDisp9x montado en la máquina Win9x. <a href="./img/06-vmdisp9x-disco.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p>Cierra Windows mediante Inicio &gt; Apagar y verifica un arranque en frío. Deja el sistema básico sin wrappers 3D ni juegos. Si el sonido, el mecanismo de cambio de CD o la disquetera son esenciales para un juego, somételos a las pruebas de la sección 9 antes de elegir este entorno.</p>
+<h2>6. Windows 95 OSR2 paso a paso</h2>
+<p>El procedimiento comparte el almacenamiento IDE y el controlador VMDisp9x 2D con Windows 98, pero requiere prestar especial atención al arranque DOS y al error de velocidad de CPU. El perfil del laboratorio utiliza OSR2 y no el Windows 95 inicial: no extrapoles directamente estos pasos a otras revisiones.</p>
+<h3>6.1. Preparar disco, fuente de instalación y letra de CD</h3>
+<p>Crea la máquina con un VDI nuevo de 2 GB, IDE, VBoxVGA y un solo procesador. Monta un disquete DOS/Windows 95 arrancable con soporte de CD-ROM, y el CD original. Si el disquete no tiene un driver de CD y MSCDEX, DOS no asignará ninguna letra a la unidad óptica.</p>
+<p>Arranca, ejecuta FDISK, crea una partición primaria DOS activa, reinicia y formatea únicamente C: del VDI recién creado. Para 2 GB puede utilizarse FAT16. OSR2 también admite FAT32 cuando el disquete y la versión de FDISK son compatibles. No emplees herramientas de un DOS antiguo para manipular una partición FAT32 que no entiende.</p>
+<p>Comprueba las letras con DIR. En la sesión, la ausencia temporal de una unidad óptica correctamente inicializada provocó errores de unidad no válida. Una señal positiva es que el controlador ATAPI y MSCDEX anuncien una letra asignada; el ejemplo de referencia usa D:.</p>
+<p><img class="doc-inline-image" src="./img/07-cd-dos.webp" alt="DOS: controlador de CD-ROM y MSCDEX asignan una unidad óptica." loading="lazy"></p>
+<p><strong>Figura 07.</strong> DOS: controlador de CD-ROM y MSCDEX asignan una unidad óptica. <a href="./img/07-cd-dos.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p>Es práctico copiar los archivos CAB a la unidad local antes de instalar; evita depender de la disquetera o de la letra de CD durante las fases intermedias.</p>
+<pre><code>A:\&gt;DIR D:\WIN95
+A:\&gt;MD C:\WIN95
+A:\&gt;COPY D:\WIN95\*.* C:\WIN95
+A:\&gt;C:
+C:\&gt;CD WIN95
+C:\WIN95&gt;SETUP</code></pre>
+<p>Comprueba el listado de origen y destino, especialmente SETUP.EXE y los CAB. Si el CD utiliza E:, cambia todas las referencias D: por E:. Si quedan subcarpetas necesarias en tu medio, cópialas también con XCOPY /S cuando esté disponible. No ejecutes FORMAT ni SETUP hasta verificar que C: pertenece a la VM nueva.</p>
+<p>Si el asistente falla durante «Analyzing Your Computer» con un error SUWIN, vuelve a arrancar con una versión de DOS compatible con la distribución, verifica los CAB copiados y repite desde la fuente local. No des por hecho que todo error SUWIN tiene idéntica causa. Si utilizas específicamente el disquete FreeDOS de Patcher9x como arranque del instalador, el autor documenta SETUP /NM como alternativa para evitar su comprobación de memoria; no se necesita de forma rutinaria.</p>
+<h3>6.2. Corregir el error IOS de CPU rápida</h3>
+<p>En una fase del montaje de Win95 se observó «While initializing device IOS: Windows protection error». Utiliza Patcher9x 0.9.91 cuando exista el sistema instalado. Como antes, arranca con su IMA desde A:, verifica C:\WINDOWS\SYSTEM y ejecuta:</p>
+<pre><code>A:\&gt;PATCH9X -select speed C:\WINDOWS\SYSTEM</code></pre>
+<p>Selecciona estrategia 2, verifica los ficheros propuestos y acepta solo cuando correspondan a esa instalación. El parche speed engloba las correcciones de velocidad para controladores de sistema y red. La prueba de Win95 identificó tres archivos a modificar. Retira el disquete, arranca desde C: y finaliza el instalador.</p>
+<p><img class="doc-inline-image" src="./img/08-win95-ios.webp" alt="Error de protección IOS durante el primer arranque." loading="lazy"></p>
+<p><strong>Figura 08.</strong> Error de protección IOS durante el primer arranque. <a href="./img/08-win95-ios.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p><img class="doc-inline-image" src="./img/09-win95-patcher.png" alt="Patcher9x: resultado de inspección de los archivos del sistema Windows 95." loading="lazy"></p>
+<p><strong>Figura 09.</strong> Patcher9x: resultado de inspección de los archivos del sistema Windows 95. <a href="./img/09-win95-patcher.png" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p>Si el asistente solicita los CAB de Windows 95, escribe C:\WIN95 (si conservaste allí la copia) en vez de insistir con una unidad que DOS o Windows no reconoce. Reinicia cuando complete la detección.</p>
+<h3>6.3. Red y disquetera</h3>
+<p>Mantén la red desactivada en la configuración de VirtualBox. En el invitado, si aparecen mensajes de VNETSUP.VXD, VREDIR.VXD o un aviso de biblioteca de red por una instalación incompleta, comprueba Panel de control &gt; Red y elimina componentes de red que no se necesitan mediante el propio panel, o reinstálalos desde los CAB si el software los exige en un entorno aislado. No elimines VXD ni claves del Registro a ciegas; tras aplicar el cambio reinicia y verifica que no reaparecen avisos.</p>
+<p>Durante el montaje, Windows 95 detectó un controlador de disquete con código 27 y no podía leer A: aunque la imagen estuviese montada. Primero verifica que la disquetera existe y que la IMA es válida. Con los medios conectados correctamente, revisa en Administrador de dispositivos &gt; Controladoras de disquete &gt; Standard Floppy Disk Controller &gt; Propiedades &gt; Recursos. La captura de configuración básica 0 de esta VM muestra E/S 03F2–03F5, IRQ 6 y DMA 2, sin conflictos. Usa estos valores como referencia de este hardware virtual; no los impongas a otra controladora. Si hay conflicto, usa una configuración básica de recursos que coincida con el hardware virtual, sin forzar valores sobre otros dispositivos. Si el controlador ha quedado en estado defectuoso, elimina únicamente ese dispositivo y reinicia para que Windows lo redetecte. Conserva un punto de recuperación antes de modificarlo.</p>
+<p>No atribuyas el error solo a la imagen: en el laboratorio llegó a fallar el acceso dentro del invitado y posteriormente se obtuvo un listado funcional de A:. Verifica con DIR A: en DOS y abriendo archivos de prueba en Windows. Es posible instalar VMDisp9x por CD de datos aunque la disquetera siga sin funcionar.</p>
+<p><img class="doc-inline-image" src="./img/10-win95-floppy-error.png" alt="Código 27 del controlador de disquete: diagnóstico del invitado." loading="lazy"></p>
+<p><strong>Figura 10.</strong> Código 27 del controlador de disquete: diagnóstico del invitado. <a href="./img/10-win95-floppy-error.png" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p><img class="doc-inline-image" src="./img/10b-win95-floppy-recursos.png" alt="Recursos del controlador de disquete: configuración básica 0, E/S 03F2-03F5, IRQ 6, DMA 2." loading="lazy"></p>
+<p><strong>Figura 10b.</strong> Recursos de la controladora de disquete sin conflictos. <a href="./img/10b-win95-floppy-recursos.png" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p><img class="doc-inline-image" src="./img/11-win95-floppy-ok.png" alt="Lectura funcional de los archivos de un disquete posteriormente." loading="lazy"></p>
+<p><strong>Figura 11.</strong> Lectura funcional de los archivos de un disquete posteriormente. <a href="./img/11-win95-floppy-ok.png" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<h3>6.4. Controlador gráfico</h3>
+<p>Instala el mismo tipo de VMDisp9x para VBoxVGA 2D que en la sección 5.3 mediante Actualizar controlador &gt; Utilizar disco. Selecciona VBox VGA PCI Adapter, reinicia y ajusta a 1024 × 768 y High Color (16 bits), o comienza en 800 × 600 si la aplicación es más antigua. En Windows 95 el cambio de profundidad de color puede requerir reinicio.</p>
+<p><img class="doc-inline-image" src="./img/12-win95-resolucion.png" alt="Propiedades de pantalla de Windows 95: 1024 × 768 y High Color." loading="lazy"></p>
+<p><strong>Figura 12.</strong> Propiedades de pantalla de Windows 95: 1024 × 768 y High Color. <a href="./img/12-win95-resolucion.png" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p><img class="doc-inline-image" src="./img/13-win95-vmdisp9x.png" alt="Controlador VBox VGA PCI de JHRobotics, función DirectDraw." loading="lazy"></p>
+<p><strong>Figura 13.</strong> Controlador VBox VGA PCI de JHRobotics, función DirectDraw. <a href="./img/13-win95-vmdisp9x.png" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p>En este momento se acredita el reconocimiento del driver, no un test completo de DirectDraw/Direct3D. Comprueba audio, medios y arranque en frío según la sección 9. Mantén esta base libre de SoftGPU, versiones de DirectX adicionales y software específico de juegos, salvo lo que necesites documentar.</p>
+<h2>7. Windows 98 SE con aceleración 3D mediante SoftGPU</h2>
+<p>Este perfil se construye en una máquina independiente. Puedes clonar de forma completa tu instalación limpia de Win98 SE (antes de instalar el controlador 2D, idealmente), o comenzar desde cero siguiendo la sección 5, incluido Patcher9x. No conviertas el máster básico in situ.</p>
+<h3>7.1. Configurar el adaptador y la memoria</h3>
+<p>Con el invitado apagado, asigna 512 MB de RAM y una CPU. Usa VMSVGA con 128 MB de memoria gráfica y activa Aceleración 3D. La memoria base de 512 MB es una referencia importante para SoftGPU/vGPU10: Win98 puede tener problemas con cantidades mayores sin tratamiento adicional. No se necesita aumentar la memoria indiscriminadamente.</p>
+<p>VirtualBox puede impedir elegir VMSVGA o activar 3D para el tipo de SO Windows 98. En ese caso, el procedimiento del desarrollador de SoftGPU propone cambiar únicamente la etiqueta de tipo a «Other Linux (32-bit)» después de crear la máquina Windows 98 (no reinstala Linux), para permitir el ajuste en el administrador. Revisa que no haya cambiado almacenamiento, firmware, audio ni otros componentes. Otra opción es emplear VBoxManage con la VM apagada, desde PowerShell del anfitrión:</p>
+<pre><code>$vb = Join-Path $env:ProgramFiles &#x27;Oracle\VirtualBox\VBoxManage.exe&#x27;
+$vm = &#x27;PCGA_VBOX_WIN98SE_3D_MASTER_v1.0.0&#x27;
+&amp; $vb modifyvm $vm --memory=512 --cpus=1 --graphicscontroller=vmsvga --vram=128 --accelerate-3d=on
+&amp; $vb showvminfo $vm</code></pre>
+<p>Ajusta el nombre exacto de tu VM; sintaxis de referencia de <a href="https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/vboxmanage.html" rel="noopener noreferrer">VBoxManage 7.2</a>. Los controles deben quedar como en el perfil 3D, y la ejecución del anfitrión debe ser directa cuando sea posible. No uses VBoxVGA para intentar reproducir el resultado SVGA3D; son dispositivos gráficos diferentes.</p>
+<h3>7.2. Instalación de la pila gráfica</h3>
+<p>Descarga la ISO de SoftGPU release v0.8.2025.53-preview. Inicia el invitado, monta la ISO y abre softgpu.exe. La aplicación identifica el hardware: en este caso VMware SVGA II (virtualizado por VirtualBox). El paquete incorpora VMDisp9x, Mesa para Win9x, WineD3D y otros componentes. Conserva el preajuste de VirtualBox que corresponda a tu versión. En las capturas del laboratorio se seleccionó «VirtualBox 7.1.8 and newer».</p>
+<p>Para una instalación limpia, instala primero MSVCRT si el instalador lo solicita, y DirectX 9 incluido en el paquete. Reinicia cada vez que lo requiera y vuelve a ejecutar SoftGPU. No fuerces una copia de DLL antigua sobre una más reciente sin verificar sus requisitos. Tras las dependencias, instala el controlador y las bibliotecas de Wine/OpenGlide del paquete según el preajuste elegido. En el perfil registrado se usó DirectDraw/DX7 HAL, DX8 Wine y DX9 Wine; Apply compatibility fixes estaba activado. No se habilitó el hack SSE/AVX ni resoluciones superiores a Full HD. Las casillas de dependencias aparecen desmarcadas al final porque ya se habían instalado, no porque deban omitirse al empezar.</p>
+<p><img class="doc-inline-image" src="./img/14-softgpu.png" alt="SoftGPU 0.8.2025.53: preajuste VirtualBox 7.1.8 y posterior, HAL y Wine." loading="lazy"></p>
+<p><strong>Figura 14.</strong> SoftGPU 0.8.2025.53: preajuste VirtualBox 7.1.8 y posterior, HAL y Wine. <a href="./img/14-softgpu.png" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p>Selecciona Install, espera la copia del driver y reinicia. La ruta usada como referencia fue C:\drivers\SG25.53. Cuando el invitado arranque, establece un modo 32 bits (True Color), inicialmente 800 × 600 o 1024 × 768; se llegó a 1920 × 1080 en el laboratorio. Trabajar a una resolución moderada para software de época puede facilitar rendimiento y aspecto.</p>
+<h3>7.3. Diagnóstico de DirectX y OpenGL</h3>
+<p>En Inicio &gt; Ejecutar, escribe dxdiag. En Sistema comprueba Windows 98 SE y DirectX 9.0c; en Pantalla comprueba «VMWare SVGA-II PCI Adapter» de JHRobotics y ejecuta Probar DirectDraw y Probar Direct3D. Las pruebas deben terminar correctamente, no basta con ver «Habilitado». La captura de referencia muestra:</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Campo</th><th scope="col">Resultado</th></tr></thead><tbody>
+<tr><td>Adaptador</td><td>VMWare SVGA-II PCI Adapter</td></tr>
+<tr><td>Controlador</td><td>vmwsmini.drv 4.2025.0000.0119</td></tr>
+<tr><td>Memoria gráfica aproximada visible</td><td>120 MB</td></tr>
+<tr><td>Resolución</td><td>1920 × 1080, 32 bits</td></tr>
+<tr><td>DirectDraw / Direct3D</td><td>Habilitados; pruebas satisfactorias según registro</td></tr>
+<tr><td>Texturas AGP</td><td>No disponible</td></tr>
+</tbody></table></div>
+<p><img class="doc-inline-image" src="./img/15b-win98-3d-sistema.png" alt="DxDiag: sistema Windows 98 SE y DirectX 9.0c." loading="lazy"></p>
+<p><strong>Figura 15b.</strong> Información del sistema Windows 98 SE 3D y DirectX. <a href="./img/15b-win98-3d-sistema.png" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p><img class="doc-inline-image" src="./img/15-win98-3d-dxdiag.png" alt="DxDiag: DirectDraw y Direct3D habilitados y adaptador de JHRobotics." loading="lazy"></p>
+<p><strong>Figura 15.</strong> DxDiag: DirectDraw y Direct3D habilitados y adaptador de JHRobotics. <a href="./img/15-win98-3d-dxdiag.png" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p>Desde SoftGPU, pulsa GLChecker (o ejecuta glchecker.exe del directorio tools del medio) y abre sus propiedades. Verifica el renderizador, no solo el número de versión OpenGL. La prueba real dio:</p>
+<ul>
+<li>OpenGL 4.1 (Compatibility Profile), Mesa 9x 23.1.9.138.</li>
+<li>GLSL 4.10.</li>
+<li>Renderer: SVGA3D; Implementor: VMware, Inc.</li>
+</ul>
+<p><img class="doc-inline-image" src="./img/16-win98-opengl.webp" alt="GLChecker: OpenGL 4.1, Mesa 9x y renderizador SVGA3D." loading="lazy"></p>
+<p><strong>Figura 16.</strong> GLChecker: OpenGL 4.1, Mesa 9x y renderizador SVGA3D. <a href="./img/16-win98-opengl.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p>SVGA3D identifica la ruta de aceleración gráfica virtual de este procedimiento. No es una tarjeta 3dfx física ni un paso directo de la GPU al invitado. Un resultado llvmpipe o softpipe indica renderizado por software; Generic indica que no se cargó la implementación esperada. Si obtienes esos códigos, revisa VMSVGA, 128 MB de VRAM, 3D habilitado, modo de color de 32 bits, controladores de GPU del anfitrión y la versión/preajuste de SoftGPU. No declares aceleración 3D por hardware en ese estado.</p>
+<p>Si deseas estudiar problemas de compatibilidad específicos de vGPU9/vGPU10, consulta la guía del desarrollador. Es una variante de diagnóstico, no un cambio obligatorio al perfil validado; realiza los experimentos en una copia de trabajo.</p>
+<p><a href="https://github.com/JHRobotics/softgpu/blob/main/vbox.md" rel="noopener noreferrer">Configuración VirtualBox de SoftGPU</a> y <a href="https://github.com/JHRobotics/softgpu/blob/main/softgpu.md" rel="noopener noreferrer">manual de SoftGPU</a>.</p>
+<h2>8. Windows XP Professional SP3 paso a paso</h2>
+<p>Este sistema se instala como perfil independiente, sin aplicar Patcher9x ni SoftGPU. El perfil elegido para XP busca un escritorio 2D estable, no soporte para juegos Direct3D. No se recomienda instalar Guest Additions antiguos de otro hipervisor ni degradar VirtualBox para buscar un soporte 3D histórico sin una evaluación separada.</p>
+<h3>8.1. Instalación</h3>
+<p>Crea una máquina virtual Windows XP (32 bits) con 2048 MB y los parámetros de la tabla de sección 4. Monta tu ISO original de Windows XP Professional SP3 x86 en la unidad óptica IDE. Arranca mediante el CD y, cuando aparezca el instalador de texto:</p>
+<ol>
+<li>Acepta los términos si se corresponden con tu licencia.</li>
+<li>Selecciona el espacio sin particionar del VDI nuevo, crea una partición y formatéala en NTFS. No selecciones ningún soporte físico.</li>
+<li>Deja que se copien los archivos y que reinicie; no presiones una tecla para volver a iniciar el CD al pasar a la fase gráfica.</li>
+<li>Completa región, teclado, nombre del equipo, clave y cuentas locales. No introduzcas datos personales innecesarios. Respeta la activación del sistema; no utilices cracks ni procedimientos para eludirla.</li>
+<li>Mantén la red desconectada. Retira el medio al finalizar y deja el disco duro como primera opción de arranque.</li>
+</ol>
+<p>El proceso puede aparentar lentitud, particularmente en el motor NEM. Si se bloquea, comprueba actividad de disco y registro antes de interrumpir. Evita cambiar la controladora IDE o HAL/APIC después de instalar XP. Si necesitas cambiar hardware decisivo, construye una instalación nueva.</p>
+<p><img class="doc-inline-image" src="./img/17-xp-arranque.webp" alt="Primer arranque de Windows XP." loading="lazy"></p>
+<p><strong>Figura 17.</strong> Primer arranque de Windows XP. <a href="./img/17-xp-arranque.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<h3>8.2. Guest Additions y sonido</h3>
+<p>En la ventana de la VM, Dispositivos &gt; Insertar imagen de CD de las Guest Additions. En el invitado abre la unidad de CD y ejecuta VBoxWindowsAdditions.exe (o VBoxWindowsAdditions-x86.exe si se precisa identificar explícitamente la arquitectura). Usa Guest Additions de la versión del hipervisor que has instalado; no mezcles controladores de otras versiones. Acepta solo advertencias de controladores de procedencia comprobada y reinicia al terminar.</p>
+<p>Si el asistente parece detenido, verifica el registro antes de cancelar. Las capturas de la sesión contienen actividad del instalador de Guest Additions durante las fases de copia y registro, y finalmente VirtualBox Graphics Adapter y VirtualBox Guest Device reconocidos. Comprueba en Administrador de dispositivos que ambos figuran sin error; no necesita instalar SoftGPU.</p>
+<p><img class="doc-inline-image" src="./img/18-xp-adaptador.webp" alt="Administrador de dispositivos de XP con VirtualBox Graphics Adapter." loading="lazy"></p>
+<p><strong>Figura 18.</strong> Administrador de dispositivos de XP con VirtualBox Graphics Adapter. <a href="./img/18-xp-adaptador.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p><img class="doc-inline-image" src="./img/19-xp-guest-device.webp" alt="Dispositivos del sistema: VirtualBox Guest Device instalado." loading="lazy"></p>
+<p><strong>Figura 19.</strong> Dispositivos del sistema: VirtualBox Guest Device instalado. <a href="./img/19-xp-guest-device.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p>Si aparece un dispositivo de audio no reconocido, instala desde un medio de datos el controlador AC97 compatible con XP de la controladora emulada. Comprueba audio desde el panel de sonido y dxdiag. Desactivar y reactivar entrada/salida de audio puede ser útil solo si el driver ya se instaló correctamente; no confundas el volumen de XP con el del anfitrión.</p>
+<p>Prueba Ver &gt; Modo a pantalla completa (la combinación habitual de VirtualBox es tecla anfitrión + F; la tecla anfitrión por defecto suele ser Ctrl derecho). Para salir utiliza la misma combinación. Mantén el aspecto original para juegos 4:3 y evita cambiar la resolución del invitado durante una escena. En Win9x, sin Guest Additions, el redimensionado automático puede no estar disponible: selecciona resolución fija y escala la ventana desde VirtualBox.</p>
+<h3>8.3. DirectX: conservar XP limpio</h3>
+<p>En Inicio &gt; Ejecutar &gt; dxdiag, comprueba Sistema, Pantalla y Sonido. El invitado de referencia muestra Windows XP Professional 5.1 compilación 2600 en español, 2048 MB, DirectX 9.0c (4.09.0000.0904) y VirtualBox Graphics Adapter con VBoxDisp.dll versión 7.02.0024.25303, 128 MB de vídeo.</p>
+<p><img class="doc-inline-image" src="./img/20-xp-dxdiag-sistema.webp" alt="Sistema XP: DirectX 9.0c y 2048 MB de memoria." loading="lazy"></p>
+<p><strong>Figura 20.</strong> Sistema XP: DirectX 9.0c y 2048 MB de memoria. <a href="./img/20-xp-dxdiag-sistema.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p><img class="doc-inline-image" src="./img/21-xp-dxdiag-pantalla.webp" alt="Pantalla XP: DirectDraw habilitado; Direct3D y texturas AGP no disponibles." loading="lazy"></p>
+<p><strong>Figura 21.</strong> Pantalla XP: DirectDraw habilitado; Direct3D y texturas AGP no disponibles. <a href="./img/21-xp-dxdiag-pantalla.webp" rel="noopener noreferrer">Abrir captura a tamaño original</a>.</p>
+<p>Realiza la prueba de DirectDraw y reproduce las pruebas de DirectSound. El laboratorio confirmó ambas y la utilización a pantalla completa. El botón de prueba Direct3D aparece deshabilitado: no es un fallo de instalación que haya que corregir con un redistribuible. La aceleración Direct3D de las Guest Additions modernas depende de un controlador WDDM disponible desde Vista. XP no lo utiliza.</p>
+<p>No instales de forma preventiva DirectX End-User Runtimes (June 2010). El sistema ya incorpora DirectX 9.0c; el redistribuible agrega bibliotecas auxiliares concretas que algunos juegos sí necesitan (por ejemplo D3DX). Instálalo únicamente en un derivado cuando el juego lo requiera, desde un paquete legítimo, y registra el cambio. No va a habilitar Direct3D en este perfil.</p>
+<p><a href="https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/guestadditions.html" rel="noopener noreferrer">Guest Additions de VirtualBox 7.2</a>.</p>
+<h2>9. Pruebas de aceptación: no basta con llegar al escritorio</h2>
+<p>Realiza esta batería en cada máquina antes de convertirla en referencia. Anota por separado «correcto», «fallo», «no disponible», «no probado» y las condiciones. No marques «correcto» por ausencia de un error visible.</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Prueba</th><th scope="col">Cómo comprobarla</th></tr></thead><tbody>
+<tr><td>Arranque en frío</td><td>Apagar con el menú de Windows; dos arranques desde disco sin ISO o IMA de instalación</td></tr>
+<tr><td>Hardware</td><td>Administrador de dispositivos: localizar avisos; justificar cualquier dispositivo omitido</td></tr>
+<tr><td>Gráficos 2D</td><td>Cambiar resolución y profundidad; ejecutar DirectDraw si dxdiag permite la prueba</td></tr>
+<tr><td>Gráficos 3D</td><td>Solo perfil Win98 3D: pruebas Direct3D y GLChecker con renderizador SVGA3D</td></tr>
+<tr><td>Sonido</td><td>Reproducir WAV local; en DXDiag, pruebas DirectSound cuando estén disponibles</td></tr>
+<tr><td>Ratón y teclado</td><td>Capturar/liberar ratón, comprobar teclas, desplazamientos y pantalla completa</td></tr>
+<tr><td>Disquete</td><td>Insertar una IMA de prueba, DIR A:, abrir archivo; expulsar, volver a montar</td></tr>
+<tr><td>CD-ROM</td><td>Montar una ISO de datos, abrir un archivo, sustituir por una segunda ISO y comprobar el nuevo volumen</td></tr>
+<tr><td>Persistencia</td><td>Guardar un archivo de prueba en C:, apagar, arrancar y leerlo</td></tr>
+<tr><td>Rendimiento</td><td>Escribir la duración, resolución y carga de una prueba representativa; comprobar que no se degrada</td></tr>
+<tr><td>Aislamiento</td><td>Sin adaptadores de red, sin compartición activa, sin medios de instalación conectados</td></tr>
+</tbody></table></div>
+<p>Para cambio de CD, usa Dispositivos &gt; Unidades ópticas &gt; Elegir archivo de disco y monta la segunda imagen en la misma unidad, sin apagar el invitado. En Win9x puede ser necesario cerrar el Explorador o el programa que mantiene abierta la unidad. Si el juego usa pistas CD-DA, un ISO de datos no reproduce esa estructura: no conviertas ni elimines pistas del máster BIN/CUE. La capacidad de cambio de CD, disquete y audio CD-DA debe verificarse específicamente con el juego. No se acredita CD-DA en los cuatro perfiles de esta guía.</p>
+<p>Cuando se pruebe un juego, utiliza una copia de la base. Instala desde los originales o copias autorizadas y verifica al menos introducción, audio, control durante una sesión prolongada, cambios de disco si existen, guardado y carga tras reiniciar. Una pantalla de inicio correcta no acredita jugabilidad completa.</p>
+<h2>10. Exportar, versionar y preservar una base OVA</h2>
+<p>La exportación es una instantánea de distribución del disco y configuración del invitado. No es una imagen maestra del soporte físico del juego, ni reemplaza los originales ni garantiza la portabilidad de todos los ajustes propietarios de VirtualBox.</p>
+<h3>10.1. Preparar la referencia</h3>
+<ol>
+<li>Conserva un invitado limpio, sin juegos, cuentas personales, archivos de prueba innecesarios ni medios de instalación introducidos.</li>
+<li>Apaga Windows con su menú (estado Powered Off, no Saved ni Paused). Comprueba configuración, pruebas y versión del hipervisor.</li>
+<li>Desde el anfitrión, guarda la configuración de texto completa. Registra también el perfil BCD utilizado y el modo de ejecución, pero recuerda que no se guardan en la OVA.</li>
+</ol>
+<pre><code>$vb = Join-Path $env:ProgramFiles &#x27;Oracle\VirtualBox\VBoxManage.exe&#x27;
+$vm = &#x27;PCGA_VBOX_WIN98SE_MASTER_v1.0.0&#x27;
+New-Item -ItemType Directory -Force &#x27;.\evidencias&#x27; | Out-Null
+&amp; $vb --version | Set-Content &#x27;.\evidencias\virtualbox-version.txt&#x27;
+&amp; $vb showvminfo $vm --machinereadable |
+  Set-Content &#x27;.\evidencias\perfil-win98se.txt&#x27;
+&amp; $vb getextradata $vm enumerate |
+  Set-Content &#x27;.\evidencias\extradata-win98se.txt&#x27;</code></pre>
+<p>Adapta los nombres a cada perfil. Los parámetros privados (rutas, identificadores, nombre de equipo) se conservan en el registro interno, no se publican sin revisión.</p>
+<h3>10.2. Exportar e importar</h3>
+<p>En VirtualBox Manager elige Archivo &gt; Exportar servicio virtualizado (Export Appliance), selecciona una sola VM, formato OVA (archivo único), y destino dentro de exportaciones. Usa un nombre que identifique plataforma, variante y versión. No incluyas ISO adjuntas. Si el asistente ofrece manifiesto, puedes activarlo; no sustituye a un SHA-256 externo de todo el archivo.</p>
+<p>También puedes exportar desde PowerShell con la VM apagada:</p>
+<pre><code>$vb = Join-Path $env:ProgramFiles &#x27;Oracle\VirtualBox\VBoxManage.exe&#x27;
+$vm = &#x27;PCGA_VBOX_WIN98SE_MASTER_v1.0.0&#x27;
+New-Item -ItemType Directory -Force &#x27;.\exportaciones&#x27; | Out-Null
+&amp; $vb export $vm --output &quot;.\exportaciones\$vm.ova&quot;
+if ($LASTEXITCODE -ne 0) { throw &#x27;Fallo al exportar la VM&#x27; }</code></pre>
+<p>No exportes una VM en ejecución. OVA/OVF no reproduce el historial de instantáneas: exporta el estado actual. Si necesitas conservar instantáneas o configuraciones adicionales, guarda también una copia completa y consistente de la carpeta de VM apagada, además del OVA.</p>
+<h3>10.3. SHA-256 y custodia</h3>
+<p>Ejemplo para calcular y almacenar un hash independiente y verificar la copia de destino. Sustituye la ruta de servidor por una carpeta propia existente, con espacio y permisos suficientes.</p>
+<pre><code>$file = Get-Item &#x27;.\exportaciones\PCGA_VBOX_WIN98SE_MASTER_v1.0.0.ova&#x27;
+$sha = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash
+&quot;$sha  $($file.Name)&quot; | Set-Content -Encoding ASCII ($file.FullName + &#x27;.sha256&#x27;)
+$file | Select-Object Name, Length
+$sha
+
+$destino = &#x27;F:\PCGA\ENTORNOS_BASE&#x27;
+Copy-Item -LiteralPath $file.FullName -Destination $destino
+Copy-Item -LiteralPath ($file.FullName + &#x27;.sha256&#x27;) -Destination $destino
+$copia = Join-Path $destino $file.Name
+$hashCopia = (Get-FileHash -LiteralPath $copia -Algorithm SHA256).Hash
+if ($hashCopia -ne $sha) { throw &#x27;La copia no coincide&#x27; }
+&#x27;Coincidencia SHA-256 confirmada&#x27;</code></pre>
+<p>No sobrescribas un máster anterior: crea primero un destino nuevo por versión. Si una sola copia reside en un servidor, no equivale a una estrategia de copias de seguridad independiente. Conserva al menos otra copia en un medio distinto y verifica periódicamente su hash.</p>
+<h3>10.4. Restauración real</h3>
+<p>Desde Archivo &gt; Importar (o Import en Inicio) selecciona la OVA verificada y asigna una carpeta y nombre distintos a los de la máquina original. Comprueba el tamaño del disco, sistema, CPU, RAM, IDE, adaptador gráfico, 3D, audio, red y puertos. Los discos de la importación pueden quedar en VMDK o VDI según la opción seleccionada. No abras ni registres dos copias de un mismo VDI directamente con UUID coincidente. Si la importación pierde ajustes específicos, restáuralos conforme a la ficha de perfil y anota la diferencia.</p>
+<p>Arranca la copia y repite los tests de la sección 9, en especial 3D para Win98 3D. Verifica apagado y segundo arranque. Guarda el registro del ensayo y, si es posible, prueba en un segundo anfitrión. Hasta entonces solo está acreditada la creación de OVA, no su restauración funcional.</p>
+<p><a href="https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/working-with-vms.html" rel="noopener noreferrer">Importación y exportación de máquinas en VirtualBox</a>.</p>
+<h3>10.5. Referencias de PC Game Archive</h3>
+<p>Tres exportaciones fueron identificadas con tamaño y almacenamiento en servidor comunicados por el operador. Se dispone de un SHA-256 completo para dos de ellas. Los hashes completos identifican exclusivamente esos archivos; quien cree su propio entorno obtendrá hashes distintos. La guía no contiene ni ofrece las OVA.</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Archivo</th><th scope="col">Bytes</th></tr></thead><tbody>
+<tr><td>PCGA_VBOX_WIN98SE_MASTER_v1.0.0.ova</td><td>395477504</td></tr>
+<tr><td>PCGA_VBOX_WIN98SE_3D_MASTER_v1.0.0.ova</td><td>384697856</td></tr>
+<tr><td>PCGA_VBOX_WIN95_OSR2_MASTER_v1.0.0.ova</td><td>312844800</td></tr>
+</tbody></table></div>
+<pre><code>WIN98SE básico
+A2B8F85B4563F6D535583086026ED55CF4647DBC42E6A4E620E3A0DE0F243A19
+
+WIN95 OSR2
+0EC66B9C7900F420D854FF889708062C950A64977ABA13C6F1FCC96D50DBA1D0</code></pre>
+<p>El SHA-256 de WIN98SE 3D queda pendiente de cotejo: la transcripción recuperada tenía 63 caracteres y no es un SHA-256 completo. No se publica como válido.</p>
+<p>Para XP se identificó la VM PCGA_VBOX_WINXP_SP3_MASTER_v1.0.0 y se planificó la exportación PCGA_VBOX_WINXP_SP3_MASTER_v1.0.0.ova. No se dispone aquí de confirmación inequívoca de tamaño, SHA-256 y cotejo final de ese archivo. No se publica un hash inventado.</p>
+<p>La estrategia de versiones es independiente por perfil: por ejemplo, una corrección de un controlador de la base 3D puede generar v1.0.1 sin sustituir el Win98 básico. Antes de promover un nuevo máster, completa las pruebas, exporta con nombre nuevo, verifica custodia y registra exactamente qué ha cambiado.</p>
+<h2>11. Diagnóstico rápido de problemas</h2>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Síntoma</th><th scope="col">Comprobar primero</th><th scope="col">Acción</th></tr></thead><tbody>
+<tr><td>VM extremadamente lenta</td><td>VBox.log, NEM, motor activo</td><td>Perfil de arranque alternativo solo si es seguro; repetir diagnóstico</td></tr>
+<tr><td>Error al montar IMA</td><td>Formato, tamaño, archivo comprimido</td><td>Extraer el medio real; montarlo como disquete</td></tr>
+<tr><td>DOS no encuentra D:</td><td>driver CD y MSCDEX, RAM drive</td><td>Identificar letra real; usar disquete con soporte CD-ROM</td></tr>
+<tr><td>SETUP solicita CAB</td><td>Ruta del medio de instalación</td><td>Copiar CAB a C:\WIN95 o C:\WIN98 y señalar esa carpeta</td></tr>
+<tr><td>SUWIN en Win95</td><td>Medio, DOS de arranque y archivos copiados</td><td>Comprobar integridad y fuente; no repetir cambios indiscriminadamente</td></tr>
+<tr><td>Windows protection error IOS</td><td>CPU rápida, Win95 instalado</td><td>Patcher9x speed sobre la copia local</td></tr>
+<tr><td>Error de Windows 98 por TLB</td><td>Núcleo Win98 instalado</td><td>Patcher9x tlb desde IMA</td></tr>
+<tr><td>Fallo de lectura A: / código 27</td><td>Imagen, controlador y recursos</td><td>Revisar IRQ/DMA, redetectar dispositivo; repetir prueba</td></tr>
+<tr><td>Solo 16 colores</td><td>Adaptador y controlador VGA</td><td>Instalar VMDisp9x adecuado al perfil</td></tr>
+<tr><td>SoftGPU muestra llvmpipe</td><td>3D, VMSVGA, VRAM, preajuste</td><td>Revisar pila gráfica; no declarar aceleración hardware</td></tr>
+<tr><td>XP sin Direct3D</td><td>DxDiag y adaptador instalado</td><td>Limitación del perfil; DirectX June 2010 no añade aceleración</td></tr>
+<tr><td>XP no arranca tras cambiar controladora</td><td>IDE y HAL/APIC</td><td>Volver al perfil original; no reparar a ciegas</td></tr>
+<tr><td>OVA importada con rendimiento distinto</td><td>Motor, configuración, driver y host</td><td>Comparar showvminfo y registros; repetir pruebas</td></tr>
+</tbody></table></div>
+<h2>12. Matriz de alcance y próximas pruebas</h2>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Función</th><th scope="col">Win95</th><th scope="col">Win98 básico</th><th scope="col">Win98 3D</th><th scope="col">XP SP3</th></tr></thead><tbody>
+<tr><td>Instalación y escritorio</td><td>Confirmado</td><td>Confirmado</td><td>Confirmado</td><td>Confirmado</td></tr>
+<tr><td>Driver gráfico específico</td><td>VMDisp9x 2D</td><td>VMDisp9x 2D</td><td>VMDisp9x 3D</td><td>Guest Additions</td></tr>
+<tr><td>DirectDraw</td><td>Driver identificado; test pendiente</td><td>Test completo pendiente</td><td>Correcto</td><td>Correcto</td></tr>
+<tr><td>Direct3D</td><td>No acreditado</td><td>No acreditado</td><td>Correcto en pruebas DXDiag</td><td>No disponible</td></tr>
+<tr><td>OpenGL acelerado</td><td>No acreditado</td><td>No acreditado</td><td>4.1, SVGA3D</td><td>No acreditado</td></tr>
+<tr><td>DirectSound</td><td>Pendiente</td><td>Pendiente</td><td>Pendiente</td><td>Correcto</td></tr>
+<tr><td>Disquete</td><td>Lectura observada tras incidencia</td><td>Medio de instalación leído</td><td>Pendiente</td><td>Pendiente</td></tr>
+<tr><td>CD-DA, Glide y DirectInput</td><td>Pendiente</td><td>Pendiente</td><td>Pendiente</td><td>Pendiente</td></tr>
+<tr><td>OVA en servidor</td><td>Comunicada</td><td>Comunicada</td><td>Comunicada</td><td>Datos de custodia no acreditados aquí</td></tr>
+<tr><td>Arranque de OVA restaurada / segundo anfitrión</td><td>Pendiente</td><td>Pendiente</td><td>Pendiente</td><td>Pendiente</td></tr>
+<tr><td>Juegos concretos</td><td>Pendiente</td><td>Pendiente</td><td>Pendiente</td><td>Pendiente</td></tr>
+</tbody></table></div>
+<p>Las pruebas actuales muestran que VirtualBox complementa los entornos ya existentes en PC Game Archive. La elección final corresponde a cada juego y a sus requisitos, no al sistema operativo en abstracto. Mantener la base 2D y la base 3D por separado evita introducir dependencias que puedan perjudicar programas antiguos. La reutilización de una OVA debe respetar las licencias y requiere una instalación compatible de VirtualBox en destino.</p>
+<h2>13. Fuentes técnicas y versiones</h2>
+<ul>
+<li><a href="https://www.virtualbox.org/wiki/Downloads" rel="noopener noreferrer">Oracle VirtualBox: descargas oficiales</a> y <a href="https://docs.oracle.com/en/virtualization/virtualbox/7.2/" rel="noopener noreferrer">manual de VirtualBox 7.2</a>.</li>
+<li><a href="https://github.com/JHRobotics/patcher9x" rel="noopener noreferrer">Patcher9x: código, documentación y releases</a> (0.9.91).</li>
+<li><a href="https://github.com/JHRobotics/vmdisp9x" rel="noopener noreferrer">VMDisp9x: controlador de pantalla Windows 9x</a>.</li>
+<li><a href="https://github.com/JHRobotics/softgpu/releases/tag/v0.8.2025.53-preview" rel="noopener noreferrer">SoftGPU 0.8.2025.53-preview</a> y <a href="https://github.com/JHRobotics/softgpu/blob/main/vbox.md" rel="noopener noreferrer">configuración específica para VirtualBox</a>.</li>
+<li><a href="https://learn.microsoft.com/es-es/windows-hardware/drivers/devtest/bcdedit--set" rel="noopener noreferrer">Microsoft Learn: opciones de edición del BCD</a>.</li>
+<li>Evidencias originales del laboratorio PC Game Archive, sesión del 20/12/2026: registros VBox.log, capturas de configuración, instalación y diagnóstico, y resultados comunicados por el operador. Las capturas incluidas son reales y seleccionadas por su valor técnico; las fases intermedias aparecen identificadas.</li>
+</ul>
+<p>Consulta los requisitos de licencia de cada componente y registra sus versiones y hashes. Los enlaces a fuentes externas no incluyen una copia del sistema ni de las herramientas. Esta guía describe un procedimiento técnico reproducible, no distribuye máquinas preinstaladas.</p></article>
+    
+  </section>
+</main>
+<footer>
+  <div class="wrap footrow">
+    <div class="footer-identity">
+      <p class="footer-mission">Preservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos.</p>
+      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.threads.com/@pc_game_archive" target="_blank" rel="noopener">Threads</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+    </div>
+    <button class="to-top" type="button" data-scroll-top>Subir</button>
+  </div>
+</footer>
+<script>
+(function(){
+  var toggle=document.querySelector('[data-nav-toggle]');
+  var menu=document.getElementById('main-navigation');
+  if(!toggle || !menu) return;
+  toggle.addEventListener('click',function(){
+    var open=toggle.getAttribute('aria-expanded')==='true';
+    toggle.setAttribute('aria-expanded',String(!open));
+    menu.classList.toggle('is-open',!open);
+  });
+  menu.addEventListener('click',function(e){
+    if(!e.target.closest('a')) return;
+    menu.querySelectorAll('details[open]').forEach(function(item){item.removeAttribute('open');});
+    if(window.matchMedia && window.matchMedia('(max-width:900px)').matches){
+      toggle.setAttribute('aria-expanded','false');
+      menu.classList.remove('is-open');
+    }
+  });
+  document.addEventListener('click',function(e){
+    menu.querySelectorAll('details.nav-explore[open]').forEach(function(item){
+      if(!item.contains(e.target)) item.removeAttribute('open');
+    });
+  });
+})();
+document.addEventListener('click',function(e){
+  var btn=e.target.closest('[data-scroll-top]');
+  if(btn){
+    e.preventDefault();
+    window.scrollTo({top:0,behavior:'smooth'});
+    if(history.replaceState){history.replaceState(null,'',location.pathname+location.search);}
+    return;
+  }
+
+  var link=e.target.closest('a');
+  if(!link || typeof gtag!=='function') return;
+
+  if(link.matches('[data-game-link]')){
+    gtag('event','select_content',{
+      content_type:'game',
+      content_id:link.getAttribute('data-game-id')||'game_unknown'
+    });
+  }
+
+  var href=link.getAttribute('href')||'';
+  var serviceGame=link.getAttribute('data-services-game');
+  if(serviceGame){
+    if(window.PCGA_ANALYTICS_ENABLED){
+      gtag('event','servicios_game_click',{
+        game_slug:link.getAttribute('data-game-slug')||'',
+        game_title:link.getAttribute('data-game-title')||'',
+        source_page:location.pathname
+      });
+    }
+    return;
+  }
+  var serviceChannel=link.getAttribute('data-services-channel');
+  if(serviceChannel){
+    if(!window.PCGA_ANALYTICS_ENABLED) return;
+    var serviceContext=document.querySelector('[data-services-context]');
+    var serviceEvent={
+      channel:serviceChannel,
+      source_page:location.pathname,
+      game_slug:serviceContext && !serviceContext.hidden ? (serviceContext.getAttribute('data-game-slug')||'') : ''
+    };
+    if(serviceChannel==='email'){
+      e.preventDefault();
+      var serviceFollowed=false;
+      var serviceFollow=function(){
+        if(serviceFollowed) return;
+        serviceFollowed=true;
+        location.href=href;
+      };
+      serviceEvent.event_callback=serviceFollow;
+      serviceEvent.event_timeout=700;
+      gtag('event','servicios_email_click',serviceEvent);
+      window.setTimeout(serviceFollow,800);
+    }else{
+      gtag('event','servicios_social_click',serviceEvent);
+    }
+    return;
+  }
+
+  var acquisition=link.getAttribute('data-acquisition-intent');
+  if(acquisition){
+    var offerEvent={
+      intent:acquisition,
+      channel:link.getAttribute('data-acquisition-channel')||'unknown',
+      link_url:href,
+      source_page:location.pathname
+    };
+
+    // En enlaces mailto damos un margen breve al Google tag para procesar el
+    // evento antes de abrir el cliente de correo. No duplicamos además el
+    // evento como contact_click: offer_games_click es la acción de captación.
+    if(href.indexOf('mailto:')===0){
+      e.preventDefault();
+      var followed=false;
+      var follow=function(){
+        if(followed) return;
+        followed=true;
+        location.href=href;
+      };
+      offerEvent.event_callback=follow;
+      offerEvent.event_timeout=900;
+      gtag('event','offer_games_click',offerEvent);
+      window.setTimeout(follow,1000);
+      return;
+    }
+
+    gtag('event','offer_games_click',offerEvent);
+    return;
+  }
+
+  var gameSupport=link.getAttribute('data-game-support');
+  if(gameSupport){
+    gtag('event','game_support_click',{
+      game_title:link.getAttribute('data-game-title')||'',
+      game_slug:link.getAttribute('data-game-slug')||'',
+      game_num:link.getAttribute('data-game-num')||'',
+      game_format:link.getAttribute('data-game-format')||'',
+      source_page:location.pathname
+    });
+    return;
+  }
+
+  var supportProvider=link.getAttribute('data-support-provider');
+  if(supportProvider){
+    var supportParams=new URLSearchParams(location.search);
+    var supportSlug=(supportParams.get('juego')||'').trim();
+    gtag('event','support_click',{
+      provider:supportProvider,
+      link_url:href,
+      source_page:location.pathname,
+      support_context:supportSlug?'game':'general',
+      game_slug:supportSlug
+    });
+    return;
+  }
+
+  if(href.indexOf('mailto:')===0){
+    gtag('event','contact_click',{method:'email',link_url:href,source_page:location.pathname});
+  } else if(href.indexOf('instagram.com/')!==-1){
+    gtag('event','outbound_social_click',{platform:'instagram',link_url:href,source_page:location.pathname});
+  } else if(href.indexOf('youtube.com/')!==-1 || href.indexOf('youtu.be/')!==-1){
+    gtag('event','outbound_social_click',{platform:'youtube',link_url:href,source_page:location.pathname});
+  }
+});
+if(typeof gtag==='function' && (location.pathname==='/apoyar/' || location.pathname==='/apoyar')){
+  var supportViewParams=new URLSearchParams(location.search);
+  var supportViewSlug=(supportViewParams.get('juego')||'').trim();
+  gtag('event','support_page_view',{
+    support_provider:'ko-fi',
+    source_page:location.pathname,
+    support_context:supportViewSlug?'game':'general',
+    game_slug:supportViewSlug
+  });
+}
+
+(function(){
+  // Seguimiento de reproductores MP4 propios; GA4 Enhanced Measurement no los detecta como YouTube.
+  document.querySelectorAll('video[data-pcga-video]').forEach(function(video){
+    var started=false, milestones={};
+    var context={game_num:video.dataset.gameNum||'',game_slug:video.dataset.gameSlug||'',video_title:video.dataset.videoTitle||'',video_location:video.dataset.videoLocation||'',video_url:video.querySelector('source')?.src||'',source_page:location.pathname};
+    function send(name,extra){
+      if(typeof gtag!=='function') return;
+      gtag('event',name,Object.assign({},context,extra||{}));
+    }
+    video.addEventListener('play',function(){if(!started){started=true;send('video_start',{video_percent:0});}});
+    video.addEventListener('timeupdate',function(){
+      if(!isFinite(video.duration)||video.duration<=0)return;
+      var pct=100*video.currentTime/video.duration;
+      [25,50,75].forEach(function(n){if(pct>=n&&!milestones[n]){milestones[n]=true;send('video_progress',{video_percent:n});}});
+    });
+    video.addEventListener('pause',function(){if(!video.ended&&started)send('video_pause',{video_percent:video.duration>0?Math.round(100*video.currentTime/video.duration):0});});
+    video.addEventListener('ended',function(){send('video_complete',{video_percent:100});});
+  });
+  document.addEventListener('click',function(e){
+    var link=e.target.closest('a[data-video-game-link]');
+    if(link&&typeof gtag==='function')gtag('event','video_game_click',{game_num:link.dataset.gameNum||'',game_slug:link.dataset.gameSlug||'',video_location:link.dataset.videoLocation||'',source_page:location.pathname,link_url:link.href});
+  });
+})();
+</script>
+</body>
+</html>

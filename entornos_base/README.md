@@ -58,3 +58,8 @@ El lanzador resuelve su directorio con `%~dp0` y establece `sistema` como direct
 Antes de congelar, cerrar el runtime, validar arranque desde raíz y acceso a medios, reinstalar en copia desechable si procede, comprobar traslado y cotejar tras extracción todos los tamaños y hashes (y recuento incluido el manifiesto). Registrar el SHA-256 externo y comprobarlo en destino; verificar arranque del paquete extraído y custodia por separado. Mantener copias mutables para jugar. No publicar software comercial ni claves sin autorización.
 
 - Windows 98 SE / 86Box: [registro técnico](PCGA-WIN98SE-86BOX-MASTER-1.0.0.md). Máster congelado el 15/12/2026, hash en servidor coincidente; restauración arrancada pendiente.
+
+
+## Alternativas VirtualBox (20/12/2026)
+
+Cuatro perfiles complementarios están registrados en el catálogo, con los límites de custodia y restauración específicos de cada uno: PCGA-VBOX-WIN95-OSR2, PCGA-VBOX-WIN98SE, PCGA-VBOX-WIN98SE-3D y PCGA-VBOX-WINXP-SP3. Consulta [registro](PCGA-VBOX-PERFILES-1.0.0.md). No sustituyen a los entornos anteriores. VirtualBox requiere instalación en el anfitrión; la unidad de conservación de estos perfiles es OVA más SHA-256 externo y documentación de configuración, no un lanzador portable ni el patrón RAR de otros motores. Importar siempre una copia, revisar parámetros y validar arranque. La exportación de XP y el hash completo de Win98 3D quedan pendientes de acreditación.
