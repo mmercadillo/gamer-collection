@@ -642,7 +642,7 @@
     ],
     "tipo_edicion": [],
     "preservacion": {
-      "resumen": "Adquisición propia de cuatro CD-ROM en BIN/CUE RAW: 1.197.829 sectores de datos sin errores registrados e integridad local de los cuatro BIN verificada mediante hashes. Limitaciones de captura de subcanales, pregap y lead-in."
+      "resumen": "Adquisición propia de cuatro CD-ROM en BIN/CUE RAW: 1.197.829 sectores de datos sin errores registrados; 25 archivos del máster cotejados mediante SHA-256 en custodia. Limitaciones de captura de subcanales, pregap y lead-in."
     },
     "video_intro": false,
     "video_intro_fecha": "",
@@ -29038,7 +29038,7 @@
   },
   {
     "num": "000288",
-    "ig": "",
+    "ig": "https://www.instagram.com/p/DhKjiLNiIc4",
     "video_intro": false,
     "fecha_incorporacion": "2026-12-13",
     "procedencia": {
