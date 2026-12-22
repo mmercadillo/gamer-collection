@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>PCGA Game Launcher: preparar y ejecutar videojuegos clásicos con VirtualBox · PC Game Archive</title>
+<meta name="description" content="Procedimiento para crear una OVA por edición, validar su integridad y jugabilidad, configurar el lanzador v0.3.2, iniciar en pantalla completa y gestionar varios CD en VirtualBox." />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="theme-color" content="#111111" />
+<link rel="canonical" href="https://www.pcgamearchive.org/documentacion/tecnica/pcga-game-launcher-virtualbox/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PC Game Archive" />
+<meta property="og:title" content="PCGA Game Launcher: preparar y ejecutar videojuegos clásicos con VirtualBox · PC Game Archive" />
+<meta property="og:description" content="Procedimiento para crear una OVA por edición, validar su integridad y jugabilidad, configurar el lanzador v0.3.2, iniciar en pantalla completa y gestionar varios CD en VirtualBox." />
+<meta property="og:url" content="https://www.pcgamearchive.org/documentacion/tecnica/pcga-game-launcher-virtualbox/" />
+<meta property="og:image" content="https://www.pcgamearchive.org/no_disponible.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="PCGA Game Launcher: preparar y ejecutar videojuegos clásicos con VirtualBox · PC Game Archive" />
+<meta name="twitter:description" content="Procedimiento para crear una OVA por edición, validar su integridad y jugabilidad, configurar el lanzador v0.3.2, iniciar en pantalla completa y gestionar varios CD en VirtualBox." />
+<meta name="twitter:image" content="https://www.pcgamearchive.org/no_disponible.png" />
+<link rel="icon" href="../../../favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="48x48" href="../../../favicon-48x48.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="../../../favicon-96x96.png" />
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png" />
+<link rel="manifest" href="../../../site.webmanifest" />
+<link rel="stylesheet" href="../../../assets/css/styles.css" />
+<script>
+(function(){
+  if(!/^https?:$/.test(location.protocol)) return;
+  if(location.pathname.endsWith('/index.html')){
+    var cleanPath=location.pathname.slice(0,-'index.html'.length);
+    location.replace(cleanPath+location.search+location.hash);
+  }
+})();
+</script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+window.PCGA_ANALYTICS_ENABLED=!['localhost','127.0.0.1','[::1]','::1'].includes(String(location.hostname||'').toLowerCase());
+if(window.PCGA_ANALYTICS_ENABLED){
+  var gaScript=document.createElement('script');
+  gaScript.async=true;
+  gaScript.src='https://www.googletagmanager.com/gtag/js?id=G-SQN0WTMVP3';
+  document.head.appendChild(gaScript);
+}
+(function(){
+  var campaignKeys=['utm_source','utm_medium','utm_campaign','utm_term','utm_content','utm_id','gclid','gbraid','wbraid','dclid'];
+  var current=new URLSearchParams(location.search);
+  var tracking=new URLSearchParams();
+  var attribution={};
+  campaignKeys.forEach(function(key){
+    var value=current.get(key);
+    if(value){
+      tracking.set(key,value);
+      attribution[key]=value;
+    }
+  });
+  try{
+    if(Object.keys(attribution).length){
+      sessionStorage.setItem('pcga_campaign_attribution',JSON.stringify(attribution));
+    }
+    window.pcgaCampaignAttribution=function(){
+      try{return JSON.parse(sessionStorage.getItem('pcga_campaign_attribution')||'{}');}catch(e){return {};}
+    };
+  }catch(e){
+    window.pcgaCampaignAttribution=function(){return attribution;};
+  }
+  var canonical="https://www.pcgamearchive.org/documentacion/tecnica/pcga-game-launcher-virtualbox/";
+  window.PCGA_TRACKING_LOCATION=canonical+(tracking.toString()?'?'+tracking.toString():'');
+})();
+if(window.PCGA_ANALYTICS_ENABLED){
+  gtag('js',new Date());
+  gtag('config','G-SQN0WTMVP3',{page_location:window.PCGA_TRACKING_LOCATION});
+}
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"PCGA Game Launcher: preparar y ejecutar videojuegos clásicos con VirtualBox","description":"Procedimiento para crear una OVA por edición, validar su integridad y jugabilidad, configurar el lanzador v0.3.2, iniciar en pantalla completa y gestionar varios CD en VirtualBox.","datePublished":"2026-12-22","dateModified":"2026-12-22","url":"https://www.pcgamearchive.org/documentacion/tecnica/pcga-game-launcher-virtualbox/","publisher":{"@type":"Organization","name":"PC Game Archive","url":"https://www.pcgamearchive.org/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.pcgamearchive.org/"},{"@type":"ListItem","position":2,"name":"Documentación","item":"https://www.pcgamearchive.org/documentacion/"},{"@type":"ListItem","position":3,"name":"Entornos y procedimientos técnicos","item":"https://www.pcgamearchive.org/documentacion/tecnica/"},{"@type":"ListItem","position":4,"name":"PCGA Game Launcher: preparar y ejecutar videojuegos clásicos con VirtualBox","item":"https://www.pcgamearchive.org/documentacion/tecnica/pcga-game-launcher-virtualbox/"}]}</script>
+</head>
+<body>
+<header id="top" class="site-header">
+  <div class="site-identity">
+    <div class="wrap brand-row">
+      <a class="brand" href="../../../" aria-label="PC Game Archive">
+        <img class="logo" src="../../../logo.png" alt="PC Game Archive logo">
+        <span><strong>PC Game Archive</strong><small>Entornos y procedimientos técnicos</small></span>
+      </a>
+    </div>
+  </div>
+  <div class="site-navigation">
+    <div class="wrap nav-row">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-nav-toggle>
+        <span class="nav-toggle-icon" aria-hidden="true">☰</span><span>Menú</span>
+      </button>
+      <nav class="nav" id="main-navigation" aria-label="Navegación principal">
+        <a href="../../../">Inicio</a>
+<a href="../../../catalogo/">Catálogo</a>
+<a href="../../../videos/">Vídeos</a>
+<a href="../../../novedades/">Novedades</a>
+<a class="active" href="../../../documentacion/">Documentación</a>
+<details class="nav-explore">
+  <summary>Explorar <span class="nav-caret" aria-hidden="true">▾</span></summary>
+  <div class="nav-dropdown">
+    <div class="nav-dropdown-group">
+      <strong>Colecciones</strong>
+      <a class="nav-dropdown-link" href="../../../incorporaciones/">Últimas incorporaciones</a>
+<a class="nav-dropdown-link" href="../../../videojuegos-clasicos-pc.html">PC clásico</a>
+<a class="nav-dropdown-link" href="../../../juegos-pc-big-box.html">Big Box PC</a>
+<a class="nav-dropdown-link" href="../../../juegos-msdos.html">MS-DOS</a>
+<a class="nav-dropdown-link" href="../../../juegos-windows-95-98.html">Windows 95/98</a>
+<a class="nav-dropdown-link" href="../../../aventuras-graficas-pc.html">Aventuras gráficas</a>
+<a class="nav-dropdown-link" href="../../../ediciones-espanolas-pc.html">Ediciones españolas</a>
+<a class="nav-dropdown-link" href="../../../series.html">Series</a>
+    </div>
+    <div class="nav-dropdown-group">
+      <strong>Datos del archivo</strong>
+      <a class="nav-dropdown-link" href="../../../desarrolladores/">Desarrolladores</a>
+<a class="nav-dropdown-link" href="../../../distribuidores/">Distribuidores</a>
+<a class="nav-dropdown-link" href="../../../generos/">Géneros</a>
+<a class="nav-dropdown-link" href="../../../plataformas/">Plataformas</a>
+<a class="nav-dropdown-link" href="../../../formatos/">Formatos</a>
+<a class="nav-dropdown-link" href="../../../anos/">Años</a>
+<a class="nav-dropdown-link" href="../../../mercados/">Mercados</a>
+<a class="nav-dropdown-link" href="../../../idiomas/">Idiomas</a>
+<a class="nav-dropdown-link" href="../../../soportes/">Soportes</a>
+<a class="nav-dropdown-link" href="../../../tipos-edicion/">Tipos de edición</a>
+    </div>
+  </div>
+</details>
+<a href="../../../proyecto/">El proyecto</a>
+<a href="../../../vender-videojuegos-pc-antiguos/">Ofrecer juegos</a>
+<a href="../../../apoyar/">Apoyar</a>
+<a href="../../../servicios/">Servicios</a>
+<a href="../../../contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main class="documentation-article-page">
+  <section class="wrap page-head">
+    <nav class="breadcrumbs" aria-label="Migas de pan"><a href="../../../">Inicio</a> / <a href="../../../documentacion/">Documentación</a> / <a href="../../../documentacion/tecnica/">Entornos y procedimientos técnicos</a> / <span>PCGA Game Launcher: preparar y ejecutar videojuegos clásicos con VirtualBox</span></nav>
+    <p class="eyebrow">Entornos y procedimientos técnicos</p>
+    <h1>PCGA Game Launcher: preparar y ejecutar videojuegos clásicos con VirtualBox</h1>
+    <p class="lead">Procedimiento para crear una OVA por edición, validar su integridad y jugabilidad, configurar el lanzador v0.3.2, iniciar en pantalla completa y gestionar varios CD en VirtualBox.</p>
+    <p class="count">Publicado: 22 de diciembre de 2026 · Última revisión: 22 de diciembre de 2026</p>
+  </section>
+  <section class="wrap">
+    <article class="content-card landing-editorial documentation-article"><p>Este procedimiento describe cómo preparar un entorno de jugabilidad específico para una edición física de PC mediante una OVA de VirtualBox y PCGA Game Launcher v0.3.2. Complementa la <a href="../windows-95-98-xp-virtualbox/" rel="noopener noreferrer">guía de creación de las máquinas maestras de Windows 95, 98 SE y XP</a> y el <a href="../../guias/estandar-guias-ejecucion-compatibilidad/" rel="noopener noreferrer">estándar de guías de ejecución y compatibilidad</a>. No sustituye a sus procedimientos de preservación ni modifica una base maestra.</p>
+<p><strong>Alcance de la validación (22/12/2026):</strong> Blade Runner Jewel Case y Gabriel Knight 3 Big Box, sobre el perfil de Windows 98 SE 3D. Otros perfiles y títulos son candidatos, no resultados garantizados. VirtualBox 7.2.24 r175303 (Qt 6.8.0) sobre Windows; el anfitrión identificado en el laboratorio es Windows 10 Pro 22H2 x64, compilación 19045. No se dispone de una nueva transcripción de inventario del anfitrión para esta sesión. El lanzador utiliza Windows PowerShell 5.1 y Windows Forms; no requiere VBScript ni un ejecutable propio compilado.</p>
+<h2>1. Prerrequisitos y elección de base</h2>
+<ul>
+<li>Haber cerrado la preservación de la edición y la custodia verificada de sus másteres. Trabajar con copias verificadas, no modificar los volcados originales ni la OVA maestra.</li>
+<li>Contar con VirtualBox instalado y operativo en el anfitrión, con espacio suficiente para la importación, el disco virtual y la exportación.</li>
+<li>Disponer del software, los medios del juego y sus licencias correspondientes. Esta guía no proporciona OVA, sistemas operativos, juegos ni imágenes de CD.</li>
+<li>Tener la copia validada de PCGA Game Launcher v0.3.2, formada por <code>Jugar.cmd</code>, <code>PCGA-Launcher.ps1</code>, <code>juego.json</code> y <code>LEEME.md</code>. El paquete del lanzador no se ofrece como descarga pública en esta publicación.</li>
+<li>Elegir la base adecuada según los requisitos. Para los casos de Windows 98 probados se utilizó <code>PCGA_VBOX_WIN98SE_3D_MASTER_v1.0.0.ova</code>. El perfil 2D queda como alternativa si la pila 3D presenta incompatibilidades. No presupongas que los juegos de Windows XP con aceleración 3D funcionarán en el perfil disponible.</li>
+</ul>
+<p>Registra los datos del propio anfitrión y la versión de VirtualBox:</p>
+<pre><code>Get-CimInstance Win32_OperatingSystem |
+    Select-Object Caption, Version, BuildNumber, OSArchitecture
+$VBox = Join-Path $env:ProgramFiles &#x27;Oracle\VirtualBox\VBoxManage.exe&#x27;
+&amp; $VBox --version</code></pre>
+<p>Ajusta la ruta de VBoxManage si VirtualBox está instalado en otro lugar.</p>
+<h2>2. Importar la base e instalar el juego</h2>
+<ol>
+<li>Importa una copia de la OVA maestra desde el administrador de VirtualBox. Pon a la máquina el nombre exacto de la edición: <code>&lt;slug&gt;-vbox</code>.</li>
+<li>Arranca Windows y comprueba su funcionamiento antes de instalar el juego.</li>
+<li>Monta la imagen del primer soporte del juego y ejecuta el instalador original desde el sistema invitado. Si el soporte tiene varias pistas en BIN/CUE, selecciona el CUE y conserva sus BIN asociados en la disposición original. No conviertas los másteres a ISO por comodidad.</li>
+<li>Si el juego admite instalación completa, valora esa opción atendiendo a sus requisitos. En Blade Runner se utilizó la instalación completa.</li>
+<li>Completa los pasos y cambios de disco solicitados. Instala componentes adicionales únicamente si el juego los requiere y registra sus versiones.</li>
+</ol>
+<p>No confundas la instalación completa con una instalación que no necesita discos. Algunos ejecutables siguen solicitando el soporte original al iniciar o avanzar en la partida.</p>
+<p>Consulta la configuración real de almacenamiento de la máquina apagada:</p>
+<pre><code>$VM = &#x27;blade-runner-jewelcase-vbox&#x27;
+&amp; $VBox showvminfo $VM --machinereadable</code></pre>
+<p>En Blade Runner la configuración observada fue:</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Parámetro</th><th scope="col">Valor</th></tr></thead><tbody>
+<tr><td>Sistema invitado instalado</td><td>Windows 98 SE, perfil 3D</td></tr>
+<tr><td>RAM / VRAM</td><td>512 MB / 128 MB</td></tr>
+<tr><td>Procesador virtual</td><td>1 CPU</td></tr>
+<tr><td>Controladora gráfica</td><td>VMSVGA, aceleración 3D activada</td></tr>
+<tr><td>Controladora de almacenamiento</td><td>IDE (PIIX4)</td></tr>
+<tr><td>Disco duro virtual</td><td>IDE, puerto 0, dispositivo 0</td></tr>
+<tr><td>Unidad óptica</td><td>IDE, puerto 0, dispositivo 1</td></tr>
+<tr><td>Ratón</td><td>PS/2</td></tr>
+</tbody></table></div>
+<p>El campo <code>ostype</code> que informó VirtualBox era <code>Other Linux (32-bit)</code>, pese a que el Windows invitado era Windows 98 SE. Es un dato de clasificación del perfil, no evidencia de que se ejecutara Linux. Se mantuvo la configuración funcional sin cambiar este metadato. En otras máquinas comprueba los datos reales; no copies la posición de la unidad óptica sin verificarlos.</p>
+<h2>3. Validar la jugabilidad antes de optimizar</h2>
+<p>Instala y juega primero con la máquina sin modificar los ajustes gráficos ya validados de la base. Comprueba el arranque, las cinemáticas, el sonido, la respuesta del ratón y/o teclado, la fluidez, el guardado y la carga, los cambios de soporte cuando corresponda y un nuevo arranque. Anota cualquier incidencia. No des por completada una aventura si solo se ha realizado juego representativo.</p>
+<p>En Blade Runner el operador confirmó un funcionamiento satisfactorio. El problema observado más adelante fue de presentación en la pantalla anfitriona, no de instalación o jugabilidad: cuando el juego cambiaba a 640 × 480, la imagen quedaba centrada y pequeña.</p>
+<h2>4. Ajustar la visualización y el arranque automático</h2>
+<p>Primero examina las opciones propias del juego. En <code>Blade.ini</code> no se observaron campos de resolución o escalado. Se mantuvo el archivo intacto. A continuación:</p>
+<ol>
+<li>Cierra el videojuego y configura el escritorio invitado a 640 × 480 en Propiedades de pantalla (valor específico de Blade Runner). Conserva una profundidad de color compatible y comprueba el resultado.</li>
+<li>Prueba la pantalla completa de VirtualBox (Host + F; en el equipo de prueba, Ctrl derecho + F) y el factor uniforme de escala. No estires una imagen 4:3 para llenar un monitor 16:9.</li>
+<li>Prueba la fluidez y precisión del ratón después de los ajustes.</li>
+<li>Copia el acceso directo que abre el videojuego correctamente a la carpeta Programas &gt; Inicio del menú Inicio de Windows 98 SE. Verifica las propiedades del acceso directo y su directorio de trabajo.</li>
+<li>Apaga Windows normalmente, monta el CD inicial y prueba un nuevo arranque. Confirma que el juego se abre solo.</li>
+</ol>
+<p>El lanzador aplica al iniciar el factor de escala de VirtualBox para la VM concreta. El cálculo usa el menor cociente entre anchura del monitor/anchura del invitado y altura del monitor/altura del invitado, redondeado hacia abajo a pasos de 0,01. El parámetro <code>display.maxScale</code> puede imponer un límite si un título o un equipo lo necesita; <code>null</code> deja que el cálculo aproveche la pantalla. Utiliza la resolución física de la pantalla principal y recurre a sus dimensiones lógicas si no puede obtenerla. Es importante que VirtualBox use esa pantalla; una asignación manual a otra puede requerir un ajuste.</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Monitor anfitrión</th><th scope="col">Factor teórico para 640 × 480</th><th scope="col">Imagen resultante</th></tr></thead><tbody>
+<tr><td>1366 × 768</td><td>1,60 (160 %)</td><td>1024 × 768</td></tr>
+<tr><td>1920 × 1080</td><td>2,25 (225 %)</td><td>1440 × 1080</td></tr>
+<tr><td>2560 × 1440</td><td>3,00 (300 %)</td><td>1920 × 1440</td></tr>
+<tr><td>3840 × 2160</td><td>4,50 (450 %)</td><td>2880 × 2160</td></tr>
+</tbody></table></div>
+<p>El 225 % y el cálculo adaptativo fueron confirmados por el operador en el caso Blade Runner. Los valores para otros monitores son cálculos, no pruebas verificadas. No se ha certificado el comportamiento con escalas superiores al 225 %, otras configuraciones DPI o varios monitores.</p>
+<p>Para comprobar el factor aplicado:</p>
+<pre><code>&amp; $VBox getextradata $VM &#x27;GUI/ScaleFactor&#x27;</code></pre>
+<p>El arranque automatizado validado utiliza <code>VirtualBoxVM.exe --startvm &lt;VM&gt; --fullscreen</code>, después de montar el medio y establecer el factor de escala. VirtualBox puede presentar su aviso de pantalla completa la primera vez. El lanzador no suprime globalmente estos avisos ni cambia las preferencias de otras máquinas.</p>
+<h2>5. Probar el cambio de discos por comandos</h2>
+<p>El lanzador automatiza estos comandos. Úsalos para diagnosticar una nueva configuración o una incidencia, no como pasos necesarios para jugar. Sustituye la ruta ilustrativa por la imagen propia correspondiente:</p>
+<pre><code>&amp; $VBox storageattach $VM --storagectl &#x27;IDE&#x27; --port 0 --device 1 --type dvddrive --medium &#x27;D:\MisDiscos\BLADE_1.cue&#x27;
+&amp; $VBox showvminfo $VM --machinereadable |
+    Select-String &#x27;^&quot;IDE-0-1&quot;=&#x27;</code></pre>
+<p>En Blade Runner se observó <code>VERR_PDM_MEDIA_LOCKED</code> al intentar cambiar el CD mientras la máquina estaba en ejecución. Solo cuando el juego solicitaba un cambio o no había una lectura activa, se realizó el cambio forzado:</p>
+<pre><code>&amp; $VBox storageattach $VM --storagectl &#x27;IDE&#x27; --port 0 --device 1 --type dvddrive --medium &#x27;D:\MisDiscos\BLADE_2.cue&#x27; --forceunmount</code></pre>
+<p>Comprueba siempre el código de salida, la imagen montada y su reconocimiento en el invitado. No fuerces el cambio durante una lectura. El lanzador pide confirmación si se detecta ese bloqueo. En Blade Runner se confirmó el montaje de los cuatro discos en caliente; en Gabriel Knight 3 se confirmó el funcionamiento con los tres discos.</p>
+<h2>6. Exportar y verificar la máquina específica</h2>
+<p>Después de validar la instalación, los ajustes, el arranque automático y la jugabilidad, apaga el invitado normalmente. Expulsa la imagen de CD sin eliminar la unidad:</p>
+<pre><code>&amp; $VBox storageattach $VM --storagectl &#x27;IDE&#x27; --port 0 --device 1 --type dvddrive --medium emptydrive
+&amp; $VBox setextradata $VM &#x27;GUI/ScaleFactor&#x27; &#x27;1&#x27;
+&amp; $VBox showvminfo $VM --machinereadable |
+    Select-String &#x27;^&quot;IDE-0-1&quot;=|^VMState=&#x27;</code></pre>
+<p>Se esperan los valores <code>emptydrive</code> y <code>poweroff</code>. Mantén la resolución del escritorio invitado que haya sido validada; el escalado del anfitrión lo establece el lanzador al arrancar. Exporta con manifiesto y a un destino nuevo, nunca sobre la OVA maestra:</p>
+<pre><code>$OVA = Join-Path (Get-Location) &#x27;PCGA_VBOX_blade-runner-jewelcase_v1.0.0.ova&#x27;
+&amp; $VBox export $VM --output $OVA --ovf20 --manifest
+Get-Item $OVA | Select-Object Name, Length
+Get-FileHash $OVA -Algorithm SHA256</code></pre>
+<p>El manifiesto de exportación acompaña a la OVA, pero no sustituye la verificación SHA-256 externa del archivo. En el ejemplo real se comunicaron estos valores:</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Dato</th><th scope="col">Resultado</th></tr></thead><tbody>
+<tr><td>OVA</td><td>PCGA_VBOX_blade-runner-jewelcase_v1.0.0.ova</td></tr>
+<tr><td>Tamaño exacto</td><td>1.626.071.040 bytes</td></tr>
+<tr><td>Versión</td><td>1.0.0</td></tr>
+<tr><td>SHA-256</td><td><code>9A644FDA6000DA40F1C7E9506E1C84C17186BE8816A9C22E347AE89487042313</code></td></tr>
+</tbody></table></div>
+<p>Son los valores obtenidos por el operador en PowerShell; el archivo privado no está presente en la web. No se ha acreditado en esta sesión la custodia final en servidor ni su cotejo en destino. No se dispone del nombre, tamaño o SHA-256 de la OVA de juego de Gabriel Knight 3; deben registrarse antes de cerrar su expediente.</p>
+<h2>7. Estructura del entorno preparado y configuración JSON</h2>
+<p>Crea una carpeta por edición con esta estructura:</p>
+<pre><code>blade-runner-jewelcase-vbox/
+├── Jugar.cmd
+├── PCGA-Launcher.ps1
+├── juego.json
+├── LEEME.md
+└── maquina/
+    └── PCGA_VBOX_blade-runner-jewelcase_v1.0.0.ova</code></pre>
+<p>La ruta de la OVA es relativa a la carpeta del lanzador. No incluyas <code>rutas.usuario.json</code>: contiene rutas personales que se generan en cada instalación. Tampoco incluyas las imágenes de los juegos. La OVA contiene el invitado y el videojuego instalado, por lo que queda bajo custodia privada y no se adjunta a la web. Lo autocontenido es la organización de los componentes del entorno, no la instalación del hipervisor.</p>
+<p>Configuración de referencia de Blade Runner para v0.3.2:</p>
+<pre><code>{
+  &quot;title&quot;: &quot;Blade Runner&quot;,
+  &quot;edition&quot;: &quot;Jewel Case&quot;,
+  &quot;vmName&quot;: &quot;blade-runner-jewelcase-vbox&quot;,
+  &quot;controller&quot;: &quot;IDE&quot;,
+  &quot;port&quot;: 0,
+  &quot;device&quot;: 1,
+  &quot;ova&quot;: &quot;maquina/PCGA_VBOX_blade-runner-jewelcase_v1.0.0.ova&quot;,
+  &quot;discs&quot;: [&quot;CD 1&quot;, &quot;CD 2&quot;, &quot;CD 3&quot;, &quot;CD 4&quot;],
+  &quot;display&quot;: {
+    &quot;fullscreen&quot;: true,
+    &quot;guestWidth&quot;: 640,
+    &quot;guestHeight&quot;: 480,
+    &quot;maxScale&quot;: null
+  },
+  &quot;ovaBytes&quot;: 1626071040,
+  &quot;ovaSha256&quot;: &quot;9A644FDA6000DA40F1C7E9506E1C84C17186BE8816A9C22E347AE89487042313&quot;
+}</code></pre>
+<p>Al adaptar la configuración a otro juego, sustituye el título, edición, nombre de VM, controladora/puerto/dispositivo, ruta del OVA, etiquetas de discos, modo y resolución de referencia y valores de integridad. No copies el hash de Blade Runner a otro archivo. El código de la v0.3.2 se mantiene común; el modo de juego, la configuración de Windows y la resolución son específicos de cada título.</p>
+<h2>8. Instalación y uso desde el lanzador</h2>
+<ol>
+<li>Descomprime o prepara el conjunto completo en una carpeta escribible del anfitrión.</li>
+<li>Abre <code>Jugar.cmd</code>. Se abre el formulario de Windows Forms y una consola que se conserva como diagnóstico; no se necesita VBS. Si el sistema impide ejecutar scripts de origen descargado, revisa su procedencia y las políticas aplicables, sin desactivar el antivirus ni rebajar las protecciones globales.</li>
+<li>Si la máquina no está registrada, el formulario localizará la OVA en la ruta prevista o permitirá seleccionarla. Efectúa la comprobación e importación mediante Instalar entorno. Con la OVA ya instalada no aparece ese botón.</li>
+<li>Selecciona la imagen del CD 1. Jugar se habilita cuando la máquina está apagada, la unidad óptica está disponible y existe una ruta válida al disco de arranque. Puedes preparar los demás discos antes de iniciar.</li>
+<li>Pulsa Jugar. Se monta el disco inicial, se configura la escala y se inicia la VM. El acceso directo de Inicio del invitado ejecuta el juego.</li>
+<li>Si necesitas cambiar de disco, sal de pantalla completa (Host + F), vuelve al lanzador y pulsa Montar en el disco requerido. Vuelve a pantalla completa con la misma combinación. Confirma un montaje forzado únicamente cuando sea necesario.</li>
+<li>Termina la partida y apaga normalmente Windows. La máquina registrada conserva el disco virtual y las partidas. No reimportes la OVA como rutina ni elimines la VM para iniciar una sesión nueva.</li>
+</ol>
+<p>La OVA solo se verifica cuando se importa; el archivo de rutas local recuerda nombres y ubicaciones, no acredita la identidad del contenido de cada CD. Utiliza los discos correspondientes a la edición que has preparado.</p>
+<h2>9. Prueba de aceptación y custodia</h2>
+<p>Conserva la VM de trabajo validada. Para probar una importación limpia, prepara una copia del lanzador con otro <code>vmName</code> (por ejemplo <code>blade-runner-jewelcase-vbox-test</code>) y sin <code>rutas.usuario.json</code>. La OVA debe ser la misma que se ha verificado. Instala sin sobrescribir la VM original y comprueba:</p>
+<ul>
+<li>Importación independiente y unidad óptica presente.</li>
+<li>Inicio desde CD 1, arranque automático y pantalla completa.</li>
+<li>Reconocimiento de los demás discos y cambio durante la ejecución.</li>
+<li>Juego representativo, sonido, controles, guardado/carga y apagado normal.</li>
+<li>Segunda ejecución con rutas persistentes y partidas conservadas.</li>
+<li>Integridad de los archivos y traslado a la ubicación definitiva del archivo; verificar allí el tamaño y SHA-256. Registrar custodia y restauración en los registros de compatibilidad.</li>
+</ul>
+<p>La prueba de importación mediante lanzador de Blade Runner fue satisfactoria según el operador. Se cerró la v0.3.2 como primera versión estable y, posteriormente, el operador confirmó que Gabriel Knight 3 funcionaba con el mismo perfil 3D y el lanzador con tres CD. No se acreditaron una repetición integral en otro equipo, todos los niveles ni todos los posibles escenarios de GPU. Mantén esos límites en el registro.</p>
+<div class="doc-table-scroll"><table class="doc-table"><thead><tr><th scope="col">Caso</th><th scope="col">Base</th><th scope="col">Discos</th><th scope="col">Resultado comunicado</th></tr></thead><tbody>
+<tr><td><a href="../../../juegos/blade-runner-jewelcase/" rel="noopener noreferrer">Blade Runner, Jewel Case</a></td><td>Windows 98 SE 3D</td><td>4 CD-ROM</td><td>Instalación completa, jugabilidad, importación, discos, arranque automático y escalado adaptativo correctos</td></tr>
+<tr><td><a href="../../../juegos/gabriel-knight-3-blood-of-the-sacred-blood-of-the-damned-bigbox/" rel="noopener noreferrer">Gabriel Knight 3, Big Box</a></td><td>Windows 98 SE 3D</td><td>3 CD-ROM</td><td>Funcionamiento satisfactorio y reutilización del lanzador confirmados; configuración e integridad específicas pendientes de registro</td></tr>
+</tbody></table></div>
+<p>La versión estable no es un compromiso de compatibilidad universal. Ante un nuevo juego, adapta primero los metadatos y la máquina derivada. Si aparece una incompatibilidad técnica, documenta el caso e investiga alternativas sin modificar innecesariamente la base común.</p>
+<h2>10. Seguridad, límites y mantenimiento</h2>
+<p>Windows 95, 98 y XP son entornos históricos. Evita conectarlos a Internet y no los uses como sistemas de trabajo cotidiano. La configuración de red de Blade Runner observada en esta sesión era NAT; si el juego no necesita red, se recomienda deshabilitarla y volver a comprobar el entorno antes de consolidarlo. Esta recomendación no se presenta como un ajuste probado. No habilites carpetas compartidas, portapapeles o acceso a datos personales por comodidad.</p>
+<p>Mantén el software original y las licencias fuera de la publicación. El lanzador no modifica ejecutables para saltar la necesidad de los discos ni cambia preferencias globales de VirtualBox. Para títulos con necesidades no cubiertas, conserva las alternativas ya documentadas de DOSBox, ScummVM, 86Box o QEMU.</p>
+<p>Más contexto: <a href="../../../novedades/pcga-game-launcher/" rel="noopener noreferrer">De la preservación a la jugabilidad: PCGA Game Launcher</a>.</p>
+<p>Referencia de sintaxis de comandos: <a href="https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/vboxmanage.html" rel="noopener noreferrer">Oracle VirtualBox 7.2, VBoxManage Command Reference</a>.</p></article>
+    <aside class="content-card text-section"><h2>Documentación de referencia</h2><ul><li><a href="../../../documentacion/tecnica/windows-95-98-xp-virtualbox/"><strong>Windows 95, 98 SE y XP en VirtualBox: guía completa de instalación y configuración</strong></a></li><li><a href="../../../documentacion/guias/estandar-guias-ejecucion-compatibilidad/"><strong>Estándar de guías de ejecución y compatibilidad</strong></a></li></ul></aside>
+  </section>
+</main>
+<footer>
+  <div class="wrap footrow">
+    <div class="footer-identity">
+      <p class="footer-mission">Preservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos.</p>
+      <p>PC Game Archive · <a href="mailto:contacto@pcgamearchive.org">contacto@pcgamearchive.org</a> · <a href="https://www.instagram.com/pc_game_archive/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.threads.com/@pc_game_archive" target="_blank" rel="noopener">Threads</a> · <a href="https://www.youtube.com/@PC_Game_Archive" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+    </div>
+    <button class="to-top" type="button" data-scroll-top>Subir</button>
+  </div>
+</footer>
+<script>
+(function(){
+  var toggle=document.querySelector('[data-nav-toggle]');
+  var menu=document.getElementById('main-navigation');
+  if(!toggle || !menu) return;
+  toggle.addEventListener('click',function(){
+    var open=toggle.getAttribute('aria-expanded')==='true';
+    toggle.setAttribute('aria-expanded',String(!open));
+    menu.classList.toggle('is-open',!open);
+  });
+  menu.addEventListener('click',function(e){
+    if(!e.target.closest('a')) return;
+    menu.querySelectorAll('details[open]').forEach(function(item){item.removeAttribute('open');});
+    if(window.matchMedia && window.matchMedia('(max-width:900px)').matches){
+      toggle.setAttribute('aria-expanded','false');
+      menu.classList.remove('is-open');
+    }
+  });
+  document.addEventListener('click',function(e){
+    menu.querySelectorAll('details.nav-explore[open]').forEach(function(item){
+      if(!item.contains(e.target)) item.removeAttribute('open');
+    });
+  });
+})();
+document.addEventListener('click',function(e){
+  var btn=e.target.closest('[data-scroll-top]');
+  if(btn){
+    e.preventDefault();
+    window.scrollTo({top:0,behavior:'smooth'});
+    if(history.replaceState){history.replaceState(null,'',location.pathname+location.search);}
+    return;
+  }
+
+  var link=e.target.closest('a');
+  if(!link || typeof gtag!=='function') return;
+
+  if(link.matches('[data-game-link]')){
+    gtag('event','select_content',{
+      content_type:'game',
+      content_id:link.getAttribute('data-game-id')||'game_unknown'
+    });
+  }
+
+  var href=link.getAttribute('href')||'';
+  var serviceGame=link.getAttribute('data-services-game');
+  if(serviceGame){
+    if(window.PCGA_ANALYTICS_ENABLED){
+      gtag('event','servicios_game_click',{
+        game_slug:link.getAttribute('data-game-slug')||'',
+        game_title:link.getAttribute('data-game-title')||'',
+        source_page:location.pathname
+      });
+    }
+    return;
+  }
+  var serviceChannel=link.getAttribute('data-services-channel');
+  if(serviceChannel){
+    if(!window.PCGA_ANALYTICS_ENABLED) return;
+    var serviceContext=document.querySelector('[data-services-context]');
+    var serviceEvent={
+      channel:serviceChannel,
+      source_page:location.pathname,
+      game_slug:serviceContext && !serviceContext.hidden ? (serviceContext.getAttribute('data-game-slug')||'') : ''
+    };
+    if(serviceChannel==='email'){
+      e.preventDefault();
+      var serviceFollowed=false;
+      var serviceFollow=function(){
+        if(serviceFollowed) return;
+        serviceFollowed=true;
+        location.href=href;
+      };
+      serviceEvent.event_callback=serviceFollow;
+      serviceEvent.event_timeout=700;
+      gtag('event','servicios_email_click',serviceEvent);
+      window.setTimeout(serviceFollow,800);
+    }else{
+      gtag('event','servicios_social_click',serviceEvent);
+    }
+    return;
+  }
+
+  var acquisition=link.getAttribute('data-acquisition-intent');
+  if(acquisition){
+    var offerEvent={
+      intent:acquisition,
+      channel:link.getAttribute('data-acquisition-channel')||'unknown',
+      link_url:href,
+      source_page:location.pathname
+    };
+
+    // En enlaces mailto damos un margen breve al Google tag para procesar el
+    // evento antes de abrir el cliente de correo. No duplicamos además el
+    // evento como contact_click: offer_games_click es la acción de captación.
+    if(href.indexOf('mailto:')===0){
+      e.preventDefault();
+      var followed=false;
+      var follow=function(){
+        if(followed) return;
+        followed=true;
+        location.href=href;
+      };
+      offerEvent.event_callback=follow;
+      offerEvent.event_timeout=900;
+      gtag('event','offer_games_click',offerEvent);
+      window.setTimeout(follow,1000);
+      return;
+    }
+
+    gtag('event','offer_games_click',offerEvent);
+    return;
+  }
+
+  var gameSupport=link.getAttribute('data-game-support');
+  if(gameSupport){
+    gtag('event','game_support_click',{
+      game_title:link.getAttribute('data-game-title')||'',
+      game_slug:link.getAttribute('data-game-slug')||'',
+      game_num:link.getAttribute('data-game-num')||'',
+      game_format:link.getAttribute('data-game-format')||'',
+      source_page:location.pathname
+    });
+    return;
+  }
+
+  var supportProvider=link.getAttribute('data-support-provider');
+  if(supportProvider){
+    var supportParams=new URLSearchParams(location.search);
+    var supportSlug=(supportParams.get('juego')||'').trim();
+    gtag('event','support_click',{
+      provider:supportProvider,
+      link_url:href,
+      source_page:location.pathname,
+      support_context:supportSlug?'game':'general',
+      game_slug:supportSlug
+    });
+    return;
+  }
+
+  if(href.indexOf('mailto:')===0){
+    gtag('event','contact_click',{method:'email',link_url:href,source_page:location.pathname});
+  } else if(href.indexOf('instagram.com/')!==-1){
+    gtag('event','outbound_social_click',{platform:'instagram',link_url:href,source_page:location.pathname});
+  } else if(href.indexOf('youtube.com/')!==-1 || href.indexOf('youtu.be/')!==-1){
+    gtag('event','outbound_social_click',{platform:'youtube',link_url:href,source_page:location.pathname});
+  }
+});
+if(typeof gtag==='function' && (location.pathname==='/apoyar/' || location.pathname==='/apoyar')){
+  var supportViewParams=new URLSearchParams(location.search);
+  var supportViewSlug=(supportViewParams.get('juego')||'').trim();
+  gtag('event','support_page_view',{
+    support_provider:'ko-fi',
+    source_page:location.pathname,
+    support_context:supportViewSlug?'game':'general',
+    game_slug:supportViewSlug
+  });
+}
+
+(function(){
+  // Seguimiento de reproductores MP4 propios; GA4 Enhanced Measurement no los detecta como YouTube.
+  document.querySelectorAll('video[data-pcga-video]').forEach(function(video){
+    var started=false, milestones={};
+    var context={game_num:video.dataset.gameNum||'',game_slug:video.dataset.gameSlug||'',video_title:video.dataset.videoTitle||'',video_location:video.dataset.videoLocation||'',video_url:video.querySelector('source')?.src||'',source_page:location.pathname};
+    function send(name,extra){
+      if(typeof gtag!=='function') return;
+      gtag('event',name,Object.assign({},context,extra||{}));
+    }
+    video.addEventListener('play',function(){if(!started){started=true;send('video_start',{video_percent:0});}});
+    video.addEventListener('timeupdate',function(){
+      if(!isFinite(video.duration)||video.duration<=0)return;
+      var pct=100*video.currentTime/video.duration;
+      [25,50,75].forEach(function(n){if(pct>=n&&!milestones[n]){milestones[n]=true;send('video_progress',{video_percent:n});}});
+    });
+    video.addEventListener('pause',function(){if(!video.ended&&started)send('video_pause',{video_percent:video.duration>0?Math.round(100*video.currentTime/video.duration):0});});
+    video.addEventListener('ended',function(){send('video_complete',{video_percent:100});});
+  });
+  document.addEventListener('click',function(e){
+    var link=e.target.closest('a[data-video-game-link]');
+    if(link&&typeof gtag==='function')gtag('event','video_game_click',{game_num:link.dataset.gameNum||'',game_slug:link.dataset.gameSlug||'',video_location:link.dataset.videoLocation||'',source_page:location.pathname,link_url:link.href});
+  });
+})();
+</script>
+</body>
+</html>

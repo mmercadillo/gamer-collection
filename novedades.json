@@ -1,5 +1,20 @@
 [
   {
+    "fecha": "2026-12-22",
+    "titulo": "De la preservación a la jugabilidad: PCGA Game Launcher",
+    "descripcion": "Presentamos nuestro lanzador para videojuegos clásicos de PC: instalación de entornos VirtualBox, gestión multidisco y escalado adaptativo. Primera versión estable validada con Blade Runner y Gabriel Knight 3.",
+    "url": "novedades/pcga-game-launcher/",
+    "destacado": true,
+    "contenido": "pcga-game-launcher"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Guía técnica: PCGA Game Launcher y entornos de jugabilidad con VirtualBox",
+    "descripcion": "Documentamos cómo preparar una máquina por edición, validar el juego, exportar y verificar la OVA y configurar el lanzador para el arranque automático, el escalado y el cambio de CD.",
+    "url": "documentacion/tecnica/pcga-game-launcher-virtualbox/",
+    "destacado": false
+  },
+  {
     "fecha": "2026-12-20",
     "titulo": "Guía completa: Windows 95, 98 SE y XP en VirtualBox",
     "descripcion": "Publicamos una guía para construir Windows 95, 98 SE (2D y 3D) y XP SP3 en VirtualBox: instalación, AMD-V, controladores gráficos, pruebas, resolución de incidencias y exportación OVA.",

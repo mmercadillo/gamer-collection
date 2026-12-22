@@ -1,5 +1,38 @@
 [
   {
+    "id": "tecnica-pcga-game-launcher-virtualbox",
+    "titulo": "PCGA Game Launcher: preparar y ejecutar videojuegos clásicos con VirtualBox",
+    "categoria": "tecnica",
+    "fecha": "2026-12-22",
+    "actualizado": "2026-12-22",
+    "descripcion": "Procedimiento para crear una OVA por edición, validar su integridad y jugabilidad, configurar el lanzador v0.3.2, iniciar en pantalla completa y gestionar varios CD en VirtualBox.",
+    "url": "documentacion/tecnica/pcga-game-launcher-virtualbox/",
+    "contenido": "documentacion/fuentes/tecnica-pcga-game-launcher-virtualbox.md",
+    "referencias_documentales": [
+      "tecnica-virtualbox-windows-95-98-xp",
+      "estandar-guias-ejecucion-compatibilidad"
+    ],
+    "facetas": {
+      "temas": [
+        "Compatibilidad",
+        "Virtualización",
+        "Portabilidad",
+        "Preservación"
+      ],
+      "tecnologias": [
+        "VirtualBox",
+        "Windows 95",
+        "Windows 98",
+        "Windows XP"
+      ],
+      "herramientas": [
+        "PCGA Game Launcher",
+        "VirtualBox",
+        "PowerShell"
+      ]
+    }
+  },
+  {
     "id": "tecnica-virtualbox-windows-95-98-xp",
     "titulo": "Windows 95, 98 SE y XP en VirtualBox: guía completa de instalación y configuración",
     "categoria": "tecnica",
