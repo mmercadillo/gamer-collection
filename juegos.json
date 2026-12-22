@@ -29219,6 +29219,101 @@
   },
   {
     "num": "000290",
+    "ig": "https://www.instagram.com/p/DhPqy9JCDBh",
+    "fecha_incorporacion": "",
+    "procedencia": {
+      "tipo": "",
+      "nombre_publico": "",
+      "redes": {
+        "instagram": "",
+        "facebook": "",
+        "x": ""
+      }
+    },
+    "titulo": "Nocturne",
+    "url": "juegos/nocturne-bigbox/",
+    "plataforma": [
+      "Win95",
+      "Win98"
+    ],
+    "formato": "Big Box",
+    "genero": [
+      "Survival horror",
+      "Acción y aventura",
+      "Terror sobrenatural"
+    ],
+    "desarrollador": [
+      "Terminal Reality"
+    ],
+    "distribuidor": [
+      "Gathering of Developers",
+      "Take-Two Interactive"
+    ],
+    "ean": [],
+    "descripcion": "Publicado originalmente en 1999, Nocturne es un videojuego de terror y acción desarrollado por Terminal Reality que combina la estética del cine negro con el horror gótico y la narrativa sobrenatural. Ambientado durante las primeras décadas del siglo XX, el jugador encarna a The Stranger, un misterioso agente de Spookhouse, una organización gubernamental secreta dedicada a combatir amenazas paranormales. Su estructura narrativa se divide en cuatro actos independientes que enfrentan al protagonista con vampiros, hombres lobo, muertos vivientes y otras criaturas sobrenaturales. El juego combina exploración, resolución de puzles y combate en tercera persona mediante perspectivas cinematográficas. Destacó especialmente por su tecnología gráfica, basada en personajes tridimensionales sobre escenarios prerenderizados, iluminación dinámica, sombras en tiempo real y efectos de niebla que contribuían a crear una atmósfera particularmente avanzada para finales de los años noventa. Su motor gráfico, conocido como Photex, sirvió posteriormente como base tecnológica para la trilogía de videojuegos Blair Witch publicada en 2000. Nocturne constituye una pieza relevante en la evolución del survival horror para PC por su tratamiento de la iluminación, su ambientación adulta y su aproximación cinematográfica al género. La edición física catalogada corresponde a la distribución comercial europea en formato Big Box destinada a los mercados español e italiano, con documentación impresa bilingüe.",
+    "incluye": [
+      "Caja de cartón original Big Box",
+      "Estuche Jewel Case doble",
+      "2 CD-ROM del videojuego",
+      "Manual original impreso: Guía de supervivencia / Guida di sopravvivenza (español e italiano)"
+    ],
+    "serie": [
+      "Todos",
+      "Big Box"
+    ],
+    "tags": [
+      "Nocturne",
+      "Terminal Reality",
+      "Gathering of Developers",
+      "Take-Two Interactive",
+      "Photex Engine",
+      "Spookhouse",
+      "The Stranger",
+      "Terror gótico",
+      "Cine negro",
+      "Vampiros",
+      "Hombres lobo",
+      "Zombis",
+      "Investigación paranormal",
+      "Iluminación dinámica",
+      "Sombras en tiempo real",
+      "Escenarios prerenderizados",
+      "Cámaras cinematográficas",
+      "Dolby Pro Logic",
+      "Blair Witch",
+      "Años treinta",
+      "1999",
+      "Edición española",
+      "Edición italiana",
+      "Edición bilingüe",
+      "Videojuegos clásicos de PC",
+      "Preservación de videojuegos",
+      "Big Box"
+    ],
+    "preservacion": {
+      "resumen": ""
+    },
+    "anio": "1999",
+    "mercado": [
+      "España",
+      "Italia"
+    ],
+    "idioma": [
+      "Español",
+      "Italiano"
+    ],
+    "soporte": [
+      "CD-ROM"
+    ],
+    "tipo_edicion": [
+      "Lanzamiento original"
+    ],
+    "video_intro": false,
+    "video_intro_fecha": "",
+    "video_intro_duracion": ""
+  },
+  {
+    "num": "000291",
     "ig": "",
     "video_intro": false,
     "fecha_incorporacion": "2026-12-13",
@@ -29302,7 +29397,7 @@
     "video_intro_duracion": ""
   },
   {
-    "num": "000291",
+    "num": "000292",
     "ig": "",
     "video_intro": false,
     "fecha_incorporacion": "2026-12-13",
@@ -29385,7 +29480,7 @@
     "video_intro_duracion": ""
   },
   {
-    "num": "000292",
+    "num": "000293",
     "ig": "",
     "fecha_incorporacion": "2026-12-13",
     "procedencia": {
@@ -29480,7 +29575,7 @@
     "video_intro_duracion": ""
   },
   {
-    "num": "000293",
+    "num": "000294",
     "ig": "",
     "fecha_incorporacion": "2026-12-13",
     "procedencia": {
@@ -29560,101 +29655,6 @@
       "Italiano",
       "Neerlandés",
       "Multilingüe"
-    ],
-    "soporte": [
-      "CD-ROM"
-    ],
-    "tipo_edicion": [
-      "Lanzamiento original"
-    ],
-    "video_intro": false,
-    "video_intro_fecha": "",
-    "video_intro_duracion": ""
-  },
-  {
-    "num": "000294",
-    "ig": "",
-    "fecha_incorporacion": "",
-    "procedencia": {
-      "tipo": "",
-      "nombre_publico": "",
-      "redes": {
-        "instagram": "",
-        "facebook": "",
-        "x": ""
-      }
-    },
-    "titulo": "Nocturne",
-    "url": "juegos/nocturne-bigbox/",
-    "plataforma": [
-      "Win95",
-      "Win98"
-    ],
-    "formato": "Big Box",
-    "genero": [
-      "Survival horror",
-      "Acción y aventura",
-      "Terror sobrenatural"
-    ],
-    "desarrollador": [
-      "Terminal Reality"
-    ],
-    "distribuidor": [
-      "Gathering of Developers",
-      "Take-Two Interactive"
-    ],
-    "ean": [],
-    "descripcion": "Publicado originalmente en 1999, Nocturne es un videojuego de terror y acción desarrollado por Terminal Reality que combina la estética del cine negro con el horror gótico y la narrativa sobrenatural. Ambientado durante las primeras décadas del siglo XX, el jugador encarna a The Stranger, un misterioso agente de Spookhouse, una organización gubernamental secreta dedicada a combatir amenazas paranormales. Su estructura narrativa se divide en cuatro actos independientes que enfrentan al protagonista con vampiros, hombres lobo, muertos vivientes y otras criaturas sobrenaturales. El juego combina exploración, resolución de puzles y combate en tercera persona mediante perspectivas cinematográficas. Destacó especialmente por su tecnología gráfica, basada en personajes tridimensionales sobre escenarios prerenderizados, iluminación dinámica, sombras en tiempo real y efectos de niebla que contribuían a crear una atmósfera particularmente avanzada para finales de los años noventa. Su motor gráfico, conocido como Photex, sirvió posteriormente como base tecnológica para la trilogía de videojuegos Blair Witch publicada en 2000. Nocturne constituye una pieza relevante en la evolución del survival horror para PC por su tratamiento de la iluminación, su ambientación adulta y su aproximación cinematográfica al género. La edición física catalogada corresponde a la distribución comercial europea en formato Big Box destinada a los mercados español e italiano, con documentación impresa bilingüe.",
-    "incluye": [
-      "Caja de cartón original Big Box",
-      "Estuche Jewel Case doble",
-      "2 CD-ROM del videojuego",
-      "Manual original impreso: Guía de supervivencia / Guida di sopravvivenza (español e italiano)"
-    ],
-    "serie": [
-      "Todos",
-      "Big Box"
-    ],
-    "tags": [
-      "Nocturne",
-      "Terminal Reality",
-      "Gathering of Developers",
-      "Take-Two Interactive",
-      "Photex Engine",
-      "Spookhouse",
-      "The Stranger",
-      "Terror gótico",
-      "Cine negro",
-      "Vampiros",
-      "Hombres lobo",
-      "Zombis",
-      "Investigación paranormal",
-      "Iluminación dinámica",
-      "Sombras en tiempo real",
-      "Escenarios prerenderizados",
-      "Cámaras cinematográficas",
-      "Dolby Pro Logic",
-      "Blair Witch",
-      "Años treinta",
-      "1999",
-      "Edición española",
-      "Edición italiana",
-      "Edición bilingüe",
-      "Videojuegos clásicos de PC",
-      "Preservación de videojuegos",
-      "Big Box"
-    ],
-    "preservacion": {
-      "resumen": ""
-    },
-    "anio": "1999",
-    "mercado": [
-      "España",
-      "Italia"
-    ],
-    "idioma": [
-      "Español",
-      "Italiano"
     ],
     "soporte": [
       "CD-ROM"
