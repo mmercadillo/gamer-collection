@@ -24832,7 +24832,184 @@
     },
     "video_intro": false,
     "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro_duracion": "",
+    "requisitos_sistema": "REQUERIMIENTOS TECNICOS PC 3’5”/CD ROM: MS-DOS 5.0 o superior • Windows 3.1 (256 colores) • 486SX 25 • 4 MB RAM • Disco Duro • Es compatible con todas las tarjetas de sonido compatibles con Windows",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "no_especificado",
+          "modo": "Requisitos impresos en la caja",
+          "sistemas_operativos": [
+            "MS-DOS 5.0 o superior",
+            "Windows 3.1"
+          ],
+          "cpu": {
+            "modelo": "486SX",
+            "frecuencia_mhz": 25
+          },
+          "ram_mb": 4,
+          "graficos": "256 colores",
+          "color_bits": 8,
+          "sonido": "Tarjeta de sonido compatible con Windows",
+          "otros": "Disco duro (sin capacidad indicada). El encabezado de la etiqueta menciona disquete de 3,5 pulgadas y CD-ROM, sin especificar velocidad de lectura. No distingue requisitos mínimos de recomendados.",
+          "fuente": "caja-bigbox",
+          "seccion": "Requerimientos técnicos PC 3,5″/CD ROM"
+        },
+        {
+          "nivel": "minimo",
+          "modo": "Memoria libre estimada para Windows (versión CD)",
+          "otros": "2.000 KB de memoria libre (física y/o virtual): el fabricante indica que el juego debería funcionar, aunque con posibles demoras importantes por intercambio de memoria.",
+          "fuente": "loderunn",
+          "seccion": "MEMORY ISSUES"
+        },
+        {
+          "nivel": "recomendado",
+          "modo": "Memoria libre para Windows (versión CD)",
+          "otros": "Al menos 4.000 KB de memoria libre, física y/o virtual. No equivale a la RAM física exigida en la caja.",
+          "fuente": "loderunn",
+          "seccion": "MEMORY ISSUES"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Biblioteca gráfica incluida",
+          "nombre": "Microsoft WinG",
+          "detalle": "Incluida en el CD; el instalador la copia si falta o si la versión del soporte es más reciente, siempre que haya espacio suficiente. Se utiliza en modo de 256 colores.",
+          "fuente": "loderunn",
+          "seccion": "256 COLOR VIDEO PERFORMANCE ISSUES"
+        },
+        {
+          "categoria": "API gráfica alternativa",
+          "nombre": "GDI",
+          "detalle": "Alternativa configurable a WinG para sistemas con problemas de rendimiento o actualización de pantalla.",
+          "fuente": "loderunn",
+          "seccion": "256 COLOR VIDEO PERFORMANCE ISSUES"
+        },
+        {
+          "categoria": "Modo de representación gráfica",
+          "nombre": "DDB",
+          "detalle": "Modo utilizado obligatoriamente con 16 colores; requiere más memoria y presenta limitaciones de rendimiento y representación de fondos.",
+          "fuente": "loderunn",
+          "seccion": "16 COLOR VIDEO PERFORMANCE ISSUES"
+        },
+        {
+          "categoria": "Audio óptico",
+          "nombre": "CD-DA (Red Book)",
+          "detalle": "Música almacenada como audio de CD desde la pista 2 hasta la última pista; pequeñas pausas al cambiar o repetir pistas por los tiempos de acceso al disco.",
+          "fuente": "loderunn",
+          "seccion": "WINDOWS MCI CD AUDIO"
+        },
+        {
+          "categoria": "Controlador multimedia requerido",
+          "nombre": "Windows MCI CD Audio",
+          "detalle": "El documento indica que la versión CD no funciona si el controlador [MCI] CD Audio no está instalado correctamente.",
+          "fuente": "loderunn",
+          "seccion": "WINDOWS MCI CD AUDIO"
+        }
+      ],
+      "compatibilidad_hardware": [
+        {
+          "tipo": "Periférico de entrada",
+          "modelo": "Joystick con controlador para Windows",
+          "estado": "compatible_con_limitaciones",
+          "detalle": "Requiere un controlador instalado y calibración. Se recomiendan los controladores propios del periférico frente a los genéricos incluidos cuando estén disponibles.",
+          "fuente": "joystick",
+          "seccion": "JOYSTICK SETUP INFORMATION NOTES"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Resolución de diseño",
+          "valor": "640 × 480 píxeles para ocupar toda la pantalla. Puede ejecutarse a resoluciones superiores, pero la imagen ocupa una porción menor de la pantalla.",
+          "resoluciones": [
+            {
+              "ancho": 640,
+              "alto": 480
+            }
+          ],
+          "fuente": "loderunn",
+          "seccion": "VIDEO RESOLUTION"
+        },
+        {
+          "nombre": "Modo de 256 colores",
+          "valor": "Modo recomendado por el fabricante para rendimiento y calidad gráfica; admite WinG o GDI.",
+          "fuente": "loderunn",
+          "seccion": "256 COLOR VIDEO PERFORMANCE ISSUES"
+        },
+        {
+          "nombre": "Modo de 16 colores",
+          "valor": "WinG no funciona en este modo; se utiliza DDB. El fabricante advierte de una pérdida de rendimiento de hasta un 50 % en algunos sistemas y de la ausencia de fondos gráficos.",
+          "fuente": "loderunn",
+          "seccion": "16 COLOR VIDEO PERFORMANCE ISSUES"
+        },
+        {
+          "nombre": "Memoria extendida XMS",
+          "valor": "Antes de iniciar Windows: al menos 2.300 KB libres para 256 colores o 2.800 KB para 16 colores. Se trata de memoria XMS libre, distinta de la RAM total.",
+          "fuente": "loderunn",
+          "seccion": "MEMORY ISSUES"
+        },
+        {
+          "nombre": "Configuración gráfica en LODERUNN.INI",
+          "valor": "Archivo creado en el directorio de Windows tras la primera ejecución. DibBlit=GDI junto con WinGFound=1 desactiva WinG; WinGFound=0 permite que el juego vuelva a detectarlo.",
+          "fuente": "loderunn",
+          "seccion": "256 COLOR VIDEO PERFORMANCE ISSUES"
+        },
+        {
+          "nombre": "Controladores de joystick incluidos",
+          "valor": "El instalador ofrece controladores genéricos: JOYSTICK.CPL, IBMJOY.DRV y OEMSETUP.INF. La documentación describe su instalación y calibración desde el Panel de control y la selección del joystick en las opciones del juego.",
+          "fuente": "loderunn",
+          "seccion": "USING THE JOYSTICK"
+        },
+        {
+          "nombre": "Partidas guardadas y niveles personalizados",
+          "valor": "Las partidas conservan la ubicación del nivel (puzle), no el nivel en sí. Moverlo o compartir partidas entre instalaciones con rutas distintas puede producir el error Invalid Save Game.",
+          "fuente": "loderunn",
+          "seccion": "SAVING AND RESTORING GAMES"
+        },
+        {
+          "nombre": "Configuración y puntuaciones",
+          "valor": "LODERUNN.CFG se encuentra junto al ejecutable; eliminarlo restablece puntuaciones y preferencias de control.",
+          "fuente": "loderunn",
+          "seccion": "RESETTING THE HIGH SCORE LISTS"
+        },
+        {
+          "nombre": "Ubicación de recursos del CD",
+          "valor": "La letra de la unidad óptica se almacena en el parámetro CDdrive= de LODERUNN.INI. Un cambio de letra o la eliminación de recursos instalados puede impedir su localización.",
+          "fuente": "loderunn",
+          "seccion": "LODERUNNER CAN'T FIND MY RESOURCES!"
+        },
+        {
+          "nombre": "Ayuda contextual",
+          "valor": "Balloon Help muestra explicaciones de los iconos y controles del juego y del editor al situar el puntero sobre ellos.",
+          "fuente": "loderunn",
+          "seccion": "USING BALLOON HELP"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "caja-bigbox",
+          "tipo": "documentacion_fisica",
+          "nombre": "Etiqueta de requisitos de la caja Big Box",
+          "idioma": "Español",
+          "referencia": "Fotografía aportada de la edición física conservada: IMG20261222191450.webp. Encabezado de requisitos para PC 3,5″/CD ROM."
+        },
+        {
+          "id": "loderunn",
+          "tipo": "documentacion_digital_original",
+          "nombre": "LODERUNN(1).TXT",
+          "idioma": "Inglés",
+          "version_juego": "Lode Runner for Windows, CD Version 1.0",
+          "referencia": "Notas de instalación de Presage Software Development Company. Nombre del archivo aportado; no consta fecha de revisión ni ubicación exacta dentro del soporte."
+        },
+        {
+          "id": "joystick",
+          "tipo": "documentacion_digital_original",
+          "nombre": "JOYSTICK.TXT",
+          "idioma": "Inglés",
+          "referencia": "Notas originales de instalación y calibración de controladores de joystick; no consta fecha ni ubicación exacta dentro del soporte."
+        }
+      ]
+    }
   },
   {
     "num": "000251",
