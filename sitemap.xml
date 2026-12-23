@@ -4375,7 +4375,18 @@
       <image:loc>https://www.pcgamearchive.org/juegos/drakkhen-bigbox/img/004.jpg</image:loc>
     </image:image>
   </url>
-  <url><loc>https://www.pcgamearchive.org/juegos/perfect-assassin-bigbox/</loc></url>
+  <url>
+    <loc>https://www.pcgamearchive.org/juegos/perfect-assassin-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/perfect-assassin-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/perfect-assassin-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/perfect-assassin-bigbox/img/003.jpg</image:loc>
+    </image:image>
+  </url>
   <url>
     <loc>https://www.pcgamearchive.org/juegos/indiana-jones-and-the-fate-of-atlantis-bigbox/</loc>
     <image:image>

@@ -1,6 +1,6 @@
 # Informe de generación SEO
 
-- Fecha: 2026-12-23T17:54:38
+- Fecha: 2026-12-23T18:11:05
 - Juegos en catálogo: 1648
 - Incorporaciones con fecha documentada: 99
 - URLs duplicadas detectadas: 3
@@ -16,8 +16,8 @@
 - Soportes documentados: 442 fichas (26.8%); entidades indexables: 5
 - Tipos de edición documentados: 279 fichas (16.9%); entidades indexables: 10
 - Páginas estáticas del catálogo: 69
-- Fichas con imágenes documentales detectadas: 1643
-- Imágenes documentales incluidas en el sitemap: 2833
+- Fichas con imágenes documentales detectadas: 1644
+- Imágenes documentales incluidas en el sitemap: 2836
 
 ## Observaciones
 
