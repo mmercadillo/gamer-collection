@@ -169,13 +169,13 @@
   <url><loc>https://www.pcgamearchive.org/desarrolladores/pendulo-studios/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/piranha-bytes/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/pyro-studios/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/desarrolladores/infogrames/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/microids/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/revolution-software/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/bioware/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/core-design/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/dynamix/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/gearbox-software/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/desarrolladores/infogrames/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/monolith-productions/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/nival-interactive/</loc></url>
   <url><loc>https://www.pcgamearchive.org/desarrolladores/obsidian-entertainment/</loc></url>
@@ -393,6 +393,7 @@
   <url><loc>https://www.pcgamearchive.org/distribuidores/atari-interactive/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/disney-interactive-studios/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/fox-interactive/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/distribuidores/grolier-interactive/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/infogrames-multimedia/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/kalypso-media/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/monte-cristo-multimedia/</loc></url>
@@ -407,7 +408,6 @@
   <url><loc>https://www.pcgamearchive.org/distribuidores/digital-jesters/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/el-mundo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/electronic-arts-software-espana/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/distribuidores/grolier-interactive/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/gt-interactive/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/id-software/</loc></url>
   <url><loc>https://www.pcgamearchive.org/distribuidores/infogrames-europe/</loc></url>
@@ -467,16 +467,16 @@
   <url><loc>https://www.pcgamearchive.org/generos/combate/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/combate-aereo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/estrategia-militar/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/tactica-en-tiempo-real/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/fantasia-oscura/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/tactica-en-tiempo-real/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-de-vuelo/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/aventura-de-accion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/compilacion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/estrategia-tactica/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/rally/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-militar/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/survival-horror/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/4x/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/aventura-de-accion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/baloncesto/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/fmv/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/multijugador/</loc></url>
@@ -502,12 +502,12 @@
   <url><loc>https://www.pcgamearchive.org/generos/simulador/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/tiempo-real/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/aventura-cinematografica/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/generos/exploracion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/historico/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/mmorpg/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-de-combate-aereo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/simulacion-naval/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/estrategia-deportiva/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/generos/exploracion/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/militar/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/motociclismo/</loc></url>
   <url><loc>https://www.pcgamearchive.org/generos/shooter-en-tercera-persona/</loc></url>
@@ -622,8 +622,8 @@
   <url><loc>https://www.pcgamearchive.org/anos/1998/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/2000/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/1996/</loc></url>
-  <url><loc>https://www.pcgamearchive.org/anos/1995/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/1997/</loc></url>
+  <url><loc>https://www.pcgamearchive.org/anos/1995/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/1992/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/2001/</loc></url>
   <url><loc>https://www.pcgamearchive.org/anos/2006/</loc></url>
@@ -4360,6 +4360,22 @@
       <image:loc>https://www.pcgamearchive.org/juegos/litil-divil-bigbox/img/004.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.pcgamearchive.org/juegos/drakkhen-bigbox/</loc>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/drakkhen-bigbox/img/001.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/drakkhen-bigbox/img/002.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/drakkhen-bigbox/img/003.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pcgamearchive.org/juegos/drakkhen-bigbox/img/004.jpg</image:loc>
+    </image:image>
+  </url>
+  <url><loc>https://www.pcgamearchive.org/juegos/perfect-assassin-bigbox/</loc></url>
   <url>
     <loc>https://www.pcgamearchive.org/juegos/indiana-jones-and-the-fate-of-atlantis-bigbox/</loc>
     <image:image>
