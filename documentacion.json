@@ -1,5 +1,29 @@
 [
   {
+    "id": "preservacion-sam-max-hit-the-road-bigbox",
+    "titulo": "Preservación digital de Sam & Max Hit the Road — edición Big Box española",
+    "categoria": "preservacion",
+    "fecha": "2026-12-25",
+    "actualizado": "2026-12-25",
+    "descripcion": "Adquisición propia de siete disquetes de 3,5 pulgadas HD en IMA, verificación SHA-256 y copia de trabajo cotejada. Custodia definitiva pendiente.",
+    "url": "documentacion/preservacion/sam-max-hit-the-road-bigbox/",
+    "juegos": [
+      "juegos/sam-max-hit-the-road-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/preservacion-sam-max-hit-the-road-bigbox.md",
+    "facetas": {
+      "formatos_imagen": [
+        "IMA"
+      ],
+      "herramientas": [
+        "WinImage"
+      ],
+      "estado": [
+        "Una lectura verificada"
+      ]
+    }
+  },
+  {
     "id": "tecnica-pcga-game-launcher-virtualbox",
     "titulo": "PCGA Game Launcher: preparar y ejecutar videojuegos clásicos con VirtualBox",
     "categoria": "tecnica",

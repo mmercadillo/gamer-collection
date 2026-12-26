@@ -888,10 +888,136 @@
     "soporte": [],
     "tipo_edicion": [],
     "preservacion": {
-      "resumen": ""
+      "resumen": "Adquisición propia de siete disquetes de 3,5 pulgadas HD en IMA (1.474.560 bytes por imagen), con SHA-256 verificados y copia de trabajo cotejada. Custodia definitiva y pruebas de compatibilidad pendientes."
     },
     "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro_duracion": "",
+    "requisitos_sistema": "ORDENADOR: IBM o 100% Compatible. CPU 286 o superior. RECOMENDADO 386 33 Mhz o superior. SISTEMA OPERATIVO: MS-DOS 3.1 o superior. Recomendamos su instalación en unidades sin comprimir. MEMORIA: 580Kb disponibles de memoria convencional y 2MB de Expandida RECOMENDABLE. CONTROL: Teclado, Joystick o Ratón (Recomendado). GRAFICOS: VGA 256 colores. TARJETAS DE SONIDO: AdLib™, Sound Blaster™, Sound Blaster Pro™, Sound Blaster 16™, Pro AudioSpectrum™, Roland MT-32™, General MIDI y compatibles. DISCO DURO: Requerido. Incluye discos de 3.5\" HD. Ref. 3PC1375",
+    "informacion_tecnica": {
+      "requisitos": [
+        {
+          "nivel": "minimo",
+          "modo": "Requisitos impresos en la caja",
+          "sistemas_operativos": [
+            "MS-DOS 3.1 o superior"
+          ],
+          "cpu": {
+            "modelo": "286 o superior"
+          },
+          "graficos": "VGA, 256 colores",
+          "color_bits": 8,
+          "sonido": "AdLib, Sound Blaster, Sound Blaster Pro, Sound Blaster 16, Pro AudioSpectrum, Roland MT-32, General MIDI y compatibles",
+          "perifericos": [
+            "Teclado, joystick o ratón"
+          ],
+          "otros": "580 KB libres de memoria convencional; disco duro requerido, sin capacidad indicada. Se recomienda instalar en unidades sin comprimir. La caja identifica disquetes de 3,5 pulgadas HD.",
+          "fuente": "caja-bigbox",
+          "seccion": "Ordenador, sistema operativo, memoria, control, gráficos, tarjetas de sonido y disco duro"
+        },
+        {
+          "nivel": "recomendado",
+          "modo": "Recomendaciones impresas en la caja",
+          "cpu": {
+            "modelo": "386 o superior",
+            "frecuencia_mhz": 33
+          },
+          "perifericos": [
+            "Ratón"
+          ],
+          "otros": "2 MB de memoria expandida recomendados, distintos de la memoria convencional libre.",
+          "fuente": "caja-bigbox",
+          "seccion": "Ordenador, memoria y control"
+        },
+        {
+          "nivel": "minimo",
+          "modo": "Memoria base libre (README, versión en disquetes)",
+          "otros": "570 K libres de memoria base según el README, frente a los 580 KB de memoria convencional indicados en la caja. Se mantienen ambas declaraciones sin resolver la discrepancia.",
+          "fuente": "readme-disco-01",
+          "seccion": "ACERCA DE LA MEMORIA"
+        },
+        {
+          "nivel": "recomendado",
+          "modo": "Memoria expandida (README, versión en disquetes)",
+          "otros": "Reconoce hasta 2 MB de EMS; no son necesarios, aunque se recomienda utilizarlos si están disponibles.",
+          "fuente": "readme-disco-01",
+          "seccion": "ACERCA DE LA MEMORIA"
+        }
+      ],
+      "tecnologias": [
+        {
+          "categoria": "Gestión de memoria",
+          "nombre": "EMS (Expanded Memory Specification)",
+          "detalle": "El juego reconoce hasta 2 MB de memoria expandida, opcional y recomendada por el fabricante.",
+          "fuente": "readme-disco-01",
+          "seccion": "ACERCA DE LA MEMORIA"
+        },
+        {
+          "categoria": "Gestión de memoria del sistema",
+          "nombre": "MEMMAKER",
+          "version": "MS-DOS 6.0",
+          "detalle": "El fabricante recomienda el gestor incluido en DOS 6.0 para liberar memoria RAM.",
+          "fuente": "readme-disco-01",
+          "seccion": "ACERCA DE LA MEMORIA"
+        },
+        {
+          "categoria": "Ejecución bajo Windows",
+          "nombre": "Archivos PIF e iconos",
+          "detalle": "Según el README, se incluyen archivos PIF e iconos para ejecutar el juego desde Windows. No acredita una aplicación nativa de Windows ni una prueba de laboratorio.",
+          "fuente": "readme-disco-01",
+          "seccion": "WINDOWS"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nombre": "Arranque desde DOS",
+          "valor": "Comando SAMNMAX para iniciar el juego.",
+          "fuente": "readme-disco-01",
+          "seccion": "COMIENZO RAPIDO"
+        },
+        {
+          "nombre": "Memoria alta y disco de arranque",
+          "valor": "Con DOS 5.0, se recomienda liberar memoria convencional alojando programas en memoria alta o preparando un disco de arranque con una configuración adecuada.",
+          "fuente": "readme-disco-01",
+          "seccion": "ACERCA DE LA MEMORIA"
+        },
+        {
+          "nombre": "Configuración de ejecución desde Windows",
+          "valor": "El PIF presupone la instalación en C:\\SAMNMAX; si se utiliza otra ruta, se debe modificar el campo path mediante el Editor de PIF. Compatibilidad declarada por el documento original, no comprobada en el laboratorio.",
+          "fuente": "readme-disco-01",
+          "seccion": "WINDOWS"
+        },
+        {
+          "nombre": "Configuración de sonido",
+          "valor": "Ejecutar INSTALL y seleccionar Configurar Tarjetas de Sonido desde el menú principal.",
+          "fuente": "readme-disco-01",
+          "seccion": "TARJETAS DE SONIDO"
+        },
+        {
+          "nombre": "Conflictos de recursos de audio",
+          "valor": "El README advierte de conflictos de puerto, IRQ o canal DMA y configuraciones incorrectas de la tarjeta, que pueden causar pérdida de sonido o bloqueos durante la ejecución. Recomienda revisar la configuración y las herramientas de diagnóstico del fabricante.",
+          "fuente": "readme-disco-01",
+          "seccion": "TARJETAS DE SONIDO"
+        }
+      ],
+      "fuentes": [
+        {
+          "id": "caja-bigbox",
+          "tipo": "documentacion_fisica",
+          "nombre": "Etiqueta de requisitos de la caja Big Box",
+          "idioma": "Español",
+          "soporte": "Caja Big Box española, referencia 3PC1375",
+          "referencia": "Fotografía aportada IMG20261224095434.webp; etiqueta de requisitos y soporte HD de 3,5 pulgadas."
+        },
+        {
+          "id": "readme-disco-01",
+          "tipo": "documentacion_digital_original",
+          "nombre": "README.TXT",
+          "idioma": "Español",
+          "soporte": "Disquete 1 de 7 (SAMNMAX_1), raíz",
+          "referencia": "Versión en disquetes; 4.345 bytes. Extraído de la copia de trabajo verificada SAMNMAX_DISCO_01.IMA el 25/12/2026. Marca de modificación del directorio: 11/03/1994; no consta fecha de revisión explícita ni versión de ejecutable."
+        }
+      ]
+    }
   },
   {
     "num": "000006",
@@ -29753,7 +29879,7 @@
   },
   {
     "num": "000294",
-    "ig": "",
+    "ig": "https://www.instagram.com/p/DhZ8TOViGYv",
     "fecha_incorporacion": "2026-12-13",
     "procedencia": {
       "tipo": "",
