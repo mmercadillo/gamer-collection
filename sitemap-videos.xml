@@ -28,6 +28,15 @@
     </video:video>
   </url>
   <url>
+    <loc>https://www.pcgamearchive.org/videos/sam-max-hit-the-road-bigbox/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.pcgamearchive.org/assets/video-posters/sam-max-hit-the-road-bigbox.webp</video:thumbnail_loc>
+      <video:title>Introducción original de Sam &amp; Max Hit the Road</video:title>
+      <video:description>Introducción original de Sam &amp; Max Hit the Road conservada por PC Game Archive.</video:description>
+      <video:content_loc>https://www.pcgamearchive.org/videos/sam-max-hit-the-road-bigbox.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url>
     <loc>https://www.pcgamearchive.org/videos/loom-bigbox/</loc>
     <video:video>
       <video:thumbnail_loc>https://www.pcgamearchive.org/assets/video-posters/loom-bigbox.webp</video:thumbnail_loc>

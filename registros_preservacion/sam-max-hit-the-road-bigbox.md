@@ -26,7 +26,7 @@ Adquisición sectorial propia: Disk > Use drive A:, Disk > Read disk, File > Sav
 
 ## 3. Máster local y revisión documental
 
-Verificación PowerShell: 7/7 imágenes de 1.474.560 bytes, 10.321.920 bytes acumulados; 7 hashes SHA-256 distintos, [manifiesto transcrito de la salida de la sesión](./sam-max-hit-the-road-bigbox/SHA256SUMS.txt). Máster local separado. No repetir lectura salvo anomalía; reproducibilidad entre lecturas no evaluada. Copia de trabajo independiente cotejada 7/7 con los SHA-256 originales; sin transformaciones declaradas. [Documento público de preservación](../documentacion/fuentes/preservacion-sam-max-hit-the-road-bigbox.md) terminado y preparado para revisión por el operador; integrado en el índice documental con el estado de custodia pendiente. No se confirma despliegue. Evidencia interna: [listado de las siete imágenes](./sam-max-hit-the-road-bigbox/img/01-imagenes-ima.webp).
+Verificación PowerShell: 7/7 imágenes de 1.474.560 bytes, 10.321.920 bytes acumulados; 7 hashes SHA-256 distintos, [manifiesto transcrito de la salida de la sesión](./sam-max-hit-the-road-bigbox/SHA256SUMS.txt). Máster local separado. No repetir lectura salvo anomalía; reproducibilidad entre lecturas no evaluada. Copia de trabajo independiente cotejada 7/7 con los SHA-256 originales; sin transformaciones declaradas. [Documento público de preservación](../documentacion/fuentes/preservacion-sam-max-hit-the-road-bigbox.md) terminado y preparado para revisión por el operador; integrado en el índice documental. Custodia del máster confirmada el 28/12/2026; no se confirma despliegue. Evidencia interna: [listado de las siete imágenes](./sam-max-hit-the-road-bigbox/img/01-imagenes-ima.webp).
 
 ## 3 bis. Enriquecimiento documental
 
@@ -34,20 +34,20 @@ README.TXT extraído de copia verificada del disco 1, 4.345 bytes. Etiqueta fís
 
 ## 3 ter. Custodia definitiva y cierre
 
-El 25/12/2026, el operador comunicó que no dispone de acceso al servidor hasta el lunes 28/12/2026. La sesión queda pausada sin alterar el máster. Pendientes: revisión documental del operador, depósito en MASTERS/sam-max-hit-the-road-bigbox/ de PCGA-MASTER-01, cotejo de hashes en destino, estado de copias independientes y aceptación explícita del alcance. Cierre no confirmado. No iniciar compatibilidad.
+El trabajo de adquisición se pausó el 25/12/2026 por falta de acceso al servidor. El operador confirmó el 28/12/2026 que el máster de los siete disquetes se encuentra almacenado y verificado en PCGA-MASTER-01, bajo `MASTERS/sam-max-hit-the-road-bigbox/`. No se repitió la lectura de los soportes. La confirmación del operador acredita la custodia y la verificación en destino; no se dispone de una nueva transcripción individual de hashes del servidor ni de acreditación de una copia de seguridad independiente.
 
 ## 4. Ejecución y portable
 
-No probados. Copia de trabajo verificada disponible; selección de entorno pendiente.
+Instalación, compatibilidad, jugabilidad y portabilidad verificadas el 28/12/2026 en DOSBox Staging 0.83.0 sobre Windows 10 Pro 22H2 x64, compilación 19045. Lanzador directo en la raíz y entorno portable validado en otro directorio del mismo anfitrión. La referencia v1.0.0 se congeló, restauró, cotejó y probó; su integridad quedó comprobada en el servidor. Consultar el [registro de compatibilidad](../registros_compatibilidad/sam-max-hit-the-road-bigbox-dosbox-staging-portable.md) para configuración, resultados e identificadores del paquete. El máster original permanece separado e inmutable.
 
 ## 5. Cierre
 
 - [x] Identificación y caracterización de los siete disquetes.
 - [x] Adquisición sectorial propia y verificación local (7/7).
 - [x] Máster local separado y copia de trabajo cotejada (7/7).
-- [x] Enriquecimiento de la ficha y redacción del registro y documento público.
-- [ ] Revisión del operador.
-- [ ] Depósito del máster, cotejo de destino y confirmación de cierre.
-- [ ] Compatibilidad, jugabilidad y portabilidad (no iniciadas).
+- [x] Enriquecimiento de ficha y documentación de preservación.
+- [x] Depósito del máster y verificación en destino confirmados por el operador.
+- [x] Compatibilidad, jugabilidad, portabilidad, restauración y custodia del portable acreditadas.
+- [ ] Copia de seguridad independiente del máster y del portable no acreditada.
 
-Estado técnico: adquisición propia sectorial convencional verificada (7/7). Preservación abierta hasta custodia definitiva y conformidad del operador. Reanudación prevista el 28/12/2026, paso 12, una vez disponible PCGA-MASTER-01 y revisada la documentación, sin repetir la lectura ni las comprobaciones locales. No se distribuyen imágenes de software.
+Estado técnico: adquisición propia sectorial convencional verificada (7/7); máster custodiado y verificado según operador. Ejecución y portable validados en el mismo anfitrión. No se certifica fidelidad física completa, segundo anfitrión, copia independiente de seguridad ni despliegue público. No se distribuyen imágenes de software.

@@ -1,6 +1,6 @@
 # Preservación digital de Sam & Max Hit the Road — edición Big Box española
 
-**Estado: adquisición digital verificada; custodia definitiva pendiente.** El 25 de diciembre de 2026 se realizaron la caracterización y adquisición propia de los siete disquetes de 3,5 pulgadas HD de la edición distribuida por Erbe Software (referencia 3PC1375). Se aplicó el estándar de preservación digital v3.4 y el procedimiento de disquetes v0.20.
+**Estado: adquisición digital verificada y máster custodiado con integridad comprobada.** El 25 de diciembre de 2026 se realizaron la caracterización y adquisición propia de los siete disquetes de 3,5 pulgadas HD de la edición distribuida por Erbe Software (referencia 3PC1375). Se aplicó el estándar de preservación digital v3.4 y el procedimiento de disquetes v0.20.
 
 [Ficha de la edición](https://www.pcgamearchive.org/juegos/sam-max-hit-the-road-bigbox/) · [Estándar de preservación digital](https://www.pcgamearchive.org/documentacion/preservacion/estandar-preservacion-digital/)
 
@@ -46,5 +46,5 @@ Se extrajo el README.TXT del primer disco desde la copia de trabajo. Los requisi
 
 - Adquisición propia: 7/7 soportes, una lectura sectorial convencional por disco, sin errores notificados.
 - Verificación local: tamaños y SHA-256 comprobados; copia de trabajo cotejada con el máster.
-- Custodia: el máster permanece separado de la copia de trabajo. El depósito en el servidor de conservación y el cotejo SHA-256 en destino no se han realizado, por lo que la fase de preservación continúa abierta.
-- Compatibilidad y jugabilidad: no evaluadas. No se distribuyen las imágenes del software.
+- Custodia: el 28 de diciembre de 2026 el operador confirmó el depósito del máster y su verificación en el servidor de conservación. No consta una copia de seguridad independiente acreditada. El máster permanece separado de la copia de trabajo.
+- Compatibilidad y jugabilidad: verificadas el 28 de diciembre de 2026 mediante DOSBox Staging 0.83.0. El portable se restauró, cotejó y probó en el mismo anfitrión; su custodia e integridad en servidor se verificaron. Consulta la [guía de instalación y ejecución portable](https://www.pcgamearchive.org/documentacion/guias/sam-max-hit-the-road-bigbox-dosbox-staging-portable/). No se distribuyen las imágenes del software.

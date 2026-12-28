@@ -68,7 +68,13 @@ class ServicesTests(unittest.TestCase):
             self.assertIn("width:min(100%,220px)", css)
             self.assertIn(".services-hero-photo img{width:100%;height:auto;display:block", css)
             self.assertNotIn(".services-hero-photo img{max-height:300px", css)
-            self.assertIn('data-news-url="servicios/"',html)
+            # La portada muestra una ventana móvil de las últimas novedades.
+            # Comprobar la tarjeta de servicios con su entrada aislada evita que
+            # la publicación de noticias posteriores rompa esta prueba.
+            service_news = [n for n in w.load_news(ROOT / "novedades.json") if n.get("url") == "servicios/"]
+            self.assertEqual(len(service_news), 1)
+            w.generate_index(GAMES, w.load_properties(ROOT / "propiedades.json"), service_news, out, w.DEFAULT_BASE_URL)
+            self.assertIn('data-news-url="servicios/"', (out / "index.html").read_text())
 
     def test_news_and_catalog_unchanged(self):
         self.assertEqual(len(GAMES),1646)  # Catálogo base del 18/12/2026.

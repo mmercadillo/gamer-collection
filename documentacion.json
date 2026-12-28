@@ -1,11 +1,29 @@
 [
   {
+    "id": "guia-sam-max-hit-the-road-bigbox-dosbox-staging-portable",
+    "titulo": "Sam & Max Hit the Road: instalación y ejecución portable con DOSBox Staging",
+    "categoria": "guias",
+    "fecha": "2026-12-28",
+    "descripcion": "Instalación desde siete disquetes, configuración de DOSBox Staging, arranque automático, jugabilidad y restauración verificada del portable.",
+    "url": "documentacion/guias/sam-max-hit-the-road-bigbox-dosbox-staging-portable/",
+    "juegos": [
+      "juegos/sam-max-hit-the-road-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/guia-sam-max-hit-the-road-bigbox-dosbox-staging-portable.md",
+    "actualizado": "2026-12-28",
+    "facetas": {
+      "tecnologias": [
+        "DOSBox Staging"
+      ]
+    }
+  },
+  {
     "id": "preservacion-sam-max-hit-the-road-bigbox",
     "titulo": "Preservación digital de Sam & Max Hit the Road — edición Big Box española",
     "categoria": "preservacion",
     "fecha": "2026-12-25",
-    "actualizado": "2026-12-25",
-    "descripcion": "Adquisición propia de siete disquetes de 3,5 pulgadas HD en IMA, verificación SHA-256 y copia de trabajo cotejada. Custodia definitiva pendiente.",
+    "actualizado": "2026-12-28",
+    "descripcion": "Adquisición propia de siete disquetes HD en IMA, verificación SHA-256 y copia de trabajo cotejada. Máster custodiado y verificado en el servidor.",
     "url": "documentacion/preservacion/sam-max-hit-the-road-bigbox/",
     "juegos": [
       "juegos/sam-max-hit-the-road-bigbox/"

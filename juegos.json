@@ -821,7 +821,6 @@
   {
     "num": "000005",
     "ig": "https://www.instagram.com/p/DVoQ9KviGuN",
-    "video_intro": false,
     "fecha_incorporacion": "",
     "procedencia": {
       "tipo": "",
@@ -888,10 +887,11 @@
     "soporte": [],
     "tipo_edicion": [],
     "preservacion": {
-      "resumen": "Adquisición propia de siete disquetes de 3,5 pulgadas HD en IMA (1.474.560 bytes por imagen), con SHA-256 verificados y copia de trabajo cotejada. Custodia definitiva y pruebas de compatibilidad pendientes."
+      "resumen": "Adquisición propia de siete disquetes HD en IMA (1.474.560 bytes por imagen), máster custodiado y verificado. Instalación, arranque directo, audio, jugabilidad y guardado/carga validados con DOSBox Staging 0.83.0; portable restaurado e íntegro en el servidor."
     },
-    "video_intro_fecha": "",
-    "video_intro_duracion": "",
+    "video_intro": true,
+    "video_intro_fecha": "2026-12-28",
+    "video_intro_duracion": "PT6M41S",
     "requisitos_sistema": "ORDENADOR: IBM o 100% Compatible. CPU 286 o superior. RECOMENDADO 386 33 Mhz o superior. SISTEMA OPERATIVO: MS-DOS 3.1 o superior. Recomendamos su instalación en unidades sin comprimir. MEMORIA: 580Kb disponibles de memoria convencional y 2MB de Expandida RECOMENDABLE. CONTROL: Teclado, Joystick o Ratón (Recomendado). GRAFICOS: VGA 256 colores. TARJETAS DE SONIDO: AdLib™, Sound Blaster™, Sound Blaster Pro™, Sound Blaster 16™, Pro AudioSpectrum™, Roland MT-32™, General MIDI y compatibles. DISCO DURO: Requerido. Incluye discos de 3.5\" HD. Ref. 3PC1375",
     "informacion_tecnica": {
       "requisitos": [
@@ -997,6 +997,18 @@
           "valor": "El README advierte de conflictos de puerto, IRQ o canal DMA y configuraciones incorrectas de la tarjeta, que pueden causar pérdida de sonido o bloqueos durante la ejecución. Recomienda revisar la configuración y las herramientas de diagnóstico del fabricante.",
           "fuente": "readme-disco-01",
           "seccion": "TARJETAS DE SONIDO"
+        },
+        {
+          "nombre": "Voces y diálogos en la edición de disquetes",
+          "valor": "La introducción contiene voces digitalizadas. Durante la jugabilidad representativa comprobada, los diálogos aparecen como texto, sin doblaje de las conversaciones. Es una característica de esta edición y no una incidencia de audio en DOSBox.",
+          "fuente": "laboratorio-pcga-audio-2026-12-28",
+          "seccion": "Introducción grabada y jugabilidad"
+        },
+        {
+          "nombre": "Diferencia respecto a la edición CD-ROM (Talkie)",
+          "valor": "La versión en CD-ROM incorpora voces en los diálogos durante la aventura; la de disquetes reserva las voces grabadas para la introducción. Comparación de ediciones según fuente externa, no una prueba del CD-ROM por PC Game Archive.",
+          "fuente": "mobygames-comparacion-disquete-cd",
+          "seccion": "Comparación entre ediciones DOS"
         }
       ],
       "fuentes": [
@@ -1015,6 +1027,21 @@
           "idioma": "Español",
           "soporte": "Disquete 1 de 7 (SAMNMAX_1), raíz",
           "referencia": "Versión en disquetes; 4.345 bytes. Extraído de la copia de trabajo verificada SAMNMAX_DISCO_01.IMA el 25/12/2026. Marca de modificación del directorio: 11/03/1994; no consta fecha de revisión explícita ni versión de ejecutable."
+        },
+        {
+          "id": "laboratorio-pcga-audio-2026-12-28",
+          "tipo": "prueba_laboratorio",
+          "nombre": "PC Game Archive — prueba audiovisual del 28/12/2026",
+          "soporte": "Big Box española, siete disquetes HD, ref. 3PC1375",
+          "fecha_documento": "2026-12-28",
+          "referencia": "Observación del operador al grabar la introducción y jugar en DOSBox Staging 0.83.0. Voces audibles en la introducción y conversaciones mediante texto en el tramo de juego probado; sin incidencias notificadas."
+        },
+        {
+          "id": "mobygames-comparacion-disquete-cd",
+          "tipo": "fuente_externa",
+          "nombre": "MobyGames — reseña de la versión DOS por Katakis",
+          "fecha_documento": "2004-10-19",
+          "referencia": "Comparación entre el audio de las ediciones en disquete y CD-ROM, consultada el 28/12/2026: https://www.mobygames.com/game/745/sam-max-hit-the-road/user-review/2681528/"
         }
       ]
     }

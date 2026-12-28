@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-28",
+    "titulo": "Sam & Max Hit the Road: preservación y guía de ejecución portable",
+    "descripcion": "Preservamos sus siete disquetes originales y validamos el arranque directo, audio y jugabilidad con DOSBox Staging. Publicamos la guía de instalación y ejecución portable de esta edición española Big Box.",
+    "url": "documentacion/guias/sam-max-hit-the-road-bigbox-dosbox-staging-portable/",
+    "destacado": true
+  },
+  {
     "fecha": "2026-12-22",
     "titulo": "De la preservación a la jugabilidad: PCGA Game Launcher",
     "descripcion": "Presentamos nuestro lanzador para videojuegos clásicos de PC: instalación de entornos VirtualBox, gestión multidisco y escalado adaptativo. Primera versión estable validada con Blade Runner y Gabriel Knight 3.",
