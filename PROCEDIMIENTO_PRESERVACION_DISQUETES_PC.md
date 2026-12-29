@@ -1,6 +1,6 @@
 # PC Game Archive — Procedimiento operativo de preservación y portabilidad de juegos en disquete
 
-**Versión:** 0.20 (en consolidación) · 10/12/2026
+**Versión:** 0.21 (en consolidación) · 29/12/2026
 
 **Alcance:** ediciones físicas de PC en disquetes de 3,5 pulgadas legibles mediante el laboratorio Windows. Otros formatos, geometrías especiales o soportes con errores requieren evaluación específica. Documento transversal, sin resultados de juegos concretos.
 
@@ -190,6 +190,10 @@ $sha256 = Get-FileHash -LiteralPath $imagen.FullName -Algorithm SHA256 -ErrorAct
 
 La secuencia de guardado y cálculo ha sido validada; la parametrización anterior generaliza el script ejecutado, sin haber sido probada literalmente con variables genéricas.
 
+### P06.4-A. Imagen con extensión IMA y contenedor ZIP — recuperación validada
+
+Si una imagen adquirida sin errores tiene tamaño inesperado (especialmente no múltiplo de 512), comprobar primero los primeros bytes del archivo local sin releer el soporte. Si comienza por 50 4B 03 04, tratarla como posible contenedor ZIP. En la incidencia observada, WinImage 11.00 volvió a generar un archivo comprimido seleccionando explícitamente Image file (*.ima); causa no determinada. No sobrescribir ni repetir la adquisición. Copiar el archivo a nombre temporal .zip y usar Expand-Archive de PowerShell en un directorio separado. Comprobar que contiene una única imagen IMA del tamaño sectorial esperado para la geometría, verificar SHA-256 y registrar el formato inicial, su hash, el método y el resultado. Conservar evidencia de la transformación; detenerse ante error de extracción, estructura inesperada o falta de coincidencia. El hash del contenedor no identifica el RAW. La extracción independiente de las dos imágenes HD del 29/12/2026 produjo 1.474.560 bytes por imagen, sin nuevas lecturas físicas. Este caso no modifica los criterios de adquisición ordinaria ni acredita por sí solo fidelidad física.
+
 ### P06.5. Adquisición en bloque y verificación masiva — validada
 
 Para conjuntos numerosos, realizar P06.1–P06.3 por soporte, cotejando directorio y numeración y deteniéndose ante cualquier error. Diferir P06.4 hasta guardar todas las imágenes. Comprobar los nombres esperados, tamaño individual y acumulado, calcular SHA-256 y detectar duplicados; investigar cualquier discrepancia antes de aceptar. Para geometría convencional de 720 KiB, el tamaño esperado es 737.280 bytes. La verificación masiva no sustituye la comprobación de errores durante cada lectura.
@@ -332,6 +336,12 @@ Get-Content -LiteralPath '.\SHA256SUMS.txt'
 
 Comprobar número de imágenes y coincidencia de hashes previos. Los scripts específicos de comparación y consolidación se ejecutaron con éxito; estos ejemplos genéricos adaptados no se han ejecutado literalmente. El resultado permite avanzar a pruebas de ejecución previa revisión documental, no acreditar fidelidad física. Restauración de originales por escritura queda fuera del procedimiento de adquisición y pendiente de protocolo específico.
 
+### P09.7. Custodia del conjunto consolidado con procedencia mixta — alcance validado localmente
+
+Cuando exista una adquisición parcial propia y una referencia externa contrastada cuyo contenido completo se acepte para ejecución, el operador puede aceptar explícitamente un conjunto consolidado de referencia en MASTERS/<slug>/, con nombres normalizados y un manifiesto de integridad. Identificar inequívocamente en el registro qué imagen es externa, conservar separada e inmutable la adquisición parcial propia y sus logs/mapas en evidencias/, y no atribuir la imagen externa al original ni declarar preservación física completa. No sobrescribir adquisiciones ni escribir en originales. Si hay diferencias en sectores comparables, identificar sus offsets y naturaleza antes de aceptar: una diferencia administrativa documentada no equivale por sí misma a diferencias en datos de juego, y los sectores ilegibles siguen sin contrastar. Si existe mapa de adquisición de la referencia, revisar su alcance, sin asumir autenticidad independiente.
+
+La sesión del 29/12/2026 acreditó un conjunto local con tres adquisiciones propias verificadas y una referencia externa contrastada, manifiesto de cuatro imágenes completas más evidencias; el estado del original afectado se mantiene parcial. El manifiesto de custodia puede abarcar medios y archivos de evidencia separados por sus rutas. Verificarlo en destino y cerrar el alcance aceptado antes de iniciar compatibilidad; el depósito no se acredita hasta confirmación del operador. Esta modalidad no sustituye el estándar 3.4 ni elimina el objetivo de recuperar el soporte físico.
+
 ## Fases posteriores — pendientes de consolidación operativa
 
 Estas etapas reflejan el flujo del prompt maestro; no constituyen todavía instrucciones ejecutables validadas en esta sesión. Se incorporarán los comandos, menús, parámetros y criterios exactos a medida que se comprueben.
@@ -383,3 +393,5 @@ Estas etapas reflejan el flujo del prompt maestro; no constituyen todavía instr
 - 0.19: incorpora P09, contraste criptográfico y sectorial de referencias externas, consolidación sin reconstrucción redundante y manifiesto. Distingue adquisición propia de referencia funcional; restauración física pendiente.
 
 - 0.20: incorpora verificación masiva de imágenes de 720 KiB, manifiesto y aclaración de depósito de másteres sin compresión.
+
+- 0.21: documenta la extracción de IMA almacenadas en contenedores ZIP (causa de WinImage no determinada) y aclara la custodia de conjuntos consolidados de procedencia mixta con evidencia parcial separada, sin recalificar los estados técnicos.

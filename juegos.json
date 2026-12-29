@@ -1117,10 +1117,11 @@
     ],
     "tipo_edicion": [],
     "preservacion": {
-      "resumen": ""
+      "resumen": "Tres disquetes originales adquiridos y verificados; disco 02 parcial (cuatro sectores ilegibles), con referencia externa contrastada para consolidar cuatro imágenes IMA. Máster custodiado e íntegro en el servidor (7/7 archivos); compatibilidad pendiente."
     },
     "video_intro_fecha": "",
-    "video_intro_duracion": ""
+    "video_intro_duracion": "",
+    "requisitos_sistema": "IBM PC AND COMPATIBLES. Required: VGA/MCGA (256 colour). Hard Disk, 640K memory. Recommended: 286 performance or better. Mouse (or Joystick). Supports: Roland, Adlib, Soundblaster, PC Speaker."
   },
   {
     "num": "000007",

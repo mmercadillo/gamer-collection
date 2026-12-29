@@ -1,5 +1,30 @@
 [
   {
+    "id": "preservacion-curse-of-enchantia-bigbox",
+    "titulo": "Preservación digital de Curse of Enchantia — edición española Big Box",
+    "categoria": "preservacion",
+    "fecha": "2026-12-29",
+    "actualizado": "2026-12-29",
+    "descripcion": "Tres disquetes propios verificados, recuperación parcial del disco 02 y contraste sectorial de una referencia externa. Conjunto IMA consolidado, custodiado y verificado en el servidor.",
+    "url": "documentacion/preservacion/curse-of-enchantia-bigbox/",
+    "juegos": [
+      "juegos/curse-of-enchantia-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/preservacion-curse-of-enchantia-bigbox.md",
+    "facetas": {
+      "formatos_imagen": [
+        "IMA"
+      ],
+      "herramientas": [
+        "WinImage",
+        "DMDE"
+      ],
+      "estado": [
+        "Conjunto digital consolidado"
+      ]
+    }
+  },
+  {
     "id": "guia-sam-max-hit-the-road-bigbox-dosbox-staging-portable",
     "titulo": "Sam & Max Hit the Road: instalación y ejecución portable con DOSBox Staging",
     "categoria": "guias",
