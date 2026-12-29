@@ -3886,7 +3886,7 @@ def generate_support_page(out: Path, base_url: str) -> None:
 def generate_services_page(out: Path, base_url: str) -> None:
     route = SERVICES_ROUTE
     title = "Servicios de preservación y compatibilidad de videojuegos de PC · PC Game Archive"
-    desc = "Asesoramiento para conservar tus videojuegos originales de PC, crear tus propias copias de seguridad y volver a jugar en equipos actuales. Cuéntanos tu caso."
+    desc = "¿Tu videojuego clásico de PC ya no funciona? Consulta sobre copias de seguridad, recuperación de disquetes y CD-ROM, compatibilidad y entornos portables."
     prefix = "../"
     subject = "Consulta sobre preservación y compatibilidad"
     mailto = "mailto:" + CONTACT_EMAIL + "?subject=" + quote(subject)
@@ -3899,11 +3899,12 @@ def generate_services_page(out: Path, base_url: str) -> None:
   <div class="wrap services-hero-grid">
     <div class="services-hero-copy">
       <nav class="breadcrumbs" aria-label="Migas de pan"><a href="../">Inicio</a> / <span>Servicios</span></nav>
-      <h1>Tus juegos originales merecen seguir funcionando.</h1>
-      <p class="lead">¿Conservas videojuegos clásicos de PC que ya no puedes utilizar en tu ordenador actual?</p>
-      <p>Desde PC Game Archive compartimos nuestra experiencia en conservación de soportes, preservación digital y compatibilidad para ayudarte a recuperar el acceso a tu colección.</p>
+      <h1>¿Tus videojuegos originales ya no funcionan?</h1>
+      <p class="lead">Te ayudamos a conservar tus juegos clásicos de PC y a volver a ejecutarlos en equipos actuales.</p>
+      <p>Un disquete que no se lee, un CD-ROM que falla o un juego de MS-DOS o Windows que ya no arranca: cuéntanos qué conservas y estudiaremos tu caso.</p>
       <p class="services-context" data-services-context hidden>Consultas sobre <strong data-services-game-title></strong>.</p>
-      <div class="actions services-hero-actions"><a class="button" href="#contactar">Cuéntanos tu caso</a><a href="../documentacion/" class="button button-secondary">Consultar documentación</a></div>
+      <div class="actions services-hero-actions"><a class="button" href="#contactar">Solicitar ayuda</a><a href="#experiencia" class="button button-secondary">Ver casos reales</a></div>
+      <p class="services-note">No necesitas enviar soportes ni archivos para hacer una primera consulta.</p>
     </div>
     <figure class="services-hero-photo">
       <img src="../{h(SERVICES_IMAGE)}" alt="Cartel de los servicios de preservación y compatibilidad de PC Game Archive con un ordenador clásico, disquetes y CD-ROM" width="941" height="1672" loading="eager" fetchpriority="high">
@@ -3913,27 +3914,56 @@ def generate_services_page(out: Path, base_url: str) -> None:
 <section class="wrap services-section" aria-labelledby="services-overview-title">
   <h2 id="services-overview-title">¿En qué podemos ayudarte?</h2>
   <div class="services-grid">
-    <article class="services-offer"><h3>Copias de seguridad</h3><p>Te orientamos sobre herramientas y procedimientos para crear tus propias copias de seguridad a partir de tus soportes originales, cuando resulte legalmente procedente.</p></article>
-    <article class="services-offer"><h3>Recuperación de soportes</h3><p>Asesoramiento ante problemas de lectura en disquetes, CD-ROM y DVD antiguos. Valoramos cada caso según el tipo de soporte y su estado.</p></article>
-    <article class="services-offer"><h3>Compatibilidad y ejecución</h3><p>Te ayudamos a identificar los entornos y ajustes que pueden permitirte volver a jugar a tus videojuegos originales de MS-DOS y Windows clásicos.</p></article>
-    <article class="services-offer"><h3>Entornos portables personalizados</h3><p>Orientación y configuración de soluciones de ejecución adaptadas a tus videojuegos y a tu equipo, utilizando componentes autorizados y tus propios archivos legítimos.</p></article>
+    <article class="services-offer"><h3>Copias de seguridad</h3><p>Conserva una copia de tus soportes originales antes de que se deterioren. Te orientamos sobre las herramientas y los procedimientos cuando resulte legalmente procedente.</p><a class="services-choice" href="#contactar" data-service-choice="copia">Consultar sobre copias de seguridad <span aria-hidden="true">→</span></a></article>
+    <article class="services-offer"><h3>Recuperación de soportes</h3><p>¿Tienes disquetes, CD-ROM o DVD con problemas de lectura? Evaluamos qué opciones de recuperación existen según su tipo y estado.</p><a class="services-choice" href="#contactar" data-service-choice="recuperacion">Consultar sobre recuperación <span aria-hidden="true">→</span></a></article>
+    <article class="services-offer"><h3>Compatibilidad y ejecución</h3><p>Identificamos entornos y configuraciones para intentar ejecutar tus juegos originales de MS-DOS y Windows clásicos en un equipo actual.</p><a class="services-choice" href="#contactar" data-service-choice="compatibilidad">Consultar sobre compatibilidad <span aria-hidden="true">→</span></a></article>
+    <article class="services-offer"><h3>Entornos portables personalizados</h3><p>Orientación y configuración adaptada a tu juego y a tu ordenador, con componentes autorizados y tus propios archivos legítimos.</p><a class="services-choice" href="#contactar" data-service-choice="portable">Consultar sobre entornos portables <span aria-hidden="true">→</span></a></article>
   </div>
 </section>
-<section class="services-soft">
-  <div class="wrap services-section services-process">
-    <div><h2>Empezamos por conocer tu caso</h2><p>Indícanos el título y edición del juego, los soportes que conservas, el sistema operativo de tu equipo y el problema que encuentras. Evaluaremos qué ayuda técnica podemos ofrecerte.</p><p>No necesitas enviar soportes ni archivos para hacer una primera consulta.</p></div>
-    <div class="services-boundary"><h3>Nuestro compromiso</h3><p>La asistencia está dirigida a usuarios legítimos de videojuegos. No ofrecemos descargas de juegos, imágenes maestras del archivo ni componentes sujetos a licencias que no permitan su redistribución. Cada caso se evalúa respetando los derechos de propiedad intelectual.</p></div>
-  </div>
-</section>
-<section class="wrap services-section" id="contactar" aria-labelledby="services-contact-title">
-  <div class="services-contact">
-    <div><h2 id="services-contact-title">¿Cómo podemos ayudarte?</h2><p>Cuéntanos qué videojuego conservas y qué necesitas. Estudiaremos tu caso.</p>
-      <p>Las consultas no implican un compromiso de contratación ni una garantía de recuperación o compatibilidad.</p></div>
-    <div class="services-channels">
-      <div><h3>Correo electrónico</h3><a class="button" href="{h(mailto)}" data-services-channel="email" data-services-email>Escribir por correo</a><p class="services-note">{h(CONTACT_EMAIL)}</p></div>
-      <div><h3>Redes sociales</h3><div class="actions">{social_links}</div></div>
+<section class="services-soft" id="contactar" aria-labelledby="services-contact-title">
+  <div class="wrap services-section">
+    <div class="services-contact">
+      <div class="services-contact-main">
+        <h2 id="services-contact-title">Cuéntanos tu caso</h2>
+        <p>Indícanos qué juego conservas y qué problema encuentras. Prepararemos una consulta por correo que podrás revisar y enviar tú mismo.</p>
+        <form class="services-request-form" data-services-form hidden>
+          <div class="services-form-field"><label for="services-type">¿Qué necesitas?</label><select id="services-type" data-services-form-type><option value="general">No estoy seguro / consulta general</option><option value="copia">Copias de seguridad</option><option value="recuperacion">Recuperación de soportes</option><option value="compatibilidad">Compatibilidad y ejecución</option><option value="portable">Entornos portables personalizados</option></select></div>
+          <div class="services-form-field"><label for="services-game">Videojuego y edición</label><input id="services-game" data-services-form-title type="text" placeholder="Ej. Sam &amp; Max Hit the Road, Big Box" maxlength="160" required aria-required="true"></div>
+          <div class="services-form-row">
+            <div class="services-form-field"><label for="services-media">Soporte original <span>(opcional)</span></label><select id="services-media" data-services-form-media><option value="">Seleccionar</option><option>Disquetes</option><option>CD-ROM</option><option>DVD-ROM</option><option>Otro / no lo sé</option></select></div>
+            <div class="services-form-field"><label for="services-os">Sistema actual <span>(opcional)</span></label><select id="services-os" data-services-form-os><option value="">Seleccionar</option><option>Windows 11</option><option>Windows 10</option><option>Otro Windows</option><option>macOS</option><option>Linux</option><option>Otro / no lo sé</option></select></div>
+          </div>
+          <div class="services-form-field"><label for="services-problem">Describe el problema</label><textarea id="services-problem" data-services-form-problem rows="4" maxlength="700" required aria-required="true" placeholder="Ej. La instalación falla al leer el segundo disco..."></textarea></div>
+          <p class="services-note">Los datos se preparan en tu navegador. No se envían automáticamente. No incluyas contraseñas, claves ni archivos del juego.</p>
+          <button type="submit" class="button">Preparar consulta por correo</button>
+          <div class="services-draft" data-services-draft hidden>
+            <h3>Tu consulta está preparada</h3><p>Revisa el texto, abre tu aplicación de correo o cópialo para enviarlo a {h(CONTACT_EMAIL)}.</p>
+            <label class="services-draft-label" for="services-preview">Texto de la consulta</label><textarea data-services-preview id="services-preview" rows="8" readonly></textarea>
+            <div class="actions"><a class="button" href="{h(mailto)}" data-services-channel="email" data-services-draft-email>Abrir correo</a><button type="button" class="button button-secondary" data-services-copy>Copiar consulta</button></div>
+            <p class="services-note" data-services-copy-status role="status" aria-live="polite"></p>
+          </div>
+        </form>
+        <noscript><p>Usa el enlace de correo electrónico o las redes sociales para enviar tu consulta.</p></noscript>
+      </div>
+      <aside class="services-channels" aria-label="Otras formas de contactar">
+        <div><h3>¿Prefieres escribirnos directamente?</h3><p>También puedes enviarnos tu consulta por correo o por mensaje directo.</p><a class="button button-secondary" href="{h(mailto)}" data-services-channel="email" data-services-email>Escribir por correo</a><p class="services-note">{h(CONTACT_EMAIL)}</p></div>
+        <div><h3>Redes sociales</h3><div class="actions">{social_links}</div></div>
+        <div class="services-boundary"><h3>Qué puedes esperar</h3><p>Estudiaremos tu caso para valorar qué ayuda técnica podemos ofrecer. La consulta no implica un compromiso de contratación ni garantiza que se pueda recuperar o ejecutar el juego.</p></div>
+      </aside>
     </div>
   </div>
+</section>
+<section class="wrap services-section" id="experiencia" aria-labelledby="services-experience-title">
+  <h2 id="services-experience-title">Experiencia documentada en el archivo</h2>
+  <p class="services-section-intro">Ejemplos reales de nuestro trabajo de preservación y compatibilidad, con procedimientos y resultados públicos.</p>
+  <div class="services-proof-grid">
+    <article class="services-proof"><h3>Curse of Enchantia</h3><p>Preservación de cuatro disquetes, recuperación parcial y contraste con una imagen de referencia.</p><a href="../documentacion/preservacion/curse-of-enchantia-bigbox/">Leer el informe de preservación <span aria-hidden="true">→</span></a></article>
+    <article class="services-proof"><h3>Sam &amp; Max Hit the Road</h3><p>Instalación desde siete disquetes y entorno portable con DOSBox Staging, probado y documentado.</p><a href="../documentacion/guias/sam-max-hit-the-road-bigbox-dosbox-staging-portable/">Consultar la guía de ejecución <span aria-hidden="true">→</span></a></article>
+    <article class="services-proof"><h3>Blade Runner</h3><p>Ejecución en Windows 10 de la edición española Jewel Case mediante ScummVM.</p><a href="../documentacion/guias/blade-runner-jewelcase-scummvm-windows-10/">Consultar la guía de compatibilidad <span aria-hidden="true">→</span></a></article>
+  </div>
+  <p class="services-all-docs"><a href="../documentacion/">Consultar toda la documentación técnica del archivo</a></p>
+  <div class="services-boundary services-commitment"><h3>Nuestro compromiso</h3><p>La asistencia está dirigida a usuarios legítimos de videojuegos. No ofrecemos descargas de juegos, imágenes maestras del archivo ni componentes sujetos a licencias que no permitan su redistribución. Cada caso se evalúa respetando los derechos de propiedad intelectual.</p></div>
+  <div class="services-bottom-cta"><a class="button" href="#contactar">Solicitar ayuda para mi juego</a></div>
 </section>
 <script src="../assets/js/search-index.js"></script>
 <script>
@@ -3951,6 +3981,75 @@ def generate_services_page(out: Path, base_url: str) -> None:
   context.setAttribute('data-game-slug',slug);
   context.hidden=false;
   mail.href='mailto:{h(CONTACT_EMAIL)}?subject='+encodeURIComponent('Consulta sobre '+game.titulo);
+  var formTitle=document.querySelector('[data-services-form-title]');
+  if(formTitle) formTitle.value=game.titulo.slice(0,160);
+}})();
+</script>
+<script>
+(function(){{
+  var form=document.querySelector('[data-services-form]');
+  if(!form) return;
+  var type=document.querySelector('[data-services-form-type]');
+  var title=document.querySelector('[data-services-form-title]');
+  var media=document.querySelector('[data-services-form-media]');
+  var os=document.querySelector('[data-services-form-os]');
+  var problem=document.querySelector('[data-services-form-problem]');
+  var draft=document.querySelector('[data-services-draft]');
+  var preview=document.querySelector('[data-services-preview]');
+  var email=document.querySelector('[data-services-draft-email]');
+  var copy=document.querySelector('[data-services-copy]');
+  var status=document.querySelector('[data-services-copy-status]');
+  var context=document.querySelector('[data-services-context]');
+  if(!type || !title || !media || !os || !problem || !draft || !preview || !email || !copy || !status) return;
+  var types={{general:'Consulta general',copia:'Copias de seguridad',recuperacion:'Recuperación de soportes',compatibilidad:'Compatibilidad y ejecución',portable:'Entornos portables personalizados'}};
+  var emailSubject='';
+  function record(event){{
+    if(window.PCGA_ANALYTICS_ENABLED && typeof gtag==='function'){{
+      gtag('event',event,{{service_type:Object.prototype.hasOwnProperty.call(types,type.value)?type.value:'general',source_page:location.pathname,game_slug:context && !context.hidden ? (context.getAttribute('data-game-slug')||'') : ''}});
+    }}
+  }}
+  function invalidate(){{
+    draft.hidden=true;
+    preview.value='';
+    emailSubject='';
+    email.href='mailto:{h(CONTACT_EMAIL)}';
+    status.textContent='';
+  }}
+  form.addEventListener('input',function(e){{
+    if(e.target===title || e.target===problem) e.target.setCustomValidity('');
+    invalidate();
+  }});
+  form.addEventListener('change',function(e){{if(e.target!==preview) invalidate();}});
+  document.querySelectorAll('[data-service-choice]').forEach(function(link){{
+    link.addEventListener('click',function(){{
+      var choice=link.getAttribute('data-service-choice');
+      if(Object.prototype.hasOwnProperty.call(types,choice)){{type.value=choice;invalidate();}}
+    }});
+  }});
+  form.addEventListener('submit',function(e){{
+    e.preventDefault();
+    title.setCustomValidity(title.value.trim()?'':'Indica el videojuego y su edición si la conoces.');
+    problem.setCustomValidity(problem.value.trim()?'':'Describe brevemente el problema.');
+    if(!form.reportValidity()) return;
+    var service=Object.prototype.hasOwnProperty.call(types,type.value)?types[type.value]:types.general;
+    var safeTitle=title.value.trim().slice(0,160);
+    emailSubject='Consulta PCGA: '+safeTitle.replace(/[\\r\\n]+/g,' ');
+    var body=['Hola, PC Game Archive:', '', 'Quisiera consultar sobre: '+service,'Videojuego y edición: '+safeTitle,'Soporte original: '+(media.value||'No indicado'),'Sistema actual: '+(os.value||'No indicado'),'','Problema:',problem.value.trim().slice(0,700),'','Gracias.'].join('\\r\\n');
+    preview.value=body;
+    email.href='mailto:{h(CONTACT_EMAIL)}?subject='+encodeURIComponent(emailSubject)+'&body='+encodeURIComponent(body);
+    status.textContent='';
+    draft.hidden=false;
+    record('servicios_consulta_preparada');
+    preview.focus({{preventScroll:true}});
+    draft.scrollIntoView({{block:'nearest'}});
+  }});
+  copy.addEventListener('click',function(){{
+    var content='Asunto: '+emailSubject+'\\r\\n\\r\\n'+preview.value;
+    if(navigator.clipboard && navigator.clipboard.writeText){{
+      navigator.clipboard.writeText(content).then(function(){{status.textContent='Consulta copiada. Pégala en tu correo.';record('servicios_consulta_copiada');}},function(){{preview.focus();preview.select();status.textContent='Selecciona y copia el texto manualmente.';}});
+    }}else{{preview.focus();preview.select();status.textContent='Selecciona y copia el texto manualmente.';}}
+  }});
+  form.hidden=false;
 }})();
 </script>
 </main>'''
@@ -5096,6 +5195,60 @@ CSS += r"""
 .services-section{padding-top:34px;padding-bottom:34px}.services-section h2{margin-bottom:17px}.services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.services-offer{border:1px solid var(--bd);border-radius:16px;background:#fff;padding:22px}.services-offer h3{margin:0 0 10px;font-size:20px}.services-offer p{margin:0;color:#444}.services-soft{background:var(--soft);border-block:1px solid var(--bd)}.services-process{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}.services-process p{margin-top:0}.services-boundary{border:1px solid var(--bd);border-radius:16px;background:#fff;padding:20px}.services-boundary h3{margin:0 0 10px}.services-boundary p:last-child{margin-bottom:0}.services-contact{border:1px solid var(--bd);border-radius:20px;background:#fff;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.services-contact p{color:#444}.services-channels{display:grid;gap:14px;min-width:0}.services-channels>div+div{border-top:1px solid var(--bd);padding-top:12px}.services-channels h3{margin:0 0 10px;font-size:17px}.services-note{font-size:13px;overflow-wrap:anywhere;margin:7px 0 0}.services-page #contactar{scroll-margin-top:145px}.piece-services-card{border:1px solid var(--bd);background:#fff;border-radius:18px;padding:18px}.piece-services-card h2{font-size:20px;margin:0 0 8px}.piece-services-card p{color:#444;margin:0 0 15px}.piece-services-card .button{width:100%;text-align:center;justify-content:center;white-space:normal}
 @media(max-width:850px){.services-hero-grid{grid-template-columns:1fr;gap:22px}.services-hero-photo{max-width:360px}.services-process,.services-contact{grid-template-columns:1fr;gap:18px}.services-hero-grid{padding-bottom:26px}}
 @media(max-width:600px){.services-strip{align-items:flex-start;flex-direction:column;gap:13px;padding:16px}.services-strip .button{width:100%}.services-grid{grid-template-columns:1fr}.services-section{padding-top:25px;padding-bottom:25px}.services-offer,.services-contact{padding:17px}.services-hero-actions .button{width:100%;text-align:center;justify-content:center}.services-channels .button{max-width:100%;white-space:normal}}
+"""
+
+CSS += r"""
+/* Captación de consultas en servicios: jerarquía, formulario local y pruebas documentales. */
+.services-page{background:#fff}
+.services-page .services-hero-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr);gap:44px;padding-top:22px;padding-bottom:30px}
+.services-page .services-hero-photo{max-width:205px}
+.services-page .services-hero h1{font-size:clamp(34px,4.4vw,51px);line-height:1.08;margin:10px 0 14px}
+.services-page .services-hero-copy>p:not(.lead):not(.services-note):not(.services-context){max-width:650px;color:#444}
+.services-page .services-hero-copy>.services-note{margin-top:12px;color:#555}
+.services-page .services-hero-actions{margin-top:20px}
+.services-page .services-grid{gap:14px}
+.services-page .services-offer{display:flex;flex-direction:column;align-items:flex-start;gap:12px;background:#fff}
+.services-page .services-offer h3{margin:0}
+.services-page .services-offer p{margin:0;flex:1}
+.services-choice,.services-proof a,.services-all-docs a{font-size:14px;font-weight:800;text-underline-offset:3px;overflow-wrap:anywhere}
+.services-choice span,.services-proof a span{display:inline-block;margin-left:4px}
+.services-page #contactar,.services-page #experiencia{scroll-margin-top:135px}
+.services-page .services-contact{grid-template-columns:minmax(0,1.45fr) minmax(0,.65fr);padding:clamp(18px,3vw,34px);gap:clamp(20px,4vw,42px);align-items:start}
+.services-contact-main{min-width:0}
+.services-contact-main>p{margin:0 0 18px;max-width:650px}
+.services-contact .services-channels{align-content:start;padding-left:23px;border-left:1px solid var(--bd)}
+.services-contact .services-channels h3{font-size:17px}
+.services-contact .services-channels p{margin:6px 0 12px}
+.services-contact .services-channels .services-boundary{background:var(--soft);border:0;padding:16px;border-radius:12px}
+.services-contact .services-channels .services-boundary p{font-size:14px;margin:0}
+.services-request-form{display:grid;gap:15px;min-width:0}
+.services-request-form[hidden],.services-draft[hidden]{display:none!important}
+.services-form-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.services-form-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.services-form-field label,.services-draft-label{font-size:14px;font-weight:750}
+.services-form-field label span{font-size:12px;font-weight:400;color:#666}
+.services-request-form :is(input,select,textarea){width:100%;min-width:0;min-height:44px;font:inherit;font-size:15px;border:1px solid #c9c9c9;border-radius:9px;padding:10px 12px;color:#111;background:#fff}
+.services-request-form textarea{resize:vertical;min-height:110px}
+.services-request-form :is(input,select,textarea):focus-visible,.services-page :is(a,button):focus-visible{outline:2px solid #111;outline-offset:3px}
+.services-request-form .services-note{margin:0;font-size:13px;color:#555}
+.services-request-form>button{justify-self:start;white-space:normal;text-align:center;min-height:44px}
+.services-page button.button{font:inherit;font-weight:800;cursor:pointer}
+.services-draft{padding:16px;border:1px solid var(--bd);background:#f8f7f4;border-radius:12px;min-width:0;scroll-margin-top:135px}
+.services-draft h3{margin:0 0 8px}
+.services-draft p:not(.services-note){margin:0 0 12px;font-size:14px}
+.services-draft textarea{margin:5px 0 10px;display:block;font-size:14px}
+.services-draft .services-note:not(:empty){margin-top:9px}
+.services-section-intro{max-width:760px;margin:-6px 0 16px;color:#444}
+.services-proof-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.services-proof{border:1px solid var(--bd);border-radius:14px;padding:19px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
+.services-proof h3{font-size:19px;margin:0;overflow-wrap:anywhere}
+.services-proof p{color:#444;margin:0;flex:1}
+.services-all-docs{margin:16px 0 24px}
+.services-commitment{background:var(--soft);padding:18px 20px}
+.services-commitment p{font-size:14px;margin:0;color:#444}
+.services-bottom-cta{margin-top:20px}
+@media(max-width:850px){.services-page .services-hero-grid{grid-template-columns:minmax(0,1fr) 145px;gap:20px}.services-page .services-contact{grid-template-columns:1fr;gap:22px}.services-contact .services-channels{border-left:0;border-top:1px solid var(--bd);padding:20px 0 0}.services-proof-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.services-page .services-hero-grid{grid-template-columns:1fr;gap:16px;padding-bottom:20px}.services-page .services-hero-photo{max-width:105px;justify-self:start}.services-page .services-hero h1{font-size:clamp(30px,8vw,42px)}.services-page .services-hero-actions .button{width:100%}.services-form-row{grid-template-columns:1fr}.services-request-form>button,.services-draft .button,.services-bottom-cta .button{width:100%;text-align:center;justify-content:center;white-space:normal}.services-page #contactar,.services-page #experiencia,.services-draft{scroll-margin-top:110px}.services-page .services-contact{padding:17px}.services-page .services-proof{padding:16px}}
 """
 
 CSS += r"""

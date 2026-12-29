@@ -29,6 +29,35 @@ class ServicesTests(unittest.TestCase):
             self.assertIn('width="941" height="1672"', html)
             self.assertIn(f'https://www.pcgamearchive.org/{w.SERVICES_IMAGE}', html)
             self.assertNotIn("Ediciones físicas incorporadas a PC Game Archive.", html)
+    def test_request_form_and_cases(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d)
+            w.generate_services_page(out, w.DEFAULT_BASE_URL)
+            html = (out / "servicios/index.html").read_text()
+            self.assertIn('href="#contactar">Solicitar ayuda</a>', html)
+            self.assertIn('data-services-form hidden', html)
+            self.assertIn('data-services-draft hidden', html)
+            self.assertIn('Preparar consulta por correo', html)
+            self.assertIn('No se envían automáticamente', html)
+            self.assertIn('data-services-copy', html)
+            self.assertIn('No necesitas enviar soportes ni archivos', html)
+            self.assertIn('maxlength="160" required', html)
+            self.assertIn('maxlength="700" required', html)
+            self.assertNotRegex(html, r'<form[^>]+(?:action|method)\s*=')
+            for choice in ('copia', 'recuperacion', 'compatibilidad', 'portable'):
+                self.assertIn(f'data-service-choice="{choice}"', html)
+            for route in ('documentacion/preservacion/curse-of-enchantia-bigbox/',
+                          'documentacion/guias/sam-max-hit-the-road-bigbox-dosbox-staging-portable/',
+                          'documentacion/guias/blade-runner-jewelcase-scummvm-windows-10/'):
+                self.assertIn('href="../' + route + '"', html)
+                self.assertTrue((ROOT / route / 'index.html').is_file(), route)
+            w.write_assets(out, GAMES)
+            css = (out / "assets/css/styles.css").read_text()
+            self.assertIn('.services-request-form[hidden],.services-draft[hidden]{display:none!important}', css)
+            self.assertIn('.services-form-row{grid-template-columns:1fr}', css)
+            self.assertIn('servicios_consulta_preparada', html)
+            self.assertIn('servicios_consulta_copiada', html)
+
     def test_generated_context_and_seo(self):
         with tempfile.TemporaryDirectory() as d:
             out=Path(d)
@@ -77,7 +106,7 @@ class ServicesTests(unittest.TestCase):
             self.assertIn('data-news-url="servicios/"', (out / "index.html").read_text())
 
     def test_news_and_catalog_unchanged(self):
-        self.assertEqual(len(GAMES),1646)  # Catálogo base del 18/12/2026.
+        self.assertGreaterEqual(len(GAMES), 1646)  # Base mínima del 18/12/2026; el catálogo sigue creciendo.
         self.assertIn("informacion_tecnica",GK3)
         news=json.loads((ROOT/"novedades.json").read_text())
         entry=next(n for n in news if n.get("url")=="servicios/")
