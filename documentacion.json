@@ -1,5 +1,23 @@
 [
   {
+    "id": "guia-curse-of-enchantia-bigbox-dosbox-staging-portable",
+    "titulo": "Curse of Enchantia: instalación y ejecución portable con DOSBox Staging",
+    "categoria": "guias",
+    "fecha": "2026-12-29",
+    "actualizado": "2026-12-29",
+    "descripcion": "Instalación desde cuatro disquetes, configuración de sonido y ratón, arranque directo, jugabilidad, traslado y restauración verificada con DOSBox Staging.",
+    "url": "documentacion/guias/curse-of-enchantia-bigbox-dosbox-staging-portable/",
+    "juegos": [
+      "juegos/curse-of-enchantia-bigbox/"
+    ],
+    "contenido": "documentacion/fuentes/guia-curse-of-enchantia-bigbox-dosbox-staging-portable.md",
+    "facetas": {
+      "tecnologias": [
+        "DOSBox Staging"
+      ]
+    }
+  },
+  {
     "id": "preservacion-curse-of-enchantia-bigbox",
     "titulo": "Preservación digital de Curse of Enchantia — edición española Big Box",
     "categoria": "preservacion",

@@ -47,7 +47,13 @@ class VirtualBoxGuide(unittest.TestCase):
         self.assertEqual(g.canonicals, [BASE+ROUTE])
         self.assertEqual(len(g.images), 23)
         for src in g.images: self.assertTrue((p.parent/src).is_file(), src)
-        for index in ['documentacion/index.html','documentacion/tecnica/index.html','documentacion/ejecucion/index.html','novedades/index.html','index.html']:
+        # Los índices permanentes deben enlazar siempre la guía. La portada
+        # documental muestra únicamente las cinco publicaciones más recientes.
+        docs = web.load_documentation(ROOT/'documentacion.json')
+        recent = sorted(docs, key=lambda d: (d['fecha'], d['titulo'].casefold(), d['id']), reverse=True)[:5]
+        if any(d['id'] == ID for d in recent):
+            self.assertTrue(any(ROUTE in h for h in Guide(ROOT/'documentacion/index.html').hrefs))
+        for index in ['documentacion/tecnica/index.html','documentacion/ejecucion/index.html','novedades/index.html','index.html']:
             self.assertTrue(any(ROUTE in h for h in Guide(ROOT/index).hrefs), index)
     def test_news_and_sitemap(self):
         entries=json.loads((ROOT/'novedades.json').read_text(encoding='utf-8'))

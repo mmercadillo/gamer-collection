@@ -1,0 +1,10 @@
+# Curse of Enchantia (Big Box) — cierre de compatibilidad y portabilidad (29/12/2026)
+
+- Cotejo de la copia de trabajo (4/4 medios) y base PCGA-DOS-MASTER v1.0.0 (870 archivos, 0 errores), instalación de los cuatro disquetes y configuración de sonido/ratón.
+- Arranque directo desde disco duro virtual sin montar disquetes durante el juego; validaciones funcionales y de traslado en el mismo anfitrión.
+- Portable v1.0.0, 48.567.023 bytes, SHA-256 90BB5B4EDF1385EB432D60AD7F9BBC59D79C8CCF74F3669EE592C06702ACBBFF; restauración 1.073 archivos, 1.072 cotejados y cero discrepancias; arranque correcto e integridad en servidor confirmada.
+- Registro interno, guía pública, recursos BAT, relaciones con la ficha y entrada de novedades (215 caracteres). Estado parcial de la preservación propia del disco 02 conservado; no se modifica requisitos_sistema ni se incorpora informacion_tecnica.
+- Se ubican las capturas relevantes de error WinImage y resumen DMDE junto a los apartados técnicos de preservación, sin duplicarlas en el registro interno, que mantiene enlaces. En la guía se incorporan sólo dos capturas de instalación y configuración, contextualizadas. No se generan galerías decorativas.
+- Ubicación de custodia del portable anotada según el PowerShell aportado (PORTABLES/); no se certifica subcarpeta por slug. No se afirma verificación de una copia independiente ni otro anfitrión. No se incluye el RAR ni se distribuyen archivos del juego.
+- Regeneración: 1.648 fichas, 46 documentos y 60 novedades. Verificación de relaciones documentales, URL canónicas, sitemap, imágenes contextuales, requisitos_sistema y lanzador textual sin incidencias.
+- Pruebas: 65/67 correctas (las tres nuevas de Curse of Enchantia superadas). Dos fallos de expectativas antiguas, también presentes antes de esta intervención: Sam & Max espera video_intro=false y Servicios espera 1.646 fichas. Se adapta únicamente la prueba de portada documental de VirtualBox a su límite existente de cinco documentos recientes, sin cambiar el generador ni la navegación.

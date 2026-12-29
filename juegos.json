@@ -1049,7 +1049,6 @@
   {
     "num": "000006",
     "ig": "https://www.instagram.com/p/DVq1F7tCEj-",
-    "video_intro": false,
     "fecha_incorporacion": "",
     "procedencia": {
       "tipo": "",
@@ -1117,10 +1116,11 @@
     ],
     "tipo_edicion": [],
     "preservacion": {
-      "resumen": "Tres disquetes originales adquiridos y verificados; disco 02 parcial (cuatro sectores ilegibles), con referencia externa contrastada para consolidar cuatro imágenes IMA. Máster custodiado e íntegro en el servidor (7/7 archivos); compatibilidad pendiente."
+      "resumen": "Tres disquetes originales verificados y disco 02 parcial, con referencia externa contrastada. Máster consolidado custodiado e íntegro; instalación, arranque directo, audio, jugabilidad, guardado/carga, traslado y restauración del portable v1.0.0 validados con DOSBox Staging 0.83.0."
     },
-    "video_intro_fecha": "",
-    "video_intro_duracion": "",
+    "video_intro": true,
+    "video_intro_fecha": "2026-12-29",
+    "video_intro_duracion": "PT1M48S",
     "requisitos_sistema": "IBM PC AND COMPATIBLES. Required: VGA/MCGA (256 colour). Hard Disk, 640K memory. Recommended: 286 performance or better. Mouse (or Joystick). Supports: Roland, Adlib, Soundblaster, PC Speaker."
   },
   {

@@ -21,7 +21,13 @@ El primer disco contiene además INSTALL.EXE (3.167 bytes). Se utilizó la unida
 
 Los discos 01, 03 y 04 se adquirieron sin errores notificados. Los archivos de los dos últimos, aunque tenían extensión IMA, presentaban una cabecera ZIP y tamaño comprimido. Se extrajeron las imágenes sectoriales sin repetir las lecturas físicas ni modificar los soportes; su tamaño resultante y SHA-256 se comprobaron. No se ha determinado la causa del formato de salida.
 
-WinImage notificó un error de lectura del disco 02 en la pista 62, cabeza 1. La recuperación mediante DMDE 4.4.4 permitió obtener 2.876 de 2.880 sectores (99,86 %), con cuatro errores de lectura, 2.048 bytes no recuperados. Los LBA afectados fueron 2259, 2295, 2331 y 2367. Una lectura individual del primero de ellos no aportó mejora. El archivo parcial y su registro se conservaron como evidencia; el original se mantiene intacto para un futuro intento con otro lector.
+WinImage notificó un error de lectura del disco 02 en la pista 62, cabeza 1.
+
+![Error sectorial del disquete 02 durante la adquisición original con WinImage](./img/02-winimage-error-disco-02.webp)
+
+La recuperación mediante DMDE 4.4.4 permitió obtener 2.876 de 2.880 sectores (99,86 %), con cuatro errores de lectura, 2.048 bytes no recuperados. Los LBA afectados fueron 2259, 2295, 2331 y 2367. Una lectura individual del primero de ellos no aportó mejora. El archivo parcial y su registro se conservaron como evidencia; el original se mantiene intacto para un futuro intento con otro lector.
+
+![Resumen de DMDE: 2.876 sectores recuperados, cuatro errores de lectura](./img/03-dmde-resumen.webp)
 
 ## Contraste y consolidación
 
@@ -40,6 +46,6 @@ Los cuatro archivos y las tres evidencias de la recuperación parcial se verific
 
 ## Alcance y estado de custodia
 
-La edición dispone de un conjunto digital completo de referencia para futuras pruebas, con tres discos propios verificados y un disco externo contrastado. **La preservación del soporte físico original 02 sigue siendo parcial.** El conjunto y las evidencias se depositaron en PCGA-MASTER-01 el 29 de diciembre de 2026, con coincidencia de los siete SHA-256 en destino (cuatro imágenes completas y tres archivos de evidencia) respecto al manifiesto de origen. Se ha cerrado la fase de preservación con el alcance parcial aceptado; no se ha acreditado una copia de seguridad independiente. Todavía no se ha probado la instalación, la ejecución ni la portabilidad de esta edición.
+La edición dispone de un conjunto digital completo de referencia para futuras pruebas, con tres discos propios verificados y un disco externo contrastado. **La preservación del soporte físico original 02 sigue siendo parcial.** El conjunto y las evidencias se depositaron en PCGA-MASTER-01 el 29 de diciembre de 2026, con coincidencia de los siete SHA-256 en destino (cuatro imágenes completas y tres archivos de evidencia) respecto al manifiesto de origen. Se ha cerrado la fase de preservación con el alcance parcial aceptado; no se ha acreditado una copia de seguridad independiente. Posteriormente, se completó la instalación desde los cuatro disquetes consolidados en DOSBox Staging, incluidos los datos del disco 02 de referencia. Se validaron gráficos, audio, ratón, jugabilidad, guardado/carga y arranque directo sin montar medios, así como traslado en el mismo anfitrión, restauración y custodia del portable v1.0.0. Véase la guía de ejecución vinculada a esta ficha. La prueba funcional no cambia el estado parcial del soporte original.
 
 La recuperación del soporte 02 será retomada cuando se disponga de un lector alternativo. No se publican las imágenes del software.

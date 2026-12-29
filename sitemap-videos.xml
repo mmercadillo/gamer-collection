@@ -37,6 +37,15 @@
     </video:video>
   </url>
   <url>
+    <loc>https://www.pcgamearchive.org/videos/curse-of-enchantia-bigbox/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.pcgamearchive.org/assets/video-posters/curse-of-enchantia-bigbox.webp</video:thumbnail_loc>
+      <video:title>Introducción original de Curse of Enchantia</video:title>
+      <video:description>Introducción original de Curse of Enchantia conservada por PC Game Archive.</video:description>
+      <video:content_loc>https://www.pcgamearchive.org/videos/curse-of-enchantia-bigbox.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url>
     <loc>https://www.pcgamearchive.org/videos/loom-bigbox/</loc>
     <video:video>
       <video:thumbnail_loc>https://www.pcgamearchive.org/assets/video-posters/loom-bigbox.webp</video:thumbnail_loc>
