@@ -60,7 +60,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote
+from urllib.parse import quote, urljoin
 
 SITE_NAME = "PC Game Archive"
 CONTACT_EMAIL = "contacto@pcgamearchive.org"
@@ -73,7 +73,11 @@ SERVICES_IMAGE = "anuncio_servicios_pcga.webp"
 SITE_MISSION = "Preservamos los videojuegos, sus entornos tecnológicos y el conocimiento necesario para volver a disfrutarlos."
 DEFAULT_BASE_URL = "https://www.pcgamearchive.org"
 GA_ID = "G-SQN0WTMVP3"
-OG_IMAGE = "/no_disponible.png"
+# Identidad social del archivo; independiente del placeholder visual de fichas.
+OG_IMAGE = "banner_youtube_2560x1440.png"
+OG_IMAGE_WIDTH = 2560
+OG_IMAGE_HEIGHT = 1440
+OG_IMAGE_ALT = "PC Game Archive · Preservando la historia física del videojuego de PC"
 PENDING_NUM = "000000"
 CATALOG_PAGE_SIZE = 24
 VIDEO_PAGE_SIZE = 48
@@ -1231,7 +1235,14 @@ def nav(active: str, prefix: str = "") -> str:
 
 
 def head(title: str, description: str, canonical: str, prefix: str = "", image: str | None = None, extra_jsonld: list[dict[str, Any]] | None = None, image_alt: str | None = None) -> str:
-    image_url = image or abs_url(DEFAULT_BASE_URL, OG_IMAGE)
+    uses_default_image = not image
+    image_url = image or urljoin(canonical, prefix + OG_IMAGE)
+    image_size_meta = ""
+    if uses_default_image:
+        image_alt = image_alt or OG_IMAGE_ALT
+        image_size_meta = (f'\n<meta property="og:image:type" content="image/png" />'
+                           f'\n<meta property="og:image:width" content="{OG_IMAGE_WIDTH}" />'
+                           f'\n<meta property="og:image:height" content="{OG_IMAGE_HEIGHT}" />')
     canonical_js = json.dumps(canonical, ensure_ascii=False)
     jsonld = ""
     for obj in extra_jsonld or []:
@@ -1251,7 +1262,7 @@ def head(title: str, description: str, canonical: str, prefix: str = "", image: 
 <meta property="og:title" content="{h(title)}" />
 <meta property="og:description" content="{h(description)}" />
 <meta property="og:url" content="{h(canonical)}" />
-<meta property="og:image" content="{h(image_url)}" />{image_alt_meta}
+<meta property="og:image" content="{h(image_url)}" />{image_size_meta}{image_alt_meta}
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="{h(title)}" />
 <meta name="twitter:description" content="{h(description)}" />
@@ -4564,7 +4575,7 @@ def copy_support_files(project_root: Path, out: Path) -> None:
     if out.resolve() == project_root.resolve():
         return
 
-    for name in ["CNAME", "juegos.json", "json_schema.json", "propiedades.json", "novedades.json", "documentacion.json", "logo.png", "no_disponible.png", "anuncio_with_bgc.png", SERVICES_IMAGE, "favicon.ico", "favicon.svg", "apple-touch-icon.png", "site.webmanifest"]:
+    for name in ["CNAME", "juegos.json", "json_schema.json", "propiedades.json", "novedades.json", "documentacion.json", "logo.png", "no_disponible.png", OG_IMAGE, "anuncio_with_bgc.png", SERVICES_IMAGE, "favicon.ico", "favicon.svg", "apple-touch-icon.png", "site.webmanifest"]:
         src = project_root / name
         dst = out / name
         if src.exists() and src.is_file():
@@ -4606,7 +4617,7 @@ def build_report(games: list[dict[str, Any]], out: Path, gallery_index: dict[str
         "- Las páginas de juego se generan físicamente como `juegos/<slug>/index.html`, pero todos los enlaces y canonical usan `/juegos/<slug>/`.",
         "- El sitemap contiene exclusivamente URLs canónicas y no publica fechas `lastmod` artificiales.",
         "- El sitemap usa la extensión oficial de imágenes y asocia a cada ficha únicamente las imágenes que existen físicamente en `/juegos/<slug>/img/`.",
-        "- Las fichas añaden `primaryImageOfPage`/`ImageObject` solo cuando existe fotografía real; `no_disponible.png` se mantiene como fallback visual/social pero no se presenta como imagen documental en datos estructurados ni en el sitemap de imágenes.",
+        "- Las fichas añaden `primaryImageOfPage`/`ImageObject` solo cuando existe fotografía real; `no_disponible.png` se mantiene como fallback visual de las fichas, sin presentarlo como imagen documental en datos estructurados ni en el sitemap de imágenes. Las páginas sin imagen social específica usan el banner corporativo de PC Game Archive en Open Graph y Twitter Cards.",
         "- Las imágenes documentales tienen alt descriptivo, captions visibles y la imagen principal usa `fetchpriority=high`; el resto mantiene carga diferida nativa.",
         "- Se permite `max-image-preview:large` para que Google pueda usar previsualizaciones grandes cuando corresponda.",
         "- Se conservan los nombres documentales originales (`001.jpg`, etc.); no se renombran ficheros ni se rompen rutas históricas del archivo.",

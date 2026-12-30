@@ -1,6 +1,6 @@
 # Informe de generación SEO
 
-- Fecha: 2026-12-30T09:41:36
+- Fecha: 2026-12-30T16:37:55
 - Juegos en catálogo: 1648
 - Incorporaciones con fecha documentada: 99
 - URLs duplicadas detectadas: 3
@@ -24,7 +24,7 @@
 - Las páginas de juego se generan físicamente como `juegos/<slug>/index.html`, pero todos los enlaces y canonical usan `/juegos/<slug>/`.
 - El sitemap contiene exclusivamente URLs canónicas y no publica fechas `lastmod` artificiales.
 - El sitemap usa la extensión oficial de imágenes y asocia a cada ficha únicamente las imágenes que existen físicamente en `/juegos/<slug>/img/`.
-- Las fichas añaden `primaryImageOfPage`/`ImageObject` solo cuando existe fotografía real; `no_disponible.png` se mantiene como fallback visual/social pero no se presenta como imagen documental en datos estructurados ni en el sitemap de imágenes.
+- Las fichas añaden `primaryImageOfPage`/`ImageObject` solo cuando existe fotografía real; `no_disponible.png` se mantiene como fallback visual de las fichas, sin presentarlo como imagen documental en datos estructurados ni en el sitemap de imágenes. Las páginas sin imagen social específica usan el banner corporativo de PC Game Archive en Open Graph y Twitter Cards.
 - Las imágenes documentales tienen alt descriptivo, captions visibles y la imagen principal usa `fetchpriority=high`; el resto mantiene carga diferida nativa.
 - Se permite `max-image-preview:large` para que Google pueda usar previsualizaciones grandes cuando corresponda.
 - Se conservan los nombres documentales originales (`001.jpg`, etc.); no se renombran ficheros ni se rompen rutas históricas del archivo.
